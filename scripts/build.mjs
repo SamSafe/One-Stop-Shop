@@ -7,9 +7,11 @@ import { precompress } from './precompress.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const fingerprint = await fingerprintSources(root);
 async function run(args) {
-  const command = process.platform === 'win32' ? 'npm.cmd' : 'npm';
+  const npmCli = process.env.npm_execpath;
+  const command = npmCli ? process.execPath : 'npm';
+  const argv = npmCli ? [npmCli, ...args] : args;
   await new Promise((resolve, reject) => {
-    const child = spawn(command, args, { cwd: root, stdio: 'inherit' });
+    const child = spawn(command, argv, { cwd: root, stdio: 'inherit' });
     child.once('error', reject);
     child.once('exit', (code, signal) =>
       code === 0

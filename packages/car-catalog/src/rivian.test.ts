@@ -33,16 +33,22 @@ describe('Canadian Rivian visible factory choices and dated new-stock evidence',
     ).toHaveLength(104);
     expect(JSON.stringify(snapshot)).not.toMatch(/"(?:VIN|cookie|headers|configId|x-api-key)"/i);
   });
-  it('rejects omitted factory profiles, delivery searches and mismatched stock years', () => {
+  it('rejects omitted factory profiles', () => {
     const missing = structuredClone(snapshot);
     missing.current[0]!.expectedProfileKeys.pop();
     expect(() => validateRivianSnapshot(missing)).toThrow(/profiles/);
+  });
+  it('rejects missing delivery searches', () => {
     const search = structuredClone(snapshot);
     search.searches.pop();
     expect(() => validateRivianSnapshot(search)).toThrow(/coverage/);
+  });
+  it('rejects a mismatched stock year', () => {
     const year = structuredClone(snapshot);
     year.stock[0]!.modelYear = 2025;
     expect(() => validateRivianSnapshot(year)).toThrow(/year/);
+  });
+  it('rejects a non-Canadian builder context', () => {
     const context = structuredClone(snapshot);
     context.current[0]!.builder.ruleset.meta.country = 'US' as 'CA';
     expect(() => validateRivianSnapshot(context)).toThrow();

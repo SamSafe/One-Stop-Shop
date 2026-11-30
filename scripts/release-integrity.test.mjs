@@ -112,7 +112,11 @@ describe('production release integrity', () => {
 
   it('rejects symlinks rather than silently packaging files outside the release', async () => {
     const root = await fixture();
-    await symlink(path.join(root, 'package.json'), path.join(root, 'dist/linked.json'));
+    if (process.platform === 'win32') {
+      await symlink(path.join(root, 'scripts'), path.join(root, 'dist/linked'), 'junction');
+    } else {
+      await symlink(path.join(root, 'package.json'), path.join(root, 'dist/linked.json'));
+    }
     await expect(writeBuildManifest(root)).rejects.toThrow('regular files');
   });
 
