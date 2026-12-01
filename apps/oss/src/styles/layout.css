@@ -111,9 +111,7 @@ main > .notice {
 .icon-button,
 .filter-chip,
 .shortlist-nav {
-  transition:
-    background-color 150ms ease,
-    border-color 150ms ease;
+  transition: border-color 150ms ease;
 }
 .text-button {
   display: inline-flex;
