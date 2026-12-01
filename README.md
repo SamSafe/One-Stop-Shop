@@ -8,6 +8,8 @@ and manufacturer maintenance.
 
 ![OSS comparison workspace](docs/screenshot.png)
 
+[Canadian market coverage](docs/CANADIAN-MARKET-COVERAGE.md) · [Garage guide](apps/garage/README.md)
+
 ## What it does
 
 - **Browse the catalog.** Search by make, model, trim or powertrain, filter by
