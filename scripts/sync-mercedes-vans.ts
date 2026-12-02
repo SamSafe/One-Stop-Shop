@@ -95,7 +95,7 @@ mercedesContext(context.text, true);
 const clients: MercedesVanStockSnapshot['clients'] = [];
 for (const c of mercedesVanClients) {
   const r = await capture(c.url);
-  if (r.source.sha256 !== c.sha256)
+  if (!c.hashes.includes(r.source.sha256))
     throw new Error('Mercedes native van inventory client changed; review before refresh.');
   clients.push(r.source);
 }

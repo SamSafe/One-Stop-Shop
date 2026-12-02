@@ -98,3 +98,11 @@ All listed-dealer queries reconcile in this source capture. Independent dealer
 offerings, missing manufacturer model references, passenger-car inventory,
 configured equipment prices and additional technical facts remain open. The
 broader [Canadian market objective](CANADIAN-MARKET-COVERAGE.md) is still active.
+
+## December 2026 client review
+
+The Canadian inventory application still served the archived inventory.js byte for byte.
+The new common.js bundle contained the same 292 module IDs. Its inventory request,
+filtering and pagination module (66378) was byte-identical to the archived version.
+A live sandbox refresh passed the existing stock, dealer and coverage checks.
+Both reviewed common.js hashes are accepted so archived captures remain replayable.

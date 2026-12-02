@@ -6,6 +6,23 @@ page covers how to check the snapshots and importers and how to refresh each
 source. Each linked source contract defines what an import must reconcile before
 it may replace a snapshot.
 
+## December 2, 2026 live importer review
+
+Seven of the 14 previously failing importers produced validated candidates.
+Volkswagen, Kia and Mercedes-Benz Vans required importer fixes. Ford, McLaren,
+Subaru and Subaru specifications completed without source-specific changes.
+All seven candidates differed from the published snapshots.
+
+| Importer                     | Remaining source issue                                                                                                                   |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Aston Martin                 | The Canadian site's client changed. Its configuration logic needs review.                                                                |
+| BMW                          | The importer could not classify the fuel for stock reference 2026/26E1/43EU.                                                             |
+| Genesis                      | The overview lists a 2026 G80 Prestige Black. The matching Canadian trim query returned no trims, while the selector lists a 2027 model. |
+| Lucid                        | The builder no longer links the reviewed selector.                                                                                       |
+| Mercedes-Benz passenger cars | The required CLA 250e builder URL returned HTTP 404.                                                                                     |
+| Porsche                      | The builder no longer links the reviewed selection client.                                                                               |
+| Rivian                       | The required wheel selection asset returned HTTP 500.                                                                                    |
+
 ## Checking source health
 
 `npm run catalog:health` lists every snapshot with its retrieval date and age.
