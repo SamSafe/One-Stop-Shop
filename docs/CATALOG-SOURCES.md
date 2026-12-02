@@ -67,6 +67,7 @@ fails while it is out of date.
 | Genesis                              | `npm run catalog:sync:genesis`                                      | [Genesis](GENESIS-CONFIGURATOR.md)                      |
 | GM (Chevrolet, GMC, Buick, Cadillac) | Reviewed captures only; `scripts/retry-gm-calculations.ts`          | [GM](GM-CONFIGURATOR.md)                                |
 | Honda and Acura                      | `npm run catalog:sync:honda`                                        | [Source notes](#source-notes)                           |
+| INEOS                                | `npm run catalog:sync:ineos`                                        | [INEOS](INEOS-CONFIGURATOR.md)                          |
 | Hyundai                              | `npm run catalog:sync:hyundai`                                      | [Hyundai](HYUNDAI-CONFIGURATOR.md)                      |
 | Kia                                  | `npm run catalog:sync:kia`                                          | [Kia](KIA-CONFIGURATOR.md)                              |
 | Land Rover                           | Reviewed captures only: `catalog:sync:landrover -- --from-captures` | [Land Rover](LAND-ROVER-SOURCES.md)                     |
@@ -290,6 +291,14 @@ views must all reconcile. Three offers retain an unverified model year; only the
 VF 9 ECO has an exact current cash-price/model-year join. Login redirects,
 expired finance examples and preliminary specifications remain explicit gaps.
 See [the VinFast source contract](VINFAST-PRICING.md).
+
+### INEOS
+
+Refresh INEOS with `npm run catalog:sync:ineos`; `-- --offline` checks response
+hashes and rebuilds the snapshot exactly. The Canadian configurator page, its
+product feed and its en-CA price footnote must all reconcile. All six versions are
+manufacturer offers without a published model year. See
+[the INEOS source contract](INEOS-CONFIGURATOR.md).
 
 ### Porsche
 

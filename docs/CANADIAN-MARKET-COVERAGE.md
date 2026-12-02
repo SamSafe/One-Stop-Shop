@@ -1395,3 +1395,25 @@ reported explicitly. Subaru EV consumption remains unknown. See
 The missing-manufacturer count remains 18 and full market verification remains
 false; this increment establishes neither national stock completeness nor every
 equipment combination. Earlier sections retain their dated milestone counts.
+
+## INEOS configurator offers and access review — 2 December 2026
+
+The public Canadian INEOS configurator lists two products: the Grenadier Station
+Wagon (G01E) and the Grenadier Quartermaster pickup (G09E). Each comes as the
+standard version at 97,490 CAD, or as the Trialmaster or Fieldmaster Edition at
+107,995 CAD. The configurator's en-CA footnote defines these as MSRP excluding
+destination. No published text names their model year, so all six are
+year-unverified manufacturer offers. The 2026 Black Edition variants that NRCan
+rates are not in the configurator; they remain an older-stock gap. See
+[the INEOS source contract](INEOS-CONFIGURATOR.md).
+
+The same day, one ordinary request to each untried make's official Canadian
+site was refused for Maserati, Alfa Romeo, Bentley and Ferrari (HTTP 403) and
+Bugatti (HTTP 429), and Rolls-Royce did not respond. Lotus, Jaguar, Lamborghini
+and Karma answered and remain unreviewed. Bot protection is not bypassed.
+
+The catalog now has 6,104 records: 3,558 year-qualified retail profiles, 32
+year-unverified manufacturer offers and 2,514 standalone government variants. All
+2,518 NRCan IDs remain represented, and there are 3,472 verified prices. Seventeen
+makes still lack current manufacturer listings. Full market verification remains
+false.

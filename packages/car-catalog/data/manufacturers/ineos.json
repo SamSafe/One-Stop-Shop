@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "market": "CA",
+  "currency": "CAD",
+  "retrievedAt": "2026-12-02T06:49:30.225Z",
+  "configuratorPage": {
+    "url": "https://ineosgrenadier.com/en/ca/the-vehicle/vehicle-configurator",
+    "method": "GET",
+    "status": 200,
+    "sha256": "d4c66a025861a98cf49bcfc3a69ffd05ce6512181438447452f2f3ab0ae36677",
+    "capturedAt": "2026-12-02T06:49:29.208Z"
+  },
+  "productsFeed": {
+    "url": "https://configurator.ineosgrenadier.net/products/products/CA",
+    "method": "GET",
+    "status": 200,
+    "sha256": "f9ca3732b63194b1a5b9aa549dbe2f5b683a9615d2533a157577094c56d2b7dd",
+    "capturedAt": "2026-12-02T06:49:29.789Z"
+  },
+  "dictionary": {
+    "url": "https://ineosgrenadier.com/api/graphql/v1",
+    "method": "POST",
+    "status": 200,
+    "sha256": "02f5a1a7583ee9be3c2cc9c9672f8b6ba4a1ed5ed32c78c29e0a1819114d774a",
+    "capturedAt": "2026-12-02T06:49:30.225Z"
+  },
+  "msrpBasis": "† The price shown is the Manufacturer’s Suggested Retail Price (MSRP). MSRP listed excludes destination fee, license, insurance, registration, sales tax and any optional selected features that require a separate cost for dealer ordering plus the cost of labor to install.",
+  "models": [
+    {
+      "productId": "G01E",
+      "modelCode": "SW-27",
+      "name": "Station Wagon",
+      "description": "The Grenadier Station Wagon is a 5-seater passenger vehicle, available in three versions. The standard Grenadier and two Belstaff editions. Pre-configured vehicles available for quick delivery at your local Retailer. Estimated delivery time for special order vehicles is 3-4 months.",
+      "modelYearCode": "OMH",
+      "trims": [
+        { "alternativeId": "BASE", "trimCode": "_X_", "name": "Grenadier", "msrpCad": 97490 },
+        {
+          "alternativeId": "PPV",
+          "trimCode": "PPV",
+          "name": "Trialmaster Edition",
+          "msrpCad": 107995
+        },
+        {
+          "alternativeId": "PPS",
+          "trimCode": "PPS",
+          "name": "Fieldmaster Edition",
+          "msrpCad": 107995
+        }
+      ]
+    },
+    {
+      "productId": "G09E",
+      "modelCode": "Q-27",
+      "name": "Quartermaster",
+      "description": "For even more versatility carrying awkward loads on extreme off-road terrain. A sizeable load bay, paired with unrivalled off-road capability among pick-ups, means you can carry even the most impractical cargo to remote destinations. Pre-configured vehicles available for quick delivery at your local Retailer. Estimated delivery time for special order vehicles is 3-4 months.",
+      "modelYearCode": "OMH",
+      "trims": [
+        { "alternativeId": "BASE", "trimCode": "_X_", "name": "Quartermaster", "msrpCad": 97490 },
+        {
+          "alternativeId": "PPV",
+          "trimCode": "PPV",
+          "name": "Trialmaster Edition",
+          "msrpCad": 107995
+        },
+        {
+          "alternativeId": "PPS",
+          "trimCode": "PPS",
+          "name": "Fieldmaster Edition",
+          "msrpCad": 107995
+        }
+      ]
+    }
+  ]
+}

@@ -22,6 +22,7 @@ import {
   mercedesSnapshot,
   mercedesVanStockSnapshot,
   vinfastSnapshot,
+  ineosSnapshot,
   porscheSnapshot,
   astonSnapshot,
   mclarenSnapshot,
@@ -45,6 +46,8 @@ import { mercedesReviewGaps } from '../packages/car-catalog/src/mercedes.ts';
 import { mercedesVanStockGaps } from '../packages/car-catalog/src/mercedes-vans.ts';
 import { vinfastReviewGaps } from '../packages/car-catalog/src/vinfast.ts';
 import { vinfastProfiles } from '../packages/car-catalog/src/vinfast-import.ts';
+import { ineosReviewGaps } from '../packages/car-catalog/src/ineos.ts';
+import { ineosProfiles } from '../packages/car-catalog/src/ineos-import.ts';
 import { porscheReviewGaps } from '../packages/car-catalog/src/porsche.ts';
 import { astonReviewGaps } from '../packages/car-catalog/src/aston-martin.ts';
 import { mclarenReviewGaps } from '../packages/car-catalog/src/mclaren.ts';
@@ -116,6 +119,7 @@ const report = {
     ...mercedesReviewGaps(mercedesSnapshot),
     ...mercedesVanStockGaps(mercedesVanStockSnapshot),
     ...vinfastReviewGaps(vinfastSnapshot),
+    ...ineosReviewGaps(ineosSnapshot),
     ...porscheReviewGaps(porscheSnapshot),
     ...astonReviewGaps(astonSnapshot),
     ...mclarenReviewGaps(mclarenSnapshot),
@@ -321,6 +325,14 @@ const report = {
       additionalSelectionsExhaustivelyExpanded: false,
       remaining:
         'Three current public price offers lack an exact model year. Login redirects do not establish unavailable offerings. Reconcile factory equipment, exact technical facts, current/older new stock and independent national availability.',
+    },
+    {
+      brand: 'INEOS',
+      configuratorProducts: ineosSnapshot.models.length,
+      manufacturerOffersWithUnverifiedYear: ineosProfiles(ineosSnapshot).length,
+      additionalSelectionsExhaustivelyExpanded: false,
+      remaining:
+        'Every Canadian configurator version is represented without a published model year. Optional packs, dealer stock, the 2026 Black Edition and other 2026 NRCan variants, and technical facts remain open.',
     },
     {
       brand: 'Mercedes-Benz vans',

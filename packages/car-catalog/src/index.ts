@@ -28,6 +28,7 @@ import lucidData from '../data/manufacturers/lucid.json';
 import mercedesData from '../data/manufacturers/mercedes.json';
 import mercedesVansData from '../data/manufacturers/mercedes-vans.json';
 import vinfastData from '../data/manufacturers/vinfast.json';
+import ineosData from '../data/manufacturers/ineos.json';
 import porscheData from '../data/manufacturers/porsche.json';
 import astonData from '../data/manufacturers/aston-martin.json';
 import mclarenData from '../data/manufacturers/mclaren.json';
@@ -76,6 +77,8 @@ import { validateMercedesVanStockSnapshot } from './mercedes-vans-import';
 import { addMercedesVanStock } from './mercedes-vans';
 import { validateVinfastSnapshot } from './vinfast-import';
 import { addVinfastOffers } from './vinfast';
+import { validateIneosSnapshot } from './ineos-import';
+import { addIneosOffers } from './ineos';
 import { validatePorscheSnapshot } from './porsche-import';
 import { addPorscheRetail } from './porsche';
 import { validateAstonSnapshot } from './aston-martin-import';
@@ -115,6 +118,7 @@ export const mercedesVanStockSnapshot = validateMercedesVanStockSnapshot(
   mercedesSnapshot,
 );
 export const vinfastSnapshot = validateVinfastSnapshot(vinfastData);
+export const ineosSnapshot = validateIneosSnapshot(ineosData);
 export const porscheSnapshot = validatePorscheSnapshot(porscheData);
 export const astonSnapshot = validateAstonSnapshot(astonData);
 export const mclarenSnapshot = validateMclarenSnapshot(mclarenData);
@@ -162,7 +166,10 @@ const previouslyListedRetail = addMercedesVanStock(
 );
 const beforeLandrover = addMclarenRetail(
   addAstonOffers(
-    addVinfastOffers(addPorscheRetail(previouslyListedRetail, porscheSnapshot), vinfastSnapshot),
+    addIneosOffers(
+      addVinfastOffers(addPorscheRetail(previouslyListedRetail, porscheSnapshot), vinfastSnapshot),
+      ineosSnapshot,
+    ),
     astonSnapshot,
   ),
   mclarenSnapshot,

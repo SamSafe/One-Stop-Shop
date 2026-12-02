@@ -137,6 +137,8 @@ const manufacturerHosts = new Set([
   'www.landrover.ca',
   'www.rangerover.com',
   'rules.config.landrover.com',
+  'ineosgrenadier.com',
+  'configurator.ineosgrenadier.net',
 ]);
 
 export const sourceSchema = z.strictObject({
