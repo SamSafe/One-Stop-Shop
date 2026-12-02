@@ -106,3 +106,12 @@ manifest stay under ignored `data/raw/volkswagen/`; normalized records and sourc
 receipts are tracked. The application/build uses that snapshot without runtime
 manufacturer requests. The coverage report retains virtual-family, ambiguous
 measurement and additional configuration/inventory gaps.
+
+## December 2026 selector review
+
+The Canadian selector now omits the all-wheel-drive flag and body category on
+some entries. The importer accepts those omissions and retains the independent
+lineup and factory checks. A live sandbox run returned 23 configurations versus
+33 in the October snapshot. The selector dropped the 2026 Jetta, Jetta GLI, Taos
+and Tiguan model entries and added the 2027 Tiguan. The October data remains
+published pending review of the model-year turnover.

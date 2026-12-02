@@ -161,6 +161,10 @@ describe('Canadian Mercedes passenger/crew van new-stock evidence', () => {
     const date = structuredClone(snapshot);
     date.retrievedAt = '2026-10-24T18:54:30.794Z';
     expect(() => validateMercedesVanStockSnapshot(date, base)).toThrow(/review date/);
+    const reviewed = structuredClone(snapshot);
+    const common = reviewed.clients.find((client) => client.url.endsWith('/platform/common.js'))!;
+    common.sha256 = '117d0fb82cc644b613530ff57a3ccf7c976dcfd2b61bdcda4b98404394bb1841';
+    expect(() => validateMercedesVanStockSnapshot(reviewed, base)).not.toThrow();
     const client = structuredClone(snapshot);
     client.clients[0]!.sha256 = '0'.repeat(64);
     expect(() => validateMercedesVanStockSnapshot(client, base)).toThrow(/native client changed/);

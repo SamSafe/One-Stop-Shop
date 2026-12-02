@@ -46,7 +46,7 @@ const payload = z.object({
   vehicles: z.object({
     vehicleList: z.array(kiaModelSchema).min(1),
     vehicleFamiliesList: z
-      .array(z.object({ name: z.string(), models: z.array(kiaModelSchema).min(1) }))
+      .array(z.object({ name: z.string(), models: z.array(kiaModelSchema) }))
       .min(1),
   }),
 });
@@ -87,6 +87,7 @@ export function kiaModels(html: string) {
   if (flat.size !== data.vehicleList.length)
     throw new Error('Duplicate Kia flat model references.');
   const grouped = data.vehicleFamiliesList.flatMap((family) => family.models);
+  if (!grouped.length) throw new Error('Kia grouped lineup is empty.');
   if (new Set(grouped.map((model) => model.contentFragmentPath)).size !== grouped.length)
     throw new Error('Duplicate Kia grouped models.');
   for (const model of grouped) {

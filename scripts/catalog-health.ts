@@ -81,17 +81,22 @@ function run(script: string, args: string[], cwd: string) {
 // issues there); stack frames and tsx noise are not.
 function failure(output: string) {
   const lines = output.split('\n').map((line) => line.trim());
-  const at = lines.findIndex((line) => /^(\w*Error|Timed out)/.test(line));
+  const at = lines.findIndex((line) =>
+    /^(?:[\w.]+: )?(?:\w*Error:|Timed out)|^browserType\.launch:/.test(line),
+  );
   const relevant =
     at < 0
       ? lines.filter(Boolean).slice(-1)
-      : lines.slice(at, at + 8).filter((l) => !l.startsWith('at '));
+      : lines
+          .slice(at)
+          .filter((line) => line && !line.startsWith('at ') && !line.startsWith('Node.js v'));
   return relevant.join(' ').replace(/\s+/g, ' ').slice(0, 300) || 'No output';
 }
 
 // Importers resolve paths from the working directory or their own location, so
 // copies of the scripts and catalog package make a sandbox they cannot escape.
 async function sandbox(rawCaptures: 'link' | 'empty') {
+  const linkType = process.platform === 'win32' ? 'junction' : 'dir';
   const directory = await mkdtemp(path.join(tmpdir(), 'oss-catalog-health-'));
   await cp(path.join(root, 'scripts'), path.join(directory, 'scripts'), { recursive: true });
   for (const part of ['src', 'data', 'package.json'])
@@ -102,10 +107,10 @@ async function sandbox(rawCaptures: 'link' | 'empty') {
     );
   for (const file of ['package.json', '.prettierrc.json'])
     await cp(path.join(root, file), path.join(directory, file));
-  await symlink(path.join(root, 'node_modules'), path.join(directory, 'node_modules'), 'dir');
+  await symlink(path.join(root, 'node_modules'), path.join(directory, 'node_modules'), linkType);
   await mkdir(path.join(directory, 'data'), { recursive: true });
   if (rawCaptures === 'link')
-    await symlink(path.join(root, 'data/raw'), path.join(directory, 'data/raw'), 'dir');
+    await symlink(path.join(root, 'data/raw'), path.join(directory, 'data/raw'), linkType);
   else await mkdir(path.join(directory, 'data/raw'), { recursive: true });
   return directory;
 }

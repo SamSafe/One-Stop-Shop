@@ -348,7 +348,9 @@ export function validateGenesisSnapshot(input: unknown): GenesisSnapshot {
         (r) => r.trim.modelNameEn === reference.modelName && r.trim.modelYear === reference.year,
       )
     )
-      throw new Error('Genesis overview model/year is not represented.');
+      throw new Error(
+        `Genesis overview model/year is not represented: ${reference.modelName}/${reference.year}.`,
+      );
   const seen = new Set<string>();
   for (const f of data.families) {
     if (

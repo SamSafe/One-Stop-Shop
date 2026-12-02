@@ -110,6 +110,15 @@ describe('Kia Canadian factory import', () => {
       },
     };
     expect(kiaModels(html(value)).models[0]!.defaultYear).toBe(false);
+    value.vehicles.vehicleFamiliesList.push({ name: 'Empty family', models: [] });
+    expect(kiaModels(html(value)).groupedModelPaths).toEqual([model.contentFragmentPath]);
+    expect(() =>
+      kiaModels(
+        html({
+          vehicles: { ...value.vehicles, vehicleFamiliesList: [{ name: 'Empty', models: [] }] },
+        }),
+      ),
+    ).toThrow(/grouped lineup is empty/);
     const changed = structuredClone(value);
     changed.vehicles.vehicleFamiliesList[0]!.models[0] = { ...model, year: '2027' };
     expect(() => kiaModels(html(changed))).toThrow(/discrepancy/);
