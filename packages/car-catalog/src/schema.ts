@@ -139,6 +139,8 @@ const manufacturerHosts = new Set([
   'rules.config.landrover.com',
   'ineosgrenadier.com',
   'configurator.ineosgrenadier.net',
+  'www.lotuscars.com',
+  'configurator.prd.configurator.eu.lotuscars.com',
 ]);
 
 export const sourceSchema = z.strictObject({

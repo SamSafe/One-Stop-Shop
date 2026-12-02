@@ -23,6 +23,7 @@ import {
   mercedesVanStockSnapshot,
   vinfastSnapshot,
   ineosSnapshot,
+  lotusSnapshot,
   porscheSnapshot,
   astonSnapshot,
   mclarenSnapshot,
@@ -48,6 +49,7 @@ import { vinfastReviewGaps } from '../packages/car-catalog/src/vinfast.ts';
 import { vinfastProfiles } from '../packages/car-catalog/src/vinfast-import.ts';
 import { ineosReviewGaps } from '../packages/car-catalog/src/ineos.ts';
 import { ineosProfiles } from '../packages/car-catalog/src/ineos-import.ts';
+import { lotusReviewGaps } from '../packages/car-catalog/src/lotus.ts';
 import { porscheReviewGaps } from '../packages/car-catalog/src/porsche.ts';
 import { astonReviewGaps } from '../packages/car-catalog/src/aston-martin.ts';
 import { mclarenReviewGaps } from '../packages/car-catalog/src/mclaren.ts';
@@ -120,6 +122,7 @@ const report = {
     ...mercedesVanStockGaps(mercedesVanStockSnapshot),
     ...vinfastReviewGaps(vinfastSnapshot),
     ...ineosReviewGaps(ineosSnapshot),
+    ...lotusReviewGaps(lotusSnapshot),
     ...porscheReviewGaps(porscheSnapshot),
     ...astonReviewGaps(astonSnapshot),
     ...mclarenReviewGaps(mclarenSnapshot),
@@ -333,6 +336,17 @@ const report = {
       additionalSelectionsExhaustivelyExpanded: false,
       remaining:
         'Every Canadian configurator version is represented without a published model year. Optional packs, dealer stock, the 2026 Black Edition and other 2026 NRCan variants, and technical facts remain open.',
+    },
+    {
+      brand: 'Lotus',
+      configuratorVersions: lotusSnapshot.versions.length,
+      manufacturerOffersWithUnverifiedYear: lotusSnapshot.versions.length,
+      versionsWithUnverifiedPriceBasis: lotusSnapshot.versions.filter(
+        (v) => v.fromPriceCad !== null,
+      ).length,
+      additionalSelectionsExhaustivelyExpanded: false,
+      remaining:
+        'Every Canadian configurator version is represented without a published model year or base MSRP. Lotus shows "From" CAD prices without saying whether they are MSRP or include freight and PDI. Evija, equipment, dealer stock and technical facts remain open.',
     },
     {
       brand: 'Mercedes-Benz vans',

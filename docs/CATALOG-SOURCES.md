@@ -68,6 +68,7 @@ fails while it is out of date.
 | GM (Chevrolet, GMC, Buick, Cadillac) | Reviewed captures only; `scripts/retry-gm-calculations.ts`          | [GM](GM-CONFIGURATOR.md)                                |
 | Honda and Acura                      | `npm run catalog:sync:honda`                                        | [Source notes](#source-notes)                           |
 | INEOS                                | `npm run catalog:sync:ineos`                                        | [INEOS](INEOS-CONFIGURATOR.md)                          |
+| Lotus                                | `npm run catalog:sync:lotus`                                        | [Lotus](LOTUS-CONFIGURATOR.md)                          |
 | Hyundai                              | `npm run catalog:sync:hyundai`                                      | [Hyundai](HYUNDAI-CONFIGURATOR.md)                      |
 | Kia                                  | `npm run catalog:sync:kia`                                          | [Kia](KIA-CONFIGURATOR.md)                              |
 | Land Rover                           | Reviewed captures only: `catalog:sync:landrover -- --from-captures` | [Land Rover](LAND-ROVER-SOURCES.md)                     |
@@ -299,6 +300,15 @@ hashes and rebuilds the snapshot exactly. The Canadian configurator page, its
 product feed and its en-CA price footnote must all reconcile. All six versions are
 manufacturer offers without a published model year. See
 [the INEOS source contract](INEOS-CONFIGURATOR.md).
+
+### Lotus
+
+Refresh Lotus with `npm run catalog:sync:lotus`; `-- --offline` checks response
+hashes and rebuilds the snapshot exactly. The Canadian product feed, one pricing
+request per version and the Eletre lineup page must all reconcile. All nine
+versions are manufacturer offers without a published model year. Lotus does not
+state whether its “From” prices are MSRP, so no base MSRP is recorded. See
+[the Lotus source contract](LOTUS-CONFIGURATOR.md).
 
 ### Porsche
 

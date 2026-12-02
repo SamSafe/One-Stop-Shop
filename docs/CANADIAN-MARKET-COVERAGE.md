@@ -1417,3 +1417,20 @@ year-unverified manufacturer offers and 2,514 standalone government variants. Al
 2,518 NRCan IDs remain represented, and there are 3,472 verified prices. Seventeen
 makes still lack current manufacturer listings. Full market verification remains
 false.
+
+## Lotus configurator offers — 2 December 2026
+
+The public Canadian Lotus configurator lists nine versions: the Emira 420 Sport,
+Turbo SE, Turbo SE Racing Line, V6 SE and V6 SE Racing Line; the Emeya; and the
+Eletre, Eletre Touring and Eletre Sport. All nine are year-unverified manufacturer
+offers. The configurator shows “From” CAD prices for eight of them (the Emeya's
+pricing request fails), but Lotus does not say whether these are MSRP or whether
+they include freight and PDI. They are kept in each version's price note, not as
+base MSRP. The Evija is in the feed without a Canadian version. See
+[the Lotus source contract](LOTUS-CONFIGURATOR.md).
+
+The catalog now has 6,113 records: 3,558 year-qualified retail profiles, 41
+year-unverified manufacturer offers and 2,514 standalone government variants. All
+2,518 NRCan IDs remain represented, and there are 3,472 verified prices. Sixteen
+makes still lack current manufacturer listings. Full market verification remains
+false.

@@ -77,6 +77,7 @@ export const importers: Importer[] = [
   sync('tci'),
   sync('vinfast'),
   sync('ineos'),
+  sync('lotus'),
   sync('volkswagen'),
   {
     name: 'owner-directory',

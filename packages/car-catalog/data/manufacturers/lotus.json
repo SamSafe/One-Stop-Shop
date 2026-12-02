@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "market": "CA",
+  "currency": "CAD",
+  "retrievedAt": "2026-12-02T18:04:38.470Z",
+  "productsFeed": {
+    "url": "https://configurator.prd.configurator.eu.lotuscars.com/products/products/CA",
+    "method": "GET",
+    "status": 200,
+    "sha256": "b60522fc687c5992704f7bb18833edc64c3125325c81172325e30925eb7ca3e8",
+    "capturedAt": "2026-12-02T18:04:37.143Z"
+  },
+  "priceNotePage": {
+    "url": "https://www.lotuscars.com/en-CA/eletre/models",
+    "method": "GET",
+    "status": 200,
+    "sha256": "8e210ca4ef79fa1b2677aba5ba9d4687ab94ca709fed84c88ac4453948602a4f",
+    "capturedAt": "2026-12-02T18:04:38.470Z"
+  },
+  "priceFootnote": "Lotus Cars reserves the right to revise prices in the future due to, but not limited to availability of materials, delivery costs, inflation and changes in (local) taxes. The final price of the vehicle depends on the chosen model, options, specifications and taxes.",
+  "versions": [
+    {
+      "productId": "EMIRA",
+      "versionCode": "MHP_EMIRA_420SPORT",
+      "filterId": "830",
+      "listedName": "Emira 420 Sport",
+      "trim": "420 Sport",
+      "pricing": {
+        "url": "https://configurator.prd.configurator.eu.lotuscars.com/ruler/pricing/EMIRA/CA/MHP_EMIRA_420SPORT",
+        "method": "GET",
+        "status": 200,
+        "sha256": "eb28bfe6ff9a5cf156431bd3a8ab45960e5b7df568a3cfa08b3dfbf93ce51c6a",
+        "capturedAt": "2026-12-02T18:04:37.182Z"
+      },
+      "fromPriceCad": 168500
+    },
+    {
+      "productId": "EMIRA",
+      "versionCode": "MHP_EMIRA_TURBO_SE",
+      "filterId": "784",
+      "listedName": "Emira Turbo SE",
+      "trim": "Turbo SE",
+      "pricing": {
+        "url": "https://configurator.prd.configurator.eu.lotuscars.com/ruler/pricing/EMIRA/CA/MHP_EMIRA_TURBO_SE",
+        "method": "GET",
+        "status": 200,
+        "sha256": "1da1aba5fcb7e328542662455f54cf36b2d386298cbe1b2b46febabec140cbc7",
+        "capturedAt": "2026-12-02T18:04:37.216Z"
+      },
+      "fromPriceCad": 146900
+    },
+    {
+      "productId": "EMIRA",
+      "versionCode": "MHP_EMIRA_LINE",
+      "filterId": "786",
+      "listedName": "Emira Turbo SE Racing Line",
+      "trim": "Turbo SE Racing Line",
+      "pricing": {
+        "url": "https://configurator.prd.configurator.eu.lotuscars.com/ruler/pricing/EMIRA/CA/MHP_EMIRA_LINE",
+        "method": "GET",
+        "status": 200,
+        "sha256": "d5c0a403960189cd6fec601ebf62e240f550f0d887f389cb1b01e0c812c1cf10",
+        "capturedAt": "2026-12-02T18:04:37.248Z"
+      },
+      "fromPriceCad": 150900
+    },
+    {
+      "productId": "EMIRA",
+      "versionCode": "MHP_EMIRA_V6SE",
+      "filterId": "785",
+      "listedName": "Emira V6 SE",
+      "trim": "V6 SE",
+      "pricing": {
+        "url": "https://configurator.prd.configurator.eu.lotuscars.com/ruler/pricing/EMIRA/CA/MHP_EMIRA_V6SE",
+        "method": "GET",
+        "status": 200,
+        "sha256": "71fe828cf6c4008403d41ca6d82d45ed1ae3851eb69fe12d0e24c9a7c6c58e6c",
+        "capturedAt": "2026-12-02T18:04:37.279Z"
+      },
+      "fromPriceCad": 154900
+    },
+    {
+      "productId": "EMIRA",
+      "versionCode": "MHP_EMIRA_V6LINE",
+      "filterId": "787",
+      "listedName": "Emira V6 SE Racing Line",
+      "trim": "V6 SE Racing Line",
+      "pricing": {
+        "url": "https://configurator.prd.configurator.eu.lotuscars.com/ruler/pricing/EMIRA/CA/MHP_EMIRA_V6LINE",
+        "method": "GET",
+        "status": 200,
+        "sha256": "3c7b03789ae97f68def792af8aa5209e81e331cdf3bbe1ab107e7a06b4f5982a",
+        "capturedAt": "2026-12-02T18:04:37.352Z"
+      },
+      "fromPriceCad": 158900
+    },
+    {
+      "productId": "EMEYA",
+      "versionCode": "MHP_EMEYA_R_PACK",
+      "filterId": "95",
+      "listedName": "EMEYA",
+      "trim": "Emeya",
+      "pricing": {
+        "url": "https://configurator.prd.configurator.eu.lotuscars.com/ruler/pricing/EMEYA/CA/MHP_EMEYA_R_PACK",
+        "method": "GET",
+        "status": 500,
+        "sha256": "7a84b302b40d6e0a5a0ab4a6c957fef8031f8a904c79e1231839b1656c3648e7",
+        "capturedAt": "2026-12-02T18:04:38.333Z"
+      },
+      "fromPriceCad": null
+    },
+    {
+      "productId": "ELETRE",
+      "versionCode": "MHP_ELETRE_BASE_NEW_CA",
+      "filterId": "741",
+      "listedName": "ELETRE",
+      "trim": "Eletre",
+      "pricing": {
+        "url": "https://configurator.prd.configurator.eu.lotuscars.com/ruler/pricing/ELETRE/CA/MHP_ELETRE_BASE_NEW_CA",
+        "method": "GET",
+        "status": 200,
+        "sha256": "95488f8d338a0027c3b1255d4bac14f79a576a61a6f96397f85012fab82858cb",
+        "capturedAt": "2026-12-02T18:04:38.365Z"
+      },
+      "fromPriceCad": 119900
+    },
+    {
+      "productId": "ELETRE",
+      "versionCode": "MHP_ELETRE_600_SPORT_NEW_CA",
+      "filterId": "743",
+      "listedName": "ELETRE Sport",
+      "trim": "Sport",
+      "pricing": {
+        "url": "https://configurator.prd.configurator.eu.lotuscars.com/ruler/pricing/ELETRE/CA/MHP_ELETRE_600_SPORT_NEW_CA",
+        "method": "GET",
+        "status": 200,
+        "sha256": "01ee5afe751c032d09d6ad27d2fb199f774935af8cc0e87774617acf1b10da1f",
+        "capturedAt": "2026-12-02T18:04:38.397Z"
+      },
+      "fromPriceCad": 139900
+    },
+    {
+      "productId": "ELETRE",
+      "versionCode": "MHP_ELETRE_600_TOUR_NEW_CA",
+      "filterId": "742",
+      "listedName": "ELETRE Touring",
+      "trim": "Touring",
+      "pricing": {
+        "url": "https://configurator.prd.configurator.eu.lotuscars.com/ruler/pricing/ELETRE/CA/MHP_ELETRE_600_TOUR_NEW_CA",
+        "method": "GET",
+        "status": 200,
+        "sha256": "94d480dcb603908cd37eee4476f1bf2d9f7321e601851c05207ffc6053407411",
+        "capturedAt": "2026-12-02T18:04:38.433Z"
+      },
+      "fromPriceCad": 129900
+    }
+  ],
+  "unlistedProducts": ["EVIJA"]
+}
