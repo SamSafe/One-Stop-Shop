@@ -37,9 +37,9 @@ const engine = z.object({
   modelName: text,
   engineTypes: z.array(z.string()),
   gearTypes: z.array(z.string()),
-  bodyTypes: z.array(z.string()),
+  bodyTypes: z.array(z.string()).default([]),
   driveType: z.string(),
-  allWheelDrive: z.boolean(),
+  allWheelDrive: z.boolean().optional(),
 });
 const trim = z.object({
   type: z.literal('trim'),
@@ -136,7 +136,7 @@ const recordSchema = z.strictObject({
   bodyTypes: z.array(z.string()),
   gearTypes: z.array(z.string()),
   driveType: z.string(),
-  allWheelDrive: z.boolean(),
+  allWheelDrive: z.boolean().optional(),
   source: receipt,
   factory: factoryModel,
 });

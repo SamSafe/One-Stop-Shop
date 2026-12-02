@@ -88,6 +88,22 @@ function state() {
   };
 }
 describe('Volkswagen Canadian factory import', () => {
+  it('preserves an omitted AWD flag without inferring a drivetrain', () => {
+    const view = state();
+    const source = view.modelOverview.models[0]!.children[0]!.children[0]!.data.engines[0]!;
+    Reflect.deleteProperty(source, 'allWheelDrive');
+    Reflect.deleteProperty(source, 'bodyTypes');
+    const parsed = vwLineup(stateHtml(view))[0]!.children[0]!.children[0]!.data.engines[0]!;
+    expect(parsed.allWheelDrive).toBeUndefined();
+    expect(parsed.bodyTypes).toEqual([]);
+    expect(parsed.driveType).toBe(source.driveType);
+
+    const stored = structuredClone(data);
+    Reflect.deleteProperty(stored.records[0]!, 'allWheelDrive');
+    expect(validateVwSnapshot(stored).records[0]!.allWheelDrive).toBeUndefined();
+    Reflect.set(source, 'allWheelDrive', 'false');
+    expect(() => vwLineup(stateHtml(view))).toThrow();
+  });
   it('reconciles both current views, every listed trim engine and non-default model years', () => {
     const valid = validateVwSnapshot(data);
     expect(valid.models).toHaveLength(12);

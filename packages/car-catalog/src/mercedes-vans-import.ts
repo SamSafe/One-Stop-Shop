@@ -13,14 +13,17 @@ export const mercedesVanInitUrl =
   'https://nafta-service.mbvans.com/api/inv/en_ca/new/initdata?brand=mb';
 export const mercedesVanModelsUrl =
   'https://nafta-service.mbvans.com/api/inv/en_ca/new/fp/config?brand=mb';
-export const mercedesVanClients = [
+export const mercedesVanClients: ReadonlyArray<{ url: string; hashes: readonly string[] }> = [
   {
     url: 'https://www.mercedes-benz-vans.ca/etc/designs/mb-vans/js/apps/inventory.js',
-    sha256: '373e784aa7b8423526106890ab4b4cd7e530441015894249ff0263a9da8d9b09',
+    hashes: ['373e784aa7b8423526106890ab4b4cd7e530441015894249ff0263a9da8d9b09'],
   },
   {
     url: 'https://www.mercedes-benz-vans.ca/etc/designs/mb-vans/js/platform/common.js',
-    sha256: '7cdecfd681cd458c60448eccecb36ded0bef1f60f0feb0b752357eab6e77365f',
+    hashes: [
+      '7cdecfd681cd458c60448eccecb36ded0bef1f60f0feb0b752357eab6e77365f',
+      '117d0fb82cc644b613530ff57a3ccf7c976dcfd2b61bdcda4b98404394bb1841',
+    ],
   },
 ] as const;
 const families = z.enum(['SPRINTER', 'SPRINTER 4X4', 'METRIS']);
@@ -352,7 +355,7 @@ export function validateMercedesVanStockSnapshot(input: unknown, base: MercedesS
     throw new Error('Mercedes van native client contract is missing.');
   for (const c of mercedesVanClients) {
     const r = s.clients.find((r) => r.url === c.url);
-    if (!r || r.sha256 !== c.sha256)
+    if (!r || !c.hashes.includes(r.sha256))
       throw new Error('Mercedes van native client changed; review before refresh.');
     source(r, c.url);
   }
