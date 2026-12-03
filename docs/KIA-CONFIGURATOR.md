@@ -71,6 +71,35 @@ convert a generic plug-in rating into a whole-journey cost. Manufacturer target
 ranges remain unverified. Parsed Level 2 times retain their original equipment,
 charging-window and footnote qualifications; they are not fast-charge promises.
 
+## Government rating joins
+
+Kia's Canadian pages publish no kWh/100 km for its electric models and no
+charge-sustaining fuel figure for its plug-in hybrids. `kiaRatingLinks` joins
+such a configuration to an NRCan rating only when all of these hold:
+
+- The rating has the same year and propulsion type, and its name is the model
+  and trim, with the drive appended for an AWD configuration when such a rating
+  exists. FWD and RWD are dropped from the trim, because Kia's ratings never name
+  them. "with GT-line Pkg" becomes "GT-line". "PHEV" in the model name becomes
+  "Plug-in Hybrid".
+- A rating named for the model alone, such as "Niro EV", is used only when no
+  rating for that model year names a trim.
+- Exactly one rating has that name.
+- Kia's published electric range equals the rating's. Where Kia also publishes
+  Le/100 km, that must match too.
+- For a plug-in hybrid, the engine displacement, the number of automatic speeds
+  and Kia's combined fuel figure must also match.
+
+That links 40 configurations: 2025 EV6 Light and Wind, 2026 EV4, EV9, Niro EV and
+Sorento Plug-in Hybrid, and 2027 EV3, EV4 and Sportage Plug-in Hybrid. Kia's own
+range, charging time, horsepower and dimensions are kept; the rating only fills
+fields Kia leaves empty.
+
+Eight stay unjoined because no rating has their name: the 2025 EV6 Land AWD and
+its packages (rated only with a wheel size), the 2026 EV9 Land AWD Plus and
+Premium packages, the 2026 EV4 GT-Line Limited and the 2027 EV5 Light, whose
+range is a Kia target.
+
 ## Scope, refresh and reproduction
 
 Kia's official PV5 announcement identifies the current Canadian model as a

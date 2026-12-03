@@ -52,7 +52,7 @@ import { validateMazdaSnapshot } from './mazda-import';
 import { validateHyundaiSnapshot } from './hyundai-import';
 import { addHyundaiRetail } from './hyundai';
 import { validateKiaSnapshot } from './kia-import';
-import { addKiaRetail } from './kia';
+import { addKiaRetail, kiaRatingLinks } from './kia';
 import { validateGmSnapshot } from './gm-import';
 import { addGmRetail, gmRatingLinks } from './gm';
 import { validateNissanSnapshot } from './nissan-import';
@@ -224,5 +224,6 @@ export const catalog = expandCatalog(
   {
     ...mercedesRatingLinks(manufacturerCatalog, mercedesSnapshot, nrcanSnapshot),
     ...rivianRatingLinks(manufacturerCatalog, rivianSnapshot, nrcanSnapshot),
+    ...kiaRatingLinks(manufacturerCatalog, kiaSnapshot, nrcanSnapshot),
   },
 );

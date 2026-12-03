@@ -2,6 +2,7 @@ import { metricDefinitions, validateCatalog } from './schema';
 import type { Car, Catalog, Fact, Metric, Source } from './schema';
 import { kiaBuildPage, kiaKey } from './kia-import';
 import type { KiaRecord, KiaSnapshot } from './kia-import';
+import type { NrcanSnapshot } from './nrcan-schema';
 
 const slug = (value: string) =>
   value
@@ -318,4 +319,87 @@ export function addKiaRetail(base: Catalog, snapshot: KiaSnapshot): Catalog {
     sources: [...base.sources, ...sources],
     cars: [...base.cars, ...cars],
   });
+}
+
+const kiaRange = (record: KiaRecord) =>
+  kiaNumber(
+    record.performance.electricDrivingRange?.replace(/^AER - All Electric Range \(kms\):\s*/i, ''),
+    'km',
+    true,
+  );
+// Joins Kia plug-in and battery-electric configurations, whose Canadian pages
+// publish no kWh/100 km or charge-sustaining fuel figure, to the one rating
+// named for the same model, trim and drive. Kia's own published electric range
+// (and, where shown, its combined fuel and Le/100 km figures) must equal the
+// rating's, so a name match alone never joins.
+export function kiaRatingLinks(catalog: Catalog, snapshot: KiaSnapshot, nrcan: NrcanSnapshot) {
+  const links: Record<string, number> = {};
+  const same = (a: string, b: string) => a.toLowerCase() === b.toLowerCase();
+  for (const record of snapshot.records) {
+    const car = catalog.cars.find(
+      (car) => car.id === `kia-ca-${record.year}-${slug(record.trimCode)}`,
+    );
+    const fuel = kiaFuel(record);
+    const range = kiaRange(record);
+    if (
+      !car ||
+      car.recordKind !== 'retail-trim' ||
+      car.facts.fuelCombinedL100km.value !== null ||
+      car.facts.electricCombinedKwh100km.value !== null ||
+      (fuel !== 'Electric' && fuel !== 'Plug-in hybrid') ||
+      range === null
+    )
+      continue;
+    const drive = kiaDrive(record);
+    const model = record.modelName.replace(/ PHEV$/, ' Plug-in Hybrid');
+    const trim = record.trimName
+      .trim()
+      .replace(/\s+with\s+(.+?)\s+Pkg$/i, ' $1')
+      .replace(/\s+(?:FWD|RWD)\b/gi, '');
+    if (/\bAWD\b/i.test(trim) && drive !== 'AWD') continue;
+    const ratings = nrcan.records.filter(
+      (row) =>
+        row.Year === record.year &&
+        row.Make === 'Kia' &&
+        (fuel === 'Electric' ? row.VehicleTypeId === 'BEV' : row.VehicleTypeId.startsWith('PHEV')),
+    );
+    const names = [
+      ...(drive === 'AWD' && !/\bAWD\b/i.test(trim) ? [`${model} ${trim} AWD`] : []),
+      `${model} ${trim}`,
+      // A rating named for the model alone covers every trim only when no
+      // rating for that model year names a trim.
+      ...(nrcan.records.some(
+        (row) =>
+          row.Year === record.year &&
+          row.Make === 'Kia' &&
+          row.Model.toLowerCase().startsWith(`${model.toLowerCase()} `),
+      )
+        ? []
+        : [model]),
+    ];
+    const name = names.find((name) => ratings.some((row) => same(row.Model, name)));
+    const matches = name ? ratings.filter((row) => same(row.Model, name)) : [];
+    const rating = matches.length === 1 ? matches[0]! : undefined;
+    if (!rating || rating.RangeElectric !== range) continue;
+    const le = kiaNumber(record.performance.energyConsumptionCombined, 'Le/100km', true);
+    if (le !== null && le !== rating.CombElectricLeConsumption) continue;
+    if (fuel === 'Electric' && rating.TransmissionId !== 'A1') continue;
+    if (fuel === 'Plug-in hybrid') {
+      const cc = kiaNumber(record.engine.displacement);
+      const speeds = /^(\d+)[- ]Speed Automatic$/i.exec(
+        record.transmission.transmission?.trim() ?? '',
+      )?.[1];
+      const combined = kiaNumber(record.performance.estimatedFuelEconCombined, 'L/100km', true);
+      if (
+        cc === null ||
+        Math.round(cc / 100) / 10 !== rating.EngineSize ||
+        !speeds ||
+        !new RegExp(`^AM?S?${speeds}$`).test(rating.TransmissionId) ||
+        combined !== rating.CombGasConsumption
+      )
+        continue;
+    }
+    links[car.id] = rating.RecordId;
+  }
+  return links;
 }

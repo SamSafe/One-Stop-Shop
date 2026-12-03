@@ -1491,7 +1491,11 @@ A Rivian join links 20 observed 2026 stock configurations whose factory battery,
 motor, wheel and Power Upgrade options spell exactly one rated name, filling 100
 more field gaps. See [the Rivian join rules](RIVIAN-CONFIGURATOR.md#government-rating-joins).
 Large-battery stock and 2027 profiles stay unrated because the ratings do not
-identify them unambiguously. Lucid has no 2026 or 2027 NRCan ratings. BMW's
+identify them unambiguously. A Kia join links 40 of the 48 electric and plug-in
+configurations that had no consumption figure. Each matches exactly one rating
+named for the same model, trim and drive, and Kia's published electric range must
+equal the rating's. See [the Kia join rules](KIA-CONFIGURATOR.md#government-rating-joins).
+Lucid has no 2026 or 2027 NRCan ratings. BMW's
 capture has no engine or transmission evidence, so its ratings are not joined by
 name.
 

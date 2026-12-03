@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import data from '../data/manufacturers/kia.json';
-import { catalog, kiaSnapshot } from './index';
+import { catalog, kiaSnapshot, manufacturerCatalog, nrcanSnapshot } from './index';
 import { kiaAttribute, kiaModels, kiaRecords, validateKiaSnapshot } from './kia-import';
 import type { KiaModel } from './kia-import';
-import { kiaDrive, kiaFacts, kiaNumber, kiaReviewGaps } from './kia';
+import { kiaDrive, kiaFacts, kiaNumber, kiaRatingLinks, kiaReviewGaps } from './kia';
 
 const get = (code: string) => kiaSnapshot.records.find((record) => record.trimCode === code)!;
 const html = (value: unknown) =>
@@ -178,5 +178,75 @@ describe('Kia Canadian factory import', () => {
     expect(kiaSnapshot.excludedModels[0]!.expectedKeys).toHaveLength(2);
     expect(kiaSnapshot.records.some((record) => record.modelName === 'PV5')).toBe(false);
     expect(kiaSnapshot.records.some((record) => record.modelName === 'Carnival')).toBe(true);
+  });
+  it('joins plug-in and electric trims to the one same-named rating whose range Kia also publishes', () => {
+    const links = kiaRatingLinks(manufacturerCatalog, kiaSnapshot, nrcanSnapshot);
+    const name = (id: string) =>
+      nrcanSnapshot.records.find((row) => row.RecordId === links[id])?.Model;
+    expect(Object.keys(links)).toHaveLength(40);
+    // Drive picks the rating: the AWD Wind is rated separately from the FWD Wind.
+    expect(name('kia-ca-2027-e3152v')).toBe('EV3 Wind');
+    expect(name('kia-ca-2027-e3153v')).toBe('EV3 Wind AWD');
+    expect(name('kia-ca-2026-e9157t')).toBe('EV9 Land AWD GT-Line');
+    expect(name('kia-ca-2026-ne152t')).toBe('Niro EV');
+    expect(name('kia-ca-2026-sr65ct')).toBe('Sorento Plug-in Hybrid');
+    // No same-named rating: wheel-qualified EV6 Land ratings, other EV9 packages
+    // and the 2026 EV4 GT-Line Limited stay unjoined, as does the EV5 target range.
+    for (const id of [
+      'kia-ca-2025-e615cs',
+      'kia-ca-2026-e9154t',
+      'kia-ca-2026-e4148t',
+      'kia-ca-2027-e5151v',
+    ])
+      expect(links[id]).toBeUndefined();
+    const sorento = catalog.cars.find((car) => car.id === 'kia-ca-2026-sr65ct')!;
+    expect(sorento.facts.fuelCombinedL100km.value).toBe(6.9);
+    expect(sorento.facts.fuelCombinedL100km.sourceUrl).toContain(
+      `/VehicleReport/${links[sorento.id]}`,
+    );
+    expect(sorento.facts.msrpCad.source).toContain('kia-ca-');
+    const ev3 = catalog.cars.find((car) => car.id === 'kia-ca-2027-e3153v')!;
+    expect(ev3.facts.electricCombinedKwh100km.value).toBe(20.5);
+    expect(ev3.facts.electricRangeKm.source).toContain('kia-ca-');
+
+    // A changed published range, Le figure or combined fuel figure refuses the join.
+    const changed = (
+      code: string,
+      change: (record: (typeof kiaSnapshot.records)[number]) => void,
+    ) => {
+      const snapshot = structuredClone(kiaSnapshot);
+      change(snapshot.records.find((record) => record.trimCode === code)!);
+      return kiaRatingLinks(manufacturerCatalog, snapshot, nrcanSnapshot);
+    };
+    expect(
+      changed('E3153V', (r) => (r.performance.electricDrivingRange = '517 km ***'))[
+        'kia-ca-2027-e3153v'
+      ],
+    ).toBeUndefined();
+    expect(
+      changed('NE152T', (r) => (r.performance.energyConsumptionCombined = '2.2 Le/100km'))[
+        'kia-ca-2026-ne152t'
+      ],
+    ).toBeUndefined();
+    expect(
+      changed('SR65CT', (r) => (r.performance.estimatedFuelEconCombined = '7.0 L/100km'))[
+        'kia-ca-2026-sr65ct'
+      ],
+    ).toBeUndefined();
+    expect(
+      changed('SR65CT', (r) => (r.transmission.transmission = '8-Speed Automatic'))[
+        'kia-ca-2026-sr65ct'
+      ],
+    ).toBeUndefined();
+    // A model-only rating stops covering every trim once a trim-named rating exists.
+    const extra = structuredClone(nrcanSnapshot);
+    extra.records.push({
+      ...extra.records.find((row) => row.Model === 'Niro EV' && row.Year === 2026)!,
+      RecordId: 1,
+      Model: 'Niro EV Wave',
+    });
+    const niro = kiaRatingLinks(manufacturerCatalog, kiaSnapshot, extra);
+    expect(niro['kia-ca-2026-ne151t']).toBeUndefined();
+    expect(niro['kia-ca-2026-ne153t']).toBe(1);
   });
 });
