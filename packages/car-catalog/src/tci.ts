@@ -1,6 +1,7 @@
 import { metricDefinitions, validateCatalog } from './schema';
 import type { Car, Catalog, Fact, Metric, Source } from './schema';
 import type { TciRecord, TciSnapshot } from './tci-import';
+import type { NrcanSnapshot } from './nrcan-schema';
 
 type Series = TciSnapshot['series'][number];
 const slug = (value: string) =>
@@ -318,4 +319,52 @@ export function addTciRetail(base: Catalog, snapshot: TciSnapshot): Catalog {
     sources: [...base.sources, ...sources],
     cars: [...base.cars, ...records],
   });
+}
+
+// Joins Toyota plug-in hybrids to the one rating named for the same trim (or
+// its named package), with the drive placed as NRCan writes it. Toyota's own
+// published city, highway and combined fuel figures, electric range, engine
+// displacement and CVT must all equal the rating's, so a name alone never joins.
+export function tciRatingLinks(catalog: Catalog, snapshot: TciSnapshot, nrcan: NrcanSnapshot) {
+  const links: Record<string, number> = {};
+  const same = (a: string, b: string) => a.toLowerCase() === b.toLowerCase();
+  for (const record of snapshot.records) {
+    const car = catalog.cars.find((car) => car.id === tciRecordId(record));
+    if (
+      !car ||
+      car.make !== 'Toyota' ||
+      car.fuel !== 'Plug-in hybrid' ||
+      car.recordKind !== 'retail-trim' ||
+      car.facts.fuelCombinedL100km.value !== null ||
+      car.facts.electricCombinedKwh100km.value !== null
+    )
+      continue;
+    const drive = /\bAWD\b/.test(car.trim) ? 'AWD ' : '';
+    const grade = car.trim.replace(/\s+(?:AWD|FWD)$/, '');
+    const names = [
+      ...(record.isBasePackage ? [] : [`${car.model} ${drive}${record.packageDescription}`]),
+      `${car.model} ${drive}${grade}`,
+    ];
+    const ratings = nrcan.records.filter(
+      (row) =>
+        row.Year === car.year && row.Make === 'Toyota' && row.VehicleTypeId.startsWith('PHEV'),
+    );
+    const name = names.find((name) => ratings.some((row) => same(row.Model, name)));
+    const matches = name ? ratings.filter((row) => same(row.Model, name)) : [];
+    const rating = matches.length === 1 ? matches[0]! : undefined;
+    const dim = record.dimensions;
+    if (
+      !rating ||
+      tciNumber(dim.engineDisplacement) !== rating.EngineSize ||
+      !/^CVT\b/.test(record.transmission ?? '') ||
+      !rating.TransmissionId.startsWith('AV') ||
+      tciNumber(dim.fuelConsumptionRatingCityL100Km) !== rating.CityGasConsumption ||
+      tciNumber(dim.fuelConsumptionRatingHighwayL100Km) !== rating.HwyGasConsumption ||
+      tciNumber(dim.fuelConsumptionRatingCombL100Km) !== rating.CombGasConsumption ||
+      tciNumber(dim.rangeKm) !== rating.RangeElectric
+    )
+      continue;
+    links[car.id] = rating.RecordId;
+  }
+  return links;
 }

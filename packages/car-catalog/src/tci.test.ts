@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import data from '../data/manufacturers/tci.json';
-import { catalog, tciSnapshot } from './index';
+import { catalog, manufacturerCatalog, nrcanSnapshot, tciSnapshot } from './index';
 import { tciModelReferences, validateTciSnapshot } from './tci-import';
-import { tciFacts, tciNumber, tciRecordId } from './tci';
+import { tciFacts, tciNumber, tciRatingLinks, tciRecordId } from './tci';
 
 const record = tciSnapshot.records.find(
   (row) =>
@@ -148,5 +148,44 @@ describe('Toyota/Lexus Canadian factory import', () => {
     const car = catalog.cars.find((car) => car.id === tciRecordId(ev))!;
     expect(car.facts.electricCombinedKwh100km.value).toBe(18.6);
     expect(car.facts.rechargeHours.value).toBe(8);
+  });
+  it('joins Toyota plug-in hybrids only when the published fuel, range and powertrain equal the rating', () => {
+    const links = tciRatingLinks(manufacturerCatalog, tciSnapshot, nrcanSnapshot);
+    const name = (id: string) =>
+      nrcanSnapshot.records.find((row) => row.RecordId === links[id])?.Model;
+    expect(Object.keys(links)).toHaveLength(9);
+    expect(name('toyota-ca-2026-rap-serapc-a')).toBe('RAV4 Plug-in Hybrid AWD SE');
+    // A package with its own rating takes it; an appearance package keeps its trim's.
+    expect(name('toyota-ca-2026-rap-xerapc-b')).toBe(
+      'RAV4 Plug-in Hybrid AWD XSE Technology Package',
+    );
+    expect(name('toyota-ca-2026-phv-acabuc-b')).toBe('Prius Plug-in Hybrid XSE');
+    // XSE Premium has no rating of its own; C-HR, GR Corolla GRMN and Mirai are not joined.
+    for (const id of [
+      'toyota-ca-2026-phv-acacuc-a',
+      'toyota-ca-2026-bz3-ababde-c',
+      'toyota-ca-2026-mir-amiras-a',
+    ])
+      expect(links[id]).toBeUndefined();
+    const prius = catalog.cars.find((car) => car.id === 'toyota-ca-2027-phv-acaauc-a')!;
+    expect(prius.facts.fuelCombinedL100km.value).toBe(4.7);
+    expect(prius.facts.electricCombinedKwh100km.value).toBe(16.2);
+    expect(prius.facts.fuelCombinedL100km.sourceUrl).toContain(`/VehicleReport/${links[prius.id]}`);
+
+    const changed = (
+      id: string,
+      change: (record: (typeof tciSnapshot.records)[number]) => void,
+    ) => {
+      const snapshot = structuredClone(tciSnapshot);
+      change(snapshot.records.find((record) => tciRecordId(record) === id)!);
+      return tciRatingLinks(manufacturerCatalog, snapshot, nrcanSnapshot)[id];
+    };
+    const id = 'toyota-ca-2026-rap-serapc-a';
+    expect(
+      changed(id, (r) => (r.dimensions.fuelConsumptionRatingHighwayL100Km = 6.4)),
+    ).toBeUndefined();
+    expect(changed(id, (r) => (r.dimensions.rangeKm = 90))).toBeUndefined();
+    expect(changed(id, (r) => (r.dimensions.engineDisplacement = 2.4))).toBeUndefined();
+    expect(changed(id, (r) => (r.transmission = '8AT'))).toBeUndefined();
   });
 });

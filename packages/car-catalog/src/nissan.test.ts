@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import data from '../data/manufacturers/nissan.json';
-import { catalog, nissanSnapshot } from './index';
+import { catalog, manufacturerCatalog, nissanSnapshot, nrcanSnapshot } from './index';
 import {
   nissanAssignedJson,
   nissanEquipmentPackages,
@@ -14,6 +14,7 @@ import {
   nissanFacts,
   nissanMeasurement,
   nissanMsrp,
+  nissanRatingLinks,
   nissanRecordId,
   nissanTransmission,
 } from './nissan';
@@ -244,5 +245,46 @@ describe('Nissan/Infiniti Canadian factory import', () => {
       ),
     ).toThrow();
     expect(nissanEquipmentPackages(record('42100', 'J6SP77').specification!)).toEqual([]);
+  });
+  it('joins electric and plug-in versions only when Nissan’s published figures equal the same-named rating', () => {
+    const links = nissanRatingLinks(manufacturerCatalog, nissanSnapshot, nrcanSnapshot);
+    const name = (id: string) =>
+      nrcanSnapshot.records.find((row) => row.RecordId === links[id])?.Model;
+    expect(Object.keys(links)).toHaveLength(15);
+    // "+" reads as NRCan's PLUS, and e-4ORCE stays part of the name.
+    expect(name('nissan-ca-2026-42091-p5le16')).toBe('LEAF S PLUS');
+    expect(name('nissan-ca-2027-42108-p5te17')).toBe('LEAF PLATINUM+');
+    expect(name('nissan-ca-2026-42094-8xlb16')).toBe('ARIYA SL e-4ORCE');
+    expect(name('nissan-ca-2026-42094-8xlr16')).toBe('ARIYA SL+');
+    expect(name('nissan-ca-2026-42098-66eh16')).toBe('Rogue Plug-in Hybrid');
+    // Nissan publishes 2.5 Le/100 km for the 2026 ARIYA SL+ e-4ORCE; its rating says 2.6.
+    expect(links['nissan-ca-2026-42094-8xpb16']).toBeUndefined();
+    const ariya = catalog.cars.find((car) => car.id === 'nissan-ca-2027-42110-8xlb17')!;
+    expect(ariya.facts.electricCombinedKwh100km.value).toBe(25);
+    expect(ariya.facts.electricRangeKm.source).not.toContain('nrcan');
+
+    const changed = (
+      id: string,
+      change: (record: (typeof nissanSnapshot.records)[number]) => void,
+    ) => {
+      const snapshot = structuredClone(nissanSnapshot);
+      change(snapshot.records.find((record) => nissanRecordId(record) === id)!);
+      return nissanRatingLinks(manufacturerCatalog, snapshot, nrcanSnapshot)[id];
+    };
+    expect(
+      changed(
+        'nissan-ca-2026-42091-p5le16',
+        (r) => (r.gradeFuelConsumption!.combined!.value = '2.0'),
+      ),
+    ).toBeUndefined();
+    expect(
+      changed(
+        'nissan-ca-2026-42091-p5le16',
+        (r) => (r.gradeFuelConsumption!.combined!.label = 'Combined kWh/100 km'),
+      ),
+    ).toBeUndefined();
+    expect(
+      changed('nissan-ca-2026-42098-66eh16', (r) => (r.gradeFuelConsumption!.city!.value = '9.5')),
+    ).toBeUndefined();
   });
 });

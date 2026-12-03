@@ -2,6 +2,7 @@ import { metricDefinitions, validateCatalog } from './schema';
 import type { Car, Catalog, Fact, Metric, Source } from './schema';
 import { nissanBuildUrl, nissanKey } from './nissan-import';
 import type { NissanRecord, NissanSnapshot } from './nissan-import';
+import type { NrcanSnapshot } from './nrcan-schema';
 
 const slug = (value: string) =>
   value
@@ -454,4 +455,78 @@ export function addNissanRetail(base: Catalog, snapshot: NissanSnapshot): Catalo
     sources: [...base.sources, ...sources],
     cars: [...base.cars, ...cars],
   });
+}
+
+// Joins Nissan electric and plug-in versions to the one rating named for the
+// same model and grade, with e-4ORCE kept and "+" read as NRCan's "PLUS". A
+// rating named for the model alone is used only when no rating that year names
+// a grade. Nissan's own published combined figure (Le/100 km for electric,
+// city, highway and combined L/100 km for plug-in) and any published range must
+// equal the rating's, so a name alone never joins.
+export function nissanRatingLinks(
+  catalog: Catalog,
+  snapshot: NissanSnapshot,
+  nrcan: NrcanSnapshot,
+) {
+  const links: Record<string, number> = {};
+  const key = (value: string) =>
+    value.replace(/​/g, '').replace(/\s*\+/g, ' PLUS').replace(/\s+/g, ' ').trim().toUpperCase();
+  for (const record of snapshot.records) {
+    const model = snapshot.models.find(
+      (model) => model.brand === record.brand && model.code === record.modelCode,
+    );
+    const car = catalog.cars.find((car) => car.id === nissanRecordId(record));
+    const fuel = model && nissanFuel(record, model);
+    const published = record.gradeFuelConsumption;
+    if (
+      !model ||
+      !car ||
+      !published ||
+      record.brand !== 'Nissan' ||
+      (fuel !== 'Electric' && fuel !== 'Plug-in hybrid') ||
+      car.recordKind !== 'retail-trim' ||
+      car.facts.fuelCombinedL100km.value !== null ||
+      car.facts.electricCombinedKwh100km.value !== null
+    )
+      continue;
+    const ratings = nrcan.records.filter(
+      (row) =>
+        row.Year === record.year &&
+        row.Make === 'Nissan' &&
+        (fuel === 'Electric' ? row.VehicleTypeId === 'BEV' : row.VehicleTypeId.startsWith('PHEV')),
+    );
+    const e4orce = /\be-4ORCE\b/i.test(record.versionName);
+    if (e4orce !== (nissanDrive(record) === 'AWD') && fuel === 'Electric') continue;
+    const names = [
+      key(`${record.modelName} ${record.gradeName}${e4orce ? ' e-4ORCE' : ''}`),
+      ...(nrcan.records.some(
+        (row) =>
+          row.Year === record.year &&
+          row.Make === 'Nissan' &&
+          key(row.Model).startsWith(`${key(record.modelName)} `),
+      )
+        ? []
+        : [key(record.modelName)]),
+    ];
+    const name = names.find((name) => ratings.some((row) => key(row.Model) === name));
+    const matches = name ? ratings.filter((row) => key(row.Model) === name) : [];
+    const rating = matches.length === 1 ? matches[0]! : undefined;
+    if (!rating) continue;
+    const value = (field: 'city' | 'highway' | 'combined', unit: RegExp) => {
+      const entry = published[field];
+      return entry && unit.test(entry.label) ? nissanNumber(entry.value) : null;
+    };
+    const range = car.facts.electricRangeKm.value;
+    if (range !== null && range !== rating.RangeElectric) continue;
+    if (fuel === 'Electric') {
+      if (value('combined', /Le\/100 ?km/i) !== rating.CombElectricLeConsumption) continue;
+    } else if (
+      value('city', /\bL\/100 ?km/i) !== rating.CityGasConsumption ||
+      value('highway', /\bL\/100 ?km/i) !== rating.HwyGasConsumption ||
+      value('combined', /\bL\/100 ?km/i) !== rating.CombGasConsumption
+    )
+      continue;
+    links[car.id] = rating.RecordId;
+  }
+  return links;
 }

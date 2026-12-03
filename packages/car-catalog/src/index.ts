@@ -42,7 +42,7 @@ import { validateSubaruSnapshot } from './subaru-import';
 import { validateSubaruSpecifications } from './subaru-specifications-import';
 import { addSubaruSpecifications, assertSubaruRatingEvidence } from './subaru-specifications';
 import { validateTciSnapshot } from './tci-import';
-import { addTciRetail } from './tci';
+import { addTciRetail, tciRatingLinks } from './tci';
 import { addHondaRetail, hondaRecordId, hondaSpecifications } from './honda';
 import { validateHondaSnapshot } from './honda-import';
 import { validateFordSnapshot } from './ford-import';
@@ -56,7 +56,7 @@ import { addKiaRetail, kiaRatingLinks } from './kia';
 import { validateGmSnapshot } from './gm-import';
 import { addGmRetail, gmRatingLinks } from './gm';
 import { validateNissanSnapshot } from './nissan-import';
-import { addNissanRetail } from './nissan';
+import { addNissanRetail, nissanRatingLinks } from './nissan';
 import { validateVwSnapshot } from './volkswagen-import';
 import { addVolkswagenRetail } from './volkswagen';
 import { validateMitsubishiSnapshot } from './mitsubishi-import';
@@ -225,5 +225,7 @@ export const catalog = expandCatalog(
     ...mercedesRatingLinks(manufacturerCatalog, mercedesSnapshot, nrcanSnapshot),
     ...rivianRatingLinks(manufacturerCatalog, rivianSnapshot, nrcanSnapshot),
     ...kiaRatingLinks(manufacturerCatalog, kiaSnapshot, nrcanSnapshot),
+    ...tciRatingLinks(manufacturerCatalog, tciSnapshot, nrcanSnapshot),
+    ...nissanRatingLinks(manufacturerCatalog, nissanSnapshot, nrcanSnapshot),
   },
 );

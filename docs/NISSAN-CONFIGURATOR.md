@@ -93,6 +93,27 @@ ICE/hybrid fuel fields require L/100km labels. Combined consumption outside the
 city/highway interval is a source conflict: all three values remain unverified.
 This currently affects the 2027 Rogue Hybrid PLATINUM grade.
 
+## Government rating joins
+
+Nissan pages publish Le/100 km for electric versions and a fuel figure for the
+Rogue Plug-in Hybrid, but no kWh/100 km. `nissanRatingLinks` joins an electric or
+plug-in Nissan version to an NRCan rating only when all of these hold:
+
+- The rating has the same year and propulsion type, and its name is the model and
+  grade, with e-4ORCE kept. "+" matches NRCan's "PLUS", and case and zero-width
+  spaces are ignored.
+- A rating named for the model alone, such as "Rogue Plug-in Hybrid", is used only
+  when no rating for that model year names a grade.
+- Exactly one rating has that name.
+- Nissan's published combined Le/100 km equals the rating's. For the plug-in, the
+  city, highway and combined L/100 km must all match. Any range Nissan publishes
+  must match too.
+
+That links 15 versions: the 2026 and 2027 LEAF and ARIYA and the 2026 Rogue
+Plug-in Hybrid. The 2026 ARIYA SL+ e-4ORCE stays unjoined because Nissan's
+2.5 Le/100 km differs from the rating's 2.6. Nissan's own figures are kept; the
+rating only fills fields Nissan leaves empty.
+
 ## Remaining new inventory and reproduction
 
 The national inventory pages embed normalized Apollo selector metadata. Their

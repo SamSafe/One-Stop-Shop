@@ -1495,6 +1495,26 @@ identify them unambiguously. A Kia join links 40 of the 48 electric and plug-in
 configurations that had no consumption figure. Each matches exactly one rating
 named for the same model, trim and drive, and Kia's published electric range must
 equal the rating's. See [the Kia join rules](KIA-CONFIGURATOR.md#government-rating-joins).
+
+Toyota and Nissan joins follow the same rule: one rating with the same name,
+and the manufacturer's own published figures must equal it.
+
+- Toyota links 9 plug-in hybrids: the 2026 and 2027 Prius Plug-in Hybrid SE and
+  XSE (including the 2026 XSE Nightshade package) and the four 2026 RAV4 Plug-in
+  Hybrid configurations. Toyota's city, highway and combined fuel figures,
+  electric range, engine displacement and CVT must all match. The Prius XSE
+  Premium has no rating of its own. The C-HR AWD ratings are split by wheel size,
+  which Toyota's data does not give, so the C-HR stays unjoined, as do the GR
+  Corolla GRMN and the Mirai.
+- Nissan links 15: the 2026 and 2027 LEAF and ARIYA versions and the 2026 Rogue
+  Plug-in Hybrid. Nissan's combined Le/100 km (or, for the plug-in, its city,
+  highway and combined L/100 km) and any published range must match. The 2026
+  ARIYA SL+ e-4ORCE is refused because Nissan publishes 2.5 Le/100 km and the
+  rating says 2.6. The 2027 Rogue Hybrid Platinum is a hybrid, not a plug-in,
+  and its published city figure (8.3) is inconsistent with its combined figure
+  (6.2), so it is left alone. See
+  [the Nissan join rules](NISSAN-CONFIGURATOR.md#government-rating-joins).
+
 Lucid has no 2026 or 2027 NRCan ratings. BMW's
 capture has no engine or transmission evidence, so its ratings are not joined by
 name.
