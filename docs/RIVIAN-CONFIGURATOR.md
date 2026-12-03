@@ -83,6 +83,36 @@ charging, dimensions, cabin/cargo arrangements and Canadian energy/range evidenc
 remain unknown. EPA estimates and gasoline-equivalent values are not Canadian
 electricity consumption or ordinary gasoline consumption.
 
+## Government rating joins
+
+Rivian publishes no Canadian consumption. NRCan names each rated R1S and R1T
+variant by motor count, battery, All-Terrain wheels, Power Upgrade (called
+"Performance") and wheel size. A configuration joins the one rating whose name
+its selected factory options spell exactly: the `MOT` motor name, the `BAT`
+battery name (Standard, Large or Max), the `WHL` wheel name's size and whether it
+is an All-Terrain wheel, and whether `SWUP-PERF01` (Power Upgrade) is selected.
+NRCan writes All-Terrain either as a name prefix (`All-Terrain`, or
+`AT Performance` with the upgrade) or as `(20" Wheels AT)`; both spellings are
+accepted.
+
+Nothing is joined when the match is ambiguous:
+
+- 2026 Large-battery stock also has a "Large Plus" rating. Rivian's options do not
+  say which applies, so neither rating is joined.
+- 2026 Quad stock on 22-inch Super Sport wheels has an ordinary and a `UHP` tire
+  rating, so neither is joined.
+- The 2027 ratings ("R1S Premium") do not name the battery, while 2027 Premium is
+  sold with either the Large or the Long Range Max battery. Their stated ranges
+  match the 2026 Large battery, so they are not joined to any 2027 profile.
+
+A join fills only unknown facts, each linked to its NRCan vehicle report, and is
+refused if the configuration has consumption of its own. With the ratings
+captured on 3 December 2026, 20 observed 2026 stock configurations are joined:
+Dual Standard, Dual Max (with and without All-Terrain and Power Upgrade), Tri Max
+and Quad Max on All-Terrain wheels. Each gains NRCan electricity consumption,
+range, recharge time and zero tailpipe CO2. Horsepower, dimensions, cabin and
+cargo space, and the 2027 profiles stay unknown.
+
 ## Observed new stock and regional limits
 
 The [Canadian inventory](https://rivian.com/en-CA/configurations/list) uses public

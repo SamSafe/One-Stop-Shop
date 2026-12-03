@@ -70,7 +70,7 @@ import { addMiniRetail } from './mini';
 import { validateGenesisSnapshot } from './genesis-import';
 import { addGenesisRetail } from './genesis';
 import { validateRivianSnapshot } from './rivian-import';
-import { addRivianRetail } from './rivian';
+import { addRivianRetail, rivianRatingLinks } from './rivian';
 import { validateLucidSnapshot } from './lucid-import';
 import { addLucidRetail } from './lucid';
 import { validateMercedesSnapshot } from './mercedes-import';
@@ -221,5 +221,8 @@ export const catalog = expandCatalog(
   links,
   reviewedLinks,
   gmRatingLinks(manufacturerCatalog, gmSnapshot, nrcanSnapshot),
-  mercedesRatingLinks(manufacturerCatalog, mercedesSnapshot, nrcanSnapshot),
+  {
+    ...mercedesRatingLinks(manufacturerCatalog, mercedesSnapshot, nrcanSnapshot),
+    ...rivianRatingLinks(manufacturerCatalog, rivianSnapshot, nrcanSnapshot),
+  },
 );

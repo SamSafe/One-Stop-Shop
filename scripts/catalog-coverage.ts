@@ -118,7 +118,7 @@ const report = {
     ...bmwReviewGaps(bmwSnapshot),
     ...miniReviewGaps(miniSnapshot),
     ...genesisReviewGaps(genesisSnapshot),
-    ...rivianReviewGaps(rivianSnapshot),
+    ...rivianReviewGaps(rivianSnapshot, catalog),
     ...lucidReviewGaps(lucidSnapshot),
     ...mercedesReviewGaps(mercedesSnapshot, catalog),
     ...mercedesVanStockGaps(mercedesVanStockSnapshot),

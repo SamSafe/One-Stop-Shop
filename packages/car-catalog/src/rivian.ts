@@ -1,5 +1,5 @@
 import { metricDefinitions, validateCatalog } from './schema';
-import type { Car, Catalog, Fact, Source } from './schema';
+import type { Car, Catalog, Fact, Metric, Source } from './schema';
 import {
   rivianFactoryProfiles,
   rivianFactoryPrice,
@@ -9,6 +9,7 @@ import {
   rivianProfileKey,
 } from './rivian-import';
 import type { RivianRules, RivianSnapshot } from './rivian-import';
+import type { NrcanSnapshot } from './nrcan-schema';
 
 const slug = (s: string) =>
   s
@@ -259,7 +260,10 @@ export function addRivianRetail(base: Catalog, snapshot: RivianSnapshot): Catalo
     sources: [...base.sources, ...sources],
   });
 }
-export function rivianReviewGaps(snapshot: RivianSnapshot) {
+// Pass the expanded catalog to drop field gaps that a rating join has filled.
+export function rivianReviewGaps(snapshot: RivianSnapshot, expanded?: Catalog) {
+  const known = (id: string, field: string) =>
+    expanded?.cars.find((car) => car.id === id)?.facts[field as Metric]?.value != null;
   return [
     ...snapshot.deferredModels.map((d) => ({
       brand: 'Rivian',
@@ -277,7 +281,7 @@ export function rivianReviewGaps(snapshot: RivianSnapshot) {
       })),
     ...rivianProfiles(snapshot).flatMap((p) =>
       Object.entries(rivianFacts(p, snapshot))
-        .filter(([, f]) => f.value === null)
+        .filter(([field, f]) => f.value === null && !known(p.id, field))
         .map(([field, f]) => ({ brand: 'Rivian', configuration: p.id, field, reason: f.note! })),
     ),
     {
@@ -288,4 +292,66 @@ export function rivianReviewGaps(snapshot: RivianSnapshot) {
         'All reviewed trim/drivetrain/Power Upgrade/Sound + Vision/Captain’s Chairs/All-Terrain/wheel-package/underbody profiles are expanded. Independent national inventory reconciliation, older unobserved years, additional cosmetic configurations, autonomy products, spare tires, accessory quantities and technical evidence remain open. Stock serialization omits two required charging-adapter codes when the exact rules price them at zero; their inclusion with a particular vehicle is not asserted.',
     },
   ];
+}
+
+// Rivian publishes no Canadian consumption. NRCan names each rated variant by
+// motor count, battery, All-Terrain wheels, Power Upgrade ("Performance") and
+// wheel size, so a configuration joins only the rating whose name those
+// selected factory options spell exactly. The rating must name the battery.
+// A sibling that adds an unnamed distinction ("Large Plus" battery, "UHP"
+// tires) makes the match ambiguous, and nothing is joined.
+export function rivianRatingLinks(
+  catalog: Catalog,
+  snapshot: RivianSnapshot,
+  nrcan: NrcanSnapshot,
+) {
+  const cars = new Map(catalog.cars.map((car) => [car.id, car]));
+  const links: Record<string, number> = {};
+  for (const p of rivianProfiles(snapshot)) {
+    const car = cars.get(p.id);
+    if (
+      !car ||
+      car.recordKind !== 'retail-trim' ||
+      car.fuel !== 'Electric' ||
+      car.facts.electricCombinedKwh100km.value !== null ||
+      car.facts.fuelCombinedL100km.value !== null
+    )
+      continue;
+    const named = (group: string) =>
+      p.selection
+        .filter((code) => p.rules.groups[group]?.options.includes(code))
+        .map((code) => p.rules.options[code]?.fullName?.['en-CA'] ?? '');
+    const [battery, motor, wheel] = [named('BAT'), named('MOT'), named('WHL')];
+    const power = named('SWUP');
+    if (battery.length !== 1 || motor.length !== 1 || wheel.length !== 1 || power.length > 1)
+      continue;
+    const pack = battery[0]!.match(/^(Standard|Large|Max) battery$/)?.[1];
+    const motors = motor[0]!.match(/^(Dual|Tri|Quad)(?:-motor AWD)?$/)?.[1];
+    const size = wheel[0]!.match(/^(\d+)" /)?.[1];
+    if (!pack || !motors || !size || (power.length && power[0] !== 'Power Upgrade')) continue;
+    const allTerrain = /\bAll-Terrain\b/.test(wheel[0]!);
+    const prefixes = power.length
+      ? allTerrain
+        ? ['AT Performance ', 'All-Terrain Performance ']
+        : ['Performance ']
+      : allTerrain
+        ? ['All-Terrain ']
+        : [''];
+    // NRCan marks All-Terrain either with a name prefix or as "(20" Wheels AT)".
+    const names = [
+      ...prefixes.map((prefix) => `${p.model} ${prefix}${motors} ${pack} (${size}" Wheels)`),
+      ...(allTerrain
+        ? [`${p.model} ${power.length ? 'Performance ' : ''}${motors} ${pack} (${size}" Wheels AT)`]
+        : []),
+    ];
+    const rated = nrcan.records.filter(
+      (r) => r.Make === 'Rivian' && r.Year === p.year && r.VehicleTypeId === 'BEV',
+    );
+    const exact = rated.filter((r) => names.includes(r.Model));
+    const siblings = rated.filter((r) =>
+      names.includes(r.Model.replace(/ Plus\b/, '').replace(/ UHP\)$/, ')')),
+    );
+    if (exact.length === 1 && siblings.length === 1) links[car.id] = exact[0]!.RecordId;
+  }
+  return links;
 }

@@ -1487,7 +1487,13 @@ each matched on GM's own engine, transmission, and city and highway consumption.
 A new Mercedes-Benz join links 50 configurations whose model pages publish no
 consumption, on exact name, year and powertrain identity. That fills 237 field
 gaps. See [the Mercedes join rules](MERCEDES-CONFIGURATOR.md#government-rating-joins).
-Lucid, Rivian and BMW still have no 2026 or 2027 NRCan ratings to join.
+A Rivian join links 20 observed 2026 stock configurations whose factory battery,
+motor, wheel and Power Upgrade options spell exactly one rated name, filling 100
+more field gaps. See [the Rivian join rules](RIVIAN-CONFIGURATOR.md#government-rating-joins).
+Large-battery stock and 2027 profiles stay unrated because the ratings do not
+identify them unambiguously. Lucid has no 2026 or 2027 NRCan ratings. BMW's
+capture has no engine or transmission evidence, so its ratings are not joined by
+name.
 
 The catalog now has 6,266 records: 3,565 year-qualified retail profiles, 41
 year-unverified manufacturer offers and 2,660 standalone government variants.

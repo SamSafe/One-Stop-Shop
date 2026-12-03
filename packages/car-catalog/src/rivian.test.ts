@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { catalog, rivianSnapshot as snapshot } from './index';
+import { catalog, manufacturerCatalog, nrcanSnapshot, rivianSnapshot as snapshot } from './index';
 import {
   rivianBuilderLoader,
   rivianChange,
@@ -12,7 +12,7 @@ import {
   validateRivianSnapshot,
   validateRivianRules,
 } from './rivian-import';
-import { rivianProfiles, rivianFacts, rivianStockMsrp } from './rivian';
+import { rivianProfiles, rivianFacts, rivianRatingLinks, rivianStockMsrp } from './rivian';
 const current = (model: 'R1S' | 'R1T') =>
   snapshot.current.find((c) => c.builder.sku === model)!.builder;
 
@@ -230,5 +230,50 @@ describe('Canadian Rivian visible factory choices and dated new-stock evidence',
     const decoded = rivianBuilderLoader(html);
     expect(decoded).toEqual({ nullValue: null, omittedValue: undefined, items: [null, undefined] });
     expect(JSON.stringify(decoded)).toBe('{"nullValue":null,"items":[null,null]}');
+  });
+
+  it('joins ratings only when the selected battery, motors, wheels and upgrades spell one name', () => {
+    const links = rivianRatingLinks(manufacturerCatalog, snapshot, nrcanSnapshot);
+    expect(Object.keys(links)).toHaveLength(20);
+    const rated = (id: number) => nrcanSnapshot.records.find((r) => r.RecordId === id)!;
+    const linked = Object.entries(links).map(([id, record]) => ({
+      car: catalog.cars.find((c) => c.id === id)!,
+      rating: rated(record),
+    }));
+    for (const { car, rating } of linked) {
+      expect(car.year).toBe(2026);
+      expect(rating.Year).toBe(2026);
+      expect(rating.Model).toMatch(/ (Standard|Max) /);
+      expect(car.governmentRating?.recordId).toBe(rating.RecordId);
+      expect(car.facts.electricRangeKm.value).toBe(rating.RangeElectric);
+    }
+    expect(new Set(linked.map(({ rating }) => rating.Model))).toEqual(
+      new Set([
+        'R1S Dual Standard (20" Wheels)',
+        'R1S All-Terrain Dual Max (20" Wheels)',
+        'R1S All-Terrain Performance Dual Max (20" Wheels)',
+        'R1S Dual Max (22" Wheels)',
+        'R1S Performance Dual Max (22" Wheels)',
+        'R1T Dual Max (22" Wheels)',
+        'R1T Performance Dual Max (22" Wheels)',
+        'R1S Tri Max (22" Wheels)',
+        'R1T Tri Max (22" Wheels)',
+        'R1S All-Terrain Tri Max (20" Wheels)',
+        'R1S Quad Max (20" Wheels AT)',
+        'R1T Quad Max (20" Wheels AT)',
+      ]),
+    );
+    // A "Large Plus" sibling leaves Large-battery stock ambiguous; without it,
+    // the Large ratings would join.
+    const withoutPlus = structuredClone(nrcanSnapshot);
+    withoutPlus.records = withoutPlus.records.filter((r) => !/ Large Plus /.test(r.Model));
+    expect(
+      Object.keys(rivianRatingLinks(manufacturerCatalog, snapshot, withoutPlus)).length,
+    ).toBeGreaterThan(20);
+    // A renamed rating no longer matches the selected options.
+    const renamed = structuredClone(nrcanSnapshot);
+    for (const r of renamed.records)
+      if (r.Model === 'R1S Dual Standard (20" Wheels)') r.Model = 'R1S Dual Standard (21" Wheels)';
+    expect(Object.keys(rivianRatingLinks(manufacturerCatalog, snapshot, renamed))).toHaveLength(19);
   });
 });
