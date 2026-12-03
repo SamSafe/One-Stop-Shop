@@ -1515,6 +1515,22 @@ and the manufacturer's own published figures must equal it.
   (6.2), so it is left alone. See
   [the Nissan join rules](NISSAN-CONFIGURATOR.md#government-rating-joins).
 
+Porsche and Ford publish no consumption at all, so their joins rest on exact name
+and the manufacturer's own powertrain details.
+
+- Porsche links 11: the 2025 718 PDK models and the 2026 Macan petrol models.
+  Porsche's displacement and cylinder rows for the selected gearbox, and the
+  gearbox's type and speed count, must match. The manual 718s publish no engine
+  rows of their own and stay unjoined. Porsche's 2027 models have no 2027 ratings
+  yet. See [the Porsche join rules](PORSCHE-CONFIGURATOR.md#government-rating-joins).
+- Ford links 13 configurations whose trim has its own rating, such as the Bronco
+  Badlands, F-150 Raptor and Tremor, Maverick Lobo, Mustang Dark Horse and
+  Mach-E GT and Rally. Ford's engine size, cylinder count, gearbox and drive must
+  match. Ratings named only for the model and drive, such as "F-150 4X4", are not
+  used, so most Ford trims stay unrated. The Bronco Outer Banks is refused because
+  Ford lists a 2.3 L engine and its rating is for the 2.7 L.
+  See [the Ford join rules](FORD-CONFIGURATOR.md#government-rating-joins).
+
 Lucid has no 2026 or 2027 NRCan ratings. BMW's
 capture has no engine or transmission evidence, so its ratings are not joined by
 name.

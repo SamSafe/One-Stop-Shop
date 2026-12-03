@@ -95,6 +95,24 @@ measurements and cargo seat positions remain open. Front/rear luggage and open
 storage behind front seats are different scopes. Partial DC charging and
 unqualified storage figures do not become full-recharge or seats-up cargo facts.
 
+## Government rating joins
+
+Porsche's Canadian pages publish no Canadian consumption. `porscheRatingLinks`
+joins a combustion profile to an NRCan rating only when all of these hold:
+
+- The rating has the same year and the model's exact name. A trailing
+  displacement, as in "718 Cayman GTS 4.0", is dropped only when it equals the
+  published engine size.
+- The profile's own displacement and cylinder rows for its selected gearbox equal
+  the rating's engine size and cylinder count.
+- The gearbox type and speed count match: PDK to AM, manual to M.
+- Exactly one rating passes.
+
+That links 11 profiles: the 2025 718 Boxster, Cayman, S, GTS 4.0 and Spyder RS
+with PDK, and the 2026 Macan, T, S and GTS. The manual 718 profiles publish no
+engine rows for their gearbox, so they stay unjoined. Hybrids, electric models
+and the 2027 profiles have no join yet: NRCan has no 2027 Porsche ratings.
+
 ## Remaining market coverage
 
 The limited 90-unit GT3 listing does not establish remaining Canadian allocations

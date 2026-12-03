@@ -64,6 +64,28 @@ source receipts before adding them to the catalog. Include engine, drive,
 transmission, equipment, battery and other choices needed to distinguish retail
 configurations and published ratings. Source ambiguity remains an explicit gap.
 
+## Government rating joins
+
+Ford's build pages publish no consumption. `fordRatingLinks` joins a
+configuration to an NRCan rating only when all of these hold:
+
+- The rating's name is the model and trim, plus "Hybrid" for a hybrid, and at
+  most a drive suffix (4WD, 4X4 or AWD). A suffix needs Ford to name four driven
+  wheels, as AWD, 4WD or "4 Whl". A rating without a suffix needs a verified drive.
+- Ford's engine size, and its cylinder count where stated, equal the rating's.
+- The gearbox type and speed count match: manual to M, automatic to A or AS,
+  dual-clutch to AM, CVT to AV, and single speed to A1 for electric models.
+- Exactly one rating passes.
+
+Ratings named only for the model and drive, such as "F-150 4X4", cover several
+trims, so they are not used. That links 13 configurations: the 2026 Bronco
+Badlands (manual) and Raptor, the 2026 and 2027 Explorer Tremor, the 2026 F-150
+Raptor and Tremor, the Mustang Mach-E GT and Rally, the Maverick Lariat Hybrid,
+Lobo and Tremor, and the Mustang Dark Horse. The Bronco Outer Banks is refused
+because Ford lists a 2.3 L engine and its only rating is for the 2.7 L. The
+Ranger Raptor's drive is labelled only "Electronic-Shift-On-the-Fly", so it stays
+unjoined.
+
 ## Refresh and reproduction
 
 Run `npm run catalog:sync:ford` for a fresh capture. Full responses are retained in

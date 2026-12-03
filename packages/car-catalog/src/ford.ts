@@ -1,6 +1,7 @@
 import { metricDefinitions, validateCatalog } from './schema';
 import type { Car, Catalog, Fact, Source } from './schema';
 import type { FordBuild, FordSnapshot, FordVariant } from './ford-import';
+import type { NrcanSnapshot } from './nrcan-schema';
 
 type RecordEntry = FordSnapshot['records'][number];
 const clean = (text: string) =>
@@ -145,4 +146,72 @@ export function addFordRetail(base: Catalog, snapshot: FordSnapshot): Catalog {
     sources: [...base.sources, ...sources],
     cars: [...base.cars, ...cars],
   });
+}
+
+const fordWords: Record<string, string> = { six: '6', seven: '7', eight: '8', ten: '10' };
+// Joins Ford configurations, whose Canadian build pages publish no consumption,
+// to the one rating named for the same model and trim (with "Hybrid" for a
+// hybrid and a drive suffix only when Ford names four driven wheels). Ratings
+// named for the model alone are not used. Ford's own engine size, cylinder
+// count where stated, and gearbox type and speed count must equal the rating's.
+export function fordRatingLinks(catalog: Catalog, snapshot: FordSnapshot, nrcan: NrcanSnapshot) {
+  const links: Record<string, number> = {};
+  for (const record of snapshot.records) {
+    const car = catalog.cars.find((car) => car.id === fordRecordId(record));
+    if (
+      !car ||
+      car.make !== 'Ford' ||
+      car.recordKind !== 'retail-trim' ||
+      car.facts.fuelCombinedL100km.value !== null ||
+      car.facts.electricCombinedKwh100km.value !== null ||
+      !['Gasoline', 'Hybrid', 'Electric', 'Diesel'].includes(car.fuel)
+    )
+      continue;
+    const engine = clean(record.build.features.ENGINE?.description ?? '');
+    const transmission = car.manufacturerConfiguration?.transmission ?? '';
+    // Ford labels four driven wheels "4 Whl" for both AWD and 4WD models.
+    const fourWheels =
+      ['AWD', '4WD'].includes(car.drivetrain) ||
+      /\b4 Whl\b/i.test(record.build.features.DRIVE?.description ?? '');
+    const base = `${car.model} ${car.trim}${car.fuel === 'Hybrid' ? ' Hybrid' : ''}`;
+    const electric = car.fuel === 'Electric';
+    const speeds = /\b(\d+|six|seven|eight|ten)[- ]speed\b/i.exec(transmission)?.[1]?.toLowerCase();
+    const count = speeds && (fordWords[speeds] ?? speeds);
+    const gearbox = electric
+      ? /single.speed/i.test(transmission) && /^A1$/
+      : /\bCVT\b/.test(transmission)
+        ? /^AV\d*$/
+        : !count
+          ? undefined
+          : /\bmanual\b/i.test(transmission)
+            ? new RegExp(`^M${count}$`)
+            : /dual.clutch|\bDCT\b/i.test(transmission)
+              ? new RegExp(`^AM${count}$`)
+              : /\bauto(?:matic)?\b/i.test(transmission)
+                ? new RegExp(`^AS?${count}$`)
+                : undefined;
+    const litres = Number(/\b(\d+\.\d)\s*L\b/i.exec(engine)?.[1] ?? NaN);
+    const cylinders = /\b(?:I-?(\d)|V(\d+))\b/.exec(engine);
+    if (!gearbox || (!electric && !Number.isFinite(litres))) continue;
+    const matches = nrcan.records.filter((rating) => {
+      const suffix = rating.Model.slice(base.length);
+      return (
+        rating.Year === car.year &&
+        rating.Make === 'Ford' &&
+        rating.Model.startsWith(base) &&
+        (suffix === ''
+          ? car.drivetrain !== 'Not verified'
+          : / (?:4WD|4X4|AWD)$/.test(suffix) && suffix.split(' ').length === 2 && fourWheels) &&
+        (electric
+          ? rating.VehicleTypeId === 'BEV'
+          : rating.VehicleTypeId === 'ICE' &&
+            rating.EngineSize === litres &&
+            (car.fuel === 'Diesel') === (rating.FuelTypeId === 'D') &&
+            (!cylinders || rating.NumOfCylinders === Number(cylinders[1] ?? cylinders[2]))) &&
+        gearbox.test(rating.TransmissionId)
+      );
+    });
+    if (matches.length === 1) links[car.id] = matches[0]!.RecordId;
+  }
+  return links;
 }

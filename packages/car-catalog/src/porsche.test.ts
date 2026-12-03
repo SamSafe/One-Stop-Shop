@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import data from '../data/manufacturers/porsche.json';
-import { catalog } from './index';
+import { catalog, manufacturerCatalog, nrcanSnapshot, porscheSnapshot } from './index';
 import {
   porscheBuilderLoader,
   porscheFactory,
@@ -11,7 +11,7 @@ import {
   porscheSelectionUrl,
   validatePorscheSnapshot,
 } from './porsche-import';
-import { porscheRecordId, porscheReviewGaps } from './porsche';
+import { porscheRatingLinks, porscheRecordId, porscheReviewGaps } from './porsche';
 const snapshot = validatePorscheSnapshot(data);
 function island(props: Record<string, unknown>) {
   function encode(v: unknown): unknown {
@@ -261,7 +261,8 @@ describe('Canadian Porsche exact model years and native equipment selections', (
       (c) => c.make === 'Porsche' && c.recordKind === 'retail-trim',
     )) {
       expect(c.publishedPrice).toBeUndefined();
-      expect(c.governmentRating).toBeUndefined();
+      // Only combustion profiles joined on their own engine and gearbox rows get a rating.
+      if (c.governmentRating) expect(c.fuel).toBe('Gasoline');
       expect(c.facts.rechargeHours.value).toBeNull();
       expect(c.facts.cargoSeatsUpL.value).toBeNull();
       expect(c.facts.electricCombinedKwh100km.value).toBeNull();
@@ -362,5 +363,33 @@ describe('Canadian Porsche exact model years and native equipment selections', (
     const older = structuredClone(snapshot);
     older.retrievedAt = '2026-10-23T00:00:00.000Z';
     expect(() => porscheNoRegression(snapshot, older)).toThrow(/older/);
+  });
+  it('joins combustion profiles to the same-named rating only on their own engine and gearbox rows', () => {
+    const links = porscheRatingLinks(manufacturerCatalog, porscheSnapshot, nrcanSnapshot);
+    const name = (id: string) =>
+      nrcanSnapshot.records.find((row) => row.RecordId === links[id])?.Model;
+    expect(Object.keys(links)).toHaveLength(11);
+    expect(name('porsche-ca-982120-2025-250-base')).toBe('718 Cayman');
+    // "GTS 4.0" drops the 4.0 only because it equals the 4.0 l engine.
+    expect(name('porsche-ca-982160-2025-250-base')).toBe('718 Cayman GTS');
+    expect(name('porsche-ca-95bau1-2026-g1d-base')).toBe('Macan');
+    // Manual profiles publish no engine rows of their own, so they stay unjoined.
+    expect(links['porsche-ca-982120-2025-480-base']).toBeUndefined();
+    const cayman = catalog.cars.find((car) => car.id === 'porsche-ca-982120-2025-250-base')!;
+    expect(cayman.facts.fuelCombinedL100km.sourceUrl).toContain(
+      `/VehicleReport/${links[cayman.id]}`,
+    );
+    expect(cayman.facts.horsepower.value).toBe(295);
+
+    const changed = (field: string, value: string) => {
+      const snapshot = structuredClone(porscheSnapshot);
+      const row = snapshot.models.find((row) => row.reference.code === '982120')!;
+      row.detail.data.rows.find((r) => r.id === `${field}-250`)!.value = value;
+      return porscheRatingLinks(manufacturerCatalog, snapshot, nrcanSnapshot)[
+        'porsche-ca-982120-2025-250-base'
+      ];
+    };
+    expect(changed('displacement', '2.5 l')).toBeUndefined();
+    expect(changed('numberOfCylinders', '6')).toBeUndefined();
   });
 });

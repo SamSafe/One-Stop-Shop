@@ -7,6 +7,7 @@ import type {
   PorscheDetail,
 } from './porsche-import';
 import { porscheProfileKey } from './porsche-import';
+import type { NrcanSnapshot } from './nrcan-schema';
 
 const token = (s: string) => s.toLowerCase().replaceAll('/', '-');
 export const porscheRecordId = (p: PorscheFactory) => `porsche-ca-${token(porscheProfileKey(p))}`;
@@ -283,4 +284,61 @@ export function porscheReviewGaps(snapshot: PorscheSnapshot) {
         'An ordinary public Canadian finder GET returned HTTP 429 on October 26, 2026 at 01:32:11.623Z. Current and older new inventory require a fresh availability check and independent national reconciliation.',
     },
   ];
+}
+
+// Joins combustion Porsche profiles, whose Canadian pages publish no Canadian
+// consumption, to the one same-year rating with the model's exact name (a
+// trailing displacement such as "GTS 4.0" is dropped only when it equals the
+// engine size). Porsche's own displacement and cylinder rows for the selected
+// transmission, and that transmission's type and speed count, must equal the
+// rating's.
+export function porscheRatingLinks(
+  catalog: Catalog,
+  snapshot: PorscheSnapshot,
+  nrcan: NrcanSnapshot,
+) {
+  const links: Record<string, number> = {};
+  for (const row of snapshot.models) {
+    const m = row.reference;
+    for (const profile of row.profiles) {
+      const p = profile.data;
+      const car = catalog.cars.find((car) => car.id === porscheRecordId(p));
+      if (
+        !car ||
+        !p.transmission ||
+        p.engineType !== 'combustion' ||
+        car.recordKind !== 'retail-trim' ||
+        car.facts.fuelCombinedL100km.value !== null
+      )
+        continue;
+      const value = (key: string) => {
+        const rows = row.detail.data.rows.filter((r) => r.id === `${key}-${p.transmission!.id}`);
+        return rows.length === 1 ? rows[0]!.value : undefined;
+      };
+      const litres = Number(/^(\d+\.\d) l$/.exec(value('displacement') ?? '')?.[1] ?? NaN);
+      const cylinders = Number(/^(\d+)$/.exec(value('numberOfCylinders') ?? '')?.[1] ?? NaN);
+      const title = p.transmission.title;
+      const speeds = /^(\d+)-speed\b/i.exec(title)?.[1];
+      const gearbox = /\bPDK\b|Doppelkupplung/i.test(title)
+        ? new RegExp(`^AM${speeds}$`)
+        : /\bmanual\b/i.test(title)
+          ? new RegExp(`^M${speeds}$`)
+          : undefined;
+      if (!speeds || !gearbox || !Number.isFinite(litres) || !Number.isFinite(cylinders)) continue;
+      const engine = /^(.*) (\d+\.\d)$/.exec(m.name);
+      const name = engine && Number(engine[2]) === litres ? engine[1]! : m.name;
+      const matches = nrcan.records.filter(
+        (rating) =>
+          rating.Year === m.year &&
+          rating.Make === 'Porsche' &&
+          rating.VehicleTypeId === 'ICE' &&
+          rating.Model === name &&
+          rating.EngineSize === litres &&
+          rating.NumOfCylinders === cylinders &&
+          gearbox.test(rating.TransmissionId),
+      );
+      if (matches.length === 1) links[car.id] = matches[0]!.RecordId;
+    }
+  }
+  return links;
 }

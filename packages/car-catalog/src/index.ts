@@ -46,7 +46,7 @@ import { addTciRetail, tciRatingLinks } from './tci';
 import { addHondaRetail, hondaRecordId, hondaSpecifications } from './honda';
 import { validateHondaSnapshot } from './honda-import';
 import { validateFordSnapshot } from './ford-import';
-import { addFordRetail } from './ford';
+import { addFordRetail, fordRatingLinks } from './ford';
 import { addMazdaRetail } from './mazda';
 import { validateMazdaSnapshot } from './mazda-import';
 import { validateHyundaiSnapshot } from './hyundai-import';
@@ -86,7 +86,7 @@ import { addLotusOffers } from './lotus';
 import { validateLamborghiniSnapshot } from './lamborghini-import';
 import { addLamborghiniRetail } from './lamborghini';
 import { validatePorscheSnapshot } from './porsche-import';
-import { addPorscheRetail } from './porsche';
+import { addPorscheRetail, porscheRatingLinks } from './porsche';
 import { validateAstonSnapshot } from './aston-martin-import';
 import { addAstonOffers } from './aston-martin';
 import { validateMclarenSnapshot } from './mclaren-import';
@@ -227,5 +227,7 @@ export const catalog = expandCatalog(
     ...kiaRatingLinks(manufacturerCatalog, kiaSnapshot, nrcanSnapshot),
     ...tciRatingLinks(manufacturerCatalog, tciSnapshot, nrcanSnapshot),
     ...nissanRatingLinks(manufacturerCatalog, nissanSnapshot, nrcanSnapshot),
+    ...porscheRatingLinks(manufacturerCatalog, porscheSnapshot, nrcanSnapshot),
+    ...fordRatingLinks(manufacturerCatalog, fordSnapshot, nrcanSnapshot),
   },
 );

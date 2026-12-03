@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import data from '../data/manufacturers/ford.json';
-import { catalog, fordSnapshot } from './index';
+import { catalog, fordSnapshot, manufacturerCatalog, nrcanSnapshot } from './index';
 import { fordFlight, fordSelection, fordShowroom, validateFordSnapshot } from './ford-import';
-import { fordDrive, fordFuel, fordMsrp, fordRecordId } from './ford';
+import { fordDrive, fordFuel, fordMsrp, fordRatingLinks, fordRecordId } from './ford';
 
 const flightHtml = (value: unknown) =>
   `<html><script>self.__next_f.push(${JSON.stringify([1, `0:${JSON.stringify(value)}\n`])})</script></html>`;
@@ -193,7 +193,12 @@ describe('Ford/Lincoln Canadian factory import', () => {
     expect(fordFuel(electric.build, true)).toBe('Electric');
     const car = catalog.cars.find((car) => car.id === fordRecordId(electric))!;
     expect(car.facts.fuelCombinedL100km.value).toBeNull();
-    expect(car.facts.electricCombinedKwh100km.value).toBeNull();
+    // Electricity use comes only from a rating named for this exact trim.
+    const rating = nrcanSnapshot.records.find(
+      (row) => row.RecordId === car.governmentRating?.recordId,
+    );
+    if (rating) expect(rating.Model).toBe(`${car.model} ${car.trim}`);
+    else expect(car.facts.electricCombinedKwh100km.value).toBeNull();
     const corsair = fordSnapshot.records.find((record) => record.key === 'corsair')!;
     expect(fordFuel(corsair.build, false)).toBe('Hybrid');
     const diesel = fordSnapshot.records.find((record) =>
@@ -214,5 +219,43 @@ describe('Ford/Lincoln Canadian factory import', () => {
     expect(
       catalog.cars.find((car) => car.id === fordRecordId(maverick))!.availability.note,
     ).toContain('not yet exhaustively expanded');
+  });
+  it('joins trim-named ratings only on Ford’s own engine, gearbox and drive', () => {
+    const links = fordRatingLinks(manufacturerCatalog, fordSnapshot, nrcanSnapshot);
+    const rating = (id: string) => nrcanSnapshot.records.find((row) => row.RecordId === links[id]);
+    expect(Object.keys(links)).toHaveLength(13);
+    // The gearbox picks between same-named ratings: the manual Badlands, not the automatic.
+    expect(rating('ford-ca-2026-bronco-n390096063886922654')?.TransmissionId).toBe('M7');
+    expect(rating('ford-ca-2026-maverick-n6781817976931520858')?.Model).toBe(
+      'Maverick Lariat Hybrid AWD',
+    );
+    expect(rating('ford-ca-2026-mach-e-8809202913134937132')?.Model).toBe('Mustang Mach-E GT');
+    // Ford lists a 2.3 L engine for the Outer Banks; its rating is for the 2.7 L.
+    expect(links['ford-ca-2026-bronco-8757697853214917914']).toBeUndefined();
+    // Ratings named for the model and drive alone, such as "F-150 4X4", are never used.
+    for (const id of Object.keys(links)) {
+      const car = manufacturerCatalog.cars.find((c) => c.id === id)!;
+      expect(rating(id)!.Model.startsWith(`${car.model} ${car.trim}`)).toBe(true);
+    }
+    const mache = catalog.cars.find((car) => car.id === 'ford-ca-2026-mach-e-8140919693283509677')!;
+    expect(mache.facts.electricCombinedKwh100km.sourceUrl).toContain(
+      `/VehicleReport/${links[mache.id]}`,
+    );
+
+    const changed = (
+      id: string,
+      change: (record: (typeof fordSnapshot.records)[number]) => void,
+    ) => {
+      const snapshot = structuredClone(fordSnapshot);
+      change(snapshot.records.find((record) => fordRecordId(record) === id)!);
+      return fordRatingLinks(manufacturerCatalog, snapshot, nrcanSnapshot)[id];
+    };
+    const tremor = 'ford-ca-2026-f150-5094748129553916175';
+    expect(changed(tremor, (r) => (r.build.features.ENGINE!.description = '5.0L V8 Engine'))).toBe(
+      30614,
+    );
+    expect(
+      changed(tremor, (r) => (r.build.features.ENGINE!.description = '2.7L V6 EcoBoost Engine')),
+    ).toBeUndefined();
   });
 });

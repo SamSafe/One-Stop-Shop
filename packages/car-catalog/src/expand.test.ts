@@ -10,8 +10,8 @@ describe('rating baseline and retail overlays', () => {
       (car) => car.recordKind === 'retail-trim' && car.governmentRating,
     );
     // GM configurations add exact engine/transmission/consumption joins, and
-    // Mercedes, Rivian, Kia, Toyota and Nissan configurations add exact name and
-    // powertrain identity joins.
+    // Mercedes, Rivian, Kia, Toyota, Nissan, Porsche and Ford configurations add
+    // exact name and powertrain identity joins.
     const identity = [
       'gm-ca-',
       'mercedes-ca-',
@@ -19,6 +19,8 @@ describe('rating baseline and retail overlays', () => {
       'kia-ca-',
       'toyota-ca-',
       'nissan-ca-',
+      'porsche-ca-',
+      'ford-ca-',
     ];
     expect(linked.filter((car) => !identity.some((p) => car.id.startsWith(p)))).toHaveLength(47);
     expect(linked.filter((car) => car.id.startsWith('mercedes-ca-'))).toHaveLength(50);
@@ -26,6 +28,8 @@ describe('rating baseline and retail overlays', () => {
     expect(linked.filter((car) => car.id.startsWith('kia-ca-'))).toHaveLength(40);
     expect(linked.filter((car) => car.id.startsWith('toyota-ca-'))).toHaveLength(9);
     expect(linked.filter((car) => car.id.startsWith('nissan-ca-'))).toHaveLength(15);
+    expect(linked.filter((car) => car.id.startsWith('porsche-ca-'))).toHaveLength(11);
+    expect(linked.filter((car) => car.id.startsWith('ford-ca-'))).toHaveLength(13);
     expect(linked.filter((car) => car.id.startsWith('gm-ca-'))).toHaveLength(200);
     for (const link of reviewedLinks.links) {
       const car = catalog.cars.find((car) => car.id === link.retailId)!;
