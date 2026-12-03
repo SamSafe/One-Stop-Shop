@@ -7,6 +7,14 @@ updates:
     groups:
       development:
         dependency-type: development
+    ignore:
+      # Playwright 1.65's Firefox 159 build crashes during axe scans
+      # (microsoft/playwright#43967). Allow a later release once CI passes.
+      - dependency-name: '@playwright/test'
+        versions: ['>= 1.65.0, < 1.66.0']
+      # The app runs on Node 22; newer type majors would allow APIs it lacks.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
   - package-ecosystem: github-actions
     directory: /
     schedule:
