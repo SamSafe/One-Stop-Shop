@@ -144,8 +144,13 @@ export function expandCatalog(
   // Joins established from exact manufacturer engine, transmission and
   // city/highway evidence, such as gmRatingLinks.
   exactLinks: Record<string, number> = {},
+  // Joins for configurations whose manufacturer publishes no consumption,
+  // established from exact name and powertrain identity, such as
+  // mercedesRatingLinks. They may only fill a configuration with no
+  // consumption of its own.
+  identityLinks: Record<string, number> = {},
 ): Catalog {
-  for (const id of Object.keys(links))
+  for (const id of [...Object.keys(links), ...Object.keys(identityLinks)])
     if (!base.cars.some((car) => car.id === id))
       throw new Error(`Unknown retail rating link: ${id}`);
   const reviewedAt = snapshot.retrievedAt.slice(0, 10);
@@ -227,7 +232,9 @@ export function expandCatalog(
   const covered = new Set<number>();
   const retail = base.cars.map((car) => {
     const exact = !links[car.id] && !reviewed.has(car.id) ? exactLinks[car.id] : undefined;
-    const recordId = links[car.id] ?? reviewed.get(car.id) ?? exact;
+    const identity =
+      !links[car.id] && !reviewed.has(car.id) && !exact ? identityLinks[car.id] : undefined;
+    const recordId = links[car.id] ?? reviewed.get(car.id) ?? exact ?? identity;
     if (!recordId) return car;
     const record = records.get(recordId);
     if (
@@ -236,7 +243,16 @@ export function expandCatalog(
       record.Make !== car.make ||
       (car.facts.fuelCombinedL100km.value !== null &&
         record.CombGasConsumption !== car.facts.fuelCombinedL100km.value) ||
-      (!reviewed.has(car.id) && !exact && car.facts.fuelCombinedL100km.value === null) ||
+      (!reviewed.has(car.id) &&
+        !exact &&
+        !identity &&
+        car.facts.fuelCombinedL100km.value === null) ||
+      (identity &&
+        (car.recordKind !== 'retail-trim' ||
+          car.facts.fuelCityL100km.value !== null ||
+          car.facts.fuelHighwayL100km.value !== null ||
+          car.facts.fuelCombinedL100km.value !== null ||
+          car.facts.electricCombinedKwh100km.value !== null)) ||
       (exact &&
         (car.recordKind !== 'retail-trim' ||
           record.CityGasConsumption !== car.facts.fuelCityL100km.value ||

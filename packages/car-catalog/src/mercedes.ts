@@ -1,6 +1,7 @@
 import { metricDefinitions, validateCatalog } from './schema';
 import type { Car, Catalog, Fact, Metric, Source } from './schema';
 import type { MercedesReference, MercedesSnapshot } from './mercedes-import';
+import type { NrcanSnapshot } from './nrcan-schema';
 
 export const mercedesRecordId = (key: string) =>
   `mercedes-ca-${key.toLowerCase().replace('/', '-')}`;
@@ -273,7 +274,11 @@ export function addMercedesRetail(base: Catalog, snapshot: MercedesSnapshot): Ca
     cars: [...base.cars, ...cars],
   });
 }
-export function mercedesReviewGaps(snapshot: MercedesSnapshot) {
+// Pass the expanded catalog to drop field gaps that a rating join has filled.
+export function mercedesReviewGaps(snapshot: MercedesSnapshot, expanded?: Catalog) {
+  const known = (key: string, field: string) =>
+    expanded?.cars.find((car) => car.id === mercedesRecordId(key))?.facts[field as Metric]?.value !=
+    null;
   return [
     {
       brand: 'Mercedes-Benz',
@@ -311,7 +316,7 @@ export function mercedesReviewGaps(snapshot: MercedesSnapshot) {
           snapshot.menu.find((m) => m.key === r.key)!,
         ),
       )
-        .filter(([, f]) => f.value === null)
+        .filter(([field, f]) => f.value === null && !known(r.key, field))
         .map(([field, f]) => ({
           brand: 'Mercedes-Benz',
           configuration: r.key,
@@ -327,4 +332,89 @@ export function mercedesReviewGaps(snapshot: MercedesSnapshot) {
         'Exact-year seating, dimensions, power, transmission and drivetrain require a verified model-code/roof/powertrain join. Passenger seat counts are imported only from the exact selector; non-AWD drive type and crew capacity are not guessed.',
     })),
   ];
+}
+
+// Mercedes model pages publish no consumption, so a rating is joined only on
+// identity: the same year, the exact model name (or a tire qualifier that the
+// standard tires satisfy), and agreeing powertrain type, engine displacement,
+// cylinder count, transmission speeds, fuel grade and drive. Exactly one
+// rating must qualify; otherwise nothing is joined.
+const ratingName = (value: string) =>
+  value
+    .toLowerCase()
+    .replace(/\s*\+\s*/g, '+ ')
+    .replace(/\s+/g, ' ')
+    .trim();
+function transmissionSpeeds(text: string) {
+  if (/\bsingle.speed\b|\b1.speed\b/i.test(text)) return 1;
+  if (/\btwo.speed\b/i.test(text)) return 2;
+  const speeds = text.match(/\b(\d+)-speed\b/i)?.[1] ?? text.match(/\b(\d+)G(?:-TRONIC)?\b/)?.[1];
+  return speeds ? Number(speeds) : null;
+}
+export function mercedesRatingLinks(
+  catalog: Catalog,
+  snapshot: MercedesSnapshot,
+  nrcan: NrcanSnapshot,
+) {
+  const rows = new Map(snapshot.cars.map((row) => [mercedesRecordId(row.key), row]));
+  const links: Record<string, number> = {};
+  for (const car of catalog.cars) {
+    const row = rows.get(car.id);
+    if (
+      !row ||
+      car.recordKind !== 'retail-trim' ||
+      car.facts.fuelCityL100km.value !== null ||
+      car.facts.fuelHighwayL100km.value !== null ||
+      car.facts.fuelCombinedL100km.value !== null ||
+      car.facts.electricCombinedKwh100km.value !== null
+    )
+      continue;
+    const name = ratingName(row.vehicle.name);
+    const tires = mercedesSpecification(row, ['tires']) ?? '';
+    const engine = mercedesSpecification(row, ['engine']) ?? '';
+    const speeds = transmissionSpeeds(
+      mercedesSpecification(row, ['automatic transmission', 'transmission']) ?? '',
+    );
+    const grade = mercedesSpecification(row, ['fuel requirement']) ?? '';
+    const litres = Number(engine.match(/\b(\d+\.\d)L\b/)?.[1]);
+    const cylinders = Number(
+      engine
+        .match(/\binline-(\d+)\b|\bV(\d+)\b/i)
+        ?.slice(1)
+        .find(Boolean) ?? NaN,
+    );
+    if (speeds === null) continue;
+    const candidates = nrcan.records.filter((rating) => {
+      if (rating.Make !== car.make || rating.Year !== car.year) return false;
+      const qualifier = rating.Model.match(/\s*\((\d+)" (Summer|All-Season) Tires\)$/);
+      const base = ratingName(qualifier ? rating.Model.slice(0, qualifier.index) : rating.Model);
+      if (base !== name || (!qualifier && /\(/.test(rating.Model))) return false;
+      if (
+        qualifier &&
+        !(
+          new RegExp(`R${qualifier[1]}\\b`).test(tires) &&
+          (qualifier[2] === 'Summer' ? /\bsummer\b/i : /\ball-season\b/i).test(tires)
+        )
+      )
+        return false;
+      if (/\b4MATIC\b/.test(rating.Model) && car.drivetrain !== 'AWD') return false;
+      if (rating.VehicleTypeId === 'BEV')
+        return car.fuel === 'Electric' && rating.TransmissionId === `A${speeds}`;
+      const type =
+        rating.VehicleTypeId === 'ICE'
+          ? ['Gasoline', 'Hybrid'].includes(car.fuel)
+          : rating.VehicleTypeId.startsWith('PHEV') && car.fuel === 'Plug-in hybrid';
+      return (
+        type &&
+        rating.EngineSize === litres &&
+        rating.NumOfCylinders === cylinders &&
+        new RegExp(`^A[MS]?${speeds}$`).test(rating.TransmissionId) &&
+        (/premium/i.test(grade)
+          ? rating.FuelTypeId === 'Z'
+          : /regular/i.test(grade) && rating.FuelTypeId === 'X')
+      );
+    });
+    if (candidates.length === 1) links[car.id] = candidates[0]!.RecordId;
+  }
+  return links;
 }

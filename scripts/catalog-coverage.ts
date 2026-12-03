@@ -120,7 +120,7 @@ const report = {
     ...genesisReviewGaps(genesisSnapshot),
     ...rivianReviewGaps(rivianSnapshot),
     ...lucidReviewGaps(lucidSnapshot),
-    ...mercedesReviewGaps(mercedesSnapshot),
+    ...mercedesReviewGaps(mercedesSnapshot, catalog),
     ...mercedesVanStockGaps(mercedesVanStockSnapshot),
     ...vinfastReviewGaps(vinfastSnapshot),
     ...ineosReviewGaps(ineosSnapshot),

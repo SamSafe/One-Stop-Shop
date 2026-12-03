@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { catalog, mercedesSnapshot as snapshot } from './index';
+import { catalog, manufacturerCatalog, mercedesSnapshot as snapshot, nrcanSnapshot } from './index';
+import { expandCatalog } from './expand';
 import {
   mercedesContext,
   mercedesJson,
@@ -11,7 +12,12 @@ import {
   mercedesText,
   validateMercedesSnapshot,
 } from './mercedes-import';
-import { mercedesCarFacts, mercedesCarFuel, mercedesReviewGaps } from './mercedes';
+import {
+  mercedesCarFacts,
+  mercedesCarFuel,
+  mercedesRatingLinks,
+  mercedesReviewGaps,
+} from './mercedes';
 
 const row = (key: string) => snapshot.cars.find((r) => r.key === key)!;
 const reference = (key: string) => snapshot.menu.find((r) => r.key === key)!;
@@ -243,5 +249,79 @@ describe('Canadian Mercedes-Benz base model years, passenger and crew vans', () 
       /Canadian currency/,
     );
     expect(mercedesText('&#xE9;&amp;&nbsp;<b>roof</b>')).toBe('é& roof');
+  });
+
+  it('joins ratings only on exact name and agreeing powertrain identity', () => {
+    const links = mercedesRatingLinks(manufacturerCatalog, snapshot, nrcanSnapshot);
+    expect(Object.keys(links)).toHaveLength(50);
+    const rating = (id: number) => nrcanSnapshot.records.find((r) => r.RecordId === id)!;
+    expect(rating(links['mercedes-ca-2027-e450w4']!).Model).toBe('E 450 4MATIC Sedan');
+    // The standard 20-inch all-season tires select the all-season rating.
+    expect(rating(links['mercedes-ca-2027-glc400e4']!).Model).toBe(
+      'GLC 400 4MATIC Electric SUV (20" All-Season Tires)',
+    );
+    // Two ratings could describe the standard CLA 250+, so neither is chosen.
+    expect(links['mercedes-ca-2027-cla250e']).toBeUndefined();
+    const linked = catalog.cars.find((c) => c.id === 'mercedes-ca-2027-e450w4')!;
+    expect(linked.governmentRating?.recordId).toBe(links['mercedes-ca-2027-e450w4']);
+    expect(linked.facts.fuelCombinedL100km.sourceUrl).toContain(
+      `/VehicleReport/${links['mercedes-ca-2027-e450w4']}`,
+    );
+    for (const id of Object.keys(links))
+      expect(
+        manufacturerCatalog.cars.find((c) => c.id === id)!.facts.fuelCombinedL100km.value,
+      ).toBeNull();
+
+    const changed = (key: string, name: string, value: string) => {
+      const copy = structuredClone(snapshot);
+      copy.cars.find((r) => r.key === key)!.specifications.find((s) => s.name === name)!.value =
+        value;
+      return mercedesRatingLinks(manufacturerCatalog, copy, nrcanSnapshot);
+    };
+    expect(
+      changed('2027/E450W4', 'Engine', '2.0L inline-4 turbo with mild hybrid drive')[
+        'mercedes-ca-2027-e450w4'
+      ],
+    ).toBeUndefined();
+    expect(
+      changed('2027/E450W4', 'Automatic transmission', '8G-DCT 8-speed dual-clutch automatic')[
+        'mercedes-ca-2027-e450w4'
+      ],
+    ).toBeUndefined();
+    expect(
+      changed('2027/E450W4', 'Fuel requirement', 'Regular unleaded gasoline')[
+        'mercedes-ca-2027-e450w4'
+      ],
+    ).toBeUndefined();
+    const summer = rating(
+      changed('2027/GLC400E4', 'Tires', '235/50R20 front and 265/45R20 rear, summer performance')[
+        'mercedes-ca-2027-glc400e4'
+      ]!,
+    );
+    expect(summer.Model).toBe('GLC 400 4MATIC Electric SUV (20" Summer Tires)');
+  });
+  it('refuses an identity join onto a configuration with its own consumption', () => {
+    const base = structuredClone(manufacturerCatalog);
+    base.cars.find((c) => c.id === 'mercedes-ca-2027-e450w4')!.facts.fuelCombinedL100km = {
+      value: 9.9,
+      source: 'mercedes-ca-2027-e450w4-specs',
+      note: 'Test value.',
+    };
+    expect(() =>
+      expandCatalog(
+        base,
+        nrcanSnapshot,
+        {},
+        undefined,
+        {},
+        {
+          'mercedes-ca-2027-e450w4': mercedesRatingLinks(
+            manufacturerCatalog,
+            snapshot,
+            nrcanSnapshot,
+          )['mercedes-ca-2027-e450w4']!,
+        },
+      ),
+    ).toThrow('Review the retail-to-rating mapping');
   });
 });

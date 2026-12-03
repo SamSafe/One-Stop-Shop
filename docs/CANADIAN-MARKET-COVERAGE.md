@@ -1474,3 +1474,23 @@ in [the source access ledger](catalog-source-access.json).
 
 The catalog is unchanged at 6,120 records. Fifteen makes still lack current
 manufacturer listings. Full market verification remains false.
+
+## NRCan refresh and Mercedes-Benz rating joins — 3 December 2026
+
+A fresh NRCan capture adds 146 ratings, all for 2027 models: 59 Mercedes-Benz,
+25 Toyota, 20 Chevrolet, 14 Mazda, 14 GMC and a few others. No rating was
+removed. Two 2027 Toyota Grand Highlander Hybrid ratings changed: one highway
+figure and its CO2 value, and one transmission description.
+
+The existing GM join now links 51 more 2027 Chevrolet and GMC configurations,
+each matched on GM's own engine, transmission, and city and highway consumption.
+A new Mercedes-Benz join links 50 configurations whose model pages publish no
+consumption, on exact name, year and powertrain identity. That fills 237 field
+gaps. See [the Mercedes join rules](MERCEDES-CONFIGURATOR.md#government-rating-joins).
+Lucid, Rivian and BMW still have no 2026 or 2027 NRCan ratings to join.
+
+The catalog now has 6,266 records: 3,565 year-qualified retail profiles, 41
+year-unverified manufacturer offers and 2,660 standalone government variants.
+All 2,664 NRCan IDs remain represented, and there are 3,472 verified prices.
+Fifteen makes still lack current manufacturer listings. Full market verification
+remains false.

@@ -9,9 +9,13 @@ describe('rating baseline and retail overlays', () => {
     const linked = catalog.cars.filter(
       (car) => car.recordKind === 'retail-trim' && car.governmentRating,
     );
-    // GM configurations add exact engine/transmission/consumption joins.
-    expect(linked.filter((car) => !car.id.startsWith('gm-ca-'))).toHaveLength(47);
-    expect(linked.filter((car) => car.id.startsWith('gm-ca-'))).toHaveLength(149);
+    // GM configurations add exact engine/transmission/consumption joins, and
+    // Mercedes configurations add exact name and powertrain identity joins.
+    expect(
+      linked.filter((car) => !car.id.startsWith('gm-ca-') && !car.id.startsWith('mercedes-ca-')),
+    ).toHaveLength(47);
+    expect(linked.filter((car) => car.id.startsWith('mercedes-ca-'))).toHaveLength(50);
+    expect(linked.filter((car) => car.id.startsWith('gm-ca-'))).toHaveLength(200);
     for (const link of reviewedLinks.links) {
       const car = catalog.cars.find((car) => car.id === link.retailId)!;
       const original = retailCatalog.cars.find((car) => car.id === link.retailId)!;

@@ -74,6 +74,36 @@ Unlabeled cargo ranges, unspecified seat positions, range estimates, partial
 charging intervals, TBD values and imperial-only measurements stay unknown.
 Measurements are not copied into unreviewed package/wheel/roof arrangements.
 
+## Government rating joins
+
+Mercedes model pages publish no fuel or energy consumption. A car configuration
+joins one NRCan rating only when all of these agree:
+
+- the model year;
+- the exact model name, ignoring letter case and spacing around `+`;
+- the powertrain type: an electric car to an electric rating, a gasoline or mild
+  hybrid car to a conventional rating, a plug-in hybrid to a plug-in rating;
+- for engines, the captured displacement, cylinder count and fuel grade
+  (premium or regular);
+- the transmission speeds (an electric car's single-speed or two-speed
+  transmission matches NRCan's `A1` or `A2`);
+- all-wheel drive whenever the rated name says 4MATIC.
+
+A rating name qualified by tires, such as `(20" All-Season Tires)`, joins only
+when the standard tires listed on the model page have that rim size and season.
+Exactly one rating must qualify. Otherwise nothing is joined: the CLA 250+
+Electric Sedan has an unqualified rating and a 17-inch summer-tire rating, so it
+stays unrated. A rating with a different name, such as the E 450 4MATIC
+All-Terrain Wagon, is not matched to the E 450 4MATIC All-Terrain either.
+
+A join fills only facts that are still unknown, each linked to its NRCan vehicle
+report, and is refused if the configuration has any consumption of its own. With
+the ratings captured on 3 December 2026, 50 configurations are joined:
+2025 EQE and EQS models, 2026 C-Class, CLA, GLA, G 550, GLE, GLS and
+AMG GT 4-door Coupes, and 2027 CLA 350, CLE, E-Class, GLC, AMG GT Coupes,
+AMG G 63 and AMG SL models. The rated variants also stay in the catalog as
+government records.
+
 ## Open coverage
 
 The Maybach EQS SUV family card has no explicit active model/year reference.

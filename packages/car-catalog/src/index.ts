@@ -74,7 +74,7 @@ import { addRivianRetail } from './rivian';
 import { validateLucidSnapshot } from './lucid-import';
 import { addLucidRetail } from './lucid';
 import { validateMercedesSnapshot } from './mercedes-import';
-import { addMercedesRetail } from './mercedes';
+import { addMercedesRetail, mercedesRatingLinks } from './mercedes';
 import { validateMercedesVanStockSnapshot } from './mercedes-vans-import';
 import { addMercedesVanStock } from './mercedes-vans';
 import { validateVinfastSnapshot } from './vinfast-import';
@@ -221,4 +221,5 @@ export const catalog = expandCatalog(
   links,
   reviewedLinks,
   gmRatingLinks(manufacturerCatalog, gmSnapshot, nrcanSnapshot),
+  mercedesRatingLinks(manufacturerCatalog, mercedesSnapshot, nrcanSnapshot),
 );
