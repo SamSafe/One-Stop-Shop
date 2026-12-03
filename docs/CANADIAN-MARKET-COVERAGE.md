@@ -1456,3 +1456,21 @@ year-unverified manufacturer offers and 2,514 standalone government variants. Al
 2,518 NRCan IDs remain represented, and there are 3,472 verified prices. Fifteen
 makes still lack current manufacturer listings. Full market verification remains
 false.
+
+## Remaining-make access re-check — 3 December 2026
+
+Each make refused on 22 or 23 October got one more ordinary browser load of the
+same page. Audi and Volvo returned “Access Denied” (HTTP 403). Jeep, Ram,
+Chrysler, Dodge and FIAT returned HTTP 403 from their content network, and Tesla
+returned “Access Denied” (HTTP 403). No further attempt was made. Maserati, Alfa
+Romeo, Bentley, Ferrari and Bugatti were refused the day before and were not
+tried again.
+
+Rolls-Royce answered this time. Its global site has no Canadian edition, only UK
+and US English, Japanese, Korean and a separate China site. Its configurator is
+a visualiser with no market, model year or price. The US showroom is not a
+Canadian source, so nothing is imported. All of these observations are recorded
+in [the source access ledger](catalog-source-access.json).
+
+The catalog is unchanged at 6,120 records. Fifteen makes still lack current
+manufacturer listings. Full market verification remains false.

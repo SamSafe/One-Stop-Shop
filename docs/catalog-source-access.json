@@ -2,66 +2,66 @@
   {
     "make": "Jeep",
     "sourceUrl": "https://www.jeep.ca/en/build-and-price",
-    "observedAt": "2026-10-22T17:03:41.562Z",
+    "observedAt": "2026-12-03T04:45:21.646Z",
     "httpStatus": 403,
-    "responseSha256": "f917190671bb3630dfb6451806b29b078fd5da2818755ac6c6605257eb24b0bd",
-    "reason": "The direct public build-selector request was rejected with HTTP 403. A standard browser request to the Jeep model page was also rejected. Indexed official model pages remain visible, but no reproducible full factory-data capture was established. This is a source-access research gap, not evidence that the manufacturer has no current Canadian offerings."
+    "responseSha256": "7724b15f86e2ae13f26e3db03896bfb66dd687c3959eb56a8b2d22531176aced",
+    "reason": "The direct public build-selector request was rejected with HTTP 403. A standard browser request to the Jeep model page was also rejected. Indexed official model pages remain visible, but no reproducible full factory-data capture was established. This is a source-access research gap, not evidence that the manufacturer has no current Canadian offerings. On 3 December 2026 one ordinary browser load of the same page was refused again with HTTP 403; the earlier refusal was observed on 2026-10-22. No further attempt was made."
   },
   {
     "make": "Ram",
     "sourceUrl": "https://www.ramtruck.ca/en/build-and-price",
-    "observedAt": "2026-10-22T17:03:41.562Z",
+    "observedAt": "2026-12-03T04:45:21.879Z",
     "httpStatus": 403,
-    "responseSha256": "c586dcb17168c7682b2bec86c4fe45862145e9549639ae2bea86316cf3337afb",
-    "reason": "The direct public build-selector request was rejected with HTTP 403. A standard browser request to the Jeep model page was also rejected. Indexed official model pages remain visible, but no reproducible full factory-data capture was established. This is a source-access research gap, not evidence that the manufacturer has no current Canadian offerings."
+    "responseSha256": "c86354d1657eaf856fa0e84ffe80d1873ac76edaa6b137a72c6a1010902c4e9f",
+    "reason": "The direct public build-selector request was rejected with HTTP 403. A standard browser request to the Jeep model page was also rejected. Indexed official model pages remain visible, but no reproducible full factory-data capture was established. This is a source-access research gap, not evidence that the manufacturer has no current Canadian offerings. On 3 December 2026 one ordinary browser load of the same page was refused again with HTTP 403; the earlier refusal was observed on 2026-10-22. No further attempt was made."
   },
   {
     "make": "Chrysler",
     "sourceUrl": "https://www.chrysler.ca/en/build-and-price",
-    "observedAt": "2026-10-22T17:03:41.562Z",
+    "observedAt": "2026-12-03T04:45:22.078Z",
     "httpStatus": 403,
-    "responseSha256": "4694f7f951e8a8d800658a2bb489ed8e8f8476475f3eaa154821a083580bf08f",
-    "reason": "The direct public build-selector request was rejected with HTTP 403. A standard browser request to the Jeep model page was also rejected. Indexed official model pages remain visible, but no reproducible full factory-data capture was established. This is a source-access research gap, not evidence that the manufacturer has no current Canadian offerings."
+    "responseSha256": "8f68e0420db5aa5116e97768573462f611e460ee9fc0a4b90971043dc3fadc61",
+    "reason": "The direct public build-selector request was rejected with HTTP 403. A standard browser request to the Jeep model page was also rejected. Indexed official model pages remain visible, but no reproducible full factory-data capture was established. This is a source-access research gap, not evidence that the manufacturer has no current Canadian offerings. On 3 December 2026 one ordinary browser load of the same page was refused again with HTTP 403; the earlier refusal was observed on 2026-10-22. No further attempt was made."
   },
   {
     "make": "Dodge",
     "sourceUrl": "https://www.dodge.ca/en/build-and-price",
-    "observedAt": "2026-10-22T17:03:41.562Z",
+    "observedAt": "2026-12-03T04:45:22.337Z",
     "httpStatus": 403,
-    "responseSha256": "9483bb543597aba0edb55ff5aa477600f53d8281aef4472a7118944f41d2cab0",
-    "reason": "The direct public build-selector request was rejected with HTTP 403. A standard browser request to the Jeep model page was also rejected. Indexed official model pages remain visible, but no reproducible full factory-data capture was established. This is a source-access research gap, not evidence that the manufacturer has no current Canadian offerings."
+    "responseSha256": "8668c048d93dbc8266e7754d3043ac3cf4d0ad5ade29e88257f40fb4762b1c25",
+    "reason": "The direct public build-selector request was rejected with HTTP 403. A standard browser request to the Jeep model page was also rejected. Indexed official model pages remain visible, but no reproducible full factory-data capture was established. This is a source-access research gap, not evidence that the manufacturer has no current Canadian offerings. On 3 December 2026 one ordinary browser load of the same page was refused again with HTTP 403; the earlier refusal was observed on 2026-10-22. No further attempt was made."
   },
   {
     "make": "FIAT",
     "sourceUrl": "https://www.fiatcanada.com/en/build-and-price",
-    "observedAt": "2026-10-22T17:03:41.562Z",
+    "observedAt": "2026-12-03T04:45:22.712Z",
     "httpStatus": 403,
-    "responseSha256": "525574994ad1f8ae74d2e8b8b24242ccc2cc7517bc7cca0f5a7383178f3ba532",
-    "reason": "The direct public build-selector request was rejected with HTTP 403. A standard browser request to the Jeep model page was also rejected. Indexed official model pages remain visible, but no reproducible full factory-data capture was established. This is a source-access research gap, not evidence that the manufacturer has no current Canadian offerings."
+    "responseSha256": "398b65e643429cc12be61faa853931118e45bbf120752eef6627ffb85de46dfd",
+    "reason": "The direct public build-selector request was rejected with HTTP 403. A standard browser request to the Jeep model page was also rejected. Indexed official model pages remain visible, but no reproducible full factory-data capture was established. This is a source-access research gap, not evidence that the manufacturer has no current Canadian offerings. On 3 December 2026 one ordinary browser load of the same page was refused again with HTTP 403; the earlier refusal was observed on 2026-10-22. No further attempt was made."
   },
   {
     "make": "Volvo",
     "sourceUrl": "https://www.volvocars.com/en-ca/build/",
-    "observedAt": "2026-10-22T17:42:30.982535Z",
+    "observedAt": "2026-12-03T04:44:20.124Z",
     "httpStatus": 403,
-    "responseSha256": "49ef4104418dcdd3e2513640302416ee9392a244976cc797e717e918a40e503e",
-    "reason": "Direct public downloads and a normal browser configurator request returned HTTP 403. Indexed official pages remain discoverable; manufacturer import and full current-model/retail-trim/stock reconciliation remain open."
+    "responseSha256": "ce6a311e5294667086b0902136da510812710ac5f2b8e11019b4c0bb9ca7b377",
+    "reason": "Direct public downloads and a normal browser configurator request returned HTTP 403. Indexed official pages remain discoverable; manufacturer import and full current-model/retail-trim/stock reconciliation remain open. On 3 December 2026 one ordinary browser load of the same page was refused again with HTTP 403; the earlier refusal was observed on 2026-10-22. No further attempt was made."
   },
   {
     "make": "Audi",
     "sourceUrl": "https://www.audi.ca/en/models/",
-    "observedAt": "2026-10-22T17:42:31.038955Z",
+    "observedAt": "2026-12-03T04:44:19.757Z",
     "httpStatus": 403,
-    "responseSha256": "ad6e2c242fefafc46c82d97497a676b3461fd4f809d0db19926ad44f3306f4a3",
-    "reason": "The direct public Canadian model selector returned HTTP 403. Indexed official model pages remain discoverable, but no full reproducible factory capture was established. This does not establish absence of Canadian offerings or complete coverage."
+    "responseSha256": "2dd248620e6eaa09a448ac2409c6f14c348830bc0e78c656d99e9b5b0344c516",
+    "reason": "The direct public Canadian model selector returned HTTP 403. Indexed official model pages remain discoverable, but no full reproducible factory capture was established. This does not establish absence of Canadian offerings or complete coverage. On 3 December 2026 one ordinary browser load of the same page was refused again with HTTP 403; the earlier refusal was observed on 2026-10-22. No further attempt was made."
   },
   {
     "make": "Tesla",
     "sourceUrl": "https://www.tesla.com/en_ca/model3/design",
-    "observedAt": "2026-10-23T16:46:43.431Z",
+    "observedAt": "2026-12-03T04:45:23.181Z",
     "httpStatus": 403,
-    "responseSha256": "15c3346934d2079a99d6829c24461d2d527f520bb23b38fad660311db8856b25",
-    "reason": "Direct Canadian overview, Model 3 designer and new-inventory GETs returned HTTP 403. A standard anonymous browser overview also returned HTTP 403. Indexed official pages remain readable, but a full reproducible model-year/trim/CAD-price/new-stock capture was not established. This is a source-access research gap, not evidence that no vehicles are offered in Canada."
+    "responseSha256": "fe049e3a78cd319ad47e4bb5cf11721b0c7bc9bd1d6f00a0d9caa69a66792792",
+    "reason": "Direct Canadian overview, Model 3 designer and new-inventory GETs returned HTTP 403. A standard anonymous browser overview also returned HTTP 403. Indexed official pages remain readable, but a full reproducible model-year/trim/CAD-price/new-stock capture was not established. This is a source-access research gap, not evidence that no vehicles are offered in Canada. On 3 December 2026 one ordinary browser load of the same page was refused again with HTTP 403; the earlier refusal was observed on 2026-10-23. No further attempt was made."
   },
   {
     "make": "Porsche",
@@ -78,5 +78,13 @@
     "httpStatus": 200,
     "responseSha256": "bcafe9e7fd519458de3c6f38b7b17bea48c0e6228eb269b46b967922ffc80448",
     "reason": "The Canadian Jaguar site answers normally but lists no current new vehicles. Its only model is the Type 01 four-door grand tourer, whose page says final customer models are not yet available for sale and invites visitors to join a waitlist. No Canadian model year, trim or price is published, so nothing is imported. NRCan ratings for earlier Jaguar models remain government-only records; dealer stock of those models is unverified."
+  },
+  {
+    "make": "Rolls-Royce",
+    "sourceUrl": "https://www.rolls-roycemotorcars.com/",
+    "observedAt": "2026-12-03T04:44:35.420Z",
+    "httpStatus": 200,
+    "responseSha256": "bf30e6c12d7e6006d20ab4c5035909bc839ed46b4a7b0db79e12304b01438ddc",
+    "reason": "The global Rolls-Royce site answers normally but has no Canadian edition: its language choices are UK and US English, Japanese, Korean and a separate China site, and the guessed en_CA home page returned HTTP 404. The US showroom names Phantom, Phantom Extended, Ghost, Ghost Extended, Cullinan, Spectre and Black Badge models, but it is not a Canadian source. The configurator is a visualiser that says it is only a guide, with no market, model year or price. No Canadian lineup is published, so nothing is imported; NRCan ratings remain government-only records."
   }
 ]
