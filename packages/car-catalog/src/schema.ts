@@ -141,6 +141,7 @@ const manufacturerHosts = new Set([
   'configurator.ineosgrenadier.net',
   'www.lotuscars.com',
   'configurator.prd.configurator.eu.lotuscars.com',
+  'configurator.lamborghini.com',
 ]);
 
 export const sourceSchema = z.strictObject({

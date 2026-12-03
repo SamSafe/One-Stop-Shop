@@ -24,6 +24,7 @@ import {
   vinfastSnapshot,
   ineosSnapshot,
   lotusSnapshot,
+  lamborghiniSnapshot,
   porscheSnapshot,
   astonSnapshot,
   mclarenSnapshot,
@@ -50,6 +51,7 @@ import { vinfastProfiles } from '../packages/car-catalog/src/vinfast-import.ts';
 import { ineosReviewGaps } from '../packages/car-catalog/src/ineos.ts';
 import { ineosProfiles } from '../packages/car-catalog/src/ineos-import.ts';
 import { lotusReviewGaps } from '../packages/car-catalog/src/lotus.ts';
+import { lamborghiniReviewGaps } from '../packages/car-catalog/src/lamborghini.ts';
 import { porscheReviewGaps } from '../packages/car-catalog/src/porsche.ts';
 import { astonReviewGaps } from '../packages/car-catalog/src/aston-martin.ts';
 import { mclarenReviewGaps } from '../packages/car-catalog/src/mclaren.ts';
@@ -123,6 +125,7 @@ const report = {
     ...vinfastReviewGaps(vinfastSnapshot),
     ...ineosReviewGaps(ineosSnapshot),
     ...lotusReviewGaps(lotusSnapshot),
+    ...lamborghiniReviewGaps(lamborghiniSnapshot),
     ...porscheReviewGaps(porscheSnapshot),
     ...astonReviewGaps(astonSnapshot),
     ...mclarenReviewGaps(mclarenSnapshot),
@@ -347,6 +350,15 @@ const report = {
       additionalSelectionsExhaustivelyExpanded: false,
       remaining:
         'Every Canadian configurator version is represented without a published model year or base MSRP. Lotus shows "From" CAD prices without saying whether they are MSRP or include freight and PDI. Evija, equipment, dealer stock and technical facts remain open.',
+    },
+    {
+      brand: 'Lamborghini',
+      configuratorCarlines: lamborghiniSnapshot.carlines.length,
+      yearQualifiedProfiles: lamborghiniSnapshot.carlines.length,
+      markedNotYetOffered: lamborghiniSnapshot.carlines.filter((c) => c.notYetOffered).length,
+      additionalSelectionsExhaustivelyExpanded: false,
+      remaining:
+        'Every Canadian configurator carline is represented with its stated model year. No price is public, NRCan joins are unconfirmed, and dealer stock, older new inventory and technical facts remain open.',
     },
     {
       brand: 'Mercedes-Benz vans',

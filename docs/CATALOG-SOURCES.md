@@ -69,6 +69,7 @@ fails while it is out of date.
 | Honda and Acura                      | `npm run catalog:sync:honda`                                        | [Source notes](#source-notes)                           |
 | INEOS                                | `npm run catalog:sync:ineos`                                        | [INEOS](INEOS-CONFIGURATOR.md)                          |
 | Lotus                                | `npm run catalog:sync:lotus`                                        | [Lotus](LOTUS-CONFIGURATOR.md)                          |
+| Lamborghini                          | `npm run catalog:sync:lamborghini` (browser capture)                | [Lamborghini](LAMBORGHINI-CONFIGURATOR.md)              |
 | Hyundai                              | `npm run catalog:sync:hyundai`                                      | [Hyundai](HYUNDAI-CONFIGURATOR.md)                      |
 | Kia                                  | `npm run catalog:sync:kia`                                          | [Kia](KIA-CONFIGURATOR.md)                              |
 | Land Rover                           | Reviewed captures only: `catalog:sync:landrover -- --from-captures` | [Land Rover](LAND-ROVER-SOURCES.md)                     |
@@ -309,6 +310,15 @@ request per version and the Eletre lineup page must all reconcile. All nine
 versions are manufacturer offers without a published model year. Lotus does not
 state whether its “From” prices are MSRP, so no base MSRP is recorded. See
 [the Lotus source contract](LOTUS-CONFIGURATOR.md).
+
+### Lamborghini
+
+Refresh Lamborghini with `npm run catalog:sync:lamborghini`, which opens the
+public Canadian configurator in Playwright and records the build context it
+loads; `scripts/sync-lamborghini.ts --offline` checks the response hash and rebuilds the snapshot
+exactly. All seven carlines carry their stated 2027 model year. Four marked
+"not yet offered for sale" are recorded as announced. No price is public. See
+[the Lamborghini source contract](LAMBORGHINI-CONFIGURATOR.md).
 
 ### Porsche
 

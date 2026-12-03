@@ -78,6 +78,7 @@ export const importers: Importer[] = [
   sync('vinfast'),
   sync('ineos'),
   sync('lotus'),
+  captured('lamborghini', 'capture-lamborghini'),
   sync('volkswagen'),
   {
     name: 'owner-directory',

@@ -1434,3 +1434,25 @@ year-unverified manufacturer offers and 2,514 standalone government variants. Al
 2,518 NRCan IDs remain represented, and there are 3,472 verified prices. Sixteen
 makes still lack current manufacturer listings. Full market verification remains
 false.
+
+## Lamborghini carlines, Jaguar and Karma reviews — 3 December 2026
+
+The public Canadian Lamborghini configurator lists seven carlines, each with an
+explicit 2027 model year: the Temerario and Temerario Spyder, the Revuelto and
+Revuelto SV, and the Urus SE, SE Performante and SE Tettonero Capsule. All seven
+are year-qualified retail profiles without prices; the configurator shows none.
+Four carry a note that the vehicle is not yet offered for sale and are recorded
+as announced. A 2026 Revuelto appears only as a consumption note and is not
+represented. See [the Lamborghini source contract](LAMBORGHINI-CONFIGURATOR.md).
+
+Jaguar's Canadian site answers normally but lists no current new vehicles. Its
+only model, the Type 01, is described as not yet available for sale, so nothing
+is imported and Jaguar stays among the makes without listings. Karma's
+current-offerings page serves only its USA and EU markets and names no Canadian
+model, year or price. Both reviews are recorded in the source ledgers.
+
+The catalog now has 6,120 records: 3,565 year-qualified retail profiles, 41
+year-unverified manufacturer offers and 2,514 standalone government variants. All
+2,518 NRCan IDs remain represented, and there are 3,472 verified prices. Fifteen
+makes still lack current manufacturer listings. Full market verification remains
+false.

@@ -30,6 +30,7 @@ import mercedesVansData from '../data/manufacturers/mercedes-vans.json';
 import vinfastData from '../data/manufacturers/vinfast.json';
 import ineosData from '../data/manufacturers/ineos.json';
 import lotusData from '../data/manufacturers/lotus.json';
+import lamborghiniData from '../data/manufacturers/lamborghini.json';
 import porscheData from '../data/manufacturers/porsche.json';
 import astonData from '../data/manufacturers/aston-martin.json';
 import mclarenData from '../data/manufacturers/mclaren.json';
@@ -82,6 +83,8 @@ import { validateIneosSnapshot } from './ineos-import';
 import { addIneosOffers } from './ineos';
 import { validateLotusSnapshot } from './lotus-import';
 import { addLotusOffers } from './lotus';
+import { validateLamborghiniSnapshot } from './lamborghini-import';
+import { addLamborghiniRetail } from './lamborghini';
 import { validatePorscheSnapshot } from './porsche-import';
 import { addPorscheRetail } from './porsche';
 import { validateAstonSnapshot } from './aston-martin-import';
@@ -123,6 +126,7 @@ export const mercedesVanStockSnapshot = validateMercedesVanStockSnapshot(
 export const vinfastSnapshot = validateVinfastSnapshot(vinfastData);
 export const ineosSnapshot = validateIneosSnapshot(ineosData);
 export const lotusSnapshot = validateLotusSnapshot(lotusData);
+export const lamborghiniSnapshot = validateLamborghiniSnapshot(lamborghiniData);
 export const porscheSnapshot = validatePorscheSnapshot(porscheData);
 export const astonSnapshot = validateAstonSnapshot(astonData);
 export const mclarenSnapshot = validateMclarenSnapshot(mclarenData);
@@ -168,21 +172,24 @@ const previouslyListedRetail = addMercedesVanStock(
   addMercedesRetail(addLucidRetail(rivianRetailCatalog, lucidSnapshot), mercedesSnapshot),
   mercedesVanStockSnapshot,
 );
-const beforeLandrover = addMclarenRetail(
-  addAstonOffers(
-    addLotusOffers(
-      addIneosOffers(
-        addVinfastOffers(
-          addPorscheRetail(previouslyListedRetail, porscheSnapshot),
-          vinfastSnapshot,
+const beforeLandrover = addLamborghiniRetail(
+  addMclarenRetail(
+    addAstonOffers(
+      addLotusOffers(
+        addIneosOffers(
+          addVinfastOffers(
+            addPorscheRetail(previouslyListedRetail, porscheSnapshot),
+            vinfastSnapshot,
+          ),
+          ineosSnapshot,
         ),
-        ineosSnapshot,
+        lotusSnapshot,
       ),
-      lotusSnapshot,
+      astonSnapshot,
     ),
-    astonSnapshot,
+    mclarenSnapshot,
   ),
-  mclarenSnapshot,
+  lamborghiniSnapshot,
 );
 export const landroverSnapshot = validateLandroverSnapshot(landroverData);
 export const manufacturerCatalog = addReviewedSpecifications(

@@ -70,5 +70,13 @@
     "httpStatus": 429,
     "responseSha256": "0bc5d132b03323d0a90f014ba6d83e7ce11b1c146ec86eddabc6f84520c0e770",
     "reason": "One ordinary public Canadian finder GET returned HTTP 429. No authentication or challenge boundary was bypassed. The Canadian menu, detail pages and public configurators remain accessible and imported separately. The finder response is not evidence of absent stock or exhaustive coverage; current/older new inventory and independent national offering reconciliation remain open."
+  },
+  {
+    "make": "Jaguar",
+    "sourceUrl": "https://www.jaguar.com/en-ca/type-01.model.json",
+    "observedAt": "2026-12-03T00:50:43.000Z",
+    "httpStatus": 200,
+    "responseSha256": "bcafe9e7fd519458de3c6f38b7b17bea48c0e6228eb269b46b967922ffc80448",
+    "reason": "The Canadian Jaguar site answers normally but lists no current new vehicles. Its only model is the Type 01 four-door grand tourer, whose page says final customer models are not yet available for sale and invites visitors to join a waitlist. No Canadian model year, trim or price is published, so nothing is imported. NRCan ratings for earlier Jaguar models remain government-only records; dealer stock of those models is unverified."
   }
 ]

@@ -301,6 +301,13 @@
           "responseSha256": "a68089105f63f359c17b31572721708750e7addb350f8b4cfc82ed46b80d7936",
           "capturedAt": "2026-10-26T06:00:41.064Z",
           "reason": "The manufacturer-linked Montreal introduction page rejected the ordinary direct GET with HTTP 403. No current new-stock year, exact trim or CAD price is established. This access gap does not establish absence of Canadian offerings."
+        },
+        {
+          "sourceUrl": "https://karmaautomotive.com/currentofferings/",
+          "httpStatus": 200,
+          "responseSha256": "1e400e9bfa7b4b891d26cbc74c7a3aef565dd6a90270333daff76c5f059d7cff",
+          "capturedAt": "2026-12-03T00:50:43.000Z",
+          "reason": "Karma's current-offerings page answers normally but serves only its USA and EU markets: a Revero lease offer through US dealers and forms that ask for a ZIP code. It names no Canadian model year, trim or CAD price, so nothing is imported. Canadian retailer presence remains the only verified Canadian evidence."
         }
       ]
     }

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "market": "CA",
+  "retrievedAt": "2026-12-03T00:50:21.250Z",
+  "buildContext": {
+    "url": "https://configurator.lamborghini.com/rest/1/LIVE/lcc/default/ca/buildcountrycontext?languageKey=eng",
+    "method": "GET",
+    "status": 200,
+    "sha256": "e4e7cfe5ec54a05a2e3a37d48734f2170d1d59dd45232c0794204e52de896f40",
+    "capturedAt": "2026-12-03T00:50:21.250Z"
+  },
+  "dataModifiedAt": "02.12.2026 15:28:16 UTC",
+  "priceList": "Canada-CAD-retail",
+  "carlines": [
+    {
+      "groupKey": "32007-20111",
+      "carlineKey": "MBV-23127-2027",
+      "name": "Temerario Spyder",
+      "trim": "Spyder",
+      "modelId": "20111-ZC70L1_U_0-2027",
+      "modelCode": "ZC70L1",
+      "modelVersion": "0",
+      "modelExtensions": [],
+      "modelYear": 2027,
+      "consumptionNote": "The vehicle is not yet offered for sale and is therefore not subject to Directive 1999/94/EC. The fuel consumption and emissions data is in the type approval stage",
+      "notYetOffered": true
+    },
+    {
+      "groupKey": "32007-20111",
+      "carlineKey": "MBV-20007-2027",
+      "name": "Temerario",
+      "trim": "Temerario",
+      "modelId": "20111-ZC30L1_U_0-2027",
+      "modelCode": "ZC30L1",
+      "modelVersion": "0",
+      "modelExtensions": [],
+      "modelYear": 2027,
+      "consumptionNote": "For US consumers:  EPA Estimated Combined fuel economy (electricity+gasoline): 30 MPGe; Combined fuel economy (gasoline only): 12 MPG.  Your mileage will vary",
+      "notYetOffered": false
+    },
+    {
+      "groupKey": "32006-20111",
+      "carlineKey": "MBV-21717-2027",
+      "name": "Revuelto SV",
+      "trim": "SV",
+      "modelId": "20111-ZM3JK1_U_0-2027",
+      "modelCode": "ZM3JK1",
+      "modelVersion": "0",
+      "modelExtensions": [],
+      "modelYear": 2027,
+      "consumptionNote": "The vehicle is not yet offered for sale and is therefore not subject to Directive 1999/94/EC. The fuel consumption and emissions data is in the type approval stage",
+      "notYetOffered": true
+    },
+    {
+      "groupKey": "32006-20111",
+      "carlineKey": "MBV-21707-2027",
+      "name": "Revuelto",
+      "trim": "Revuelto",
+      "modelId": "20111-ZM30K1_U_0-2027",
+      "modelCode": "ZM30K1",
+      "modelVersion": "0",
+      "modelExtensions": [],
+      "modelYear": 2027,
+      "consumptionNote": "The vehicle is not yet offered for sale and is therefore not subject to Directive 1999/94/EC. The fuel consumption and emissions data is in the type approval stage",
+      "notYetOffered": true
+    },
+    {
+      "groupKey": "32005-20111",
+      "carlineKey": "MBV-24727-2027",
+      "name": "URUS SE Performante",
+      "trim": "SE Performante",
+      "modelId": "20111-ZL20MA_U_0-2027",
+      "modelCode": "ZL20MA",
+      "modelVersion": "0",
+      "modelExtensions": [],
+      "modelYear": 2027,
+      "consumptionNote": "The vehicle is not yet offered for sale and is therefore not subject to Directive 1999/94/EC. The fuel consumption and emissions data is in the type approval stage",
+      "notYetOffered": true
+    },
+    {
+      "groupKey": "32005-20111",
+      "carlineKey": "MBV-24717-2027",
+      "name": "URUS SE",
+      "trim": "SE",
+      "modelId": "20111-ZL30MA_U_1-2027",
+      "modelCode": "ZL30MA",
+      "modelVersion": "1",
+      "modelExtensions": [],
+      "modelYear": 2027,
+      "consumptionNote": "For US consumers:  EPA Estimated Combined fuel economy (electricity+gasoline): 44 MPGe; Combined fuel economy (gasoline only): 18 MPG.  Your mileage will vary",
+      "notYetOffered": false
+    },
+    {
+      "groupKey": "32005-20111",
+      "carlineKey": "MBV-24817-2027",
+      "name": "URUS SE Tettonero Capsule",
+      "trim": "SE Tettonero Capsule",
+      "modelId": "20111-ZL30MA_U_1_U_MAGS04U-2027",
+      "modelCode": "ZL30MA",
+      "modelVersion": "1",
+      "modelExtensions": ["MAGS04U"],
+      "modelYear": 2027,
+      "consumptionNote": "For US consumers:  EPA Estimated Combined fuel economy (electricity+gasoline): 44 MPGe; Combined fuel economy (gasoline only): 18 MPG.  Your mileage will vary",
+      "notYetOffered": false
+    }
+  ],
+  "consumptionOnlyCarlines": ["MBV-21706-2026"]
+}
