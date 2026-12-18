@@ -9,5 +9,17 @@ A specific Canadian make, model, model year, trim and powertrain combination, in
 _Avoid_: Model, trim alone
 
 **Purchase recommendation**:
-A judgement about which **Vehicle configuration** among those compared best meets a shopper's stated priorities, supported by enough evidence to explain the choice and its trade-offs.
+A judgement about which **Vehicle configuration** or configurations best suit a shopper's confirmed priorities. A **Close call** is a valid outcome.
 _Avoid_: Overall winner, best car
+
+**Stretch option**:
+A **Vehicle configuration** that remains eligible for consideration despite a known miss or an unverified requirement.
+_Avoid_: Disqualified vehicle
+
+**Close call**:
+A comparison in which the evidence supports multiple plausible choices without a decisive advantage for one.
+_Avoid_: Exact tie
+
+**Ruled out**:
+A shopper's explicit decision to exclude a **Vehicle configuration** from a **Purchase recommendation** until they reconsider it.
+_Avoid_: Low rating
