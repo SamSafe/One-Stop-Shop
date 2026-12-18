@@ -45,11 +45,15 @@ A judgement about which **Vehicle configuration** or configurations best suit a 
 _Avoid_: Overall winner, best car
 
 **Must-have**:
-A requirement the shopper explicitly makes mandatory for a primary **Purchase recommendation**.
+A requirement the shopper explicitly makes mandatory. A primary **Purchase recommendation** requires verified satisfaction of every **Must-have**.
 _Avoid_: Preference
 
+**Avoid**:
+A preference against an **Equipment feature** that still allows a **Vehicle configuration** with that feature to be recommended unless the shopper makes its absence mandatory.
+_Avoid_: Ruled out
+
 **Stretch option**:
-A **Vehicle configuration** worth considering despite a missed or unverified flexible requirement. A known violation of a **Must-have** disqualifies it from a primary **Purchase recommendation**.
+A **Vehicle configuration** worth considering despite a missed or unverified flexible requirement.
 _Avoid_: Disqualified vehicle
 
 **Close call**:
