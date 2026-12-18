@@ -47,10 +47,10 @@ test('manager pages all saved vehicles, exports the complete list, and supports 
   let dialog = await manager(page);
   await expect(dialog.locator('li')).toHaveCount(10);
   const choices = dialog.getByRole('checkbox');
-  for (let index = 0; index < 4; index++) await choices.nth(index).check();
-  await expect(choices.nth(4)).toBeDisabled();
+  for (let index = 0; index < 5; index++) await choices.nth(index).check();
+  await expect(choices.nth(5)).toBeDisabled();
   await choices.first().uncheck();
-  await choices.nth(4).check();
+  await choices.nth(5).check();
   await dialog.getByRole('button', { name: 'Next saved vehicles', exact: true }).click();
   await expect(dialog.locator('li')).toHaveCount(3);
   await expect(
@@ -76,7 +76,7 @@ test('manager pages all saved vehicles, exports the complete list, and supports 
   dialog = await manager(page);
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
   expect(await dialog.evaluate((element) => element.scrollWidth <= element.clientWidth)).toBe(true);
-  await dialog.getByRole('button', { name: 'Compare 4 cars', exact: true }).click();
+  await dialog.getByRole('button', { name: 'Compare 5 cars', exact: true }).click();
   await expect(
     page.getByRole('dialog', { name: 'Compare specifications', exact: true }),
   ).toBeVisible();
@@ -87,7 +87,7 @@ test('manager pages all saved vehicles, exports the complete list, and supports 
     .click();
   await expect(page.getByRole('article')).toHaveCount(12);
   await expect(page.getByRole('searchbox', { name: 'Search cars', exact: true })).toHaveValue('');
-  await expect(page.getByRole('button', { name: 'Compare 4 cars', exact: true })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Compare 5 cars', exact: true })).toBeVisible();
 });
 
 test('backup import previews duplicates and unavailable configurations, supports cancellation, and rejects malformed or oversized files', async ({

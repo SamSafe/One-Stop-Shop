@@ -648,7 +648,7 @@ describe('shared comparisons', () => {
   it('drops unknown IDs, duplicates, excessive cars and unsafe values', () => {
     const query = `?compare=${[...cars.map((car) => car.id), first.id, '<script>'].join(',')}&price=-1&cargo=NaN&room=99&efficiency=0`;
     expect(parseSharedState(query, cars)).toEqual({
-      compare: cars.slice(0, 4).map((car) => car.id),
+      compare: cars.slice(0, 5).map((car) => car.id),
       weights: { ...defaultWeights, efficiency: 0 },
     });
   });

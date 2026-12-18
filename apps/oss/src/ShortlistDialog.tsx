@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Car } from '@oss/car-catalog';
-import { fullName } from './domain';
+import { comparisonLimit, fullName } from './domain';
 import { Icon } from './catalogView';
 import { downloadFile } from './download';
 import { readShortlistBackup, shortlistBackup, shortlistFileLimit } from './shortlist';
@@ -251,7 +251,7 @@ export function ShortlistDialog({
                   <input
                     type="checkbox"
                     checked={compareIds.includes(car.id)}
-                    disabled={!compareIds.includes(car.id) && compareIds.length >= 4}
+                    disabled={!compareIds.includes(car.id) && compareIds.length >= comparisonLimit}
                     onChange={() => onCompare(car.id)}
                     aria-label={`Compare ${fullName(car)}`}
                   />
@@ -299,7 +299,9 @@ export function ShortlistDialog({
         </nav>
       )}
       <div className="dialog-actions">
-        <p>{compareIds.length} of 4 selected · Choose at least 2 to compare.</p>
+        <p>
+          {compareIds.length} of {comparisonLimit} selected · Choose at least 2 to compare.
+        </p>
         <button
           type="button"
           className="button primary"

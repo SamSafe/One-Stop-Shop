@@ -376,6 +376,8 @@ export function knownIds(ids: unknown, cars: Car[], limit: number): string[] {
   ].slice(0, limit);
 }
 
+export const comparisonLimit = 5;
+
 export interface SharedState {
   compare: string[];
   weights: Weights;
@@ -412,7 +414,7 @@ export function parseSharedState(search: string, cars: Car[]): SharedState {
     const raw = params.get(key);
     if (raw !== null && /^[0-5]$/.test(raw)) weights[key] = Number(raw);
   }
-  const compare = knownIds(params.get('compare')?.split(','), cars, 4);
+  const compare = knownIds(params.get('compare')?.split(','), cars, comparisonLimit);
   const reference = params.get('reference');
   const energy = readSharedEnergy(search);
   return {

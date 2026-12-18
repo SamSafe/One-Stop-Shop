@@ -224,7 +224,7 @@
     max-height: 94dvh;
     --comparison-dialog-padding: 16px;
   }
-  /* Two vehicles side by side beside the labels; a third or fourth scrolls in. */
+  /* Keep two vehicles beside the labels and scroll to additional vehicles. */
   .table-scroll {
     --comparison-label-width: 104px;
     --comparison-car-min-width: max(

@@ -131,20 +131,42 @@ test('comparison restores from its URL and calculates fuel costs', async ({ page
   await expect(page.getByRole('checkbox', { name: `Compare ${honda}`, exact: true })).toBeChecked();
 });
 
-test('comparison limits selection to four and supports removing a car', async ({ page }) => {
+test('shares five vehicles with the fifth as reference and frees a slot on removal', async ({
+  page,
+}) => {
+  await page.addInitScript(() =>
+    Object.defineProperty(navigator, 'clipboard', {
+      value: { writeText: () => Promise.reject(new Error('Denied')) },
+    }),
+  );
   await openRetailCatalog(page);
   const boxes = page.getByRole('checkbox', { name: /^Compare / });
-  for (let index = 0; index < 4; index++) await boxes.nth(index).check();
-  await expect(boxes.nth(4)).toBeDisabled();
-  await page.getByRole('button', { name: 'Compare 4 cars' }).click();
+  for (let index = 0; index < 5; index++) await boxes.nth(index).check();
+  await expect(boxes.nth(5)).toBeDisabled();
+  await page.getByRole('button', { name: 'Compare 5 cars' }).click();
+  const reference = page.getByLabel('Reference vehicle', { exact: true });
+  const [fifth] = await reference.selectOption({ index: 4 });
+  const ids = await reference
+    .locator('option')
+    .evaluateAll((options) => options.map((o) => o.getAttribute('value')));
+  await page.getByRole('button', { name: 'Copy comparison link' }).click();
+  const link = await page.getByLabel('Comparison link', { exact: true }).inputValue();
+  await page.goto(link);
+  await expect(reference).toHaveValue(fifth!);
+  await expect(page.getByRole('columnheader')).toHaveCount(6);
+  expect(
+    await reference
+      .locator('option')
+      .evaluateAll((options) => options.map((o) => o.getAttribute('value'))),
+  ).toEqual(ids);
   await page
     .getByRole('button', { name: /^Remove .* from comparison$/ })
     .first()
     .click();
-  await expect(page.getByRole('columnheader')).toHaveCount(4);
+  await expect(page.getByRole('columnheader')).toHaveCount(5);
   await page.getByRole('button', { name: 'Close comparison' }).click();
   await revealCatalogFilters(page, true);
-  await expect(boxes.nth(4)).toBeEnabled();
+  await expect(boxes.nth(5)).toBeEnabled();
 });
 
 test('shows source links and handles clipboard denial', async ({ page }) => {

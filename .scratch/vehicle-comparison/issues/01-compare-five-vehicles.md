@@ -4,7 +4,7 @@
 
 **Blocked by:** None (can start immediately).
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Catalog and shortlist allow a fifth selection, block a sixth and reopen a slot on removal.
-- [ ] A copied link restores all five and the reference. Older links still work.
+- [x] Catalog and shortlist allow a fifth selection, block a sixth and reopen a slot on removal.
+- [x] A copied link restores all five and the reference. Older links still work.

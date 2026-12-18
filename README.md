@@ -1,7 +1,7 @@
 # One Stop Shop (OSS)
 
 A Canadian new-vehicle comparison tool. Search and filter the current Canadian
-market, rank configurations against your own priorities, compare up to four side
+market, rank configurations against your own priorities, compare up to five side
 by side with estimated energy costs, and see exactly why each one fits. A
 separate Garage at `/garage` tracks the vehicles you own, their service history
 and manufacturer maintenance.
@@ -18,7 +18,7 @@ and manufacturer maintenance.
 - **Rank by fit.** Set limits (price, seats, horsepower, rear legroom) and weight
   price, energy cost, cargo, rear legroom and horsepower. **Why this fits** shows
   every weight, scale and missing input behind a score.
-- **Compare 2–4 configurations.** Specifications are shown side by side with
+- **Compare 2–5 configurations.** Specifications are shown side by side with
   key differences relative to a chosen reference vehicle and a fuel/electricity
   cost estimate you can adjust.
 - **Record test drives.** A test-drive journal keeps dated personal ratings and

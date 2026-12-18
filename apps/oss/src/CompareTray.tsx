@@ -1,5 +1,5 @@
 import type { Car } from '@oss/car-catalog';
-import { configurationLabel, fullName, modelYearLabel } from './domain';
+import { comparisonLimit, configurationLabel, fullName, modelYearLabel } from './domain';
 import { Icon } from './catalogView';
 
 export function CompareTray({
@@ -19,7 +19,10 @@ export function CompareTray({
     <div className="compare-tray" role="region" aria-label="Selected cars">
       <div className="tray-selection">
         <span className="tray-label">
-          Your comparison <small>{selected.length}/4</small>
+          Your comparison{' '}
+          <small>
+            {selected.length}/{comparisonLimit}
+          </small>
         </span>
         <ul className="selected-vehicles">
           {selected.map((car) => (

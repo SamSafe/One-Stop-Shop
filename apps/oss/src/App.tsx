@@ -3,6 +3,7 @@ import type { Dispatch, SetStateAction } from 'react';
 import { catalog } from '@oss/car-catalog';
 import type { Car } from '@oss/car-catalog';
 import {
+  comparisonLimit,
   defaultFilters,
   defaultEnergy,
   defaultWeights,
@@ -173,7 +174,7 @@ export function App() {
     setCompareIds((previous) =>
       previous.includes(id)
         ? previous.filter((item) => item !== id)
-        : previous.length < 4
+        : previous.length < comparisonLimit
           ? [...previous, id]
           : previous,
     );
@@ -258,7 +259,10 @@ export function App() {
             <h1 id="workspace-title">
               Compare <span>vehicles</span>
             </h1>
-            <p>Canadian prices and specifications. Select up to four vehicles to compare.</p>
+            <p>
+              Canadian prices and specifications. Select up to {comparisonLimit} vehicles to
+              compare.
+            </p>
           </div>
         </section>
         {buying.warning && (
@@ -483,7 +487,7 @@ export function App() {
                         onTestDrive: () => openJournal(car.id),
                         selected: compareIds.includes(car.id),
                         saved: savedIds.includes(car.id),
-                        atLimit: compareIds.length >= 4,
+                        atLimit: compareIds.length >= comparisonLimit,
                         onCompare: () => toggleCompare(car.id),
                         onSave: () => toggleSave(car),
                       })}
