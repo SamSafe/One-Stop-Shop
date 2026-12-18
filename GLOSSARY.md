@@ -20,6 +20,14 @@ _Avoid_: Individual option
 The price of a **Vehicle configuration** with the selected options, **Equipment packages** and any required additions included.
 _Avoid_: Starting price, total cost of ownership
 
+**Shortlist**:
+A collection of **Vehicle configurations** a shopper wants to revisit.
+_Avoid_: Saved comparison
+
+**Saved comparison**:
+A comparison a shopper chooses to keep, including the selected **Vehicle configurations**, priorities and financial assumptions for that decision.
+_Avoid_: Shortlist
+
 **Fit score**:
 A numerical summary of how well a **Vehicle configuration** matches weighted shopping priorities.
 _Avoid_: Purchase recommendation, value for money

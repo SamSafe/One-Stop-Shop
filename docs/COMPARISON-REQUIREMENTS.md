@@ -38,3 +38,13 @@ The shopper comparing a Genesis G80 with German or American alternatives wants t
 - Present gains and losses as a list. Quantify price differences only when the prices cover comparable charges. Let the shopper judge whether the premium is worthwhile.
 - Support feature search and category navigation. Let shoppers mark features as Must have, Nice to have or Doesn't matter while comparing.
 - Keep fit scores secondary in comparison and available for discovery. Keep test-drive impressions alongside the objective comparison. The rule on personal assessments from Round 2 still applies.
+
+## Round 5 — Finding and revisiting configurations
+
+- Find the least expensive verified way to obtain requested equipment. Compare trims of the same model and suggest a different trim when it would save money. Show what each upgrade adds and removes.
+- List required options, packages and bundled features. Explain the extra spend needed to obtain a feature without attributing the entire bundle price to that feature.
+- Show incompatibilities, lost features, prerequisites and price changes before a shopper accepts a change. In-place experimentation with undo is desirable. Its release timing depends on cost and complexity.
+- Lead with confirmed differences. Flag relevant unknowns alongside them and group entirely unverified features separately. Missing evidence cannot establish absence.
+- Offer alternatives outside the comparison discreetly. Leave the shopper's selections intact until they choose to change them.
+- Start with deep, verified coverage for a representative group, retain access to the wider catalog and make coverage gaps visible.
+- Let shoppers explicitly save multiple comparisons on their device without an account. Keep unsaved exploration lightweight.
