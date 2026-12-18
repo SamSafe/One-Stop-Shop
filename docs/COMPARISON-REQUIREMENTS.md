@@ -28,4 +28,13 @@ The shopper comparing a Genesis G80 with German or American alternatives wants t
 - Expand verified catalog coverage, including seating rows independently of seat count. Accept multiple alternatives within a requirement and combine separate requirements.
 - Show what supports each conclusion, including gaps, conflicting evidence and assumptions. Ask targeted questions when an answer could resolve a close call.
 - Support broader financial comparison where evidence is available. Distinguish shopper quotes and assumptions from published figures.
-- A fit score can help discover candidates. Its place in the final comparison remains open, as does the meaning of test-drive adjustments.
+
+## Round 4 — Discovering differences
+
+- Open directly on differences across the whole group, with no setup. Keep reference-based comparisons, shared equipment and complete specifications accessible.
+- Aim for comprehensive equipment coverage, including less familiar features. Use clear descriptions so shoppers can tell when manufacturer names refer to the same capability and when functions differ.
+- Distinguish standard equipment, individual options, package-only equipment, confirmed unavailability and unverified availability for each configuration.
+- Show the starting price and [equipped price](../GLOSSARY.md) for the shopper's needs. Account for verified package dependencies and incompatibilities.
+- Present gains and losses as a list. Quantify price differences only when the prices cover comparable charges. Let the shopper judge whether the premium is worthwhile.
+- Support feature search and category navigation. Let shoppers mark features as Must have, Nice to have or Doesn't matter while comparing.
+- Keep fit scores secondary in comparison and available for discovery. Keep test-drive impressions alongside the objective comparison. The rule on personal assessments from Round 2 still applies.

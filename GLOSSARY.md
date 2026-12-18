@@ -12,6 +12,14 @@ _Avoid_: Model, trim alone
 A specific capability or item a shopper can look for on a **Vehicle configuration**, such as heated wiper blades.
 _Avoid_: Package, trim
 
+**Equipment package**:
+A manufacturer-defined group of **Equipment features** offered together for a **Vehicle configuration**.
+_Avoid_: Individual option
+
+**Equipped price**:
+The price of a **Vehicle configuration** with the selected options, **Equipment packages** and any required additions included.
+_Avoid_: Starting price, total cost of ownership
+
 **Fit score**:
 A numerical summary of how well a **Vehicle configuration** matches weighted shopping priorities.
 _Avoid_: Purchase recommendation, value for money
