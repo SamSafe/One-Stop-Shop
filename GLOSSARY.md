@@ -20,6 +20,10 @@ _Avoid_: Individual option
 The price of a **Vehicle configuration** with the selected options, **Equipment packages** and any required additions included.
 _Avoid_: Starting price, total cost of ownership
 
+**Comparable pre-tax price**:
+The price of a **Vehicle configuration** before sales tax, including the same categories of mandatory charges as the other prices being compared for the same market.
+_Avoid_: Base MSRP, local dealer average
+
 **Shortlist**:
 A collection of **Vehicle configurations** a shopper wants to revisit.
 _Avoid_: Saved comparison

@@ -65,3 +65,12 @@ Test with a G80 and two competitors, starting when the comparison opens. No ques
 - Within 30 seconds, identify significant equipment differences.
 - Within a few seconds, find a named feature and tell whether it is standard, optional, packaged, unavailable or unverified.
 - Within one minute, explain the price premium and list the gains and losses when prices are comparable.
+
+## Round 7 — Evidence and pricing
+
+- Accept automated imports and manually researched records backed by authoritative Canadian sources. Make the original feature name, applicable year, trim, package, source, review date and qualifications available on demand.
+- Require explicit evidence for absence. Claim exclusivity only when the feature is confirmed on one selection and confirmed absent on every other selection.
+- Allow different model years side by side. Verify each year independently. Shoppers may be researching used cars. Support for individual used listings remains undecided.
+- Prefer [comparable pre-tax prices](../GLOSSARY.md) when the evidence supports them. Retain the published amounts and explain included charges. Province selection is optional and relevant to pricing only. The scope of local dealer pricing and private quotes remains open.
+- Keep incomplete records available for comparison. Identify government ratings separately and limit conclusions to verified facts.
+- Start with the 2027 Genesis G80, BMW 530i xDrive and Mercedes-Benz E 350 4MATIC as the same-year benchmark. Expand coverage incrementally.
