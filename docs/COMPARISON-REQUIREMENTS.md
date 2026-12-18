@@ -48,3 +48,20 @@ The shopper comparing a Genesis G80 with German or American alternatives wants t
 - Offer alternatives outside the comparison discreetly. Leave the shopper's selections intact until they choose to change them.
 - Start with deep, verified coverage for a representative group, retain access to the wider catalog and make coverage gaps visible.
 - Let shoppers explicitly save multiple comparisons on their device without an account. Keep unsaved exploration lightweight.
+
+## Round 6 — First release and usability
+
+- Prioritize equipment differences, starting and equipped prices, comparable premiums and energy estimates. Phase in advanced financial modelling later.
+- Use the Genesis G80, BMW 5 Series, Mercedes-Benz E-Class, Audi A6 and Cadillac CT5 as the initial research group, subject to verified Canadian evidence. Skip a separate family segment. Shoppers should express needs such as legroom and child-related equipment through the same requirements controls.
+- Give comparison a dedicated page with persistent vehicle headings, easy return to browsing and support for existing comparison links.
+- Support two to five configurations across catalog selection, shortlist, comparison and links. On mobile, focus on two at a time with easy switching and the full group in view.
+- Let shoppers use the complete experience without saving or creating an account. When reopening a saved comparison, show current facts, flag material changes and preserve unavailable selections for review.
+- Sharing configured comparisons is optional. Keep private quotes, notes and test-drive assessments out of links.
+
+### Usability targets
+
+Test with a G80 and two competitors, starting when the comparison opens. No questionnaire should be necessary.
+
+- Within 30 seconds, identify significant equipment differences.
+- Within a few seconds, find a named feature and tell whether it is standard, optional, packaged, unavailable or unverified.
+- Within one minute, explain the price premium and list the gains and losses when prices are comparable.
