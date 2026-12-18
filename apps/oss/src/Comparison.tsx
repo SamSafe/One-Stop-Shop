@@ -9,7 +9,7 @@ import {
   hasMatchingSpecification,
   scoreCar,
 } from './domain';
-import type { Weights, EnergySettings } from './domain';
+import type { Weights, EnergySettings, Filters, ComparisonLimits } from './domain';
 import {
   Icon,
   SourcedFact,
@@ -60,6 +60,9 @@ const availabilityLabels: Record<Car['availability']['status'], string> = {
 };
 
 export function Comparison({
+  filters,
+  limits,
+  onLimitsChange,
   selected,
   weights,
   open,
@@ -74,6 +77,9 @@ export function Comparison({
   onInput,
   reviews,
 }: {
+  filters: Filters;
+  limits: ComparisonLimits;
+  onLimitsChange: (limits: ComparisonLimits) => void;
   selected: Car[];
   weights: Weights;
   energy: EnergySettings;
@@ -244,6 +250,9 @@ export function Comparison({
       ) : (
         <>
           <ComparisonSummary
+            filters={filters}
+            limits={limits}
+            onLimitsChange={onLimitsChange}
             selected={selected}
             energyCost={energyCostFor}
             referenceId={referenceId}

@@ -11,7 +11,7 @@ import {
   priorityKeys,
   uncheckedLimits,
 } from './domain';
-import type { Weights } from './domain';
+import type { Weights, ComparisonLimits } from './domain';
 import { useShortlist } from './useShortlist';
 import { useEnergySettings } from './useEnergySettings';
 import type { EnergyInputs as Inputs } from './useEnergySettings';
@@ -76,6 +76,7 @@ export function App() {
     changeEnergyInput(key, value);
     if (key !== 'kilometres') resetPage();
   };
+  const [limits, setLimits] = useState<ComparisonLimits>(initialShared.limits ?? {});
   const [compareIds, setCompareIds] = useState<string[]>(initialShared.compare);
   const [referenceId, setReferenceId] = useState(
     initialShared.reference ?? initialShared.compare[0] ?? '',
@@ -83,6 +84,9 @@ export function App() {
   useEffect(() => {
     if (!compareIds.includes(referenceId)) setReferenceId(compareIds[0] ?? '');
   }, [compareIds, referenceId]);
+  useEffect(() => {
+    if (!compareIds.length) setLimits({});
+  }, [compareIds.length]);
   const [comparisonOpen, setComparisonOpen] = useState(initialShared.compare.length >= 2);
   const { savedIds, storageWarning, setSaved, addMany, clearShortlist } = useShortlist(cars);
   const [shortlistOpen, setShortlistOpen] = useState(false);
@@ -99,6 +103,7 @@ export function App() {
     const navigate = () => {
       const next = parseSharedState(window.location.search, cars);
       setCompareIds(next.compare);
+      setLimits(next.limits ?? {});
       restoreWeights(next.weights);
       restoreBrowsing(parseBrowsingState(window.location.search, cars));
       setEnergy(next.energy ?? defaultEnergy);
@@ -132,7 +137,7 @@ export function App() {
   const totalPages = Math.max(1, Math.ceil(entries.length / pageSize));
   const currentPage = Math.min(requestedPage, totalPages);
   useEffect(() => {
-    const next = `${window.location.pathname}${serializeViewState({ compare: compareIds, weights, reference: referenceId, energy }, { ...browsing, page: currentPage })}${window.location.hash}`;
+    const next = `${window.location.pathname}${serializeViewState({ compare: compareIds, limits, weights, reference: referenceId, energy }, { ...browsing, page: currentPage })}${window.location.hash}`;
     try {
       if (next !== `${window.location.pathname}${window.location.search}${window.location.hash}`) {
         window.history.replaceState(null, '', next);
@@ -149,6 +154,7 @@ export function App() {
     browsing,
     currentPage,
     compareIds,
+    limits,
     weights,
     referenceId,
     energy.kilometres,
@@ -196,7 +202,7 @@ export function App() {
     const url = new URL(window.location.href);
     url.hash = '';
     url.search = serializeViewState(
-      { compare, weights, ...(reference === undefined ? {} : { reference }), energy },
+      { compare, limits, weights, ...(reference === undefined ? {} : { reference }), energy },
       { ...browsing, page: currentPage, filters: { ...filters, savedOnly: false } },
     );
     try {
@@ -583,6 +589,9 @@ export function App() {
         />
       )}
       <Comparison
+        filters={filters}
+        limits={limits}
+        onLimitsChange={setLimits}
         reviews={buying.workspace.reviews}
         selected={selected}
         weights={weights}

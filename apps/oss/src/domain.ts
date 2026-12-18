@@ -120,7 +120,7 @@ export const defaultFilters: Filters = {
   hideRuledOut: false,
 };
 
-const numericLimits = [
+export const numericLimits = [
   { key: 'budget', metric: 'msrpCad', label: 'base MSRP', atMost: true },
   { key: 'minSeats', metric: 'seats', label: 'seats', atMost: false },
   { key: 'minHorsepower', metric: 'horsepower', label: 'horsepower', atMost: false },
@@ -159,7 +159,9 @@ export function hasMatchingSpecification(cars: Car[], metric: Metric): boolean {
   );
 }
 
-export type SummaryMetric = 'msrpCad' | 'seats' | 'cargoSeatsUpL' | 'rearLegroomMm';
+export type LimitKey = (typeof numericLimits)[number]['key'];
+export type ComparisonLimits = Partial<Record<LimitKey, number | null>>;
+export type SummaryMetric = (typeof numericLimits)[number]['metric'] | 'cargoSeatsUpL';
 export function specificationDifference(reference: Car, other: Car, metric: SummaryMetric) {
   const a = reference.facts[metric],
     b = other.facts[metric];
@@ -188,7 +190,10 @@ export function specificationDifference(reference: Car, other: Car, metric: Summ
       delta: null,
       reason: 'Seating layouts differ or are unverified',
     };
-  if (metric !== 'msrpCad' && metric !== 'seats' && (a.note ?? '') !== (b.note ?? ''))
+  if (
+    a.qualifier !== b.qualifier ||
+    (metric !== 'msrpCad' && metric !== 'seats' && (a.note ?? '') !== (b.note ?? ''))
+  )
     return {
       ...values,
       kind: 'context' as const,
@@ -380,6 +385,7 @@ export interface SharedState {
   compare: string[];
   weights: Weights;
   reference?: string;
+  limits?: ComparisonLimits;
   energy?: EnergySettings;
 }
 const energyLimits = {
@@ -414,10 +420,19 @@ export function parseSharedState(search: string, cars: Car[]): SharedState {
   }
   const compare = knownIds(params.get('compare')?.split(','), cars, 4);
   const reference = params.get('reference');
+  const limits: ComparisonLimits = {};
+  if (compare.length)
+    for (const { key } of numericLimits) {
+      const raw = params.get('compare-' + key);
+      if (raw === 'any') limits[key] = null;
+      else if (raw && /^[1-9]\d{0,7}$/.test(raw) && Number(raw) <= 10000000)
+        limits[key] = Number(raw);
+    }
   const energy = readSharedEnergy(search);
   return {
     compare,
     weights,
+    ...(Object.keys(limits).length ? { limits } : {}),
     ...(reference && compare.includes(reference) && reference !== compare[0] ? { reference } : {}),
     ...(Object.keys(energyLimits).some(
       (key) =>
@@ -431,7 +446,13 @@ export function parseSharedState(search: string, cars: Car[]): SharedState {
 
 export function serializeSharedState(state: SharedState): string {
   const params = new URLSearchParams();
-  if (state.compare.length) params.set('compare', state.compare.join(','));
+  if (state.compare.length) {
+    params.set('compare', state.compare.join(','));
+    for (const { key } of numericLimits) {
+      const value = state.limits?.[key];
+      if (value !== undefined) params.set('compare-' + key, value === null ? 'any' : String(value));
+    }
+  }
   if (
     state.reference &&
     state.compare.includes(state.reference) &&

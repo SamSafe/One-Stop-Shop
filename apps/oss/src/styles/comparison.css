@@ -147,60 +147,173 @@
   min-width: 0;
   max-width: 100%;
 }
-.comparison-summary-vehicles {
+.comparison-limits {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: end;
+  margin-bottom: 16px;
 }
-.comparison-summary-vehicle {
+.comparison-limits label {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
   min-width: 0;
 }
-.comparison-summary-vehicle h4 {
-  font-size: 14px;
-  margin-bottom: 4px;
+.comparison-limits select,
+.comparison-summary-heading select {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--control-height);
 }
-.comparison-summary-vehicle > p {
+.comparison-limits button {
+  min-height: var(--control-height);
+  grid-column: 1/-1;
+  justify-self: start;
+}
+.comparison-limits button:disabled {
   color: var(--muted);
+  cursor: default;
+}
+.comparison-summary-vehicles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.comparison-summary-vehicle {
+  display: grid;
+  grid-row: span 7;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
   font-size: 12px;
-  line-height: 1.5;
+  line-height: 1.45;
   overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.comparison-summary-vehicle header,
+.comparison-summary-vehicle dl > div {
+  padding: 10px;
+}
+.comparison-summary-vehicle header {
+  background: var(--surface-muted);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+.comparison-summary-vehicle header span {
+  font-weight: 600;
+  color: var(--action);
+}
+.comparison-summary-vehicle header b {
+  display: inline-block;
+  background: var(--action);
+  color: var(--action-ink);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  margin-top: 5px;
+  font-size: 11px;
+}
+.comparison-summary-vehicle h4 {
+  font-size: 17px;
+  margin: 4px 0 2px;
 }
 .comparison-summary-vehicle dl {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
-  gap: 16px;
-  margin: 16px 0;
+  grid-row: span 6;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  margin: 0;
 }
-.comparison-summary-vehicle dt {
-  font-size: 12px;
+.comparison-summary-vehicle dl > div {
+  border-top: 1px solid var(--line);
+}
+.comparison-summary-vehicle dt,
+.comparison-summary-vehicle small {
   color: var(--muted);
-  margin-bottom: 6px;
+  font-size: 12px;
 }
 .comparison-summary-vehicle dd {
   margin: 0;
-  font-size: 12px;
-  font-weight: 550;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
+}
+.comparison-summary-vehicle strong {
+  font-size: 15px;
+  font-weight: 650;
+}
+.comparison-summary-vehicle small {
+  display: block;
+  margin-top: 2px;
+}
+.comparison-summary-vehicle dd span {
+  display: inline-block;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+}
+.limit-met {
+  background: var(--success-bg);
+  color: var(--success);
+}
+.limit-check {
+  background: var(--warning-bg);
+  color: var(--warning);
 }
 .comparison-summary-note {
-  padding-top: 12px;
-  border-top: 1px solid var(--line);
+  margin-top: 14px;
   font-size: 12px;
   color: var(--muted);
   line-height: 1.6;
 }
+@media (min-width: 760px) {
+  .comparison-limits {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+  }
+  .comparison-limits button {
+    grid-column: auto;
+  }
+  .comparison-summary-vehicles {
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  }
+  .comparison-summary-vehicle header,
+  .comparison-summary-vehicle dl > div {
+    padding: 10px 16px;
+  }
+  .comparison-summary-vehicle h4 {
+    font-size: 20px;
+  }
+  .comparison-summary-vehicle dd span {
+    margin-left: 8px;
+  }
+  .comparison-summary-vehicle strong {
+    font-size: 17px;
+  }
+  .comparison-summary-vehicles:has(> :last-child:nth-child(2)) dl > div {
+    display: grid;
+    grid-template-columns: 32% 1fr;
+    align-items: baseline;
+  }
+}
 @media (max-width: 650px) {
   .comparison-summary {
-    padding: 16px;
+    padding: 12px;
+    margin-inline: -8px;
   }
   .comparison-summary-heading {
     flex-direction: column;
     align-items: stretch;
-    gap: 14px;
+    gap: 12px;
   }
   .comparison-summary-heading label {
     max-width: none;
+  }
+  .comparison-summary-vehicles {
+    gap: 6px;
+  }
+  .comparison-summary-vehicle header b,
+  .comparison-summary-vehicle dd span {
+    display: table;
+    margin: 4px 0;
   }
 }
 .share-fallback {

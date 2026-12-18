@@ -264,6 +264,25 @@ describe('fuel-specific price assumptions', () => {
 });
 
 describe('meaningful specification differences', () => {
+  it('keeps comparison overrides separate from catalog limits and drops them from search links', () => {
+    const state = {
+      compare: [first.id, hybrid.id],
+      weights: defaultWeights,
+      limits: { budget: 42000, minSeats: null, minRearLegroom: 950, minHorsepower: 200 },
+    };
+    expect(parseSharedState(serializeSharedState(state), cars)).toEqual(state);
+    expect(serializeSharedState({ ...state, compare: [] })).toBe('');
+    expect(
+      parseSharedState(`?compare=${first.id}&compare-budget=-1&compare-minSeats=NaN`, cars).limits,
+    ).toBeUndefined();
+  });
+  it('does not subtract horsepower figures qualified on different terms', () => {
+    const other = structuredClone(first);
+    other.facts.horsepower.value = first.facts.horsepower.value! + 10;
+    expect(specificationDifference(first, other, 'horsepower').delta).toBe(10);
+    other.facts.horsepower.note = 'Total system output';
+    expect(specificationDifference(first, other, 'horsepower').kind).toBe('context');
+  });
   it('roundtrips a selected reference through the shared comparison URL', () => {
     const state = { compare: [first.id, hybrid.id], weights: defaultWeights, reference: hybrid.id };
     expect(parseSharedState(serializeSharedState(state), cars)).toEqual(state);

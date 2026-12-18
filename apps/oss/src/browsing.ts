@@ -2,6 +2,7 @@ import type { Car } from '@oss/car-catalog';
 import { defaultFilters, serializeSharedState, vehicleBodyStyle } from './domain';
 import type { Filters, SharedState } from './domain';
 
+export const budgetChoices = [25000, 35000, 50000, 75000, 100000, 150000, 250000, 500000, 1000000];
 export const seatChoices = [2, 4, 5, 6, 7, 8];
 export const horsepowerChoices = [150, 200, 250, 300, 400, 500];
 export const legroomChoices = [900, 950, 1000, 1050];

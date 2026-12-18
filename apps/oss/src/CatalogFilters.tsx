@@ -3,7 +3,7 @@ import { catalog, governmentRatingCount } from '@oss/car-catalog';
 import { priorityDefinitions, priorityKeys, priorityPresets, vehicleBodyStyle } from './domain';
 import type { Filters, Weights } from './domain';
 import { currency } from './catalogView';
-import { horsepowerChoices, legroomChoices, seatChoices } from './browsing';
+import { budgetChoices, horsepowerChoices, legroomChoices, seatChoices } from './browsing';
 import { EnergyInputs } from './EnergyInputs';
 import type { EnergyInputs as Inputs } from './useEnergySettings';
 const fuels = [...new Set(catalog.cars.map((car) => car.fuel))].sort();
@@ -63,15 +63,12 @@ export function CatalogFilters({
             }
           >
             <option value="all">Any price, including unverified</option>
-            {filters.budget !== null &&
-              ![25000, 35000, 50000, 75000, 100000, 150000, 250000, 500000, 1000000].includes(
-                filters.budget,
-              ) && (
-                <option value={filters.budget}>
-                  {currency.format(filters.budget)} · custom limit
-                </option>
-              )}
-            {[25000, 35000, 50000, 75000, 100000, 150000, 250000, 500000, 1000000].map((value) => (
+            {filters.budget !== null && !budgetChoices.includes(filters.budget) && (
+              <option value={filters.budget}>
+                {currency.format(filters.budget)} · custom limit
+              </option>
+            )}
+            {budgetChoices.map((value) => (
               <option key={value} value={value}>
                 {currency.format(value)}
               </option>
