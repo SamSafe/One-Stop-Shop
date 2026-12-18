@@ -259,6 +259,20 @@ export const carSchema = z
         note: 'Current Canadian retail availability has not been rechecked.',
       }),
     sourceIds: z.array(id).min(1),
+    equipment: z
+      .array(
+        z.strictObject({
+          name: z.string().trim().min(1).max(500),
+          category: z.string().trim().min(1).max(80),
+          wording: z.string().trim().min(1).max(1000),
+          source: id,
+          state: z.enum(['Standard', 'Included', 'Optional', 'Package only', 'Unavailable']),
+          package: z.string().min(1).optional(),
+          conditions: z.array(z.string().min(1)).optional(),
+          extra: z.number().finite().nonnegative().optional(),
+        }),
+      )
+      .optional(),
     facts: z.strictObject(factsShape),
   })
   .superRefine((car, ctx) => {
@@ -344,6 +358,16 @@ export const catalogSchema = z
       for (const sourceId of car.sourceIds) {
         if (!sourceIds.has(sourceId))
           ctx.addIssue({ code: 'custom', message: `Unknown source ${sourceId} on ${car.id}` });
+      }
+      for (const item of car.equipment ?? []) {
+        if (
+          !car.sourceIds.includes(item.source) ||
+          (item.state === 'Package only' && !item.package)
+        )
+          ctx.addIssue({
+            code: 'custom',
+            message: `Invalid equipment evidence on ${car.id}: ${item.name}`,
+          });
       }
       if (car.publishedPrice && !car.sourceIds.includes(car.publishedPrice.source))
         ctx.addIssue({ code: 'custom', message: `Unreferenced published price on ${car.id}` });

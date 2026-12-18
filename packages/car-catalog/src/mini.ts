@@ -327,6 +327,35 @@ export function addMiniRetail(base: Catalog, snapshot: MiniSnapshot): Catalog {
       cars.push({
         id,
         make: 'MINI',
+        equipment: [
+          ...(line?.IncludedFeatureList ?? [])
+            .filter((f) => !f.SelectionGroup && !/optional|available/i.test(f.Name))
+            .map((f) => ({
+              name: f.Name,
+              category: 'Equipment line',
+              wording: f.Name,
+              source: baseId(m),
+              state: 'Included' as const,
+            })),
+          ...(row.nav?.packages ?? []).map((p) => ({
+            name: p.name,
+            category: 'Packages',
+            wording: p.name,
+            source: `${contextId(row)}-selection`,
+            state: codes.includes(p.code) ? ('Included' as const) : ('Package only' as const),
+            package: p.name,
+            conditions: (snapshot.rules[m.code] ?? [])
+              .filter((rule) => rule.code === p.code)
+              .flatMap((rule) => [
+                ...(rule.requires?.length ? ['Requires ' + rule.requires.join(' and ')] : []),
+                ...(rule.requiresOneOf?.length
+                  ? ['Requires one of ' + rule.requiresOneOf.join(', ')]
+                  : []),
+                ...(rule.excludes?.length ? ['Incompatible with ' + rule.excludes.join(', ')] : []),
+              ]),
+            extra: p.price,
+          })),
+        ],
         model: identity.model,
         trim: [identity.name, line?.Name, row.style?.Name].filter(Boolean).join(' · '),
         year: m.year,

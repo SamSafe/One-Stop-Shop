@@ -297,6 +297,18 @@ export function addTciRetail(base: Catalog, snapshot: TciSnapshot): Catalog {
       drivetrain,
       recordKind: 'retail-trim',
       variant: record.packageDescription,
+      equipment:
+        (tciNumber(record.dimensions.cargoCapacityBehindThirdRowL) ?? 0) > 0
+          ? [
+              {
+                name: 'Third seating row',
+                category: 'Seating',
+                wording: `cargoCapacityBehindThirdRowL: ${record.dimensions.cargoCapacityBehindThirdRowL} L`,
+                source: sourceId(series, record.year),
+                state: 'Included' as const,
+              },
+            ]
+          : [],
       manufacturerConfiguration: {
         id: `${record.seriesCode}/${record.year}/${actualCode}/${record.packageCode}`,
         code: `${actualCode}-${record.packageCode}`,

@@ -263,6 +263,56 @@ export function addBmwRetail(base: Catalog, snapshot: BmwSnapshot): Catalog {
     return {
       id: bmwRecordId(row),
       make: 'BMW',
+      equipment:
+        transmission && row.technical
+          ? [
+              ...(typeof row.technical.values.A_RADST?.targetValue === 'number'
+                ? [
+                    {
+                      name: 'Wheelbase',
+                      category: 'Dimensions',
+                      wording:
+                        row.technical.values.A_RADST.targetValue.toLocaleString('en-CA') + ' mm',
+                      source: techId(row),
+                      state: 'Included' as const,
+                    },
+                  ]
+                : []),
+              ...(typeof row.technical.values.C_DREHM_GES_KOMM_FTLBS?.targetValue === 'number'
+                ? [
+                    {
+                      name: 'Torque',
+                      category: 'Powertrain',
+                      wording:
+                        row.technical.values.C_DREHM_GES_KOMM_FTLBS.targetValue +
+                        ' lb-ft (combined)',
+                      source: techId(row),
+                      state: 'Included' as const,
+                    },
+                  ]
+                : []),
+              {
+                name: /automatic/i.test(transmissionLabel)
+                  ? 'Automatic transmission'
+                  : 'Transmission',
+                category: 'Powertrain',
+                wording: transmissionLabel,
+                source: techId(row),
+                state: 'Included' as const,
+              },
+              ...(mild
+                ? [
+                    {
+                      name: '48 V mild hybrid',
+                      category: 'Powertrain',
+                      wording: '48 V · isVolt48Variant',
+                      source: techId(row),
+                      state: 'Included' as const,
+                    },
+                  ]
+                : []),
+            ]
+          : [],
       model,
       trim: reference.name,
       year: reference.year,

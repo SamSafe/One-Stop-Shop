@@ -213,7 +213,8 @@ export function addLucidRetail(base: Catalog, snapshot: LucidSnapshot): Catalog 
       publishedAt: null,
       locator: `Public read-only type=new, zipCountry=CA, 5,000 km, no year/price/equipment filters${q.variant ? `; variant ${q.variant} partition` : ''}. ${q.identities.length} distinct vehicle references, below 200-row cap. New-titled display vehicles may appear; immediate delivery, unused condition, nationwide stock completeness and physical Canadian location are not asserted.`,
     });
-  const cars: Car[] = lucidProfiles(snapshot).map((p) => {
+  const profiles = lucidProfiles(snapshot);
+  const cars: Car[] = profiles.map((p) => {
     const trim = (
       {
         pure: 'Pure',
@@ -270,6 +271,51 @@ export function addLucidRetail(base: Catalog, snapshot: LucidSnapshot): Catalog 
     return {
       id: p.id,
       make: 'Lucid',
+      equipment: [
+        '7RSC',
+        '5RSC',
+        'PKG08',
+        'PKG09',
+        'AD02',
+        'AU01',
+        'DHP01',
+        'TNP01',
+        'TNP02',
+        'TP01',
+        'RF01',
+      ].flatMap((code) => {
+        const option = p.options[code];
+        if (
+          !option ||
+          (!p.selection.includes(code) &&
+            (p.stockOnly ||
+              !profiles.some(
+                (q) =>
+                  !q.stockOnly &&
+                  q.model === p.model &&
+                  q.year === p.year &&
+                  q.trim === p.trim &&
+                  q.selection.includes(code),
+              )))
+        )
+          return [];
+        const included = p.selection.includes(code);
+        const bundle = /package/i.test(option.name);
+        return [
+          {
+            name: option.name,
+            category: code.endsWith('RSC') ? 'Seating' : 'Options',
+            wording: option.technicalName || option.name,
+            source: p.priceSource,
+            state: included
+              ? ('Included' as const)
+              : bundle
+                ? ('Package only' as const)
+                : ('Optional' as const),
+            ...(bundle ? { package: option.name } : {}),
+          },
+        ];
+      }),
       model: p.model === 'air' ? 'Air' : 'Gravity',
       trim,
       year: p.year,

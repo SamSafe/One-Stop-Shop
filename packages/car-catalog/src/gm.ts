@@ -142,6 +142,30 @@ export function addGmRetail(base: Catalog, snapshot: GmSnapshot): Catalog {
       .slice(0, 200);
     return {
       id: gmRecordId(record),
+      equipment: [
+        ...(record.engineDescription
+          ? [
+              {
+                name: 'Engine',
+                category: 'Powertrain',
+                wording: clean(record.engineDescription),
+                source: sourceId(model),
+                state: 'Included' as const,
+              },
+            ]
+          : []),
+        ...(/\d[- ]speed (automatic|manual) transmission/i.test(transmission)
+          ? ['Automatic', 'Manual'].map((kind) => ({
+              name: kind + ' transmission',
+              category: 'Powertrain',
+              wording: transmission,
+              source: sourceId(model),
+              state: transmission.toLowerCase().includes(kind.toLowerCase())
+                ? ('Included' as const)
+                : ('Unavailable' as const),
+            }))
+          : []),
+      ],
       make: gmBrands[model.reference.brand].make,
       model: model.displayName,
       year: model.reference.year,

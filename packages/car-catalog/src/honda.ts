@@ -289,6 +289,31 @@ export function addHondaRetail(base: Catalog, snapshot: HondaSnapshot): Catalog 
       fuel: powertrain(record),
       drivetrain: old?.drivetrain ?? hondaDrivetrain(record),
       recordKind: 'retail-trim',
+      equipment: hondaSpecifications(record).flatMap(({ label, value }) => {
+        if (!value.trim() || /available|optional/i.test(value)) return [];
+        const source = specSourceId(record);
+        if (/^engine type$/i.test(label))
+          return [
+            {
+              name: 'Engine',
+              category: 'Powertrain',
+              wording: value,
+              source,
+              state: 'Standard' as const,
+            },
+          ];
+        if (/cargo volume behind 3rd row/i.test(label) && Number(value.replaceAll(',', '')) > 0)
+          return [
+            {
+              name: 'Third seating row',
+              category: 'Seating',
+              wording: label + ' · ' + value,
+              source,
+              state: 'Standard' as const,
+            },
+          ];
+        return [];
+      }),
       manufacturerConfiguration: {
         id: `${record.year}/${record.trimId}/${record.transmissionId}`,
         code: record.modelCode,

@@ -167,6 +167,24 @@ export function addMercedesRetail(base: Catalog, snapshot: MercedesSnapshot): Ca
       id,
       make: 'Mercedes-Benz',
       model: reference.family.trim(),
+      equipment: row.specifications
+        .filter(
+          (s) =>
+            /^(automatic transmission|suspension|steering type|wheels|tires|engine|drive configuration|fuel requirement|torque|wheelbase.*)$/i.test(
+              s.name,
+            ) && !/TBD|optional/i.test(s.value),
+        )
+        .map((s) => ({
+          name: s.name.startsWith('Wheelbase') ? 'Wheelbase' : s.name,
+          category: s.name.startsWith('Wheelbase')
+            ? 'Dimensions'
+            : /wheels|tires/i.test(s.name)
+              ? 'Exterior'
+              : 'Powertrain',
+          wording: s.value,
+          source: pageId(row.key),
+          state: 'Standard' as const,
+        })),
       trim: reference.name,
       year: reference.year,
       ...(reference.menuYear

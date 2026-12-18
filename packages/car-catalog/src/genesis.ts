@@ -19,6 +19,59 @@ const plain = (s: string) =>
 export function genesisFeatures(r: GenesisRecord) {
   return r.trim.trimKeyFeatures.map((f) => plain(f.enDescription)).join(' · ');
 }
+function genesisEquipment(r: GenesisRecord): Car['equipment'] {
+  const items: NonNullable<Car['equipment']> = [];
+  function include(category: string, text: string, source: string) {
+    const wording = plain(text).replace(/^\s*•/, '').replace(/\s+/g, ' ').trim();
+    if (!wording || /optional|available with|not available/i.test(wording)) return;
+    const aliases: [RegExp, string][] = [
+      [/ventilated front seats/i, 'Ventilated front seats'],
+      [/heated (?:and haptic )?steering wheel/i, 'Heated steering wheel'],
+      [/panoramic sunroof/i, 'Panoramic sunroof'],
+      [/rain-sensing windshield wipers/i, 'Rain-sensing wipers'],
+      [/dual power side mirrors, heated/i, 'Heated exterior mirrors'],
+      [/heated front and rear seats/i, 'Heated front seats'],
+      [/heated front and rear seats/i, 'Heated rear seats'],
+      [/\d-speed automatic transmission/i, 'Automatic transmission'],
+    ];
+    const labels = aliases.filter(([pattern]) => pattern.test(wording)).map(([, name]) => name);
+    for (const name of labels.length ? labels : [wording]) {
+      if (!items.some((item) => item.name === name))
+        items.push({ name, category, wording, source, state: 'Standard' });
+    }
+  }
+  for (const row of r.specification?.rows ?? []) {
+    if (row.itemNm === 'Wheel Base (mm)' && /^[\d,]+$/.test(row.itemTxt))
+      items.push({
+        name: 'Wheelbase',
+        category: 'Dimensions',
+        wording: row.itemTxt + ' mm',
+        source: specId(r),
+        state: 'Standard',
+      });
+    if (row.itemNm.startsWith('Max. Motor Torque') && row.itemTxt.includes('lb-ft'))
+      items.push({
+        name: 'Torque',
+        category: 'Powertrain',
+        wording: row.itemTxt,
+        source: specId(r),
+        state: 'Standard',
+      });
+    if (row.itemNm === 'Engine / Battery Type' && row.itemTxt.includes('T-GDI'))
+      items.push({
+        name: 'Engine',
+        category: 'Powertrain',
+        wording: row.itemTxt,
+        source: specId(r),
+        state: 'Standard',
+      });
+    if (row.tmplTitlName === 'TRIM DETAILS')
+      for (const line of row.itemTxt.split(/<br\s*\/?>/i)) include(row.itemNm, line, specId(r));
+  }
+  if (!items.length)
+    for (const f of r.trim.trimKeyFeatures) include('Key features', f.enDescription, priceId(r));
+  return items;
+}
 export function genesisFuel(r: GenesisRecord): Car['fuel'] {
   if (r.trim.isEv) return 'Electric';
   return /48\s*v|e[- ]supercharg|e[- ]sc\b|electric supercharger/i.test(
@@ -220,6 +273,7 @@ export function addGenesisRetail(base: Catalog, snapshot: GenesisSnapshot): Cata
     cars.push({
       id,
       make: 'Genesis',
+      equipment: genesisEquipment(r),
       model,
       trim: t.trimNameEn,
       year: t.modelYear,
