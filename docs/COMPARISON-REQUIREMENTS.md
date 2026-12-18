@@ -1,6 +1,6 @@
 # What does the extra money buy?
 
-**Nine interview rounds complete. The consolidated requirements await explicit confirmation before implementation.**
+**Nine interview rounds complete. The shopper approved phased implementation, beginning with discovery.**
 
 A shopper comparing a Genesis G80 with German and American alternatives should discover meaningful differences in minutes, including equipment they never thought to search for. They should be able to list what they gain, what they give up and what still needs verification. The shopper decides whether the premium is worth paying.
 
