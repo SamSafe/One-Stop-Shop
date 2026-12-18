@@ -1,6 +1,6 @@
-# Canadian new-vehicle shopping
+# Canadian vehicle shopping
 
-Shoppers compare Canadian new vehicles to decide which option best suits their needs.
+Shoppers compare current and historical Canadian vehicle configurations to decide which option best suits their needs.
 
 ## Language
 
@@ -24,6 +24,10 @@ _Avoid_: Starting price, total cost of ownership
 The price of a **Vehicle configuration** before sales tax, including the same categories of mandatory charges as the other prices being compared for the same market.
 _Avoid_: Base MSRP, local dealer average
 
+**Personal price**:
+An amount the shopper enters for a **Vehicle configuration**, such as a dealer quote or a used-car asking price.
+_Avoid_: Official price, market average
+
 **Shortlist**:
 A collection of **Vehicle configurations** a shopper wants to revisit.
 _Avoid_: Saved comparison
@@ -40,8 +44,12 @@ _Avoid_: Purchase recommendation, value for money
 A judgement about which **Vehicle configuration** or configurations best suit a shopper's confirmed priorities. A **Close call** is a valid outcome.
 _Avoid_: Overall winner, best car
 
+**Must-have**:
+A requirement the shopper explicitly makes mandatory for a primary **Purchase recommendation**.
+_Avoid_: Preference
+
 **Stretch option**:
-A **Vehicle configuration** that remains eligible for consideration despite a known miss or an unverified requirement.
+A **Vehicle configuration** worth considering despite a missed or unverified flexible requirement. A known violation of a **Must-have** disqualifies it from a primary **Purchase recommendation**.
 _Avoid_: Disqualified vehicle
 
 **Close call**:
