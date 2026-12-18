@@ -4,7 +4,7 @@
 
 **Blocked by:** 04 Verified equipment comparison.
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Preserve distinct capabilities and verify seating rows independently.
-- [ ] Show gaps and conflicting evidence and allow wider catalog comparisons.
+- [x] Preserve distinct capabilities and verify seating rows independently.
+- [x] Show gaps and conflicting evidence and allow wider catalog comparisons.

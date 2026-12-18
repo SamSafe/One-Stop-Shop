@@ -27,6 +27,11 @@ import type { TestDriveReview } from './buying';
 import { latestReview } from './buying';
 import { TestDriveDetails } from './TestDriveJournal';
 import { FitBreakdown } from './FitBreakdown';
+import { Equipment } from './Equipment';
+import { DecisionPanel } from './DecisionPanel';
+import { SaveComparison } from './SavedComparisons';
+import type { Choices } from './decisions';
+import './workspace.css';
 
 function revealKeyboardContext(event: FocusEvent<HTMLDivElement>) {
   if (!event.target.matches(':focus-visible')) return;
@@ -60,6 +65,10 @@ const availabilityLabels: Record<Car['availability']['status'], string> = {
 };
 
 export function Comparison({
+  choices,
+  setChoices,
+  onSelect,
+  notice,
   selected,
   weights,
   open,
@@ -74,6 +83,10 @@ export function Comparison({
   onInput,
   reviews,
 }: {
+  choices: Choices;
+  setChoices: (choices: Choices) => void;
+  onSelect: (ids: string[]) => void;
+  notice: string;
   selected: Car[];
   weights: Weights;
   energy: EnergySettings;
@@ -96,6 +109,26 @@ export function Comparison({
   const tableHintId = useId();
   const [hideMatching, setHideMatching] = useState(false);
   const [showNotes, setShowNotes] = useState(false);
+  const [pair, setPair] = useState<string[]>([]);
+  const [mobile, setMobile] = useState(() => matchMedia('(max-width: 740px)').matches);
+  useEffect(() => {
+    const media = matchMedia('(max-width: 740px)');
+    const change = () => setMobile(media.matches);
+    media.addEventListener('change', change);
+    return () => media.removeEventListener('change', change);
+  }, []);
+  const focus = [...new Set([...pair, ...selected.map((c) => c.id)])]
+    .flatMap((id) => selected.filter((c) => c.id === id))
+    .slice(0, 2);
+  const shown = mobile ? focus : selected;
+  const columns = mobile ? [...focus, ...selected.filter((c) => !focus.includes(c))] : selected;
+  useLayoutEffect(() => {
+    if (tableScroll.current) tableScroll.current.scrollLeft = 0;
+  }, [pair]);
+  const jump = (id: string) =>
+    dialog.current
+      ?.querySelector<HTMLElement>('#' + id)
+      ?.scrollIntoView({ block: 'start', behavior: 'instant' });
   const visibleMetrics = metricKeys.filter(
     (metric) => !hideMatching || !hasMatchingSpecification(selected, metric),
   );
@@ -113,7 +146,10 @@ export function Comparison({
   const energyCostFor = (car: Car) =>
     annualEnergyEstimate(estimates.get(car.id)!, energy.kilometres).cost;
   useEffect(() => {
-    if (open && !dialog.current?.open) dialog.current?.showModal();
+    if (open && !dialog.current?.open) {
+      dialog.current?.showModal();
+      closeHeader.current?.querySelector<HTMLButtonElement>('.return-catalog')?.focus();
+    }
     if (!open && dialog.current?.open) dialog.current?.close();
   }, [open]);
   useLayoutEffect(() => {
@@ -178,50 +214,35 @@ export function Comparison({
   return (
     <dialog
       ref={dialog}
-      className="comparison-dialog"
+      className="comparison-dialog workspace"
       aria-labelledby="comparison-title"
-      onClose={onClose}
+      onClose={() => {
+        if (open) onClose();
+      }}
       onCancel={onClose}
     >
       <div ref={closeHeader} className="dialog-header">
         <div>
           <h2 id="comparison-title">Compare specifications</h2>
+          <nav aria-label="Comparison sections" className="work-tabs">
+            <button onClick={() => jump('equipment')}>Equipment</button>
+            <button onClick={() => jump('comparison-summary-title')}>Gains &amp; losses</button>
+            <button onClick={() => jump('decision')}>Prices &amp; priorities</button>
+            <button onClick={() => jump('specs')}>Specs</button>
+          </nav>
         </div>
         <button
           type="button"
-          className="icon-button"
+          className="button secondary return-catalog"
           onClick={onClose}
           aria-label="Close comparison"
           autoFocus
         >
-          <Icon name="close" size={24} />
+          Close comparison
         </button>
       </div>
-      <p className="dialog-intro">
-        Select a specification to open its source. Base prices exclude freight/PDI, taxes and fees.
-      </p>
-      <div className="comparison-tools">
-        <label className="matching-filter">
-          <input
-            type="checkbox"
-            checked={hideMatching}
-            onChange={(event) => setHideMatching(event.target.checked)}
-          />
-          Hide matching specs
-        </label>
-        <label className="matching-filter">
-          <input
-            type="checkbox"
-            checked={showNotes}
-            onChange={(event) => setShowNotes(event.target.checked)}
-          />
-          Show source notes
-        </label>
-        <span className="matching-status" role="status">
-          {hideMatching
-            ? `${hiddenCount} matching ${hiddenCount === 1 ? 'row' : 'rows'} hidden · unverified values stay visible`
-            : 'All specifications shown'}
-        </span>
+      {notice && <p className="panel-note">{notice}</p>}
+      <div className="workspace-share">
         <button type="button" className="button secondary" onClick={onShare}>
           <Icon name="link" size={17} />
           Copy comparison link
@@ -243,12 +264,97 @@ export function Comparison({
         </div>
       ) : (
         <>
+          {open && (
+            <>
+              {mobile && selected.length > 2 && (
+                <div className="pair-picker">
+                  <strong>Focus on two of {selected.length}</strong>
+                  {focus.map((car, i) => (
+                    <label key={i}>
+                      Vehicle {i + 1}
+                      <select
+                        value={car.id}
+                        onChange={(e) => {
+                          const other = focus[1 - i]!;
+                          setPair(
+                            i === 0 ? [e.target.value, other.id] : [other.id, e.target.value],
+                          );
+                        }}
+                      >
+                        {selected.map((c) => (
+                          <option key={c.id} disabled={c === focus[1 - i]} value={c.id}>
+                            {fullName(c)}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  ))}
+                  <small>{selected.map((c) => c.model).join(' · ')}</small>
+                </div>
+              )}
+              <Equipment group={selected} shown={shown} choices={choices} update={setChoices} />
+            </>
+          )}
           <ComparisonSummary
             selected={selected}
             energyCost={energyCostFor}
             referenceId={referenceId}
             onReferenceChange={onReferenceChange}
           />
+          {open && (
+            <>
+              <DecisionPanel
+                selected={selected}
+                referenceId={referenceId}
+                onReferenceChange={onReferenceChange}
+                choices={choices}
+                update={setChoices}
+                reviews={reviews}
+                energyCost={energyCostFor}
+                onSelect={(ids) => {
+                  setPair(focus.map((c) => ids[selected.indexOf(c)]!));
+                  onSelect(ids);
+                }}
+              />
+              <SaveComparison
+                selected={selected}
+                reference={referenceId}
+                choices={choices}
+                weights={weights}
+                energy={energy}
+              />
+            </>
+          )}
+          <h3 id="specs">Full specifications</h3>
+          <p className="dialog-intro">
+            Select a specification to open its source. Base prices exclude freight/PDI, taxes and
+            fees.
+          </p>
+          {selected.length >= 2 && (
+            <div className="comparison-tools spec-controls">
+              <label className="matching-filter">
+                <input
+                  type="checkbox"
+                  checked={hideMatching}
+                  onChange={(event) => setHideMatching(event.target.checked)}
+                />
+                Hide matching specs
+              </label>
+              <label className="matching-filter">
+                <input
+                  type="checkbox"
+                  checked={showNotes}
+                  onChange={(event) => setShowNotes(event.target.checked)}
+                />
+                Show source notes
+              </label>
+              <span className="matching-status" role="status">
+                {hideMatching
+                  ? `${hiddenCount} matching ${hiddenCount === 1 ? 'row' : 'rows'} hidden · unverified values stay visible`
+                  : 'All specifications shown'}
+              </span>
+            </div>
+          )}
           <p id={tableHintId} className="comparison-table-hint">
             Scroll within the table for more specifications and vehicles. Vehicle names and
             specification labels stay in view. Focus the table to scroll with arrow keys.
@@ -269,14 +375,14 @@ export function Comparison({
               </caption>
               <colgroup>
                 <col className="comparison-label-column" />
-                {selected.map((car) => (
+                {columns.map((car) => (
                   <col key={car.id} />
                 ))}
               </colgroup>
               <thead>
                 <tr>
                   <th scope="col">The details</th>
-                  {selected.map((car, index) => (
+                  {columns.map((car, index) => (
                     <th scope="col" key={car.id}>
                       <span className="car-make">
                         {car.make} · {modelYearLabel(car)}
@@ -305,7 +411,7 @@ export function Comparison({
               <tbody>
                 <tr>
                   <th scope="row">Record and availability</th>
-                  {selected.map((car) => (
+                  {columns.map((car) => (
                     <td key={car.id}>
                       {car.recordKind === 'government-rating'
                         ? 'Government rating; retail trim not specified.'
@@ -323,7 +429,7 @@ export function Comparison({
                 </tr>
                 <tr className="score-table-row">
                   <th scope="row">Your fit score</th>
-                  {selected.map((car) => (
+                  {columns.map((car) => (
                     <td key={car.id}>
                       <strong>{scoreCar(car, weights, energy).score ?? 'Unscored'}</strong>
                       {scoreCar(car, weights, energy).score !== null && ' / 100'}
@@ -334,7 +440,7 @@ export function Comparison({
                 {selected.some((car) => latestReview(reviews, car.id)) && (
                   <tr>
                     <th scope="row">Your latest test drive</th>
-                    {selected.map((car) => (
+                    {columns.map((car) => (
                       <td key={car.id}>
                         <TestDriveDetails review={latestReview(reviews, car.id)} />
                       </td>
@@ -344,7 +450,7 @@ export function Comparison({
                 {(!hideMatching || !matchingPowertrain) && (
                   <tr>
                     <th scope="row">Powertrain</th>
-                    {selected.map((car) => (
+                    {columns.map((car) => (
                       <td key={car.id}>
                         {car.fuel} · {car.drivetrain}
                       </td>
@@ -354,7 +460,7 @@ export function Comparison({
                 {visibleMetrics.map((metric) => (
                   <tr key={metric}>
                     <th scope="row">{metricDefinitions[metric].label}</th>
-                    {selected.map((car) => (
+                    {columns.map((car) => (
                       <td key={car.id}>
                         <SourcedFact metric={metric} car={car} showNotes={showNotes} />
                       </td>
@@ -364,7 +470,7 @@ export function Comparison({
                 {selected.some((car) => car.publishedPrice) && (
                   <tr>
                     <th scope="row">Published all-inclusive price</th>
-                    {selected.map((car) => (
+                    {columns.map((car) => (
                       <td key={car.id}>
                         <PublishedPrice car={car} showNotes={showNotes} />
                       </td>
@@ -373,7 +479,7 @@ export function Comparison({
                 )}
                 <tr>
                   <th scope="row">Estimated energy /100 km · CAD</th>
-                  {selected.map((car) => (
+                  {columns.map((car) => (
                     <td key={car.id}>
                       <EnergyCost estimate={estimates.get(car.id)!} />
                     </td>
@@ -381,7 +487,7 @@ export function Comparison({
                 </tr>
                 <tr>
                   <th scope="row">Estimated annual energy</th>
-                  {selected.map((car) => {
+                  {columns.map((car) => {
                     const cost = energyCostFor(car);
                     return (
                       <td key={car.id}>

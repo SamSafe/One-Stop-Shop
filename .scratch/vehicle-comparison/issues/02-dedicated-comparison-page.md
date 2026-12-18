@@ -4,7 +4,7 @@
 
 **Blocked by:** None (can start immediately).
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Legacy links open the dedicated page with the original choices.
-- [ ] Back and return controls retain search, scroll context and keyboard access.
+- [x] Legacy links open the dedicated page with the original choices.
+- [x] Back and return controls retain search, scroll context and keyboard access.

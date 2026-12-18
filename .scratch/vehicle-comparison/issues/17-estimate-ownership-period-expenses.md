@@ -4,7 +4,7 @@
 
 **Blocked by:** 09 Comparable prices.
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Changing the duration or assumptions updates supported estimates.
-- [ ] List excluded costs and keep partial figures distinct from total ownership costs.
+- [x] Changing the duration or assumptions updates supported estimates.
+- [x] List excluded costs and keep partial figures distinct from total ownership costs.

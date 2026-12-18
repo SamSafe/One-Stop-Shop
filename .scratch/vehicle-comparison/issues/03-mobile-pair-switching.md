@@ -4,7 +4,7 @@
 
 **Blocked by:** 01 Compare five vehicles, 02 Dedicated comparison page.
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Every selection stays identifiable and reachable when switching pairs.
-- [ ] Sticky headings and group context survive switching and removal.
+- [x] Every selection stays identifiable and reachable when switching pairs.
+- [x] Sticky headings and group context survive switching and removal.

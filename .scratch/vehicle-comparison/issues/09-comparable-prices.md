@@ -4,7 +4,7 @@
 
 **Blocked by:** None (can start immediately).
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Retain published CAD amounts, optional province and mandatory charge details.
-- [ ] Separate personal prices from catalog facts and exclude them from links.
+- [x] Retain published CAD amounts, optional province and mandatory charge details.
+- [x] Separate personal prices from catalog facts and exclude them from links.

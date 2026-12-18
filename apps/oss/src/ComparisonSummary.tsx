@@ -1,4 +1,5 @@
 import type { Car } from '@oss/car-catalog';
+import { ChangeList } from './Equipment';
 import type { SummaryMetric } from './domain';
 import { fullName, configurationLabel, specificationDifference } from './domain';
 
@@ -108,6 +109,7 @@ export function ComparisonSummary({
                     </dd>
                   </div>
                 </dl>
+                <ChangeList from={reference} to={car} />
               </article>
             );
           })}

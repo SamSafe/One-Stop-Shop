@@ -4,7 +4,7 @@
 
 **Blocked by:** 08 Inline priorities, 09 Comparable prices.
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Unsaved comparison remains fully usable.
-- [ ] Reopen with priorities intact and flag changed facts or unavailable selections.
+- [x] Unsaved comparison remains fully usable.
+- [x] Reopen with priorities intact and flag changed facts or unavailable selections.

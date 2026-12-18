@@ -4,7 +4,7 @@
 
 **Blocked by:** 10 Explain eligibility and stretches.
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Compare compatible trims and show incremental costs including prerequisites.
-- [ ] Count a shared package once and withhold unsupported totals.
+- [x] Compare compatible trims and show incremental costs including prerequisites.
+- [x] Count a shared package once and withhold unsupported totals.

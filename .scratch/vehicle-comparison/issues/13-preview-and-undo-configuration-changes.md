@@ -4,7 +4,7 @@
 
 **Blocked by:** 12 Optimize packages and trims.
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Preview conflicts, removed features and total cost before applying.
-- [ ] Undo restores equipment, prices and eligibility.
+- [x] Preview conflicts, removed features and total cost before applying.
+- [x] Undo restores equipment, prices and eligibility.

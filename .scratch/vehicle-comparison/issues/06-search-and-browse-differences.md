@@ -4,7 +4,7 @@
 
 **Blocked by:** 04 Verified equipment comparison.
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Search common and manufacturer terms and filter by category.
-- [ ] Reveal shared equipment and full specifications, grouping wholly unknown features separately.
+- [x] Search common and manufacturer terms and filter by category.
+- [x] Reveal shared equipment and full specifications, grouping wholly unknown features separately.

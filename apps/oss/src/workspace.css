@@ -1,0 +1,350 @@
+.comparison-dialog.workspace {
+  --gutter: max(20px, calc((100vw - 1240px) / 2));
+  width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  padding-inline: var(--gutter);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.workspace.comparison-dialog > .dialog-header {
+  margin-inline: calc(-1 * var(--gutter));
+  padding: 16px var(--gutter) 0;
+  background: var(--ink);
+  color: var(--surface);
+  align-items: center;
+}
+.workspace .dialog-header h2 {
+  margin: 0;
+  letter-spacing: -0.035em;
+}
+.work-tabs {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.work-tabs button {
+  font-size: 14px;
+  padding: 12px 0;
+  border-bottom: 3px solid transparent;
+  font-weight: 600;
+}
+.work-tabs button:hover,
+.work-tabs button:focus-visible {
+  border-color: currentColor;
+}
+.workspace .return-catalog {
+  flex-shrink: 0;
+  margin-bottom: 12px;
+}
+.workspace .comparison-tools {
+  margin: 6px 0 16px;
+}
+.workspace-share {
+  display: flex;
+  justify-content: end;
+}
+.workspace-share .button {
+  font-size: 13px;
+}
+.workspace .feature-head small:last-child {
+  font-weight: 650;
+  margin-top: 6px;
+}
+.workspace .work-section,
+.saved-comparisons,
+.workspace .work-panel {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 16px 0 26px;
+  overflow-wrap: anywhere;
+}
+.workspace h3 {
+  font-size: 21px;
+  letter-spacing: -0.025em;
+}
+.work-section p,
+.saved-comparisons p,
+.work-panel p,
+.work-section fieldset {
+  margin: 6px 0 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.work-section fieldset {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0 14px;
+}
+.work-section legend {
+  font-weight: 650;
+  color: var(--ink);
+  padding-inline: 6px;
+}
+.work-heading,
+.work-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: end;
+}
+.work-heading {
+  justify-content: space-between;
+}
+.work-controls {
+  margin-block: 8px;
+  align-items: center;
+}
+.work-controls:has(input[type='number']),
+form.work-controls {
+  align-items: end;
+}
+.work-section label,
+.pair-picker label,
+.work-controls label {
+  font-size: 13px;
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  font-weight: 600;
+  color: var(--ink);
+}
+.work-controls label:has(input[type='checkbox']) {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.work-controls input[type='checkbox'] {
+  accent-color: var(--action);
+  width: 18px;
+  height: 18px;
+}
+.work-section select,
+.work-section input:not([type='checkbox']),
+.work-controls input:not([type='checkbox']),
+.pair-picker select {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  padding: 8px 10px;
+  min-height: 44px;
+  font-size: 14px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  font-weight: 400;
+}
+.work-controls input[type='number'] {
+  max-width: 170px;
+}
+.feature-scroll {
+  max-height: 54dvh;
+  overflow: auto;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  scroll-padding-top: 100px;
+  overscroll-behavior: contain;
+}
+.feature-line {
+  display: grid;
+  grid-template-columns: minmax(166px, 1.15fr) repeat(var(--count), minmax(136px, 1fr));
+  min-width: calc(166px + var(--count) * 136px);
+}
+.feature-line > div,
+.feature-head > strong {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  min-width: 0;
+}
+.feature-line > div + div {
+  border-left: 1px solid var(--line);
+}
+.feature-line:hover {
+  background: var(--surface-alt);
+}
+.feature-line small,
+.feature-line strong {
+  display: block;
+  line-height: 1.4;
+}
+.feature-line small {
+  font-size: 12px;
+  margin-top: 4px;
+}
+.feature-line select {
+  margin-top: 6px;
+  font-size: 12px;
+  max-width: 166px;
+}
+.feature-scroll .feature-head {
+  position: sticky;
+  top: 0;
+  background: var(--surface-muted);
+  z-index: 2;
+}
+.group-title {
+  background: var(--surface-alt);
+  padding: 9px 12px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.proof summary {
+  padding: 0;
+  font-size: 13px;
+}
+.proof[open] summary {
+  min-height: 32px;
+}
+.present {
+  color: var(--success);
+  font-weight: 650;
+}
+.uncertain {
+  color: var(--muted);
+  font-size: 13px;
+}
+.work-section .proof p {
+  font-size: 12px;
+}
+.change-list {
+  margin-top: 10px;
+  font-size: 13px;
+}
+.change-list ul {
+  padding-left: 19px;
+  overflow-wrap: anywhere;
+}
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 268px), 1fr));
+  gap: 12px;
+  margin-block: 16px;
+}
+.choice-grid article,
+.work-panel,
+.verdict,
+.pair-picker {
+  min-width: 0;
+  border: 1px solid var(--line);
+  padding: 16px;
+  border-radius: 10px;
+}
+.choice-grid h4 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.choice-grid label {
+  margin-bottom: 10px;
+}
+.verdict,
+.preview,
+.pair-picker {
+  background: var(--surface-alt);
+}
+.preview {
+  padding: 10px;
+}
+.verdict .text-button {
+  margin-right: 12px;
+}
+.pair-picker {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.pair-picker strong,
+.pair-picker small {
+  grid-column: 1/-1;
+  overflow-wrap: anywhere;
+}
+.work-panel summary,
+.saved-comparisons summary,
+.change-list summary,
+.work-section summary {
+  font-weight: 600;
+}
+.saved-comparisons {
+  margin: 8px 0;
+  font-size: 13px;
+}
+@media (max-width: 740px) {
+  .comparison-dialog.workspace {
+    --gutter: 12px;
+  }
+  .workspace.comparison-dialog > .dialog-header {
+    display: block;
+    position: sticky;
+    padding-top: 12px;
+  }
+  .workspace .dialog-header h2 {
+    font-size: 17px;
+    padding-right: 138px;
+    min-height: 38px;
+  }
+  .workspace .return-catalog {
+    position: absolute;
+    right: 12px;
+    top: 6px;
+    padding: 5px 8px;
+    font-size: 13px;
+  }
+  .work-tabs {
+    gap: 0;
+    justify-content: space-between;
+  }
+  .work-tabs button {
+    font-size: 12px;
+    min-height: 44px;
+  }
+  .work-heading .work-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    gap: 8px;
+  }
+  .work-section select,
+  .work-section input:not([type='checkbox']),
+  .work-controls input:not([type='checkbox']),
+  .pair-picker select {
+    font-size: 16px;
+  }
+  .feature-line {
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .feature-line > div:first-child {
+    grid-column: 1/-1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    background: var(--surface-alt);
+  }
+  .feature-line > div {
+    padding: 9px;
+    font-size: 13px;
+  }
+  .feature-head > strong {
+    display: none;
+  }
+  .feature-line select {
+    font-size: 14px;
+    width: 46%;
+    margin-top: 0;
+    flex-shrink: 0;
+  }
+  .feature-scroll {
+    max-height: 60dvh;
+  }
+  .feature-head small {
+    max-height: 70px;
+    overflow: auto;
+  }
+  .work-controls button {
+    max-width: 100%;
+  }
+}

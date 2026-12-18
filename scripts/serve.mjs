@@ -104,7 +104,7 @@ const server = createServer(
       reply(404, 'Not found');
       return;
     }
-    const appPage = ['/', '/garage', '/garage/'].includes(pathname);
+    const appPage = ['/', '/compare', '/compare/', '/garage', '/garage/'].includes(pathname);
     const candidate = path.resolve(root, `.${appPage ? '/index.html' : pathname}`);
     const relative = appPage ? 'index.html' : pathname.slice(1);
     if (!knownFiles.has(relative) || precompressed.has(relative)) {

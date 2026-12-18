@@ -4,7 +4,7 @@
 
 **Blocked by:** 04 Verified equipment comparison.
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Scope evidence to exact years and preserve unknowns.
-- [ ] Show model years and avoid claims about actual used inventory or condition.
+- [x] Scope evidence to exact years and preserve unknowns.
+- [x] Show model years and avoid claims about actual used inventory or condition.

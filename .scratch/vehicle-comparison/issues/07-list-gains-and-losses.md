@@ -4,7 +4,7 @@
 
 **Blocked by:** 04 Verified equipment comparison.
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] List gains and losses and avoid unsupported exclusivity claims.
-- [ ] Only quantify comparable price gaps and explain withheld premiums.
+- [x] List gains and losses and avoid unsupported exclusivity claims.
+- [x] Only quantify comparable price gaps and explain withheld premiums.

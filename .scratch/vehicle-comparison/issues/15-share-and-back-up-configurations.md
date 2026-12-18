@@ -4,7 +4,7 @@
 
 **Blocked by:** 14 Save and revisit comparisons.
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Links exclude personal prices, notes and assessments.
-- [ ] A private file export and import round trip restores saved choices.
+- [x] Links exclude personal prices, notes and assessments.
+- [x] A private file export and import round trip restores saved choices.

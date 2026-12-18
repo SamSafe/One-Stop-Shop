@@ -25,6 +25,9 @@ import { ActiveFilters, DiscoveryShortcuts, PrimaryFilters } from './CatalogCont
 import { SourcesSection } from './SourceLibrary';
 import { AppHeader } from './AppHeader';
 import { Comparison } from './Comparison';
+import { SavedComparisons } from './SavedComparisons';
+import { emptyChoices } from './decisions';
+import type { Choices } from './decisions';
 import { CompareTray } from './CompareTray';
 import { ModelCard } from './ModelCard';
 import { EmptyResults, ResultsPagination } from './ResultsNavigation';
@@ -84,7 +87,29 @@ export function App() {
   useEffect(() => {
     if (!compareIds.includes(referenceId)) setReferenceId(compareIds[0] ?? '');
   }, [compareIds, referenceId]);
-  const [comparisonOpen, setComparisonOpen] = useState(initialShared.compare.length >= 2);
+  const [comparisonOpen, setComparisonOpen] = useState(
+    initialShared.compare.length >= 2 && !history.state?.catalog,
+  );
+  const [choices, setChoices] = useState<Choices>(emptyChoices);
+  const [restored, setRestored] = useState('');
+  function openComparison() {
+    if (!comparisonOpen) {
+      try {
+        history.replaceState({ catalog: true }, '', location.href);
+        history.pushState(null, '', '/compare' + location.search);
+      } catch {
+        /* The comparison still works without browser history. */
+      }
+      setComparisonOpen(true);
+    }
+  }
+  useEffect(() => {
+    const title = document.title;
+    if (comparisonOpen) document.title = 'Compare vehicles · One Stop Shop';
+    return () => {
+      document.title = title;
+    };
+  }, [comparisonOpen]);
   const { savedIds, storageWarning, setSaved, addMany, clearShortlist } = useShortlist(cars);
   const [shortlistOpen, setShortlistOpen] = useState(false);
   const [urlWarning, setUrlWarning] = useState<string | null>(null);
@@ -104,7 +129,7 @@ export function App() {
       restoreBrowsing(parseBrowsingState(window.location.search, cars));
       setEnergy(next.energy ?? defaultEnergy);
       setReferenceId(next.reference ?? next.compare[0] ?? '');
-      setComparisonOpen(next.compare.length >= 2);
+      setComparisonOpen(next.compare.length >= 2 && !history.state?.catalog);
       setShortlistOpen(false);
       setJournal(null);
     };
@@ -133,10 +158,10 @@ export function App() {
   const totalPages = Math.max(1, Math.ceil(entries.length / pageSize));
   const currentPage = Math.min(requestedPage, totalPages);
   useEffect(() => {
-    const next = `${window.location.pathname}${serializeViewState({ compare: compareIds, weights, reference: referenceId, energy }, { ...browsing, page: currentPage })}${window.location.hash}`;
+    const next = `${comparisonOpen ? '/compare' : '/'}${serializeViewState({ compare: compareIds, weights, reference: referenceId, energy }, { ...browsing, page: currentPage })}${comparisonOpen ? '' : window.location.hash}`;
     try {
       if (next !== `${window.location.pathname}${window.location.search}${window.location.hash}`) {
-        window.history.replaceState(null, '', next);
+        window.history.replaceState(comparisonOpen ? null : { catalog: true }, '', next);
       }
       setUrlWarning(null);
     } catch {
@@ -147,6 +172,7 @@ export function App() {
     setShareUrl('');
     setSearchShareUrl('');
   }, [
+    comparisonOpen,
     browsing,
     currentPage,
     compareIds,
@@ -195,6 +221,7 @@ export function App() {
     fallback: (url: string) => void,
   ) {
     const url = new URL(window.location.href);
+    url.pathname = compare.length >= 2 ? '/compare' : '/';
     url.hash = '';
     url.search = serializeViewState(
       { compare, weights, ...(reference === undefined ? {} : { reference }), energy },
@@ -270,6 +297,17 @@ export function App() {
             {buying.warning}
           </p>
         )}
+        <SavedComparisons
+          onRestore={(saved, notice) => {
+            setCompareIds(saved.ids.filter((id) => cars.some((c) => c.id === id)));
+            setReferenceId(saved.reference);
+            setChoices(saved.choices);
+            setEnergy(saved.energy);
+            restoreWeights(saved.weights);
+            setRestored(notice);
+            openComparison();
+          }}
+        />
         <details className="catalog-coverage">
           <summary>
             Canadian catalog <span>Coverage in progress · details &amp; sources</span>
@@ -563,7 +601,7 @@ export function App() {
           }}
           onCompareNow={() => {
             setShortlistOpen(false);
-            setComparisonOpen(true);
+            openComparison();
           }}
           onBrowse={() => {
             setFilters({ ...defaultFilters, savedOnly: true });
@@ -582,11 +620,19 @@ export function App() {
           selected={selected}
           count={compareIds.length}
           onRemove={toggleCompare}
-          onClear={() => setCompareIds([])}
-          onCompare={() => setComparisonOpen(true)}
+          onClear={() => {
+            setCompareIds([]);
+            setChoices(emptyChoices);
+            setRestored('');
+          }}
+          onCompare={openComparison}
         />
       )}
       <Comparison
+        choices={choices}
+        setChoices={setChoices}
+        notice={restored}
+        onSelect={setCompareIds}
         reviews={buying.workspace.reviews}
         selected={selected}
         weights={weights}
@@ -594,7 +640,10 @@ export function App() {
         inputs={energyInputs}
         onInput={onEnergyInput}
         open={comparisonOpen}
-        onClose={() => setComparisonOpen(false)}
+        onClose={() => {
+          setComparisonOpen(false);
+          setRestored('');
+        }}
         onRemove={toggleCompare}
         onShare={() => void shareComparison()}
         shareUrl={shareUrl}

@@ -4,7 +4,7 @@
 
 **Blocked by:** None (can start immediately).
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Show standard, individual option, package-only, unavailable or unverified states as supported.
-- [ ] Expose original Canadian wording, source, date and applicability without assuming missing means absent.
+- [x] Show standard, individual option, package-only, unavailable or unverified states as supported.
+- [x] Expose original Canadian wording, source, date and applicability without assuming missing means absent.
