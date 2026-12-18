@@ -8,6 +8,14 @@ Shoppers compare Canadian new vehicles to decide which option best suits their n
 A specific Canadian make, model, model year, trim and powertrain combination, including any equipment distinctions that affect the choice.
 _Avoid_: Model, trim alone
 
+**Equipment feature**:
+A specific capability or item a shopper can look for on a **Vehicle configuration**, such as heated wiper blades.
+_Avoid_: Package, trim
+
+**Fit score**:
+A numerical summary of how well a **Vehicle configuration** matches weighted shopping priorities.
+_Avoid_: Purchase recommendation, value for money
+
 **Purchase recommendation**:
 A judgement about which **Vehicle configuration** or configurations best suit a shopper's confirmed priorities. A **Close call** is a valid outcome.
 _Avoid_: Overall winner, best car

@@ -18,3 +18,14 @@ Requirements interview in progress. Implementation awaits confirmation of the co
 - An explicit ruled-out verdict excludes a configuration from recommendations. Keep it visible in comparison and allow reconsideration.
 - Prefer a close call when the evidence does not clearly separate the choices. Explain the trade-offs and what could resolve them.
 - Show base price and cumulative estimated energy expenses over the shopper's intended ownership period. Identify excluded costs and avoid claiming full ownership cost.
+
+## Round 3 — What does the price difference buy?
+
+The shopper comparing a Genesis G80 with German or American alternatives wants to discover what they gain or give up without reading separate equipment lists for hours. They may discover a feature they never thought to request. The central test is whether they can spot a difference such as heated wiper blades and judge whether it matters enough to justify paying more.
+
+- Make quick comparison useful without lengthy setup. Keep distinctions between firm requirements, flexible requirements and stretch options simple. Their exact presentation remains open.
+- Explain what a budget stretch buys toward a more important priority. Show the size of the compromise and distinguish it from an evidence gap.
+- Expand verified catalog coverage, including seating rows independently of seat count. Accept multiple alternatives within a requirement and combine separate requirements.
+- Show what supports each conclusion, including gaps, conflicting evidence and assumptions. Ask targeted questions when an answer could resolve a close call.
+- Support broader financial comparison where evidence is available. Distinguish shopper quotes and assumptions from published figures.
+- A fit score can help discover candidates. Its place in the final comparison remains open, as does the meaning of test-drive adjustments.
