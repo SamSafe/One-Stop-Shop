@@ -4,6 +4,7 @@ import { catalog } from '@oss/car-catalog';
 import type { Car } from '@oss/car-catalog';
 import {
   defaultFilters,
+  defaultYears,
   defaultEnergy,
   defaultWeights,
   groupByModel,
@@ -77,6 +78,7 @@ export function App() {
     if (key !== 'kilometres') resetPage();
   };
   const [compareIds, setCompareIds] = useState<string[]>(initialShared.compare);
+  const [costYears, setYears] = useState(initialShared.years ?? defaultYears);
   const [referenceId, setReferenceId] = useState(
     initialShared.reference ?? initialShared.compare[0] ?? '',
   );
@@ -102,6 +104,7 @@ export function App() {
       restoreWeights(next.weights);
       restoreBrowsing(parseBrowsingState(window.location.search, cars));
       setEnergy(next.energy ?? defaultEnergy);
+      setYears(next.years ?? defaultYears);
       setReferenceId(next.reference ?? next.compare[0] ?? '');
       setComparisonOpen(next.compare.length >= 2);
       setShortlistOpen(false);
@@ -132,7 +135,7 @@ export function App() {
   const totalPages = Math.max(1, Math.ceil(entries.length / pageSize));
   const currentPage = Math.min(requestedPage, totalPages);
   useEffect(() => {
-    const next = `${window.location.pathname}${serializeViewState({ compare: compareIds, weights, reference: referenceId, energy }, { ...browsing, page: currentPage })}${window.location.hash}`;
+    const next = `${window.location.pathname}${serializeViewState({ compare: compareIds, weights, reference: referenceId, years: costYears, energy }, { ...browsing, page: currentPage })}${window.location.hash}`;
     try {
       if (next !== `${window.location.pathname}${window.location.search}${window.location.hash}`) {
         window.history.replaceState(null, '', next);
@@ -151,6 +154,7 @@ export function App() {
     compareIds,
     weights,
     referenceId,
+    costYears,
     energy.kilometres,
     energy.fuelPrice,
     energy.electricityPrice,
@@ -196,7 +200,13 @@ export function App() {
     const url = new URL(window.location.href);
     url.hash = '';
     url.search = serializeViewState(
-      { compare, weights, ...(reference === undefined ? {} : { reference }), energy },
+      {
+        compare,
+        weights,
+        years: costYears,
+        ...(reference === undefined ? {} : { reference }),
+        energy,
+      },
       { ...browsing, page: currentPage, filters: { ...filters, savedOnly: false } },
     );
     try {
@@ -583,6 +593,8 @@ export function App() {
         />
       )}
       <Comparison
+        years={costYears}
+        onYearsChange={setYears}
         reviews={buying.workspace.reviews}
         selected={selected}
         weights={weights}

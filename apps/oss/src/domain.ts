@@ -376,7 +376,11 @@ export function knownIds(ids: unknown, cars: Car[], limit: number): string[] {
   ].slice(0, limit);
 }
 
+export const defaultYears = 5;
+export const comparisonYears = [1, 3, 5, 8, 10];
+
 export interface SharedState {
+  years?: number;
   compare: string[];
   weights: Weights;
   reference?: string;
@@ -413,10 +417,12 @@ export function parseSharedState(search: string, cars: Car[]): SharedState {
     if (raw !== null && /^[0-5]$/.test(raw)) weights[key] = Number(raw);
   }
   const compare = knownIds(params.get('compare')?.split(','), cars, 4);
+  const years = comparisonYears.find((year) => String(year) === params.get('years'));
   const reference = params.get('reference');
   const energy = readSharedEnergy(search);
   return {
     compare,
+    ...(compare.length && years && years !== defaultYears ? { years } : {}),
     weights,
     ...(reference && compare.includes(reference) && reference !== compare[0] ? { reference } : {}),
     ...(Object.keys(energyLimits).some(
@@ -431,6 +437,13 @@ export function parseSharedState(search: string, cars: Car[]): SharedState {
 
 export function serializeSharedState(state: SharedState): string {
   const params = new URLSearchParams();
+  if (
+    state.compare.length &&
+    state.years &&
+    state.years !== defaultYears &&
+    comparisonYears.includes(state.years)
+  )
+    params.set('years', String(state.years));
   if (state.compare.length) params.set('compare', state.compare.join(','));
   if (
     state.reference &&

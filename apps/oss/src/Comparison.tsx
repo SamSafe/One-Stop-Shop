@@ -60,6 +60,8 @@ const availabilityLabels: Record<Car['availability']['status'], string> = {
 };
 
 export function Comparison({
+  years,
+  onYearsChange,
   selected,
   weights,
   open,
@@ -74,6 +76,8 @@ export function Comparison({
   onInput,
   reviews,
 }: {
+  years: number;
+  onYearsChange: (years: number) => void;
   selected: Car[];
   weights: Weights;
   energy: EnergySettings;
@@ -89,6 +93,7 @@ export function Comparison({
   onReferenceChange: (id: string) => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
+  const closeButton = useRef<HTMLButtonElement>(null);
   const closeHeader = useRef<HTMLDivElement>(null);
   const tableScroll = useRef<HTMLDivElement>(null);
   const backToCars = useRef<HTMLButtonElement>(null);
@@ -113,7 +118,10 @@ export function Comparison({
   const energyCostFor = (car: Car) =>
     annualEnergyEstimate(estimates.get(car.id)!, energy.kilometres).cost;
   useEffect(() => {
-    if (open && !dialog.current?.open) dialog.current?.showModal();
+    if (open && !dialog.current?.open) {
+      dialog.current?.showModal();
+      closeButton.current?.focus();
+    }
     if (!open && dialog.current?.open) dialog.current?.close();
   }, [open]);
   useLayoutEffect(() => {
@@ -189,42 +197,21 @@ export function Comparison({
         </div>
         <button
           type="button"
+          className="button secondary comparison-share"
+          aria-label="Copy comparison link"
+          onClick={onShare}
+        >
+          <Icon name="link" size={17} />
+          <span>Copy comparison link</span>
+        </button>
+        <button
+          type="button"
           className="icon-button"
           onClick={onClose}
           aria-label="Close comparison"
-          autoFocus
+          ref={closeButton}
         >
           <Icon name="close" size={24} />
-        </button>
-      </div>
-      <p className="dialog-intro">
-        Select a specification to open its source. Base prices exclude freight/PDI, taxes and fees.
-      </p>
-      <div className="comparison-tools">
-        <label className="matching-filter">
-          <input
-            type="checkbox"
-            checked={hideMatching}
-            onChange={(event) => setHideMatching(event.target.checked)}
-          />
-          Hide matching specs
-        </label>
-        <label className="matching-filter">
-          <input
-            type="checkbox"
-            checked={showNotes}
-            onChange={(event) => setShowNotes(event.target.checked)}
-          />
-          Show source notes
-        </label>
-        <span className="matching-status" role="status">
-          {hideMatching
-            ? `${hiddenCount} matching ${hiddenCount === 1 ? 'row' : 'rows'} hidden · unverified values stay visible`
-            : 'All specifications shown'}
-        </span>
-        <button type="button" className="button secondary" onClick={onShare}>
-          <Icon name="link" size={17} />
-          Copy comparison link
         </button>
       </div>
       {shareUrl && (
@@ -244,11 +231,44 @@ export function Comparison({
       ) : (
         <>
           <ComparisonSummary
+            years={years}
+            onYearsChange={onYearsChange}
+            kilometres={energy.kilometres}
+            onEditEnergy={() =>
+              dialog.current?.querySelector<HTMLInputElement>('.fuel-calculator input')?.focus()
+            }
             selected={selected}
             energyCost={energyCostFor}
             referenceId={referenceId}
             onReferenceChange={onReferenceChange}
           />
+          <p className="dialog-intro">
+            Select a specification to open its source. Base prices exclude freight/PDI, taxes and
+            fees.
+          </p>
+          <div className="comparison-tools">
+            <label className="matching-filter">
+              <input
+                type="checkbox"
+                checked={hideMatching}
+                onChange={(event) => setHideMatching(event.target.checked)}
+              />
+              Hide matching specs
+            </label>
+            <label className="matching-filter">
+              <input
+                type="checkbox"
+                checked={showNotes}
+                onChange={(event) => setShowNotes(event.target.checked)}
+              />
+              Show source notes
+            </label>
+            <span className="matching-status" role="status">
+              {hideMatching
+                ? `${hiddenCount} matching ${hiddenCount === 1 ? 'row' : 'rows'} hidden · unverified values stay visible`
+                : 'All specifications shown'}
+            </span>
+          </div>
           <p id={tableHintId} className="comparison-table-hint">
             Scroll within the table for more specifications and vehicles. Vehicle names and
             specification labels stay in view. Focus the table to scroll with arrow keys.
@@ -394,6 +414,17 @@ export function Comparison({
             </table>
           </div>
           <EnergyInputs inputs={inputs} onInput={onInput} vehicles={selected} />
+          <button
+            className="text-button"
+            type="button"
+            onClick={() =>
+              dialog.current
+                ?.querySelector<HTMLSelectElement>('.comparison-summary select')
+                ?.focus()
+            }
+          >
+            Back to key differences ↑
+          </button>
         </>
       )}
       <p className="comparison-footnote">

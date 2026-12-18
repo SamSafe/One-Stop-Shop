@@ -39,3 +39,35 @@ test('rating comparisons identify exact variants and keep missing prices unknown
   await expect(dialog.getByRole('columnheader').nth(2)).toContainText('NRCan 29292');
   await expect(dialog.getByRole('row', { name: /^Base MSRP / })).toContainText('Not verified');
 });
+
+test('price and energy totals cross over with distance and survive sharing', async ({ page }) => {
+  await page.goto('/?compare=honda-cr-v-2026-lx-fwd,honda-cr-v-2026-sport-hybrid-awd&years=999');
+  const dialog = page.getByRole('dialog');
+  const horizon = dialog.getByLabel('Time frame');
+  await expect(horizon).toHaveValue('5');
+  const totals = dialog.locator('.cost-grid');
+  await expect(totals).toContainText('$46,435');
+  await expect(totals).toContainText('$7,245 more');
+  await horizon.selectOption('10');
+  await dialog.getByRole('button', { name: /Edit driving costs/ }).click();
+  const distance = dialog.getByLabel('Annual kilometres', { exact: true });
+  await expect(distance).toBeFocused();
+  await distance.fill('45000');
+  await dialog.getByRole('button', { name: /Back to key differences/ }).click();
+  await expect(horizon).toBeFocused();
+  await expect(totals).toContainText('$1,155 less');
+  await expect(totals).toContainText('about 8.9 years');
+  await expect(page).toHaveURL(/years=10/);
+  await page.reload();
+  await expect(horizon).toHaveValue('10');
+  await dialog
+    .getByLabel('Reference vehicle', { exact: true })
+    .selectOption('honda-cr-v-2026-sport-hybrid-awd');
+  await expect(totals).toContainText('$1,155 more');
+  await distance.fill('');
+  await expect(totals).toContainText('Energy unavailable');
+  await expect(totals).not.toContainText('recovers');
+  await distance.fill('0');
+  await expect(totals).toContainText('$8,925 less');
+  await expect(totals).not.toContainText('recovers');
+});
