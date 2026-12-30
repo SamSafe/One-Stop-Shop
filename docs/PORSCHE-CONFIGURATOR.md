@@ -123,3 +123,17 @@ HTTP 429 again on October 26 at 01:32:11.623Z (response SHA-256
 `0bc5d132b03323d0a90f014ba6d83e7ce11b1c146ec86eddabc6f84520c0e770`).
 No access boundary was bypassed, and this does not establish that stock is absent. Full Porsche and Canadian market
 coverage remain unverified.
+
+## December 30, 2026 refresh
+
+The builder page no longer embeds its transmission and rear-seat options. It loads
+them from two of its own route responses, which the importer now captures for each
+model:
+
+- `{builder}.data?_routes=customer-configurator-model` lists the option catalogue.
+- `{builder}/option/3UG.data?_routes=customer-option` describes the rear seats and
+  is read only when that catalogue offers `3UG`.
+
+The catalogue must carry the same model key as the page, and the selected options
+and their prices must still add up to the published total. The four linked client
+modules were reviewed again and re-pinned.

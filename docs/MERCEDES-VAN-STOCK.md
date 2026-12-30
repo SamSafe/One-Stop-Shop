@@ -106,3 +106,11 @@ The new common.js bundle contained the same 292 module IDs. Its inventory reques
 filtering and pagination module (66378) was byte-identical to the archived version.
 A live sandbox refresh passed the existing stock, dealer and coverage checks.
 Both reviewed common.js hashes are accepted so archived captures remain replayable.
+
+## December 30, 2026 refresh
+
+The same 54 dealers returned 40 distinct new vans across nine model-year codes.
+Four codes no longer have any new unit and are recorded in `soldOutKeys`: 2025
+2CV144H, 2P144A and 2P144H, and 2026 DPVA2S. Any other lost code still stops the
+refresh. The factory selector now lists 2027 only, so the remaining 2026 vans keep
+their exact archived price but have no verified seat count.

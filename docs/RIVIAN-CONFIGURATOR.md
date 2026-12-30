@@ -38,9 +38,10 @@ six-seat Captain's Chairs. All-Terrain, wheel packages, underbody protection,
 motors, batteries, roof and audio are derived where the published rules require
 them; they are not independently multiplied into imaginary selections.
 
-The builder currently links `/configurations/assets/BhH2asrd.js`. Its reviewed
-wheel/interior UI contract is pinned by its SHA-256 receipt. On 30 October it
-replaced the reviewed `DK3-89Ks.js`; the two differ only in the hashed file names
+The builder currently links `/configurations/assets/CknE3ibi.js`, reviewed on
+December 30, 2026 (it replaced `BhH2asrd.js`). Its reviewed
+wheel/interior UI contract is pinned by its SHA-256 receipt. On 30 October
+`BhH2asrd.js` had replaced `DK3-89Ks.js`; those two differ only in the hashed file names
 of their 57 imports, with identical import bindings and code. A changed module or
 an unlinking from the current builder aborts live refresh pending review. The UI
 selects wheel codes, with paired packages derived by rules; its interior cards
@@ -181,3 +182,11 @@ The [R3 page](https://rivian.com/en-CA/r3) and gallery are captured, with exact
 Canadian ordering identity still unresolved. Both remain explicit research gaps.
 Independent market/stock reconciliation, older unobserved years, individual
 options and exact technical evidence remain part of the full-market objective.
+
+## December 30, 2026 refresh
+
+The builder moved to `/configurations/builder/{model}`. The former `en-CA` address
+redirects to the home page. The new one picks its market from the visitor's
+location, so the importer accepts only responses that declare `en-CA`. Models open
+for ordering are read from the Canadian navigation's **Design yours** links. The
+refresh has 102 profiles: 72 for 2027 and 30 for 2026.

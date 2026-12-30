@@ -93,3 +93,11 @@ ignored data/raw/ford and their hashes are tracked in the normalized snapshot.
 Run `npm run catalog:sync:ford -- --offline` to verify those captures and rebuild
 without changing the source retrieval date. Ordinary builds use the checked-in
 snapshot and make no data-source network requests.
+
+## December 30, 2026 refresh
+
+The showroom now publishes `nameplates`. Three build keys differ from the nameplate
+(Bronco Sport, Transit passenger van and Corsair Hybrid) and are mapped explicitly.
+Two Lincolns marked future-only, the 2027 Corsair Hybrid and 2027 Nautilus, are
+imported because their own pages offer Build & Price. Commercial, discontinued and
+other future-only entries keep a recorded exclusion reason.

@@ -1,6 +1,13 @@
-# Project status — 30 October 2026
+# Project status — 30 December 2026
 
 This is the current implementation summary. Earlier release and review reports describe their dated checkpoints.
+
+## Catalog refresh — 30 December
+
+Every live source was refreshed and the failing importers repaired. The catalog has
+6,376 records, including 3,634 retail configurations. GM and Land Rover need a
+manual capture and still show October data. See
+[the refresh review](CATALOG-SOURCES.md#december-30-2026-refresh).
 
 ## One card per model — 30 October
 
@@ -191,9 +198,9 @@ complete. The working source and prepared local build are the reviewable result.
 
 ## Working product
 
-The Canadian comparison catalog has 6,083 records across 48 makes: 3,544 year-qualified retail configurations, 25 year-unverified manufacturer offers and 2,514 standalone government variants. All 2,518 NRCan IDs remain represented. Base MSRP is known for 2,634 records. Forty-seven retail configurations carry exact reviewed rating links, including 24 additional Honda and 18 additional Subaru joins. Existing record IDs and known facts retain their provenance; review dates advance only for refreshed sources.
+The Canadian comparison catalog has 6,376 records across 49 makes: 3,634 year-qualified retail configurations, 41 year-unverified manufacturer offers and 2,701 standalone government variants. All 2,705 NRCan IDs remain represented. Base MSRP is known for 3,532 retail configurations. Existing record IDs and known facts retain their provenance; review dates advance only for refreshed sources.
 
-Subaru’s nine specification pages now enrich all 41 current factory configurations with exact-column dimensions, cargo, room, powertrain and published energy facts. The refreshed lineup adds the 2027 BRZ Kagayaki Edition at $39,995 base MSRP. Up-to electric range stays visibly qualified even when source notes are hidden. WRX GT unit conflicts, Outback Touring cylinder evidence and missing EV consumption remain explicit gaps. See [the source review](SUBARU-SPECIFICATIONS.md).
+Subaru’s nine specification pages now enrich all 41 current factory configurations with exact-column dimensions, cargo, room, powertrain and published energy facts. The refreshed lineup adds the 2027 BRZ Kagayaki Edition at $39,995 base MSRP. Up-to electric range stays visibly qualified even when source notes are hidden. WRX GT unit conflicts and missing EV consumption remain explicit gaps. See [the source review](SUBARU-SPECIFICATIONS.md).
 
 Default ranking uses verified base MSRP and estimated energy cost at editable fuel/electricity prices and plug-in electric-mode share. Cargo and rear legroom start disabled and can be enabled through custom weights or the family-space preset. Scores remain absent whenever an active input is missing; the results display scoring coverage. Energy prices and annual driving assumptions are included in comparison URLs. Efficiency scores depend on cost per 100 km, not annual distance. Plug-in estimates require only the operating modes selected by the electric-driving share. Unused comparison fields are disabled and described, and error/help text does not change their accessible labels.
 

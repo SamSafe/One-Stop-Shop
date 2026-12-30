@@ -113,3 +113,9 @@ unsupported ordering/price response remains a recorded gap only for the reviewed
 manufacturer model/timeslice and configuration-conflict error codes. Access,
 rate-limit, server and unrelated failures abort the refresh. Ordinary builds
 and the running app use the normalized snapshot with no manufacturer requests.
+
+## December 30, 2026 refresh
+
+Stock fuel code `X` is classified as plug-in hybrid: every model with that code
+that is still in the configurator carries BMW's own PHEV code. This resolved the
+2026 X5 xDrive50e that had stopped the refresh.

@@ -24,6 +24,9 @@ invented when data is missing.
 
 ## Reviewed additions
 
+Toyota has since replaced the 2026 GR86 with the 2027 model, so its four
+configurations and 16 facts below were removed on December 30, 2026.
+
 The catalog still contains 6,083 records, including 3,544 year-qualified retail
 configurations. There are now 1,360 official source records: 23 new review sources
 and all 1,337 original sources. Across 100 exact configurations, this pass fills

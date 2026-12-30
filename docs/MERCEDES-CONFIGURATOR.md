@@ -154,3 +154,16 @@ failures, omissions, duplicate records, active MSRP/default selection, included
 package pricing, unknown prices, the C 300 conflict, powertrain classification,
 qualified dimensions/power and passenger seating. Browser checks exercise the
 published entries, comparison, source links and unknown-price budget filtering.
+
+## December 30, 2026 refresh
+
+The import has 70 passenger-car model years, 53 with a builder, and 11 Sprinter
+codes, now all 2027. NRCan ratings join 51 configurations.
+
+- **Model years.** An older year may leave only when a newer year of the same model
+  is present. Four plug-in and Maybach codes that Mercedes renamed are mapped in
+  `renamedModels`.
+- **Unnamed menu cards.** The GLC 300 and AMG GLC 53 SUV cards have year 0 and no
+  model name. Each still links a path containing its year and code. The model is
+  imported only when its own page states the same year and code and a gasoline
+  requirement; otherwise the card stays a placeholder for review.

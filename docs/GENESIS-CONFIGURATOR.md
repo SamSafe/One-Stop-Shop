@@ -116,3 +116,14 @@ officially linked preowned search and indexed demonstrator pages do not establis
 new-vehicle availability. Full equipment expansion, base-MSRP evidence, Canadian
 fuel/energy cycles, charging windows, cabin/cargo arrangements and the quarantined
 technical identities remain unresolved within the full market objective.
+
+## December 30, 2026 refresh
+
+The import has 35 factory configurations from 34 trim identities, 33 published
+Alberta prices, 14 exact specification joins and 10 quarantined tables. The GV60
+Magma left preorder and now has a published price.
+
+Seven 2026 trims are no longer in the selector or the trim query and are recorded
+in `withdrawnTrims`. The home page still links the 2026 G80 Prestige Black and
+Electrified GV70; those two links are recorded in `staleOverviewLinks`. Any other
+missing trim or unmatched link still stops the import.

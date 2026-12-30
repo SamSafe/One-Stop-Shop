@@ -121,3 +121,9 @@ normalized reconstruction. Factory bytes and receipts stay under ignored
 `data/raw/mini/`, inventory receipts under `stock/`. Ordinary builds require no
 manufacturer requests. Additional factory/stock selections, independent market
 review and unresolved technical evidence still prevent a MINI completeness claim.
+
+## December 30, 2026 refresh
+
+One complete stock pass returned all 1,264 vehicles. The import has 201 profiles.
+Stock-only code `27HN` joins `27YQ`: its price endpoint returns the same reviewed
+error, so its MSRP stays unknown and the supplier's price is not substituted.
