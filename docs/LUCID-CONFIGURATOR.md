@@ -42,12 +42,13 @@ client abort synchronization. Internal product codes are not independently
 multiplied into phantom retail configurations.
 
 The reviewed selection client is
-`7364-f726cc0e6a8cb4ba.js`, SHA-256
-`2e351296be6ef416e6f0ad44d89464acb532673ee7e1d104f5ffc8a0d10ddd13`.
+`46-6d8133161dfce5f0.js`, SHA-256
+`aedaec7e208036b1175b655e14dd0287cd6e53ee01d69c6726c143b54dd5c20a`,
+reviewed on December 30, 2026 with the same state and transition counts.
 Isolated research compared every explored transition and price against the
-published event function in its predecessor, `4184-2d364a1ebec51a1e.js`
+published event function in an earlier build, `4184-2d364a1ebec51a1e.js`
 (SHA-256 `e07257d1…406c`): 5,028 reachable states and 67,078 transitions
-matched. On 30 October the chunk was renamed in a site deploy; apart from its
+matched. On 30 October that chunk was renamed in a site deploy; apart from its
 chunk and module IDs and one renumbered preload reference, its code is byte for
 byte the same, and the refreshed graphs keep the same state and transition
 counts. A live import compares new offerings with the previous snapshot's shape

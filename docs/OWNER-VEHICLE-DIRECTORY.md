@@ -4,11 +4,11 @@ The garage identifies older owned vehicles independently of the current comparis
 
 ## Coverage and sources
 
-The reviewed snapshot combines six English Natural Resources Canada CSV resources from the [Fuel consumption ratings dataset](https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64): adjusted 1995–2014 ratings, 2015–2024 ratings, 2025 ratings, 2026 ratings, battery-electric 2012–2026 records, and plug-in hybrid 2012–2026 records. The original two-cycle 1995–2014 resource is excluded. These data are available under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).
+The reviewed snapshot combines seven English Natural Resources Canada CSV resources from the [Fuel consumption ratings dataset](https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64): adjusted 1995–2014 ratings, 2015–2024 ratings, 2025 ratings, 2026 ratings, 2027 ratings, battery-electric 2012–2027 records, and plug-in hybrid 2012–2027 records. The original two-cycle 1995–2014 resource is excluded. These data are available under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).
 
 Only identity and engine/transmission/fuel descriptions are retained. Historical consumption figures and prices are not added to the shopping catalog. Current year-qualified retail records supply additional configuration choices through their existing catalog IDs; every join validates the model year, make and model. Matching display case can be normalized without collapsing distinct model names or bodies.
 
-The snapshot has 20,426 model-year entries across 1995–2027 and 66 makes. It parses 30,886 published rating rows and offers 34,389 deduplicated powertrain or existing retail-configuration choices. These are not 20,426 distinct current models or a complete history of Canadian retail trims. Unrated vehicles, some trims, older years and special equipment remain outside lookup coverage. Manual entry remains available.
+The snapshot has 21,074 model-year entries across 1995–2027 and 67 makes. It parses 31,608 published rating rows and offers 35,202 deduplicated powertrain or existing retail-configuration choices. These are not 21,074 distinct current models or a complete history of Canadian retail trims. Unrated vehicles, some trims, older years and special equipment remain outside lookup coverage. Manual entry remains available.
 
 The 2016 Elantra has published Nu 1.8/2.0 engine and automatic/manual choices. Those ratings do not establish the GL trim or a U.S. equivalent. Owners can leave the configuration unknown or enter their Canadian trim as their own information. Manufacturer maintenance guidance is matched separately; identifying a model does not claim its complete maintenance schedule has been reviewed.
 
@@ -24,6 +24,6 @@ The source snapshot lives in `packages/car-catalog/data/owner-directory.json`. B
     npm run garage:sync:directory
     npm run garage:sync:directory -- --offline
 
-Capture uses the ordinary public publisher redirects, bounds response sizes, and requires the six reviewed English resources. New resource identities require review. Sync checks exact source bytes, validates identities and catalog references, and replaces the normalized snapshot atomically. Review dates derive from source capture timestamps in the client’s Canadian timezone, not from a later offline replay. The offline command checks exact reconstruction using retained source files.
+Capture uses the ordinary public publisher redirects, bounds response sizes, and requires the seven reviewed English resources. New resource identities require review. Sync checks exact source bytes, validates identities and catalog references, and replaces the normalized snapshot atomically. Review dates derive from source capture timestamps in the client’s Canadian timezone, not from a later offline replay. The offline command checks exact reconstruction using retained source files.
 
 The directory supplies selection choices. It does not infer an odometer, service completion, ownership, exact equipment or a maintenance deadline.

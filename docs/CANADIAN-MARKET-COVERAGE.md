@@ -1540,3 +1540,13 @@ year-unverified manufacturer offers and 2,660 standalone government variants.
 All 2,664 NRCan IDs remain represented, and there are 3,472 verified prices.
 Fifteen makes still lack current manufacturer listings. Full market verification
 remains false.
+
+The December 30, 2026 refresh moved most brands to their 2027 lineups. The catalog
+now has 6,376 records: 3,634 year-qualified retail profiles, 41 year-unverified
+manufacturer offers and 2,701 standalone government variants across 49 makes. All
+2,705 NRCan IDs remain represented, and there are 3,532 verified prices from 1,383
+official sources. Name-matched NRCan ratings join 51 Mercedes-Benz, 45 Kia, 19 Rivian, 18 Ford,
+15 Nissan, 11 Porsche and 6 Toyota configurations. GM and Land Rover still use October captures. Nissan's
+specification pages now cover only the 2027 Rogue, Sentra and Pathfinder, so the
+2026 measurements of those models are unknown again. Full market verification
+remains false.

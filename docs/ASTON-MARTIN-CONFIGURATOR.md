@@ -52,12 +52,11 @@ capture time. The latest is 2026-10-26T05:08:12.183Z. Source bytes live under th
 ignored `data/raw/aston-martin` directory; the tracked snapshot retains only
 receipt metadata, factual identities and numeric/short-label projections.
 
-The reviewed public core client is `chunk-2CDO63CM.js`, SHA-256
-`bf2f53c7882fdd40fd58e611039361d2d759366e575ad886fe828a608c1d2bb6`.
-Its entry client is `main-7MUIX7YT.js`, SHA-256
-`42d8513879174ad26d082eb3caebd154ea8dc447a8aad859c5cc7471318adb82`.
-They replaced `chunk-BTNBP6WG.js` and `main-REOVSZF3.js` in a 30 October rebuild
-that renamed minified identifiers; the stock-only product list and the
+The reviewed public core client is `chunk-BliGpc-2.js`, SHA-256
+`50d12d7a97655be3c62790fa81c1d6d331172e66910f11c280068cc245bc0776`.
+Its entry client is `main-WNI6OUD3.js`, SHA-256
+`c9a0ded5c2da88a244bfeb01f34e74d1490701c275145db69887893670738b75`.
+They were reviewed on December 30, 2026 after a site rebuild; the stock-only product list and the
 configuration, patch and product request templates are unchanged.
 Changed production bootstrap or clients, unreviewed identities, duplicate/missing joins, non-public
 products, absent Canada, new price/year fields or changed delivery qualification
@@ -68,3 +67,9 @@ Exact model years, base MSRP, factory equipment combinations, current/older new
 stock, allocations, independent national lineup checks and remaining technical
 facts are open. This milestone does not establish complete Aston Martin or
 Canadian-market coverage.
+
+## December 30, 2026 refresh
+
+The DBX GT text no longer states a seat count, so its earlier value of five is now
+unknown. `seatingWithdrawn` records that single exception; any other product that
+loses its seating still stops the import.

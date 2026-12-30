@@ -6,22 +6,24 @@ page covers how to check the snapshots and importers and how to refresh each
 source. Each linked source contract defines what an import must reconcile before
 it may replace a snapshot.
 
-## December 2, 2026 live importer review
+## December 30, 2026 refresh
 
-Seven of the 14 previously failing importers produced validated candidates.
-Volkswagen, Kia and Mercedes-Benz Vans required importer fixes. Ford, McLaren,
-Subaru and Subaru specifications completed without source-specific changes.
-All seven candidates differed from the published snapshots.
+Every live importer refreshed, and every one with an offline mode replays byte for
+byte. The seven that still failed on December 2 were repaired:
 
-| Importer                     | Remaining source issue                                                                                                                   |
-| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Aston Martin                 | The Canadian site's client changed. Its configuration logic needs review.                                                                |
-| BMW                          | The importer could not classify the fuel for stock reference 2026/26E1/43EU.                                                             |
-| Genesis                      | The overview lists a 2026 G80 Prestige Black. The matching Canadian trim query returned no trims, while the selector lists a 2027 model. |
-| Lucid                        | The builder no longer links the reviewed selector.                                                                                       |
-| Mercedes-Benz passenger cars | The required CLA 250e builder URL returned HTTP 404.                                                                                     |
-| Porsche                      | The builder no longer links the reviewed selection client.                                                                               |
-| Rivian                       | The required wheel selection asset returned HTTP 500.                                                                                    |
+| Importer                     | Cause and repair                                                                                                                                     |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Aston Martin                 | Rebuilt client reviewed and pinned. The DBX GT page no longer states a seat count.                                                                   |
+| BMW                          | Stock fuel code `X` is plug-in hybrid.                                                                                                               |
+| Genesis                      | Seven 2026 trims are recorded as withdrawn; the home page still links two of them.                                                                   |
+| Lucid                        | Renamed selection client reviewed and pinned.                                                                                                        |
+| Mercedes-Benz passenger cars | Older years may leave when a newer year of the same model exists. Two GLC menu cards without a model name are identified from their own model pages. |
+| Porsche                      | The builder now loads its option catalogue separately, so the importer reads those responses.                                                        |
+| Rivian                       | New builder address and wheel client.                                                                                                                |
+
+Ford, MINI, Mercedes-Benz Vans and the owner directory also changed shape and were
+updated. GM and Land Rover import only reviewed captures and still show their
+October data. Stellantis brands reject automated requests and were not contacted.
 
 ## Checking source health
 
