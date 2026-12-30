@@ -20,6 +20,7 @@ import {
   mercedesVanArchiveUrl,
   mercedesVanArchive,
   mercedesVanReceiptSchema,
+  mercedesVanStockSnapshotSchema,
   validateMercedesVanStockSnapshot,
   mercedesVanStockNoRegression,
 } from '../packages/car-catalog/src/mercedes-vans-import.ts';
@@ -178,7 +179,9 @@ const snapshot = validateMercedesVanStockSnapshot(
 );
 let previous: MercedesVanStockSnapshot | undefined;
 try {
-  previous = validateMercedesVanStockSnapshot(JSON.parse(await readFile(target, 'utf8')), base);
+  // The baseline was reviewed against the factory lineup of its own date, so only
+  // its shape is checked before comparing offerings.
+  previous = mercedesVanStockSnapshotSchema.parse(JSON.parse(await readFile(target, 'utf8')));
 } catch (error) {
   if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
 }

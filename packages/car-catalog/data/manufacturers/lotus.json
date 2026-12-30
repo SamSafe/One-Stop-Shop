@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "market": "CA",
   "currency": "CAD",
-  "retrievedAt": "2026-12-02T18:04:38.470Z",
+  "retrievedAt": "2026-12-30T09:07:00.277Z",
   "productsFeed": {
     "url": "https://configurator.prd.configurator.eu.lotuscars.com/products/products/CA",
     "method": "GET",
     "status": 200,
-    "sha256": "b60522fc687c5992704f7bb18833edc64c3125325c81172325e30925eb7ca3e8",
-    "capturedAt": "2026-12-02T18:04:37.143Z"
+    "sha256": "d8b2a42a85d11000f9f0c8e6b5c6476a3e22a77deee949db489fa803d3d04e55",
+    "capturedAt": "2026-12-30T09:06:55.804Z"
   },
   "priceNotePage": {
     "url": "https://www.lotuscars.com/en-CA/eletre/models",
     "method": "GET",
     "status": 200,
     "sha256": "8e210ca4ef79fa1b2677aba5ba9d4687ab94ca709fed84c88ac4453948602a4f",
-    "capturedAt": "2026-12-02T18:04:38.470Z"
+    "capturedAt": "2026-12-30T09:07:00.277Z"
   },
   "priceFootnote": "Lotus Cars reserves the right to revise prices in the future due to, but not limited to availability of materials, delivery costs, inflation and changes in (local) taxes. The final price of the vehicle depends on the chosen model, options, specifications and taxes.",
   "versions": [
@@ -30,7 +30,7 @@
         "method": "GET",
         "status": 200,
         "sha256": "eb28bfe6ff9a5cf156431bd3a8ab45960e5b7df568a3cfa08b3dfbf93ce51c6a",
-        "capturedAt": "2026-12-02T18:04:37.182Z"
+        "capturedAt": "2026-12-30T09:06:56.439Z"
       },
       "fromPriceCad": 168500
     },
@@ -45,7 +45,7 @@
         "method": "GET",
         "status": 200,
         "sha256": "1da1aba5fcb7e328542662455f54cf36b2d386298cbe1b2b46febabec140cbc7",
-        "capturedAt": "2026-12-02T18:04:37.216Z"
+        "capturedAt": "2026-12-30T09:06:56.787Z"
       },
       "fromPriceCad": 146900
     },
@@ -60,7 +60,7 @@
         "method": "GET",
         "status": 200,
         "sha256": "d5c0a403960189cd6fec601ebf62e240f550f0d887f389cb1b01e0c812c1cf10",
-        "capturedAt": "2026-12-02T18:04:37.248Z"
+        "capturedAt": "2026-12-30T09:06:57.106Z"
       },
       "fromPriceCad": 150900
     },
@@ -75,7 +75,7 @@
         "method": "GET",
         "status": 200,
         "sha256": "71fe828cf6c4008403d41ca6d82d45ed1ae3851eb69fe12d0e24c9a7c6c58e6c",
-        "capturedAt": "2026-12-02T18:04:37.279Z"
+        "capturedAt": "2026-12-30T09:06:57.427Z"
       },
       "fromPriceCad": 154900
     },
@@ -90,7 +90,7 @@
         "method": "GET",
         "status": 200,
         "sha256": "3c7b03789ae97f68def792af8aa5209e81e331cdf3bbe1ab107e7a06b4f5982a",
-        "capturedAt": "2026-12-02T18:04:37.352Z"
+        "capturedAt": "2026-12-30T09:06:57.741Z"
       },
       "fromPriceCad": 158900
     },
@@ -105,7 +105,7 @@
         "method": "GET",
         "status": 500,
         "sha256": "7a84b302b40d6e0a5a0ab4a6c957fef8031f8a904c79e1231839b1656c3648e7",
-        "capturedAt": "2026-12-02T18:04:38.333Z"
+        "capturedAt": "2026-12-30T09:06:57.990Z"
       },
       "fromPriceCad": null
     },
@@ -120,7 +120,7 @@
         "method": "GET",
         "status": 200,
         "sha256": "95488f8d338a0027c3b1255d4bac14f79a576a61a6f96397f85012fab82858cb",
-        "capturedAt": "2026-12-02T18:04:38.365Z"
+        "capturedAt": "2026-12-30T09:06:58.317Z"
       },
       "fromPriceCad": 119900
     },
@@ -135,7 +135,7 @@
         "method": "GET",
         "status": 200,
         "sha256": "01ee5afe751c032d09d6ad27d2fb199f774935af8cc0e87774617acf1b10da1f",
-        "capturedAt": "2026-12-02T18:04:38.397Z"
+        "capturedAt": "2026-12-30T09:06:58.548Z"
       },
       "fromPriceCad": 139900
     },
@@ -150,7 +150,7 @@
         "method": "GET",
         "status": 200,
         "sha256": "94d480dcb603908cd37eee4476f1bf2d9f7321e601851c05207ffc6053407411",
-        "capturedAt": "2026-12-02T18:04:38.433Z"
+        "capturedAt": "2026-12-30T09:06:58.946Z"
       },
       "fromPriceCad": 129900
     }

@@ -1,82 +1,46 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-10-22T17:21:39.835Z",
+  "retrievedAt": "2026-12-30T09:00:16.902Z",
   "selectorSource": {
     "url": "https://www.mitsubishi-motors.ca/en/buy/configure-your-mitsubishi/configurator",
-    "sha256": "248c0fa0d73b1c20631afefe06faf8ad46d84c8b5276fffdb52ce9561fe82998",
+    "sha256": "bd4d6023a2d288cf56f54024aa42013f9003c88c94af863cf1281c20d8bf4f19",
     "requestSha256": null
   },
   "startSource": {
     "url": "https://www.mitsubishi-motors.ca/en/buy/configure-your-mitsubishi",
-    "sha256": "c5b7b807c2464ff4ecb5480bafc8c3fd4ec870a9ca9e27054e769a837fcb2b8a",
+    "sha256": "05bb1102e7458a5a3f65fb6899dd243f50df31fa95f3a64063e2fd5e0dff35d7",
     "requestSha256": null
   },
   "inventorySources": [
     {
       "url": "https://clickshop.mitsubishi-motors.ca/api/quickshop/inventory/models/?condition=New&page=1&sort=availability",
-      "sha256": "23a90b10fd2ae4be03b371fdd5acbb37b7578369ce7941cf465197e1b5d4ed7c",
+      "sha256": "62e2971ce8775a9205201a0d4298795a197ae355b0e49b848de1d915948c9480",
       "requestSha256": null
     }
   ],
   "inventoryReferences": [
     {
       "year": 2026,
+      "model": "Eclipse Cross",
+      "num_items": 1572,
+      "make": "Mitsubishi",
+      "vehicle_condition": "New",
+      "is_used": false,
+      "is_cpo": false
+    },
+    {
+      "year": 2027,
+      "model": "RVR",
+      "num_items": 1497,
+      "make": "Mitsubishi",
+      "vehicle_condition": "New",
+      "is_used": false,
+      "is_cpo": false
+    },
+    {
+      "year": 2026,
       "model": "Outlander PHEV",
-      "num_items": 2116,
-      "make": "Mitsubishi",
-      "vehicle_condition": "New",
-      "is_used": false,
-      "is_cpo": false
-    },
-    {
-      "year": 2026,
-      "model": "Outlander",
-      "num_items": 1930,
-      "make": "Mitsubishi",
-      "vehicle_condition": "New",
-      "is_used": false,
-      "is_cpo": false
-    },
-    {
-      "year": 2026,
-      "model": "Eclipse Cross",
-      "num_items": 1919,
-      "make": "Mitsubishi",
-      "vehicle_condition": "New",
-      "is_used": false,
-      "is_cpo": false
-    },
-    {
-      "year": 2027,
-      "model": "RVR",
-      "num_items": 1059,
-      "make": "Mitsubishi",
-      "vehicle_condition": "New",
-      "is_used": false,
-      "is_cpo": false
-    },
-    {
-      "year": 2026,
-      "model": "RVR",
-      "num_items": 461,
-      "make": "Mitsubishi",
-      "vehicle_condition": "New",
-      "is_used": false,
-      "is_cpo": false
-    },
-    {
-      "year": 2025,
-      "model": "Outlander",
-      "num_items": 48,
-      "make": "Mitsubishi",
-      "vehicle_condition": "New",
-      "is_used": false,
-      "is_cpo": false
-    },
-    {
-      "year": 2025,
-      "model": "RVR",
-      "num_items": 29,
+      "num_items": 1419,
       "make": "Mitsubishi",
       "vehicle_condition": "New",
       "is_used": false,
@@ -85,55 +49,42 @@
     {
       "year": 2027,
       "model": "Outlander",
-      "num_items": 26,
+      "num_items": 1389,
       "make": "Mitsubishi",
       "vehicle_condition": "New",
       "is_used": false,
       "is_cpo": false
     },
     {
-      "year": 2025,
-      "model": "Eclipse Cross",
-      "num_items": 22,
+      "year": 2026,
+      "model": "Outlander",
+      "num_items": 1048,
+      "make": "Mitsubishi",
+      "vehicle_condition": "New",
+      "is_used": false,
+      "is_cpo": false
+    },
+    {
+      "year": 2027,
+      "model": "Eclipse Sportback",
+      "num_items": 230,
+      "make": "Mitsubishi",
+      "vehicle_condition": "New",
+      "is_used": false,
+      "is_cpo": false
+    },
+    {
+      "year": 2027,
+      "model": "Outlander PHEV",
+      "num_items": 0,
       "make": "Mitsubishi",
       "vehicle_condition": "New",
       "is_used": false,
       "is_cpo": false
     }
   ],
-  "currentModelKeys": ["DG/2026", "DGE/2026", "NS/2026", "ZC/2027", "ZC/2026", "DME/2027"],
+  "currentModelKeys": ["DG/2027", "DG/2026", "DGE/2026", "NS/2026", "ZC/2027", "DME/2027"],
   "models": [
-    {
-      "key": "DG/2025",
-      "vehicleCode": "DG",
-      "vehicleGuid": "bjp0e8elcw88ozs2ddv17l",
-      "name": "Outlander",
-      "year": 2025,
-      "currentBuildListing": false,
-      "expectedCodes": [
-        "GM4WXTMCZL3M-NA_C51",
-        "GM4WXTXCZL3M-NA_C52",
-        "GM4WXTXCZL3M-NA_F53",
-        "GM4WXTXCZL3M-NA_F55",
-        "GM4WXTUCZL3M-NA_F56",
-        "GM4WXTUCZL3M-NA_F57"
-      ],
-      "priceSource": {
-        "url": "https://www-graphql.prod.mipulse.co/prod/graphql",
-        "sha256": "b63024c6b6373718603a1287c04d0a5bb51ab2af580b4e1462377930e6882eed",
-        "requestSha256": "11b932a055d9e53075f4d39d8a49d67c5b0906868ca3739f96bda2344acdbf40"
-      },
-      "specificationsSource": null,
-      "inventoryReference": {
-        "year": 2025,
-        "model": "Outlander",
-        "num_items": 48,
-        "make": "Mitsubishi",
-        "vehicle_condition": "New",
-        "is_used": false,
-        "is_cpo": false
-      }
-    },
     {
       "key": "DG/2026",
       "vehicleCode": "DG",
@@ -156,14 +107,50 @@
         "requestSha256": "b0f65acfb9009e7677fb18c090a1c08d8c1f00630d28f1ef220b69d567c83c7c"
       },
       "specificationsSource": {
-        "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
-        "sha256": "e56a87ff8fb38f81de3a0cd22ff6a71b4191605fb81743d8bd17b673c926e3b8",
+        "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-2026/specs",
+        "sha256": "915fdd5955843cd0b8f8c7c2e5405c862cdbae25c0e51ec8bb74fbf450e90ca8",
         "requestSha256": null
       },
       "inventoryReference": {
         "year": 2026,
         "model": "Outlander",
-        "num_items": 1930,
+        "num_items": 1048,
+        "make": "Mitsubishi",
+        "vehicle_condition": "New",
+        "is_used": false,
+        "is_cpo": false
+      }
+    },
+    {
+      "key": "DG/2027",
+      "vehicleCode": "DG",
+      "vehicleGuid": "bjp0e8elcw88ozs2ddv17l",
+      "name": "Outlander",
+      "year": 2027,
+      "currentBuildListing": true,
+      "expectedCodes": [
+        "GM2WXTMCZL3M-NA_C71",
+        "GM2WXTXCZL3M-NA_C72",
+        "GM2WXTXCZL3M-NA_F73",
+        "GM2WXTXCZL3M-NA_F75",
+        "GM2WXTUCZL3M-NA_F76",
+        "GM2WXTUCZL3M-NA_F77",
+        "GM2WXTUCZL3M-NA_L71"
+      ],
+      "priceSource": {
+        "url": "https://www-graphql.prod.mipulse.co/prod/graphql",
+        "sha256": "dfc3687d6e0236cdabc852708060bb55ed4577078e95d4330e7acb426d4fcfbb",
+        "requestSha256": "be8c7e598f0e0365925a1861745a7f9e3d133529acd21292da07b07ccfcf1a01"
+      },
+      "specificationsSource": {
+        "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
+        "sha256": "21efdd5980306a04783373f4cba8cf62ad9dbca0e040397d7e86f1cb499e6e98",
+        "requestSha256": null
+      },
+      "inventoryReference": {
+        "year": 2027,
+        "model": "Outlander",
+        "num_items": 1389,
         "make": "Mitsubishi",
         "vehicle_condition": "New",
         "is_used": false,
@@ -193,13 +180,13 @@
       },
       "specificationsSource": {
         "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-phev/specs",
-        "sha256": "5da66cd31fe13186fa22dc284ab325b8e503ee2d8b107011c782abd09653e36d",
+        "sha256": "900ea64365a636cc56a1ee3d9ba428cf70cac13e968b11ec8c42f87385688580",
         "requestSha256": null
       },
       "inventoryReference": {
         "year": 2026,
         "model": "Outlander PHEV",
-        "num_items": 2116,
+        "num_items": 1419,
         "make": "Mitsubishi",
         "vehicle_condition": "New",
         "is_used": false,
@@ -221,35 +208,13 @@
       },
       "specificationsSource": {
         "url": "https://www.mitsubishi-motors.ca/en/vehicles/eclipse-sportback/specs",
-        "sha256": "568f2e31cb846d73fcdfb0f497d558245d24ca853a8eeac36aa03caedb8aa2a1",
+        "sha256": "da67cfa57363b1502232f61889c2d9cf354ee816a8e2bf17ffa8b0e9f4b54a85",
         "requestSha256": null
       },
-      "inventoryReference": null
-    },
-    {
-      "key": "NS/2025",
-      "vehicleCode": "NS",
-      "vehicleGuid": "ohiwuwrgvyma9ez12a1eq",
-      "name": "Eclipse Cross",
-      "year": 2025,
-      "currentBuildListing": false,
-      "expectedCodes": [
-        "GK1WXTJUZL3M-NA_C51",
-        "GK1WXTXUZL3M-NA_C52",
-        "GK1WXTXUZL3M-NA_C53",
-        "GK1WXTXUZL3M-NA_L51",
-        "GK1WXTXUZL3M-NA_C54"
-      ],
-      "priceSource": {
-        "url": "https://www-graphql.prod.mipulse.co/prod/graphql",
-        "sha256": "61ea946b35e64c7b4e45978641cf155376f09adaa325540eb6d76d1b80550267",
-        "requestSha256": "732aa49e128a9faffdfb09abdcbbc75b38d984871634f8c772eee49d6f3c389a"
-      },
-      "specificationsSource": null,
       "inventoryReference": {
-        "year": 2025,
-        "model": "Eclipse Cross",
-        "num_items": 22,
+        "year": 2027,
+        "model": "Eclipse Sportback",
+        "num_items": 230,
         "make": "Mitsubishi",
         "vehicle_condition": "New",
         "is_used": false,
@@ -276,79 +241,13 @@
       },
       "specificationsSource": {
         "url": "https://www.mitsubishi-motors.ca/en/vehicles/eclipse-cross/specs",
-        "sha256": "d5ee7a1fc562ae3d52c90f7f9cfa0457cfc555c3ed2c9b572089e80e0a26dd34",
+        "sha256": "68b0e5a3ef75a9a0dcf2167dad17d144f7ecfba3561fb466c2b8d43b2c553521",
         "requestSha256": null
       },
       "inventoryReference": {
         "year": 2026,
         "model": "Eclipse Cross",
-        "num_items": 1919,
-        "make": "Mitsubishi",
-        "vehicle_condition": "New",
-        "is_used": false,
-        "is_cpo": false
-      }
-    },
-    {
-      "key": "ZC/2025",
-      "vehicleCode": "ZC",
-      "vehicleGuid": "vde9y7wnb1d9d8xdyjo67r",
-      "name": "RVR",
-      "year": 2025,
-      "currentBuildListing": false,
-      "expectedCodes": [
-        "GA2WXTMHL3M-NA_C51",
-        "GA2WXTMHZL3M-NA_C52",
-        "GA5WXTXHZL3M-NA_C54",
-        "GA5WXTXHZL3M-NA_C55",
-        "GA5WXTXHZL3M-NA_L51",
-        "GA5WXTXHZL3M-NA_C56"
-      ],
-      "priceSource": {
-        "url": "https://www-graphql.prod.mipulse.co/prod/graphql",
-        "sha256": "82093a144e3177eddfa2b0eac05ed79d55b83af33a6d42c6b7b13813d1ff8e3a",
-        "requestSha256": "2661cd0ca8685cf961e9a9a935fe9250ef49cb089d21d1da071a52bfae8aaa1b"
-      },
-      "specificationsSource": null,
-      "inventoryReference": {
-        "year": 2025,
-        "model": "RVR",
-        "num_items": 29,
-        "make": "Mitsubishi",
-        "vehicle_condition": "New",
-        "is_used": false,
-        "is_cpo": false
-      }
-    },
-    {
-      "key": "ZC/2026",
-      "vehicleCode": "ZC",
-      "vehicleGuid": "vde9y7wnb1d9d8xdyjo67r",
-      "name": "RVR",
-      "year": 2026,
-      "currentBuildListing": true,
-      "expectedCodes": [
-        "GA2WXTMHL3M-NA_C61",
-        "GA2WXTMHZL3M-NA_C62",
-        "GA5WXTXHZL3M-NA_C64",
-        "GA5WXTXHZL3M-NA_C65",
-        "GA5WXTXHZL3M-NA_L61",
-        "GA5WXTXHZL3M-NA_C66"
-      ],
-      "priceSource": {
-        "url": "https://www-graphql.prod.mipulse.co/prod/graphql",
-        "sha256": "c53cd3792440d0e200823178967475eb105fabde5c9d7f69f80b0390b1187b43",
-        "requestSha256": "334d027341d4943d3fe52b34797a8e00b40e651bf553d3f97d0cfe7febef83e1"
-      },
-      "specificationsSource": {
-        "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr-2026/specs",
-        "sha256": "db17c9605f04071dde121554428bbfde26e5d986712aae0a9bb44e7a69baafed",
-        "requestSha256": null
-      },
-      "inventoryReference": {
-        "year": 2026,
-        "model": "RVR",
-        "num_items": 461,
+        "num_items": 1572,
         "make": "Mitsubishi",
         "vehicle_condition": "New",
         "is_used": false,
@@ -377,13 +276,13 @@
       },
       "specificationsSource": {
         "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr/specs",
-        "sha256": "b93f1c3840d6941ece205422b252dc7135da210df0106236bcd6198b8e673085",
+        "sha256": "596dffeb16f52177ea84f690a0d4ef92b22672acfb4fabbda456d8d8534e3d38",
         "requestSha256": null
       },
       "inventoryReference": {
         "year": 2027,
         "model": "RVR",
-        "num_items": 1059,
+        "num_items": 1497,
         "make": "Mitsubishi",
         "vehicle_condition": "New",
         "is_used": false,
@@ -392,243 +291,6 @@
     }
   ],
   "records": [
-    {
-      "modelKey": "DG/2025",
-      "model": {
-        "id": "14837",
-        "code": "GM4WXTMCZL3M-NA_C51",
-        "name": "ES S-AWC",
-        "year": 2025,
-        "trimLine": "ES S-AWC",
-        "sortOrder": "1",
-        "price": {
-          "label": "From",
-          "value": 35598,
-          "baseValue": 35598,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Super All-Wheel Control (S-AWC) with Drive Mode Selector",
-          "Dynamic Sound Yamaha Premium with 8 Speakers ",
-          "11 Airbags",
-          "Frameless Auto-Dimming Rearview Mirror ",
-          "7 Passenger Seating (5+2) "
-        ],
-        "engineCode": "PR25",
-        "engineSize": "2.5L 4 CYLINDER",
-        "engineType": "2.5L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 7,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "DG/2025",
-      "model": {
-        "id": "14841",
-        "code": "GM4WXTUCZL3M-NA_F56",
-        "name": "GT S-AWC",
-        "year": 2025,
-        "trimLine": "GT S-AWC",
-        "sortOrder": "5",
-        "price": {
-          "label": "From",
-          "value": 46498,
-          "baseValue": 46498,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the equipment of the SEL, plus:",
-          "Dynamic Sound Yamaha Ultimate with 12 Speakers",
-          "10.8\" Head-Up Display (HUD)",
-          "Lane Departure Prevention (LDP) & Lane Keep Assist (LKA)",
-          "Active Blind Spot Assist (ABSA)",
-          "Adaptive Cruise Control (ACC) with Stop & Go"
-        ],
-        "engineCode": "PR25",
-        "engineSize": "2.5L 4 CYLINDER",
-        "engineType": "2.5L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 7,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "DG/2025",
-      "model": {
-        "id": "14842",
-        "code": "GM4WXTUCZL3M-NA_F57",
-        "name": "GT PREMIUM S-AWC",
-        "year": 2025,
-        "trimLine": "GT PREMIUM S-AWC",
-        "sortOrder": "6",
-        "price": {
-          "label": "From",
-          "value": 47498,
-          "baseValue": 47498,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the equipment of the GT, plus:",
-          "Semi-Aniline Leather-Appointed Seats",
-          "Brown Interior Stitch Accents",
-          "Frameless Digital Rearview Mirror with Homelink®"
-        ],
-        "engineCode": "PR25",
-        "engineSize": "2.5L 4 CYLINDER",
-        "engineType": "2.5L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 7,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "DG/2025",
-      "model": {
-        "id": "14838",
-        "code": "GM4WXTXCZL3M-NA_C52",
-        "name": "SE S-AWC",
-        "year": 2025,
-        "trimLine": "SE S-AWC",
-        "sortOrder": "2",
-        "price": {
-          "label": "From",
-          "value": 38298,
-          "baseValue": 38298,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the equipment of the ES, plus:",
-          "3-Zone Automatic Climate Control",
-          "FAST-Key Keyless Entry",
-          "Heated Steering Wheel",
-          "Hands-Free Power Liftgate with Adjustable Height",
-          "Power Panoramic Sunroof with Sunshade"
-        ],
-        "engineCode": "PR25",
-        "engineSize": "2.5L 4 CYLINDER",
-        "engineType": "2.5L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 7,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "DG/2025",
-      "model": {
-        "id": "14839",
-        "code": "GM4WXTXCZL3M-NA_F53",
-        "name": "LE S-AWC",
-        "year": 2025,
-        "trimLine": "LE S-AWC",
-        "sortOrder": "3",
-        "price": {
-          "label": "From",
-          "value": 41298,
-          "baseValue": 41298,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the equipment of the SE, plus:",
-          "Adaptive Cruise Control (ACC)",
-          "18” Two-Tone Alloy Wheels",
-          "8-Way Power Driver’s Seat (Sliding, Reclining, Height Adjustable, Tilt, Lumbar)",
-          "Microsuede/Synthetic Leather Seats",
-          "Multi View Camera System (MVCS) with Moving Object Detection"
-        ],
-        "engineCode": "PR25",
-        "engineSize": "2.5L 4 CYLINDER",
-        "engineType": "2.5L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 7,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "DG/2025",
-      "model": {
-        "id": "14840",
-        "code": "GM4WXTXCZL3M-NA_F55",
-        "name": "SEL S-AWC",
-        "year": 2025,
-        "trimLine": "SEL S-AWC",
-        "sortOrder": "4",
-        "price": {
-          "label": "From",
-          "value": 43998,
-          "baseValue": 43998,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the equipment of the LE, plus:",
-          "Ventilated Front Seats",
-          "20” Two-Tone Alloy Wheels",
-          "8-Way Power Driver’s Seat (Sliding, Reclining, Height Adjustable, Tilt, Lumbar) with Key-Linked Memory for Seat and Exterior Mirrors",
-          "Leather-Appointed Seats",
-          "Rain-Sensing Windshield Wipers"
-        ],
-        "engineCode": "PR25",
-        "engineSize": "2.5L 4 CYLINDER",
-        "engineType": "2.5L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 7,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
     {
       "modelKey": "DG/2026",
       "model": {
@@ -667,8 +329,8 @@
       },
       "specification": {
         "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
-          "sha256": "e56a87ff8fb38f81de3a0cd22ff6a71b4191605fb81743d8bd17b673c926e3b8",
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-2026/specs",
+          "sha256": "915fdd5955843cd0b8f8c7c2e5405c862cdbae25c0e51ec8bb74fbf450e90ca8",
           "requestSha256": null
         },
         "name": "ES S-AWC",
@@ -765,8 +427,8 @@
       },
       "specification": {
         "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
-          "sha256": "e56a87ff8fb38f81de3a0cd22ff6a71b4191605fb81743d8bd17b673c926e3b8",
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-2026/specs",
+          "sha256": "915fdd5955843cd0b8f8c7c2e5405c862cdbae25c0e51ec8bb74fbf450e90ca8",
           "requestSha256": null
         },
         "name": "GT S-AWC",
@@ -861,8 +523,8 @@
       },
       "specification": {
         "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
-          "sha256": "e56a87ff8fb38f81de3a0cd22ff6a71b4191605fb81743d8bd17b673c926e3b8",
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-2026/specs",
+          "sha256": "915fdd5955843cd0b8f8c7c2e5405c862cdbae25c0e51ec8bb74fbf450e90ca8",
           "requestSha256": null
         },
         "name": "GT PREMIUM S-AWC",
@@ -959,8 +621,8 @@
       },
       "specification": {
         "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
-          "sha256": "e56a87ff8fb38f81de3a0cd22ff6a71b4191605fb81743d8bd17b673c926e3b8",
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-2026/specs",
+          "sha256": "915fdd5955843cd0b8f8c7c2e5405c862cdbae25c0e51ec8bb74fbf450e90ca8",
           "requestSha256": null
         },
         "name": "NOIR S-AWC",
@@ -1057,8 +719,8 @@
       },
       "specification": {
         "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
-          "sha256": "e56a87ff8fb38f81de3a0cd22ff6a71b4191605fb81743d8bd17b673c926e3b8",
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-2026/specs",
+          "sha256": "915fdd5955843cd0b8f8c7c2e5405c862cdbae25c0e51ec8bb74fbf450e90ca8",
           "requestSha256": null
         },
         "name": "SE S-AWC",
@@ -1155,8 +817,8 @@
       },
       "specification": {
         "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
-          "sha256": "e56a87ff8fb38f81de3a0cd22ff6a71b4191605fb81743d8bd17b673c926e3b8",
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-2026/specs",
+          "sha256": "915fdd5955843cd0b8f8c7c2e5405c862cdbae25c0e51ec8bb74fbf450e90ca8",
           "requestSha256": null
         },
         "name": "LE S-AWC",
@@ -1253,8 +915,8 @@
       },
       "specification": {
         "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
-          "sha256": "e56a87ff8fb38f81de3a0cd22ff6a71b4191605fb81743d8bd17b673c926e3b8",
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-2026/specs",
+          "sha256": "915fdd5955843cd0b8f8c7c2e5405c862cdbae25c0e51ec8bb74fbf450e90ca8",
           "requestSha256": null
         },
         "name": "SEL S-AWC",
@@ -1313,6 +975,684 @@
       "specificationGap": null
     },
     {
+      "modelKey": "DG/2027",
+      "model": {
+        "id": "22589",
+        "code": "GM2WXTMCZL3M-NA_C71",
+        "name": "ES S-AWC",
+        "year": 2027,
+        "trimLine": "ES",
+        "sortOrder": "1",
+        "price": {
+          "label": "From",
+          "value": 37398,
+          "baseValue": 37398,
+          "displayValue": "From ###,###.##",
+          "fees": []
+        },
+        "allInPrice": null,
+        "description": null,
+        "descriptionList": [
+          "Super All-Wheel Control (S-AWC) with Drive Mode Selector",
+          "7 Passenger Seating (5+2)",
+          "11 Airbags",
+          "Dual-Zone Automatic Climate Control"
+        ],
+        "engineCode": "4B40",
+        "engineSize": "1.5L 4 CYL TURBO 48V BSG",
+        "engineType": "1.5L 4 CYL TURBO 48V BSG",
+        "fuelType": "Unleaded",
+        "transmissionType": "CVT",
+        "transmissionCode": "",
+        "transmissionDescription": "CVT",
+        "drivetrain": "ALL-WHEEL DRIVE",
+        "seats": 7,
+        "doors": 5
+      },
+      "specification": {
+        "source": {
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
+          "sha256": "21efdd5980306a04783373f4cba8cf62ad9dbca0e040397d7e86f1cb499e6e98",
+          "requestSha256": null
+        },
+        "name": "ES S-AWC",
+        "priceCad": 37398,
+        "fields": [
+          {
+            "category": "Exterior Dimensions",
+            "label": "Length (mm / in)",
+            "value": "4720 / 185.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Width (mm / in)",
+            "value": "2144 / 84.4",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Height (mm / in)",
+            "value": "1745 / 68.7",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 3rd Row Seat) (L / cu ft)",
+            "value": "362 / 12.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 2nd Row Seat) (L / cu ft)",
+            "value": "872 / 30.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind front seat) (L / cu ft)",
+            "value": "1875 / 66.2",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Performance & Handling",
+            "label": "Horsepower (HP @ RPM)",
+            "value": "174 @ 5000",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Fuel Economy",
+            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
+            "value": "9.4 / 7.8 / 8.7",
+            "unitOfMeasurement": null
+          }
+        ]
+      },
+      "specificationGap": null
+    },
+    {
+      "modelKey": "DG/2027",
+      "model": {
+        "id": "22597",
+        "code": "GM2WXTUCZL3M-NA_F76",
+        "name": "GT S-AWC",
+        "year": 2027,
+        "trimLine": "GT",
+        "sortOrder": "5",
+        "price": {
+          "label": "From",
+          "value": 48648,
+          "baseValue": 48648,
+          "displayValue": "From ###,###.##",
+          "fees": []
+        },
+        "allInPrice": null,
+        "description": null,
+        "descriptionList": [
+          "Includes all the equipment of the SEL, plus: ",
+          "Dynamic Sound Yamaha Ultimate with 12 Speakers",
+          "10.8\" Head-Up Display (HUD)",
+          "Adaptive Cruise Control (ACC) with Stop & Go",
+          "Traffic Sign Recognition (TSR)"
+        ],
+        "engineCode": "4B40",
+        "engineSize": "1.5L 4 CYL TURBO 48V BSG",
+        "engineType": "1.5L 4 CYL TURBO 48V BSG",
+        "fuelType": "Unleaded",
+        "transmissionType": "CVT",
+        "transmissionCode": "",
+        "transmissionDescription": "CVT",
+        "drivetrain": "ALL-WHEEL DRIVE",
+        "seats": 7,
+        "doors": 5
+      },
+      "specification": {
+        "source": {
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
+          "sha256": "21efdd5980306a04783373f4cba8cf62ad9dbca0e040397d7e86f1cb499e6e98",
+          "requestSha256": null
+        },
+        "name": "GT S-AWC",
+        "priceCad": 48648,
+        "fields": [
+          {
+            "category": "Exterior Dimensions",
+            "label": "Length (mm / in)",
+            "value": "4720 / 185.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Width (mm / in)",
+            "value": "2144 / 84.4",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Height (mm / in)",
+            "value": "1748 / 68.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 3rd Row Seat) (L / cu ft)",
+            "value": "362 / 12.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 2nd Row Seat) (L / cu ft)",
+            "value": "872 / 30.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind front seat) (L / cu ft)",
+            "value": "1815 / 64.1",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Performance & Handling",
+            "label": "Horsepower (HP @ RPM)",
+            "value": "174 @ 5000",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Fuel Economy",
+            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
+            "value": "9.4 / 7.8 / 8.7",
+            "unitOfMeasurement": null
+          }
+        ]
+      },
+      "specificationGap": null
+    },
+    {
+      "modelKey": "DG/2027",
+      "model": {
+        "id": "22599",
+        "code": "GM2WXTUCZL3M-NA_F77",
+        "name": "GT PREMIUM S-AWC",
+        "year": 2027,
+        "trimLine": "GT Premium",
+        "sortOrder": "6",
+        "price": {
+          "label": "From",
+          "value": 49648,
+          "baseValue": 49648,
+          "displayValue": "From ###,###.##",
+          "fees": []
+        },
+        "allInPrice": null,
+        "description": null,
+        "descriptionList": [
+          "Includes all the equipment of the GT, plus: ",
+          "Semi-Aniline Leather-Appointed Seats",
+          "Frameless Digital Rearview Mirror with Homelink®",
+          "Brown Interior Stitch Accents"
+        ],
+        "engineCode": "4B40",
+        "engineSize": "1.5L 4 CYL TURBO 48V BSG",
+        "engineType": "1.5L 4 CYL TURBO 48V BSG",
+        "fuelType": "Unleaded",
+        "transmissionType": "CVT",
+        "transmissionCode": "",
+        "transmissionDescription": "CVT",
+        "drivetrain": "ALL-WHEEL DRIVE",
+        "seats": 7,
+        "doors": 5
+      },
+      "specification": {
+        "source": {
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
+          "sha256": "21efdd5980306a04783373f4cba8cf62ad9dbca0e040397d7e86f1cb499e6e98",
+          "requestSha256": null
+        },
+        "name": "GT PREMIUM S-AWC",
+        "priceCad": 49648,
+        "fields": [
+          {
+            "category": "Exterior Dimensions",
+            "label": "Length (mm / in)",
+            "value": "4720 / 185.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Width (mm / in)",
+            "value": "2144 / 84.4",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Height (mm / in)",
+            "value": "1748 / 68.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 3rd Row Seat) (L / cu ft)",
+            "value": "362 / 12.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 2nd Row Seat) (L / cu ft)",
+            "value": "872 / 30.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind front seat) (L / cu ft)",
+            "value": "1815 / 64.1",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Performance & Handling",
+            "label": "Horsepower (HP @ RPM)",
+            "value": "174 @ 5000",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Fuel Economy",
+            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
+            "value": "9.4 / 7.8 / 8.7",
+            "unitOfMeasurement": null
+          }
+        ]
+      },
+      "specificationGap": null
+    },
+    {
+      "modelKey": "DG/2027",
+      "model": {
+        "id": "22601",
+        "code": "GM2WXTUCZL3M-NA_L71",
+        "name": "GT NOIR S-AWC",
+        "year": 2027,
+        "trimLine": "NOIR S-AWC",
+        "sortOrder": "7",
+        "price": {
+          "label": "From",
+          "value": 50998,
+          "baseValue": 50998,
+          "displayValue": "From ###,###.##",
+          "fees": []
+        },
+        "allInPrice": null,
+        "description": null,
+        "descriptionList": [
+          "Includes all the equipment of the GT, plus: ",
+          "20” Black-Painted Alloy Wheels",
+          "Black-Painted Dynamic Shield",
+          "NOIR badge",
+          "Frameless Digital Rearview Mirror with Homelink®",
+          "Aluminum Pedals"
+        ],
+        "engineCode": "4B40",
+        "engineSize": "1.5L 4 CYL TURBO 48V BSG",
+        "engineType": "1.5L 4 CYL TURBO 48V BSG",
+        "fuelType": "Unleaded",
+        "transmissionType": "CVT",
+        "transmissionCode": "",
+        "transmissionDescription": "CVT",
+        "drivetrain": "ALL-WHEEL DRIVE",
+        "seats": 7,
+        "doors": 5
+      },
+      "specification": {
+        "source": {
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
+          "sha256": "21efdd5980306a04783373f4cba8cf62ad9dbca0e040397d7e86f1cb499e6e98",
+          "requestSha256": null
+        },
+        "name": "GT NOIR S-AWC",
+        "priceCad": 50998,
+        "fields": [
+          {
+            "category": "Exterior Dimensions",
+            "label": "Length (mm / in)",
+            "value": "4720 / 185.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Width (mm / in)",
+            "value": "2144 / 84.4",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Height (mm / in)",
+            "value": "1748 / 68.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 3rd Row Seat) (L / cu ft)",
+            "value": "362 / 12.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 2nd Row Seat) (L / cu ft)",
+            "value": "872 / 30.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind front seat) (L / cu ft)",
+            "value": "1815 / 64.1",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Performance & Handling",
+            "label": "Horsepower (HP @ RPM)",
+            "value": "174 @ 5000",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Fuel Economy",
+            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
+            "value": "9.4 / 7.8 / 8.7",
+            "unitOfMeasurement": null
+          }
+        ]
+      },
+      "specificationGap": null
+    },
+    {
+      "modelKey": "DG/2027",
+      "model": {
+        "id": "22591",
+        "code": "GM2WXTXCZL3M-NA_C72",
+        "name": "SE S-AWC",
+        "year": 2027,
+        "trimLine": "SE",
+        "sortOrder": "2",
+        "price": {
+          "label": "From",
+          "value": 40148,
+          "baseValue": 40148,
+          "displayValue": "From ###,###.##",
+          "fees": []
+        },
+        "allInPrice": null,
+        "description": null,
+        "descriptionList": [
+          "Includes all the equipment of the ES, plus:",
+          "Power Panoramic Sunroof with Sunshade",
+          "3-Zone Automatic Climate Control",
+          "Heated Steering Wheel",
+          "Hands-Free Power Liftgate with Adjustable Height"
+        ],
+        "engineCode": "4B40",
+        "engineSize": "1.5L 4 CYL TURBO 48V BSG",
+        "engineType": "1.5L 4 CYL TURBO 48V BSG",
+        "fuelType": "Unleaded",
+        "transmissionType": "CVT",
+        "transmissionCode": "",
+        "transmissionDescription": "CVT",
+        "drivetrain": "ALL-WHEEL DRIVE",
+        "seats": 7,
+        "doors": 5
+      },
+      "specification": {
+        "source": {
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
+          "sha256": "21efdd5980306a04783373f4cba8cf62ad9dbca0e040397d7e86f1cb499e6e98",
+          "requestSha256": null
+        },
+        "name": "SE S-AWC",
+        "priceCad": 40148,
+        "fields": [
+          {
+            "category": "Exterior Dimensions",
+            "label": "Length (mm / in)",
+            "value": "4720 / 185.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Width (mm / in)",
+            "value": "2144 / 84.4",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Height (mm / in)",
+            "value": "1745 / 68.7",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 3rd Row Seat) (L / cu ft)",
+            "value": "362 / 12.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 2nd Row Seat) (L / cu ft)",
+            "value": "872 / 30.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind front seat) (L / cu ft)",
+            "value": "1815 / 64.1",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Performance & Handling",
+            "label": "Horsepower (HP @ RPM)",
+            "value": "174 @ 5000",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Fuel Economy",
+            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
+            "value": "9.4 / 7.8 / 8.7",
+            "unitOfMeasurement": null
+          }
+        ]
+      },
+      "specificationGap": null
+    },
+    {
+      "modelKey": "DG/2027",
+      "model": {
+        "id": "22593",
+        "code": "GM2WXTXCZL3M-NA_F73",
+        "name": "LE S-AWC",
+        "year": 2027,
+        "trimLine": "LE",
+        "sortOrder": "3",
+        "price": {
+          "label": "From",
+          "value": 43248,
+          "baseValue": 43248,
+          "displayValue": "From ###,###.##",
+          "fees": []
+        },
+        "allInPrice": null,
+        "description": null,
+        "descriptionList": [
+          "Includes all the equipment of the SE, plus:",
+          "18” Two-Tone Alloy Wheels",
+          "Microsuede/Synthetic Leather Seats",
+          "8-Way Power Driver’s Seat"
+        ],
+        "engineCode": "4B40",
+        "engineSize": "1.5L 4 CYL TURBO 48V BSG",
+        "engineType": "1.5L 4 CYL TURBO 48V BSG",
+        "fuelType": "Unleaded",
+        "transmissionType": "CVT",
+        "transmissionCode": "",
+        "transmissionDescription": "CVT",
+        "drivetrain": "ALL-WHEEL DRIVE",
+        "seats": 7,
+        "doors": 5
+      },
+      "specification": {
+        "source": {
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
+          "sha256": "21efdd5980306a04783373f4cba8cf62ad9dbca0e040397d7e86f1cb499e6e98",
+          "requestSha256": null
+        },
+        "name": "LE S-AWC",
+        "priceCad": 43248,
+        "fields": [
+          {
+            "category": "Exterior Dimensions",
+            "label": "Length (mm / in)",
+            "value": "4720 / 185.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Width (mm / in)",
+            "value": "2144 / 84.4",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Height (mm / in)",
+            "value": "1745 / 68.7",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 3rd Row Seat) (L / cu ft)",
+            "value": "362 / 12.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 2nd Row Seat) (L / cu ft)",
+            "value": "872 / 30.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind front seat) (L / cu ft)",
+            "value": "1815 / 64.1",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Performance & Handling",
+            "label": "Horsepower (HP @ RPM)",
+            "value": "174 @ 5000",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Fuel Economy",
+            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
+            "value": "9.4 / 7.8 / 8.7",
+            "unitOfMeasurement": null
+          }
+        ]
+      },
+      "specificationGap": null
+    },
+    {
+      "modelKey": "DG/2027",
+      "model": {
+        "id": "22595",
+        "code": "GM2WXTXCZL3M-NA_F75",
+        "name": "SEL S-AWC",
+        "year": 2027,
+        "trimLine": "SEL",
+        "sortOrder": "4",
+        "price": {
+          "label": "From",
+          "value": 45948,
+          "baseValue": 45948,
+          "displayValue": "From ###,###.##",
+          "fees": []
+        },
+        "allInPrice": null,
+        "description": null,
+        "descriptionList": [
+          "Includes all the equipment of the LE, plus:",
+          "20” Two-Tone Alloy Wheels ",
+          "12.3\" Full Digital Driver Display",
+          "Leather-Appointed Seats",
+          "Ventilated Front Seats",
+          "Heated 2nd Row Seats"
+        ],
+        "engineCode": "4B40",
+        "engineSize": "1.5L 4 CYL TURBO 48V BSG",
+        "engineType": "1.5L 4 CYL TURBO 48V BSG",
+        "fuelType": "Unleaded",
+        "transmissionType": "CVT",
+        "transmissionCode": "",
+        "transmissionDescription": "CVT",
+        "drivetrain": "ALL-WHEEL DRIVE",
+        "seats": 7,
+        "doors": 5
+      },
+      "specification": {
+        "source": {
+          "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander/specs",
+          "sha256": "21efdd5980306a04783373f4cba8cf62ad9dbca0e040397d7e86f1cb499e6e98",
+          "requestSha256": null
+        },
+        "name": "SEL S-AWC",
+        "priceCad": 45948,
+        "fields": [
+          {
+            "category": "Exterior Dimensions",
+            "label": "Length (mm / in)",
+            "value": "4720 / 185.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Width (mm / in)",
+            "value": "2144 / 84.4",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Exterior Dimensions",
+            "label": "Height (mm / in)",
+            "value": "1748 / 68.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 3rd Row Seat) (L / cu ft)",
+            "value": "362 / 12.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind 2nd Row Seat) (L / cu ft)",
+            "value": "872 / 30.8",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Weights & Capacities",
+            "label": "Cargo volume (behind front seat) (L / cu ft)",
+            "value": "1815 / 64.1",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Performance & Handling",
+            "label": "Horsepower (HP @ RPM)",
+            "value": "174 @ 5000",
+            "unitOfMeasurement": null
+          },
+          {
+            "category": "Fuel Economy",
+            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
+            "value": "9.4 / 7.8 / 8.7",
+            "unitOfMeasurement": null
+          }
+        ]
+      },
+      "specificationGap": null
+    },
+    {
       "modelKey": "DGE/2026",
       "model": {
         "id": "19872",
@@ -1351,7 +1691,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-phev/specs",
-          "sha256": "5da66cd31fe13186fa22dc284ab325b8e503ee2d8b107011c782abd09653e36d",
+          "sha256": "900ea64365a636cc56a1ee3d9ba428cf70cac13e968b11ec8c42f87385688580",
           "requestSha256": null
         },
         "name": "ES S-AWC",
@@ -1490,7 +1830,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-phev/specs",
-          "sha256": "5da66cd31fe13186fa22dc284ab325b8e503ee2d8b107011c782abd09653e36d",
+          "sha256": "900ea64365a636cc56a1ee3d9ba428cf70cac13e968b11ec8c42f87385688580",
           "requestSha256": null
         },
         "name": "GT S-AWC",
@@ -1628,7 +1968,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-phev/specs",
-          "sha256": "5da66cd31fe13186fa22dc284ab325b8e503ee2d8b107011c782abd09653e36d",
+          "sha256": "900ea64365a636cc56a1ee3d9ba428cf70cac13e968b11ec8c42f87385688580",
           "requestSha256": null
         },
         "name": "GT PREMIUM S-AWC",
@@ -1766,7 +2106,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-phev/specs",
-          "sha256": "5da66cd31fe13186fa22dc284ab325b8e503ee2d8b107011c782abd09653e36d",
+          "sha256": "900ea64365a636cc56a1ee3d9ba428cf70cac13e968b11ec8c42f87385688580",
           "requestSha256": null
         },
         "name": "GT NOIR S-AWC",
@@ -1905,7 +2245,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-phev/specs",
-          "sha256": "5da66cd31fe13186fa22dc284ab325b8e503ee2d8b107011c782abd09653e36d",
+          "sha256": "900ea64365a636cc56a1ee3d9ba428cf70cac13e968b11ec8c42f87385688580",
           "requestSha256": null
         },
         "name": "LE S-AWC",
@@ -2044,7 +2384,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-phev/specs",
-          "sha256": "5da66cd31fe13186fa22dc284ab325b8e503ee2d8b107011c782abd09653e36d",
+          "sha256": "900ea64365a636cc56a1ee3d9ba428cf70cac13e968b11ec8c42f87385688580",
           "requestSha256": null
         },
         "name": "SEL S-AWC",
@@ -2182,7 +2522,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/outlander-phev/specs",
-          "sha256": "5da66cd31fe13186fa22dc284ab325b8e503ee2d8b107011c782abd09653e36d",
+          "sha256": "900ea64365a636cc56a1ee3d9ba428cf70cac13e968b11ec8c42f87385688580",
           "requestSha256": null
         },
         "name": "SE S-AWC",
@@ -2322,7 +2662,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/eclipse-sportback/specs",
-          "sha256": "568f2e31cb846d73fcdfb0f497d558245d24ca853a8eeac36aa03caedb8aa2a1",
+          "sha256": "da67cfa57363b1502232f61889c2d9cf354ee816a8e2bf17ffa8b0e9f4b54a85",
           "requestSha256": null
         },
         "name": "EV",
@@ -2443,7 +2783,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/eclipse-sportback/specs",
-          "sha256": "568f2e31cb846d73fcdfb0f497d558245d24ca853a8eeac36aa03caedb8aa2a1",
+          "sha256": "da67cfa57363b1502232f61889c2d9cf354ee816a8e2bf17ffa8b0e9f4b54a85",
           "requestSha256": null
         },
         "name": "EV Tech Pkg",
@@ -2526,205 +2866,6 @@
       "specificationGap": null
     },
     {
-      "modelKey": "NS/2025",
-      "model": {
-        "id": "13226",
-        "code": "GK1WXTJUZL3M-NA_C51",
-        "name": "ES S-AWC",
-        "year": 2025,
-        "trimLine": "ES S-AWC",
-        "sortOrder": "1",
-        "price": {
-          "label": "From",
-          "value": 29398,
-          "baseValue": 29398,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Super All-Wheel Control (S-AWC) with Drive Mode Selector",
-          "18” Alloy Wheels",
-          "Automatic Climate Control",
-          "Heated Front Seats",
-          "Android Auto & Apple CarPlay"
-        ],
-        "engineCode": "4B40",
-        "engineSize": "1.5L 4 CYLINDER TURBO",
-        "engineType": "1.5L 4 CYLINDER TURBO",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "NS/2025",
-      "model": {
-        "id": "13227",
-        "code": "GK1WXTXUZL3M-NA_C52",
-        "name": "SE S-AWC",
-        "year": 2025,
-        "trimLine": "SE S-AWC",
-        "sortOrder": "2",
-        "price": {
-          "label": "From",
-          "value": 32898,
-          "baseValue": 32898,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the equipment of the ES S-AWC, plus:",
-          "Heated Steering Wheel",
-          "Dual-Zone Automatic Climate Control",
-          "FAST-Key Keyless Entry",
-          "Hands-Free Power Liftgate with Adjustable Height",
-          "Heated & Power-Folding Side-View Mirrors with Integrated Turn Signal Light"
-        ],
-        "engineCode": "4B40",
-        "engineSize": "1.5L 4 CYLINDER TURBO",
-        "engineType": "1.5L 4 CYLINDER TURBO",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "NS/2025",
-      "model": {
-        "id": "13228",
-        "code": "GK1WXTXUZL3M-NA_C53",
-        "name": "SEL S-AWC",
-        "year": 2025,
-        "trimLine": "SEL S-AWC",
-        "sortOrder": "3",
-        "price": {
-          "label": "From",
-          "value": 35698,
-          "baseValue": 35698,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the equipment of the SE S-AWC, plus:",
-          "Microsuede/Synthetic Leather Seats",
-          "Heated 2nd Row Seats",
-          "Multi View Camera System (MVCS)",
-          "Head-Up Display (HUD)",
-          "Auto-Dimming Rearview Mirror with Homelink®"
-        ],
-        "engineCode": "4B40",
-        "engineSize": "1.5L 4 CYLINDER TURBO",
-        "engineType": "1.5L 4 CYLINDER TURBO",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "NS/2025",
-      "model": {
-        "id": "13229",
-        "code": "GK1WXTXUZL3M-NA_C54",
-        "name": "GT S-AWC",
-        "year": 2025,
-        "trimLine": "GT S-AWC",
-        "sortOrder": "5",
-        "price": {
-          "label": "From",
-          "value": 38498,
-          "baseValue": 38498,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the equipment of the SEL S-AWC, plus:",
-          "Power Panoramic Sunroof with Dual Sunshades",
-          "Leather-Appointed Seats",
-          "6-Way Power Driver’s Seat (Sliding, Reclining & Height Adjustable)",
-          "4-Way Power Front Passenger Seat",
-          "Mitsubishi Power Sound System with 8 Speakers"
-        ],
-        "engineCode": "4B40",
-        "engineSize": "1.5L 4 CYLINDER TURBO",
-        "engineType": "1.5L 4 CYLINDER TURBO",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "NS/2025",
-      "model": {
-        "id": "13230",
-        "code": "GK1WXTXUZL3M-NA_L51",
-        "name": "NOIR S-AWC",
-        "year": 2025,
-        "trimLine": "NOIR S-AWC",
-        "sortOrder": "4",
-        "price": {
-          "label": "From",
-          "value": 37998,
-          "baseValue": 37998,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes many of the features of the SEL S-AWC, excluding HUD, plus:",
-          "Power Panoramic Sunroof with Dual Sunshades",
-          "18” Black-Painted Alloy Wheels",
-          "Mitsubishi Power Sound System with 8 Speakers",
-          "Large Rear Spoiler (Black)",
-          "Aluminum Pedals"
-        ],
-        "engineCode": "4B40",
-        "engineSize": "1.5L 4 CYLINDER TURBO",
-        "engineType": "1.5L 4 CYLINDER TURBO",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
       "modelKey": "NS/2026",
       "model": {
         "id": "15277",
@@ -2763,7 +2904,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/eclipse-cross/specs",
-          "sha256": "d5ee7a1fc562ae3d52c90f7f9cfa0457cfc555c3ed2c9b572089e80e0a26dd34",
+          "sha256": "68b0e5a3ef75a9a0dcf2167dad17d144f7ecfba3561fb466c2b8d43b2c553521",
           "requestSha256": null
         },
         "name": "ES S-AWC",
@@ -2855,7 +2996,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/eclipse-cross/specs",
-          "sha256": "d5ee7a1fc562ae3d52c90f7f9cfa0457cfc555c3ed2c9b572089e80e0a26dd34",
+          "sha256": "68b0e5a3ef75a9a0dcf2167dad17d144f7ecfba3561fb466c2b8d43b2c553521",
           "requestSha256": null
         },
         "name": "SE S-AWC",
@@ -2947,7 +3088,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/eclipse-cross/specs",
-          "sha256": "d5ee7a1fc562ae3d52c90f7f9cfa0457cfc555c3ed2c9b572089e80e0a26dd34",
+          "sha256": "68b0e5a3ef75a9a0dcf2167dad17d144f7ecfba3561fb466c2b8d43b2c553521",
           "requestSha256": null
         },
         "name": "GT S-AWC",
@@ -3039,7 +3180,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/eclipse-cross/specs",
-          "sha256": "d5ee7a1fc562ae3d52c90f7f9cfa0457cfc555c3ed2c9b572089e80e0a26dd34",
+          "sha256": "68b0e5a3ef75a9a0dcf2167dad17d144f7ecfba3561fb466c2b8d43b2c553521",
           "requestSha256": null
         },
         "name": "NOIR S-AWC",
@@ -3092,770 +3233,6 @@
       "specificationGap": null
     },
     {
-      "modelKey": "ZC/2025",
-      "model": {
-        "id": "14849",
-        "code": "GA2WXTMHL3M-NA_C51",
-        "name": "ES FWD",
-        "year": 2025,
-        "trimLine": "ES FWD",
-        "sortOrder": "1",
-        "price": {
-          "label": "From",
-          "value": 24798,
-          "baseValue": 24798,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "2.0L model with CVT including the standard features below :",
-          "Automatic Climate Control ",
-          "Heated Front Seats",
-          "Android Auto™ & Apple CarPlay"
-        ],
-        "engineCode": "4B11",
-        "engineSize": "2.0L 4 CYLINDER",
-        "engineType": "2.0L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "FRONT WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "ZC/2025",
-      "model": {
-        "id": "14850",
-        "code": "GA2WXTMHZL3M-NA_C52",
-        "name": "ES AWC",
-        "year": 2025,
-        "trimLine": "ES AWC",
-        "sortOrder": "2",
-        "price": {
-          "label": "From",
-          "value": 26798,
-          "baseValue": 26798,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the features of the ES FWD plus:",
-          "All-Wheel Control (AWC) with Drive Mode Selector"
-        ],
-        "engineCode": "4B11",
-        "engineSize": "2.0L 4 CYLINDER",
-        "engineType": "2.0L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "ZC/2025",
-      "model": {
-        "id": "14851",
-        "code": "GA5WXTXHZL3M-NA_C54",
-        "name": "SE AWC",
-        "year": 2025,
-        "trimLine": "SE AWC",
-        "sortOrder": "3",
-        "price": {
-          "label": "From",
-          "value": 28798,
-          "baseValue": 28798,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "2.4L engine and includes all the features of the ES AWC, plus:",
-          "Blind Spot Warning (BSW) ",
-          "Rear Cross Traffic Alert (RCTA) ",
-          "Premium Fabric Seats"
-        ],
-        "engineCode": "4B12",
-        "engineSize": "2.4L 4 CYLINDER",
-        "engineType": "2.4L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "ZC/2025",
-      "model": {
-        "id": "14852",
-        "code": "GA5WXTXHZL3M-NA_C55",
-        "name": "SEL AWC",
-        "year": 2025,
-        "trimLine": "SEL AWC",
-        "sortOrder": "4",
-        "price": {
-          "label": "From",
-          "value": 31298,
-          "baseValue": 31298,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the features of the SE AWC, plus:",
-          "18” Alloy Wheels",
-          "Microsuede/Synthetic Leather Seats",
-          "Heated Steering Wheel"
-        ],
-        "engineCode": "4B12",
-        "engineSize": "2.4L 4 CYLINDER",
-        "engineType": "2.4L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "ZC/2025",
-      "model": {
-        "id": "14853",
-        "code": "GA5WXTXHZL3M-NA_C56",
-        "name": "GT AWC",
-        "year": 2025,
-        "trimLine": "GT AWC",
-        "sortOrder": "6",
-        "price": {
-          "label": "From",
-          "value": 35798,
-          "baseValue": 35798,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the features of the SEL AWC, plus:",
-          "Panoramic Fixed Glass Sunroof with Sunshade",
-          "Leather-Appointed Seats",
-          "710-Watt Rockford Fosgate® Audio System with 9 Speakers"
-        ],
-        "engineCode": "4B12",
-        "engineSize": "2.4L 4 CYLINDER",
-        "engineType": "2.4L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "ZC/2025",
-      "model": {
-        "id": "14854",
-        "code": "GA5WXTXHZL3M-NA_L51",
-        "name": "NOIR AWC",
-        "year": 2025,
-        "trimLine": "NOIR AWC",
-        "sortOrder": "5",
-        "price": {
-          "label": "From",
-          "value": 32798,
-          "baseValue": 32798,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the features of the SEL AWC, plus:",
-          "18” Black-Painted Alloy Wheels",
-          "Panoramic Fixed Glass Sunroof with Sunshade",
-          "Red Interior Stitch Accents"
-        ],
-        "engineCode": "4B12",
-        "engineSize": "2.4L 4 CYLINDER",
-        "engineType": "2.4L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": null,
-      "specificationGap": "This model year appears in the new-inventory feed but is absent from the current build selector/specification routes. Exact historical technical fields and individual trim stock need review; another model year is not copied."
-    },
-    {
-      "modelKey": "ZC/2026",
-      "model": {
-        "id": "17134",
-        "code": "GA2WXTMHL3M-NA_C61",
-        "name": "ES FWD",
-        "year": 2026,
-        "trimLine": "ES FWD",
-        "sortOrder": "1",
-        "price": {
-          "label": "From",
-          "value": 24998,
-          "baseValue": 24998,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "2.0L model with CVT including the standard features below :",
-          "Automatic Climate Control ",
-          "Heated Front Seats",
-          "Android Auto™ & Apple CarPlay"
-        ],
-        "engineCode": "4B11",
-        "engineSize": "2.0L 4 CYLINDER",
-        "engineType": "2.0L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "FRONT WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": {
-        "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr-2026/specs",
-          "sha256": "db17c9605f04071dde121554428bbfde26e5d986712aae0a9bb44e7a69baafed",
-          "requestSha256": null
-        },
-        "name": "ES FWD",
-        "priceCad": 24998,
-        "fields": [
-          {
-            "category": "Performance & Handling",
-            "label": "Horsepower (HP @ RPM)",
-            "value": "148 @ 6000",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Fuel Economy",
-            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
-            "value": "9.7 / 7.8 / 8.8",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Length (mm / in)",
-            "value": "4365 / 171.9",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Width (mm / in)",
-            "value": "1810 / 71.3",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Height (mm / in)",
-            "value": "1645 / 64.8",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (behind front seat) (L / cu ft)",
-            "value": "1402 / 49.5",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (L / cu ft)",
-            "value": "614 / 21.7",
-            "unitOfMeasurement": null
-          }
-        ]
-      },
-      "specificationGap": null
-    },
-    {
-      "modelKey": "ZC/2026",
-      "model": {
-        "id": "17135",
-        "code": "GA2WXTMHZL3M-NA_C62",
-        "name": "ES AWC",
-        "year": 2026,
-        "trimLine": "ES AWC",
-        "sortOrder": "2",
-        "price": {
-          "label": "From",
-          "value": 26998,
-          "baseValue": 26998,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the features of the ES FWD plus:",
-          "All-Wheel Control (AWC) with Drive Mode Selector"
-        ],
-        "engineCode": "4B11",
-        "engineSize": "2.0L 4 CYLINDER",
-        "engineType": "2.0L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": {
-        "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr-2026/specs",
-          "sha256": "db17c9605f04071dde121554428bbfde26e5d986712aae0a9bb44e7a69baafed",
-          "requestSha256": null
-        },
-        "name": "ES AWC",
-        "priceCad": 26998,
-        "fields": [
-          {
-            "category": "Performance & Handling",
-            "label": "Horsepower (HP @ RPM)",
-            "value": "148 @ 6000",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Fuel Economy",
-            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
-            "value": "10.1 / 8.2 / 9.2",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Length (mm / in)",
-            "value": "4365 / 171.9",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Width (mm / in)",
-            "value": "1810 / 71.3",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Height (mm / in)",
-            "value": "1645 / 64.8",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (behind front seat) (L / cu ft)",
-            "value": "1402 / 49.5",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (L / cu ft)",
-            "value": "614 / 21.7",
-            "unitOfMeasurement": null
-          }
-        ]
-      },
-      "specificationGap": null
-    },
-    {
-      "modelKey": "ZC/2026",
-      "model": {
-        "id": "17136",
-        "code": "GA5WXTXHZL3M-NA_C64",
-        "name": "SE AWC",
-        "year": 2026,
-        "trimLine": "SE AWC",
-        "sortOrder": "3",
-        "price": {
-          "label": "From",
-          "value": 28998,
-          "baseValue": 28998,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "2.4L engine and includes all the features of the ES AWC, plus:",
-          "Blind Spot Warning (BSW) ",
-          "Rear Cross Traffic Alert (RCTA) ",
-          "Premium Fabric Seats"
-        ],
-        "engineCode": "4B12",
-        "engineSize": "2.4L 4 CYLINDER",
-        "engineType": "2.4L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": {
-        "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr-2026/specs",
-          "sha256": "db17c9605f04071dde121554428bbfde26e5d986712aae0a9bb44e7a69baafed",
-          "requestSha256": null
-        },
-        "name": "SE AWC",
-        "priceCad": 28998,
-        "fields": [
-          {
-            "category": "Performance & Handling",
-            "label": "Horsepower (HP @ RPM)",
-            "value": "168 @ 6000",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Fuel Economy",
-            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
-            "value": "10.3 / 8.3 / 9.4",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Length (mm / in)",
-            "value": "4365 / 171.9",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Width (mm / in)",
-            "value": "1810 / 71.3",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Height (mm / in)",
-            "value": "1645 / 64.8",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (behind front seat) (L / cu ft)",
-            "value": "1402 / 49.5",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (L / cu ft)",
-            "value": "614 / 21.7",
-            "unitOfMeasurement": null
-          }
-        ]
-      },
-      "specificationGap": null
-    },
-    {
-      "modelKey": "ZC/2026",
-      "model": {
-        "id": "17137",
-        "code": "GA5WXTXHZL3M-NA_C65",
-        "name": "SEL AWC",
-        "year": 2026,
-        "trimLine": "SEL AWC",
-        "sortOrder": "4",
-        "price": {
-          "label": "From",
-          "value": 31498,
-          "baseValue": 31498,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the features of the SE AWC, plus:",
-          "18” Alloy Wheels",
-          "Microsuede/Synthetic Leather Seats",
-          "Heated Steering Wheel"
-        ],
-        "engineCode": "4B12",
-        "engineSize": "2.4L 4 CYLINDER",
-        "engineType": "2.4L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": {
-        "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr-2026/specs",
-          "sha256": "db17c9605f04071dde121554428bbfde26e5d986712aae0a9bb44e7a69baafed",
-          "requestSha256": null
-        },
-        "name": "SEL AWC",
-        "priceCad": 31498,
-        "fields": [
-          {
-            "category": "Performance & Handling",
-            "label": "Horsepower (HP @ RPM)",
-            "value": "168 @ 6000",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Fuel Economy",
-            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
-            "value": "10.3 / 8.3 / 9.4",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Length (mm / in)",
-            "value": "4365 / 171.9",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Width (mm / in)",
-            "value": "1810 / 71.3",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Height (mm / in)",
-            "value": "1645 / 64.8",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (behind front seat) (L / cu ft)",
-            "value": "1402 / 49.5",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (L / cu ft)",
-            "value": "614 / 21.7",
-            "unitOfMeasurement": null
-          }
-        ]
-      },
-      "specificationGap": null
-    },
-    {
-      "modelKey": "ZC/2026",
-      "model": {
-        "id": "17138",
-        "code": "GA5WXTXHZL3M-NA_C66",
-        "name": "GT AWC",
-        "year": 2026,
-        "trimLine": "GT AWC",
-        "sortOrder": "6",
-        "price": {
-          "label": "From",
-          "value": 35998,
-          "baseValue": 35998,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the features of the SEL AWC, plus:",
-          "Panoramic Fixed Glass Sunroof with Sunshade",
-          "Leather-Appointed Seats",
-          "710-Watt Rockford Fosgate® Audio System with 9 Speakers"
-        ],
-        "engineCode": "4B12",
-        "engineSize": "2.4L 4 CYLINDER",
-        "engineType": "2.4L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": {
-        "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr-2026/specs",
-          "sha256": "db17c9605f04071dde121554428bbfde26e5d986712aae0a9bb44e7a69baafed",
-          "requestSha256": null
-        },
-        "name": "GT AWC",
-        "priceCad": 35998,
-        "fields": [
-          {
-            "category": "Performance & Handling",
-            "label": "Horsepower (HP @ RPM)",
-            "value": "168 @ 6000",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Fuel Economy",
-            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
-            "value": "10.3 / 8.3 / 9.4",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Length (mm / in)",
-            "value": "4365 / 171.9",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Width (mm / in)",
-            "value": "1810 / 71.3",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Height (mm / in)",
-            "value": "1645 / 64.8",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (behind front seat) (L / cu ft)",
-            "value": "1382 / 48.8",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (L / cu ft)",
-            "value": "569 / 20.1",
-            "unitOfMeasurement": null
-          }
-        ]
-      },
-      "specificationGap": null
-    },
-    {
-      "modelKey": "ZC/2026",
-      "model": {
-        "id": "17139",
-        "code": "GA5WXTXHZL3M-NA_L61",
-        "name": "NOIR AWC",
-        "year": 2026,
-        "trimLine": "NOIR AWC",
-        "sortOrder": "5",
-        "price": {
-          "label": "From",
-          "value": 32998,
-          "baseValue": 32998,
-          "displayValue": "From ###,###.##",
-          "fees": []
-        },
-        "allInPrice": null,
-        "description": null,
-        "descriptionList": [
-          "Includes all the features of the SEL AWC, plus:",
-          "18” Black-Painted Alloy Wheels",
-          "Panoramic Fixed Glass Sunroof with Sunshade",
-          "Red Interior Stitch Accents"
-        ],
-        "engineCode": "4B12",
-        "engineSize": "2.4L 4 CYLINDER",
-        "engineType": "2.4L 4 CYLINDER",
-        "fuelType": "Unleaded",
-        "transmissionType": "CVT",
-        "transmissionCode": "",
-        "transmissionDescription": "CVT",
-        "drivetrain": "ALL-WHEEL DRIVE",
-        "seats": 5,
-        "doors": 5
-      },
-      "specification": {
-        "source": {
-          "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr-2026/specs",
-          "sha256": "db17c9605f04071dde121554428bbfde26e5d986712aae0a9bb44e7a69baafed",
-          "requestSha256": null
-        },
-        "name": "NOIR AWC",
-        "priceCad": 32998,
-        "fields": [
-          {
-            "category": "Performance & Handling",
-            "label": "Horsepower (HP @ RPM)",
-            "value": "168 @ 6000",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Fuel Economy",
-            "label": "Estimated Consumption - City/Highway/Combined (L / 100 km)",
-            "value": "10.3 / 8.3 / 9.4",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Length (mm / in)",
-            "value": "4365 / 171.9",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Width (mm / in)",
-            "value": "1810 / 71.3",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Exterior Dimensions",
-            "label": "Height (mm / in)",
-            "value": "1645 / 64.8",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (behind front seat) (L / cu ft)",
-            "value": "1382 / 48.8",
-            "unitOfMeasurement": null
-          },
-          {
-            "category": "Weights & Capacities",
-            "label": "Cargo volume (L / cu ft)",
-            "value": "614 / 21.7",
-            "unitOfMeasurement": null
-          }
-        ]
-      },
-      "specificationGap": null
-    },
-    {
       "modelKey": "ZC/2027",
       "model": {
         "id": "22394",
@@ -3893,7 +3270,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr/specs",
-          "sha256": "b93f1c3840d6941ece205422b252dc7135da210df0106236bcd6198b8e673085",
+          "sha256": "596dffeb16f52177ea84f690a0d4ef92b22672acfb4fabbda456d8d8534e3d38",
           "requestSha256": null
         },
         "name": "ES FWD",
@@ -3981,7 +3358,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr/specs",
-          "sha256": "b93f1c3840d6941ece205422b252dc7135da210df0106236bcd6198b8e673085",
+          "sha256": "596dffeb16f52177ea84f690a0d4ef92b22672acfb4fabbda456d8d8534e3d38",
           "requestSha256": null
         },
         "name": "ES AWC",
@@ -4072,7 +3449,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr/specs",
-          "sha256": "b93f1c3840d6941ece205422b252dc7135da210df0106236bcd6198b8e673085",
+          "sha256": "596dffeb16f52177ea84f690a0d4ef92b22672acfb4fabbda456d8d8534e3d38",
           "requestSha256": null
         },
         "name": "SE AWC",
@@ -4161,7 +3538,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr/specs",
-          "sha256": "b93f1c3840d6941ece205422b252dc7135da210df0106236bcd6198b8e673085",
+          "sha256": "596dffeb16f52177ea84f690a0d4ef92b22672acfb4fabbda456d8d8534e3d38",
           "requestSha256": null
         },
         "name": "SEL AWC",
@@ -4250,7 +3627,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr/specs",
-          "sha256": "b93f1c3840d6941ece205422b252dc7135da210df0106236bcd6198b8e673085",
+          "sha256": "596dffeb16f52177ea84f690a0d4ef92b22672acfb4fabbda456d8d8534e3d38",
           "requestSha256": null
         },
         "name": "GT AWC",
@@ -4340,7 +3717,7 @@
       "specification": {
         "source": {
           "url": "https://www.mitsubishi-motors.ca/en/vehicles/rvr/specs",
-          "sha256": "b93f1c3840d6941ece205422b252dc7135da210df0106236bcd6198b8e673085",
+          "sha256": "596dffeb16f52177ea84f690a0d4ef92b22672acfb4fabbda456d8d8534e3d38",
           "requestSha256": null
         },
         "name": "NOIR AWC",
@@ -4397,8 +3774,8 @@
     {
       "reference": {
         "year": 2027,
-        "model": "Outlander",
-        "num_items": 26,
+        "model": "Outlander PHEV",
+        "num_items": 0,
         "make": "Mitsubishi",
         "vehicle_condition": "New",
         "is_used": false,
@@ -4406,8 +3783,8 @@
       },
       "source": {
         "url": "https://www-graphql.prod.mipulse.co/prod/graphql",
-        "sha256": "7961a76a52cdb9833344189cd650dca33884ad84a1f5a40e6401ba342785ee07",
-        "requestSha256": "be8c7e598f0e0365925a1861745a7f9e3d133529acd21292da07b07ccfcf1a01"
+        "sha256": "d75be43fca835720002afb6e9bd7f6ae458df784f3a080dcb664e5226595fc53",
+        "requestSha256": "8b27b1e0bfbdd17f79a8b2ea6a970ba5cc5e86fba9e26ec3e4ec962fa9d5895f"
       },
       "reason": "The new-inventory feed lists this model year, but the exact Canadian factory query failed: Mitsubishi model query failed: Vehicle not found. Retail identities/prices/stock require reconciliation; no other year is substituted."
     }

@@ -8,6 +8,10 @@ import {
   porscheReceiptSchema,
   porscheLineup,
   porscheFactory,
+  porscheEquipment,
+  porscheOffersRearSeats,
+  porscheOptionModelUrl,
+  porscheRearSeatUrl,
   porscheDetail,
   porscheProfileKey,
   porscheSelectionUrl,
@@ -91,7 +95,16 @@ for (const reference of models) {
   const response = await capture(reference.builderUrl);
   if (!response.text.includes(`/public/${porscheClients[0]!.file}`))
     throw new Error('Porsche builder no longer links the reviewed selection client.');
-  const initial = { source: response.source, data: porscheFactory(response.text, reference) },
+  const optionModel = await capture(porscheOptionModelUrl(reference.code)),
+    rearSeat = porscheOffersRearSeats(optionModel.text)
+      ? await capture(porscheRearSeatUrl(reference.code))
+      : null,
+    equipment = porscheEquipment(optionModel.text, rearSeat?.text ?? null);
+  const initial = {
+      source: response.source,
+      equipmentSources: [optionModel.source, ...(rearSeat ? [rearSeat.source] : [])],
+      data: porscheFactory(response.text, reference, equipment),
+    },
     profiles: PorscheSnapshot['models'][number]['profiles'] = [];
   if (initial.data.transmission)
     profiles.push({
@@ -108,7 +121,7 @@ for (const reference of models) {
   ) {
     const url = porscheSelectionUrl(parent, optionId, replacedId),
       response = await capture(url),
-      data = porscheFactory(response.text, reference);
+      data = porscheFactory(response.text, reference, equipment);
     if (!response.text.includes(`/public/${porscheClients[0]!.file}`))
       throw new Error('Porsche selected page changed its reviewed native client.');
     if (

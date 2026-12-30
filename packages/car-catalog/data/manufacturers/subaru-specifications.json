@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-10-27T22:19:44.576Z",
+  "retrievedAt": "2026-12-30T09:00:58.398Z",
   "models": [
     {
       "model": "Forester",
@@ -9,7 +9,7 @@
       "source": {
         "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26168&ModelYear=2026",
         "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26168&Range=Forester&ModelYear=2026",
-        "sha256": "d6e8d0ad81b283e4155f162ff841f9d13000f2d8d8c63ec00a73372aee4bb892"
+        "sha256": "aa4bf6f08bdae6c811c7f0a56d0d90f8bfa2af92a030fac8ea8ac7e0bf13aadf"
       },
       "trims": [
         { "manufacturerId": 1562, "name": "Convenience", "modelCode": "TJACP" },
@@ -43,7 +43,7 @@
           ]
         },
         {
-          "label": "Engine: 194-hp, 2.5-L Direct Injection, SUBARU Hybrid",
+          "label": "Engine: 194-hp, 2.5-L Direct Injection, SUBARU BOXER Hybrid",
           "cells": [
             { "manufacturerId": 1562, "value": "", "status": "N" },
             { "manufacturerId": 1563, "value": "", "status": "N" },
@@ -54,7 +54,7 @@
           ]
         },
         {
-          "label": "Engine: Atkinson cycle",
+          "label": "Engine: Atkinson-cycle",
           "cells": [
             { "manufacturerId": 1562, "value": "", "status": "N" },
             { "manufacturerId": 1563, "value": "", "status": "N" },
@@ -254,415 +254,13 @@
       ]
     },
     {
-      "model": "Impreza",
-      "year": 2026,
-      "title": "Specifications - 2026 Impreza - Subaru Canada",
-      "source": {
-        "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26281&ModelYear=2026",
-        "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26281&Range=Impreza&ModelYear=2026",
-        "sha256": "8bbaed51dbaaadd74fcb249b0bbd4c6cc8120640d87e4ef49dd0da6698608674"
-      },
-      "trims": [
-        { "manufacturerId": 1579, "name": "Convenience 5-door", "modelCode": "TGACP" },
-        { "manufacturerId": 1580, "name": "Touring 5-door", "modelCode": "TGATP" },
-        { "manufacturerId": 1581, "name": "RS 5-door", "modelCode": "TGARS" }
-      ],
-      "rows": [
-        {
-          "label": "Engine layout: Horizontally-opposed, 4-cylinder",
-          "cells": [
-            { "manufacturerId": 1579, "value": "", "status": "S" },
-            { "manufacturerId": 1580, "value": "", "status": "S" },
-            { "manufacturerId": 1581, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Engine: 152-hp, 2.0-L Direct Injection, SUBARU BOXER",
-          "cells": [
-            { "manufacturerId": 1579, "value": "", "status": "S" },
-            { "manufacturerId": 1580, "value": "", "status": "S" },
-            { "manufacturerId": 1581, "value": "", "status": "N" }
-          ]
-        },
-        {
-          "label": "Engine: 182-hp, 2.5-L Direct Injection, SUBARU BOXER",
-          "cells": [
-            { "manufacturerId": 1579, "value": "", "status": "N" },
-            { "manufacturerId": 1580, "value": "", "status": "N" },
-            { "manufacturerId": 1581, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Output (max): 152 hp @ 6,000 rpm",
-          "cells": [
-            { "manufacturerId": 1579, "value": "", "status": "S" },
-            { "manufacturerId": 1580, "value": "", "status": "S" },
-            { "manufacturerId": 1581, "value": "", "status": "N" }
-          ]
-        },
-        {
-          "label": "Output (max): 182 hp @ 5,800 rpm",
-          "cells": [
-            { "manufacturerId": 1579, "value": "", "status": "N" },
-            { "manufacturerId": 1580, "value": "", "status": "N" },
-            { "manufacturerId": 1581, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Drivetrain: Subaru Symmetrical Full-Time All-wheel Drive system (AWD)",
-          "cells": [
-            { "manufacturerId": 1579, "value": "", "status": "S" },
-            { "manufacturerId": 1580, "value": "", "status": "S" },
-            { "manufacturerId": 1581, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Transmission: Lineartronic CVT",
-          "cells": [
-            { "manufacturerId": 1579, "value": "", "status": "S" },
-            { "manufacturerId": 1580, "value": "", "status": "S" },
-            { "manufacturerId": 1581, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Cargo volume (L): Seats folded",
-          "cells": [
-            { "manufacturerId": 1579, "value": "1,586", "status": null },
-            { "manufacturerId": 1580, "value": "1,586", "status": null },
-            { "manufacturerId": 1581, "value": "1,586", "status": null }
-          ]
-        },
-        {
-          "label": "Cargo volume (L): Seats up",
-          "cells": [
-            { "manufacturerId": 1579, "value": "578", "status": null },
-            { "manufacturerId": 1580, "value": "578", "status": null },
-            { "manufacturerId": 1581, "value": "578", "status": null }
-          ]
-        },
-        {
-          "label": "Height (mm)",
-          "cells": [
-            { "manufacturerId": 1579, "value": "1,480", "status": null },
-            { "manufacturerId": 1580, "value": "1,480", "status": null },
-            { "manufacturerId": 1581, "value": "1,480", "status": null }
-          ]
-        },
-        {
-          "label": "Length (mm)",
-          "cells": [
-            { "manufacturerId": 1579, "value": "4,475", "status": null },
-            { "manufacturerId": 1580, "value": "4,475", "status": null },
-            { "manufacturerId": 1581, "value": "4,475", "status": null }
-          ]
-        },
-        {
-          "label": "Width (mm): Body",
-          "cells": [
-            { "manufacturerId": 1579, "value": "1,780", "status": null },
-            { "manufacturerId": 1580, "value": "1,780", "status": null },
-            { "manufacturerId": 1581, "value": "1,780", "status": null }
-          ]
-        },
-        {
-          "label": "Automatic transmission (City) (Imperial MPG)",
-          "cells": [
-            { "manufacturerId": 1579, "value": "32", "status": null },
-            { "manufacturerId": 1580, "value": "32", "status": null },
-            { "manufacturerId": 1581, "value": "31", "status": null }
-          ]
-        },
-        {
-          "label": "Automatic transmission (City) (L/100 km)",
-          "cells": [
-            { "manufacturerId": 1579, "value": "8.8", "status": null },
-            { "manufacturerId": 1580, "value": "8.8", "status": null },
-            { "manufacturerId": 1581, "value": "9.0", "status": null }
-          ]
-        },
-        {
-          "label": "Automatic transmission (Hwy) (Imperial MPG)",
-          "cells": [
-            { "manufacturerId": 1579, "value": "41", "status": null },
-            { "manufacturerId": 1580, "value": "41", "status": null },
-            { "manufacturerId": 1581, "value": "39", "status": null }
-          ]
-        },
-        {
-          "label": "Automatic transmission (Hwy) (L/100 km)",
-          "cells": [
-            { "manufacturerId": 1579, "value": "6.9", "status": null },
-            { "manufacturerId": 1580, "value": "6.9", "status": null },
-            { "manufacturerId": 1581, "value": "7.2", "status": null }
-          ]
-        },
-        {
-          "label": "Headroom (mm): Front",
-          "cells": [
-            { "manufacturerId": 1579, "value": "1,010", "status": null },
-            { "manufacturerId": 1580, "value": "1,010", "status": null },
-            { "manufacturerId": 1581, "value": "984", "status": null }
-          ]
-        },
-        {
-          "label": "Headroom (mm): Rear",
-          "cells": [
-            { "manufacturerId": 1579, "value": "965", "status": null },
-            { "manufacturerId": 1580, "value": "965", "status": null },
-            { "manufacturerId": 1581, "value": "965", "status": null }
-          ]
-        },
-        {
-          "label": "Legroom (mm): Front",
-          "cells": [
-            { "manufacturerId": 1579, "value": "1,089", "status": null },
-            { "manufacturerId": 1580, "value": "1,089", "status": null },
-            { "manufacturerId": 1581, "value": "1,089", "status": null }
-          ]
-        },
-        {
-          "label": "Legroom (mm): Rear",
-          "cells": [
-            { "manufacturerId": 1579, "value": "926", "status": null },
-            { "manufacturerId": 1580, "value": "926", "status": null },
-            { "manufacturerId": 1581, "value": "926", "status": null }
-          ]
-        }
-      ]
-    },
-    {
-      "model": "Outback",
-      "year": 2026,
-      "title": "Specifications - 2026 Outback - Subaru Canada",
-      "source": {
-        "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25921&ModelYear=2026",
-        "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25921&Range=Outback&ModelYear=2026",
-        "sha256": "84e7359ce2bc3f6548179a7c7a579f8835ad73cee7151d85883e3cc85b4cdf57"
-      },
-      "trims": [
-        { "manufacturerId": 1582, "name": "Touring", "modelCode": "TDATP" },
-        { "manufacturerId": 1583, "name": "Limited XT", "modelCode": "TDALX" },
-        { "manufacturerId": 1584, "name": "Wilderness", "modelCode": "TDAWX" },
-        { "manufacturerId": 1585, "name": "Premier XT", "modelCode": "TDAPX" }
-      ],
-      "rows": [
-        {
-          "label": "Engine layout: Horizontally-opposed, 4-cylinder",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "N" },
-            { "manufacturerId": 1583, "value": "", "status": "S" },
-            { "manufacturerId": 1584, "value": "", "status": "S" },
-            { "manufacturerId": 1585, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Engine: 180-hp, 2.5-L Direct Injection, SUBARU BOXER",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "S" },
-            { "manufacturerId": 1583, "value": "", "status": "N" },
-            { "manufacturerId": 1584, "value": "", "status": "N" },
-            { "manufacturerId": 1585, "value": "", "status": "N" }
-          ]
-        },
-        {
-          "label": "Engine: 260-hp, 2.4-L Turbocharged Direct Injection, SUBARU BOXER",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "N" },
-            { "manufacturerId": 1583, "value": "", "status": "S" },
-            { "manufacturerId": 1584, "value": "", "status": "S" },
-            { "manufacturerId": 1585, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Horsepower (peak) (hp): 180",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "S" },
-            { "manufacturerId": 1583, "value": "", "status": "N" },
-            { "manufacturerId": 1584, "value": "", "status": "N" },
-            { "manufacturerId": 1585, "value": "", "status": "N" }
-          ]
-        },
-        {
-          "label": "Horsepower (peak) (hp): 260",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "N" },
-            { "manufacturerId": 1583, "value": "", "status": "S" },
-            { "manufacturerId": 1584, "value": "", "status": "S" },
-            { "manufacturerId": 1585, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Output (max): 180 hp @ 5,800 rpm",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "S" },
-            { "manufacturerId": 1583, "value": "", "status": "N" },
-            { "manufacturerId": 1584, "value": "", "status": "N" },
-            { "manufacturerId": 1585, "value": "", "status": "N" }
-          ]
-        },
-        {
-          "label": "Output (max): 260 hp @ 5,600 rpm",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "N" },
-            { "manufacturerId": 1583, "value": "", "status": "S" },
-            { "manufacturerId": 1584, "value": "", "status": "S" },
-            { "manufacturerId": 1585, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Drivetrain: Short ratio transfer and rear differential gearing",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "N" },
-            { "manufacturerId": 1583, "value": "", "status": "N" },
-            { "manufacturerId": 1584, "value": "", "status": "S" },
-            { "manufacturerId": 1585, "value": "", "status": "N" }
-          ]
-        },
-        {
-          "label": "Drivetrain: Subaru Symmetrical Full-Time All-wheel Drive system (AWD)",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "S" },
-            { "manufacturerId": 1583, "value": "", "status": "S" },
-            { "manufacturerId": 1584, "value": "", "status": "S" },
-            { "manufacturerId": 1585, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Transmission: High-torque Lineartronic CVT",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "N" },
-            { "manufacturerId": 1583, "value": "", "status": "S" },
-            { "manufacturerId": 1584, "value": "", "status": "S" },
-            { "manufacturerId": 1585, "value": "", "status": "S" }
-          ]
-        },
-        {
-          "label": "Transmission: Lineartronic CVT",
-          "cells": [
-            { "manufacturerId": 1582, "value": "", "status": "S" },
-            { "manufacturerId": 1583, "value": "", "status": "N" },
-            { "manufacturerId": 1584, "value": "", "status": "N" },
-            { "manufacturerId": 1585, "value": "", "status": "N" }
-          ]
-        },
-        {
-          "label": "Cargo volume (L): Seats folded",
-          "cells": [
-            { "manufacturerId": 1582, "value": "2,280", "status": null },
-            { "manufacturerId": 1583, "value": "2,280", "status": null },
-            { "manufacturerId": 1584, "value": "2,280", "status": null },
-            { "manufacturerId": 1585, "value": "2,280", "status": null }
-          ]
-        },
-        {
-          "label": "Cargo volume (L): Seats up",
-          "cells": [
-            { "manufacturerId": 1582, "value": "980", "status": null },
-            { "manufacturerId": 1583, "value": "980", "status": null },
-            { "manufacturerId": 1584, "value": "980", "status": null },
-            { "manufacturerId": 1585, "value": "980", "status": null }
-          ]
-        },
-        {
-          "label": "Length (mm)",
-          "cells": [
-            { "manufacturerId": 1582, "value": "4,870", "status": null },
-            { "manufacturerId": 1583, "value": "4,870", "status": null },
-            { "manufacturerId": 1584, "value": "4,870", "status": null },
-            { "manufacturerId": 1585, "value": "4,870", "status": null }
-          ]
-        },
-        {
-          "label": "Width (mm): Body",
-          "cells": [
-            { "manufacturerId": 1582, "value": "1,880", "status": null },
-            { "manufacturerId": 1583, "value": "1,880", "status": null },
-            { "manufacturerId": 1584, "value": "1,880", "status": null },
-            { "manufacturerId": 1585, "value": "1,880", "status": null }
-          ]
-        },
-        {
-          "label": "Automatic transmission (City) (Imperial MPG)",
-          "cells": [
-            { "manufacturerId": 1582, "value": "30", "status": null },
-            { "manufacturerId": 1583, "value": "26", "status": null },
-            { "manufacturerId": 1584, "value": "25", "status": null },
-            { "manufacturerId": 1585, "value": "26", "status": null }
-          ]
-        },
-        {
-          "label": "Automatic transmission (City) (L/100 km)",
-          "cells": [
-            { "manufacturerId": 1582, "value": "9.3", "status": null },
-            { "manufacturerId": 1583, "value": "11", "status": null },
-            { "manufacturerId": 1584, "value": "11.3", "status": null },
-            { "manufacturerId": 1585, "value": "11", "status": null }
-          ]
-        },
-        {
-          "label": "Automatic transmission (Hwy) (Imperial MPG)",
-          "cells": [
-            { "manufacturerId": 1582, "value": "38", "status": null },
-            { "manufacturerId": 1583, "value": "34", "status": null },
-            { "manufacturerId": 1584, "value": "32", "status": null },
-            { "manufacturerId": 1585, "value": "34", "status": null }
-          ]
-        },
-        {
-          "label": "Automatic transmission (Hwy) (L/100 km)",
-          "cells": [
-            { "manufacturerId": 1582, "value": "7.5", "status": null },
-            { "manufacturerId": 1583, "value": "8.3", "status": null },
-            { "manufacturerId": 1584, "value": "8.8", "status": null },
-            { "manufacturerId": 1585, "value": "8.3", "status": null }
-          ]
-        },
-        {
-          "label": "Headroom (mm): Front",
-          "cells": [
-            { "manufacturerId": 1582, "value": "1,020", "status": null },
-            { "manufacturerId": 1583, "value": "1,020", "status": null },
-            { "manufacturerId": 1584, "value": "1,020", "status": null },
-            { "manufacturerId": 1585, "value": "1,020", "status": null }
-          ]
-        },
-        {
-          "label": "Headroom (mm): Rear",
-          "cells": [
-            { "manufacturerId": 1582, "value": "1,029", "status": null },
-            { "manufacturerId": 1583, "value": "1,029", "status": null },
-            { "manufacturerId": 1584, "value": "1,029", "status": null },
-            { "manufacturerId": 1585, "value": "1,029", "status": null }
-          ]
-        },
-        {
-          "label": "Legroom (mm): Front",
-          "cells": [
-            { "manufacturerId": 1582, "value": "1,093", "status": null },
-            { "manufacturerId": 1583, "value": "1,093", "status": null },
-            { "manufacturerId": 1584, "value": "1,093", "status": null },
-            { "manufacturerId": 1585, "value": "1,093", "status": null }
-          ]
-        },
-        {
-          "label": "Legroom (mm): Rear",
-          "cells": [
-            { "manufacturerId": 1582, "value": "1,004", "status": null },
-            { "manufacturerId": 1583, "value": "1,004", "status": null },
-            { "manufacturerId": 1584, "value": "1,004", "status": null },
-            { "manufacturerId": 1585, "value": "1,004", "status": null }
-          ]
-        }
-      ]
-    },
-    {
       "model": "WRX",
       "year": 2026,
       "title": "Specifications - 2026 WRX - Subaru Canada",
       "source": {
         "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26432&ModelYear=2026",
         "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26432&Range=WRX&ModelYear=2026",
-        "sha256": "3e0671427eb90503b8c9da670a57fc87df413189d9f5aabf216a1886ca52ff2b"
+        "sha256": "311a3fd7369f7d46be8836409299d1b436add83ad9ef9ec33ae1a5cbf2e7f3ad"
       },
       "trims": [
         { "manufacturerId": 1592, "name": "Sport", "modelCode": "TYMWS" },
@@ -895,13 +493,345 @@
       ]
     },
     {
+      "model": "Impreza",
+      "year": 2027,
+      "title": "Specifications - 2027 Impreza - Subaru Canada",
+      "source": {
+        "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26911&ModelYear=2027",
+        "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26911&Range=Impreza&ModelYear=2027",
+        "sha256": "2031c7180f9771b044b166ce80692c45f91bd9eb9f88b303029a2e43639c0a22"
+      },
+      "trims": [{ "manufacturerId": 1641, "name": "RS 5-door", "modelCode": "VGARS" }],
+      "rows": [
+        {
+          "label": "Engine layout: Horizontally-opposed, 4-cylinder",
+          "cells": [{ "manufacturerId": 1641, "value": "", "status": "S" }]
+        },
+        {
+          "label": "Engine: 180-hp, 2.5-L Direct Injection, SUBARU BOXER",
+          "cells": [{ "manufacturerId": 1641, "value": "", "status": "S" }]
+        },
+        {
+          "label": "Drivetrain: Subaru Symmetrical Full-Time All-wheel Drive system (AWD)",
+          "cells": [{ "manufacturerId": 1641, "value": "", "status": "S" }]
+        },
+        {
+          "label": "Transmission: Lineartronic CVT",
+          "cells": [{ "manufacturerId": 1641, "value": "", "status": "S" }]
+        },
+        {
+          "label": "Cargo volume (L): Seats folded",
+          "cells": [{ "manufacturerId": 1641, "value": "1,586", "status": null }]
+        },
+        {
+          "label": "Cargo volume (L): Seats up",
+          "cells": [{ "manufacturerId": 1641, "value": "578", "status": null }]
+        },
+        {
+          "label": "Height (mm)",
+          "cells": [{ "manufacturerId": 1641, "value": "1,480", "status": null }]
+        },
+        {
+          "label": "Length (mm)",
+          "cells": [{ "manufacturerId": 1641, "value": "4,475", "status": null }]
+        },
+        {
+          "label": "Width (mm): Body",
+          "cells": [{ "manufacturerId": 1641, "value": "1,780", "status": null }]
+        },
+        {
+          "label": "Automatic transmission (City) (Imperial MPG)",
+          "cells": [{ "manufacturerId": 1641, "value": "31", "status": null }]
+        },
+        {
+          "label": "Automatic transmission (City) (L/100 km)",
+          "cells": [{ "manufacturerId": 1641, "value": "9.0", "status": null }]
+        },
+        {
+          "label": "Automatic transmission (Hwy) (Imperial MPG)",
+          "cells": [{ "manufacturerId": 1641, "value": "39", "status": null }]
+        },
+        {
+          "label": "Automatic transmission (Hwy) (L/100 km)",
+          "cells": [{ "manufacturerId": 1641, "value": "7.2", "status": null }]
+        },
+        {
+          "label": "Headroom (mm): Front",
+          "cells": [{ "manufacturerId": 1641, "value": "984", "status": null }]
+        },
+        {
+          "label": "Headroom (mm): Rear",
+          "cells": [{ "manufacturerId": 1641, "value": "965", "status": null }]
+        },
+        {
+          "label": "Legroom (mm): Front",
+          "cells": [{ "manufacturerId": 1641, "value": "1,089", "status": null }]
+        },
+        {
+          "label": "Legroom (mm): Rear",
+          "cells": [{ "manufacturerId": 1641, "value": "926", "status": null }]
+        }
+      ]
+    },
+    {
+      "model": "Outback",
+      "year": 2027,
+      "title": "Specifications - 2027 Outback - Subaru Canada",
+      "source": {
+        "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26790&ModelYear=2027",
+        "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26790&Range=Outback&ModelYear=2027",
+        "sha256": "c3de63ba9de31a6f567176f140eedcdac335866883cfb00eaf21b9dda3c234f8"
+      },
+      "trims": [
+        { "manufacturerId": 1627, "name": "Convenience", "modelCode": "VDACP" },
+        { "manufacturerId": 1628, "name": "Touring", "modelCode": "VDATP" },
+        { "manufacturerId": 1629, "name": "Limited", "modelCode": "VDALP" },
+        { "manufacturerId": 1630, "name": "Limited XT", "modelCode": "VDALX" },
+        { "manufacturerId": 1631, "name": "Wilderness", "modelCode": "VDAWX" },
+        { "manufacturerId": 1632, "name": "Premier XT", "modelCode": "VDAPX" }
+      ],
+      "rows": [
+        {
+          "label": "Engine layout: Horizontally-opposed, 4-cylinder",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "S" },
+            { "manufacturerId": 1628, "value": "", "status": "S" },
+            { "manufacturerId": 1629, "value": "", "status": "S" },
+            { "manufacturerId": 1630, "value": "", "status": "S" },
+            { "manufacturerId": 1631, "value": "", "status": "S" },
+            { "manufacturerId": 1632, "value": "", "status": "S" }
+          ]
+        },
+        {
+          "label": "Engine: 180-hp, 2.5-L Direct Injection, SUBARU BOXER",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "S" },
+            { "manufacturerId": 1628, "value": "", "status": "S" },
+            { "manufacturerId": 1629, "value": "", "status": "S" },
+            { "manufacturerId": 1630, "value": "", "status": "N" },
+            { "manufacturerId": 1631, "value": "", "status": "N" },
+            { "manufacturerId": 1632, "value": "", "status": "N" }
+          ]
+        },
+        {
+          "label": "Engine: 260-hp, 2.4-L Turbocharged Direct Injection, SUBARU BOXER",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "N" },
+            { "manufacturerId": 1628, "value": "", "status": "N" },
+            { "manufacturerId": 1629, "value": "", "status": "N" },
+            { "manufacturerId": 1630, "value": "", "status": "S" },
+            { "manufacturerId": 1631, "value": "", "status": "S" },
+            { "manufacturerId": 1632, "value": "", "status": "S" }
+          ]
+        },
+        {
+          "label": "Horsepower (peak) (hp): 180",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "S" },
+            { "manufacturerId": 1628, "value": "", "status": "S" },
+            { "manufacturerId": 1629, "value": "", "status": "S" },
+            { "manufacturerId": 1630, "value": "", "status": "N" },
+            { "manufacturerId": 1631, "value": "", "status": "N" },
+            { "manufacturerId": 1632, "value": "", "status": "N" }
+          ]
+        },
+        {
+          "label": "Horsepower (peak) (hp): 260",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "N" },
+            { "manufacturerId": 1628, "value": "", "status": "N" },
+            { "manufacturerId": 1629, "value": "", "status": "N" },
+            { "manufacturerId": 1630, "value": "", "status": "S" },
+            { "manufacturerId": 1631, "value": "", "status": "S" },
+            { "manufacturerId": 1632, "value": "", "status": "S" }
+          ]
+        },
+        {
+          "label": "Output (max): 180 hp @ 5,800 rpm",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "S" },
+            { "manufacturerId": 1628, "value": "", "status": "S" },
+            { "manufacturerId": 1629, "value": "", "status": "S" },
+            { "manufacturerId": 1630, "value": "", "status": "N" },
+            { "manufacturerId": 1631, "value": "", "status": "N" },
+            { "manufacturerId": 1632, "value": "", "status": "N" }
+          ]
+        },
+        {
+          "label": "Output (max): 260 hp @ 5,600 rpm",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "N" },
+            { "manufacturerId": 1628, "value": "", "status": "N" },
+            { "manufacturerId": 1629, "value": "", "status": "N" },
+            { "manufacturerId": 1630, "value": "", "status": "S" },
+            { "manufacturerId": 1631, "value": "", "status": "S" },
+            { "manufacturerId": 1632, "value": "", "status": "S" }
+          ]
+        },
+        {
+          "label": "Drivetrain: Short ratio transfer and rear differential gearing",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "N" },
+            { "manufacturerId": 1628, "value": "", "status": "N" },
+            { "manufacturerId": 1629, "value": "", "status": "N" },
+            { "manufacturerId": 1630, "value": "", "status": "N" },
+            { "manufacturerId": 1631, "value": "", "status": "S" },
+            { "manufacturerId": 1632, "value": "", "status": "N" }
+          ]
+        },
+        {
+          "label": "Drivetrain: Subaru Symmetrical Full-Time All-wheel Drive system (AWD)",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "S" },
+            { "manufacturerId": 1628, "value": "", "status": "S" },
+            { "manufacturerId": 1629, "value": "", "status": "S" },
+            { "manufacturerId": 1630, "value": "", "status": "S" },
+            { "manufacturerId": 1631, "value": "", "status": "S" },
+            { "manufacturerId": 1632, "value": "", "status": "S" }
+          ]
+        },
+        {
+          "label": "Transmission: High-torque Lineartronic CVT",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "N" },
+            { "manufacturerId": 1628, "value": "", "status": "N" },
+            { "manufacturerId": 1629, "value": "", "status": "N" },
+            { "manufacturerId": 1630, "value": "", "status": "S" },
+            { "manufacturerId": 1631, "value": "", "status": "S" },
+            { "manufacturerId": 1632, "value": "", "status": "S" }
+          ]
+        },
+        {
+          "label": "Transmission: Lineartronic CVT",
+          "cells": [
+            { "manufacturerId": 1627, "value": "", "status": "S" },
+            { "manufacturerId": 1628, "value": "", "status": "S" },
+            { "manufacturerId": 1629, "value": "", "status": "S" },
+            { "manufacturerId": 1630, "value": "", "status": "N" },
+            { "manufacturerId": 1631, "value": "", "status": "N" },
+            { "manufacturerId": 1632, "value": "", "status": "N" }
+          ]
+        },
+        {
+          "label": "Cargo volume (L): Seats folded",
+          "cells": [
+            { "manufacturerId": 1627, "value": "2,280", "status": null },
+            { "manufacturerId": 1628, "value": "2,280", "status": null },
+            { "manufacturerId": 1629, "value": "2,280", "status": null },
+            { "manufacturerId": 1630, "value": "2,280", "status": null },
+            { "manufacturerId": 1631, "value": "2,280", "status": null },
+            { "manufacturerId": 1632, "value": "2,280", "status": null }
+          ]
+        },
+        {
+          "label": "Cargo volume (L): Seats up",
+          "cells": [
+            { "manufacturerId": 1627, "value": "980", "status": null },
+            { "manufacturerId": 1628, "value": "980", "status": null },
+            { "manufacturerId": 1629, "value": "980", "status": null },
+            { "manufacturerId": 1630, "value": "980", "status": null },
+            { "manufacturerId": 1631, "value": "980", "status": null },
+            { "manufacturerId": 1632, "value": "980", "status": null }
+          ]
+        },
+        {
+          "label": "Length (mm)",
+          "cells": [
+            { "manufacturerId": 1627, "value": "4,870", "status": null },
+            { "manufacturerId": 1628, "value": "4,870", "status": null },
+            { "manufacturerId": 1629, "value": "4,870", "status": null },
+            { "manufacturerId": 1630, "value": "4,870", "status": null },
+            { "manufacturerId": 1631, "value": "4,870", "status": null },
+            { "manufacturerId": 1632, "value": "4,870", "status": null }
+          ]
+        },
+        {
+          "label": "Width (mm): Body",
+          "cells": [
+            { "manufacturerId": 1627, "value": "1,880", "status": null },
+            { "manufacturerId": 1628, "value": "1,880", "status": null },
+            { "manufacturerId": 1629, "value": "1,880", "status": null },
+            { "manufacturerId": 1630, "value": "1,880", "status": null },
+            { "manufacturerId": 1631, "value": "1,880", "status": null },
+            { "manufacturerId": 1632, "value": "1,880", "status": null }
+          ]
+        },
+        {
+          "label": "Automatic transmission (City) (L/100 km)",
+          "cells": [
+            { "manufacturerId": 1627, "value": "9.3", "status": null },
+            { "manufacturerId": 1628, "value": "9.3", "status": null },
+            { "manufacturerId": 1629, "value": "9.3", "status": null },
+            { "manufacturerId": 1630, "value": "11", "status": null },
+            { "manufacturerId": 1631, "value": "11.3", "status": null },
+            { "manufacturerId": 1632, "value": "11", "status": null }
+          ]
+        },
+        {
+          "label": "Automatic transmission (Hwy) (L/100 km)",
+          "cells": [
+            { "manufacturerId": 1627, "value": "7.5", "status": null },
+            { "manufacturerId": 1628, "value": "7.5", "status": null },
+            { "manufacturerId": 1629, "value": "7.5", "status": null },
+            { "manufacturerId": 1630, "value": "8.3", "status": null },
+            { "manufacturerId": 1631, "value": "8.8", "status": null },
+            { "manufacturerId": 1632, "value": "8.3", "status": null }
+          ]
+        },
+        {
+          "label": "Headroom (mm): Front",
+          "cells": [
+            { "manufacturerId": 1627, "value": "1,020", "status": null },
+            { "manufacturerId": 1628, "value": "1,020", "status": null },
+            { "manufacturerId": 1629, "value": "1,020", "status": null },
+            { "manufacturerId": 1630, "value": "1,020", "status": null },
+            { "manufacturerId": 1631, "value": "1,020", "status": null },
+            { "manufacturerId": 1632, "value": "1,020", "status": null }
+          ]
+        },
+        {
+          "label": "Headroom (mm): Rear",
+          "cells": [
+            { "manufacturerId": 1627, "value": "1,029", "status": null },
+            { "manufacturerId": 1628, "value": "1,029", "status": null },
+            { "manufacturerId": 1629, "value": "1,029", "status": null },
+            { "manufacturerId": 1630, "value": "1,029", "status": null },
+            { "manufacturerId": 1631, "value": "1,029", "status": null },
+            { "manufacturerId": 1632, "value": "1,029", "status": null }
+          ]
+        },
+        {
+          "label": "Legroom (mm): Front",
+          "cells": [
+            { "manufacturerId": 1627, "value": "1,093", "status": null },
+            { "manufacturerId": 1628, "value": "1,093", "status": null },
+            { "manufacturerId": 1629, "value": "1,093", "status": null },
+            { "manufacturerId": 1630, "value": "1,093", "status": null },
+            { "manufacturerId": 1631, "value": "1,093", "status": null },
+            { "manufacturerId": 1632, "value": "1,093", "status": null }
+          ]
+        },
+        {
+          "label": "Legroom (mm): Rear",
+          "cells": [
+            { "manufacturerId": 1627, "value": "1,004", "status": null },
+            { "manufacturerId": 1628, "value": "1,004", "status": null },
+            { "manufacturerId": 1629, "value": "1,004", "status": null },
+            { "manufacturerId": 1630, "value": "1,004", "status": null },
+            { "manufacturerId": 1631, "value": "1,004", "status": null },
+            { "manufacturerId": 1632, "value": "1,004", "status": null }
+          ]
+        }
+      ]
+    },
+    {
       "model": "BRZ",
       "year": 2027,
       "title": "Specifications - 2027 BRZ - Subaru Canada",
       "source": {
         "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26729&ModelYear=2027",
         "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26729&Range=BRZ&ModelYear=2027",
-        "sha256": "6fffe8ea217a7881f2f465fd1b1bda7792df8f631aaa5d796dbc1828b9a84477"
+        "sha256": "ed9afedc3c7def3e8882595a606f4ea835bbd7c9ca96997122e8213c0ff2a6e3"
       },
       "trims": [
         { "manufacturerId": 1622, "name": "BRZ", "modelCode": "VVM00" },
@@ -1108,7 +1038,7 @@
       "source": {
         "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26859&ModelYear=2027",
         "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26859&Range=Crosstrek&ModelYear=2027",
-        "sha256": "1892fe3c6d452afac2db25b121cb042c5f9381ee11dc797b6b9d9fb1f595262f"
+        "sha256": "7e86d5943f542028efae4b15a2577b6873d9ceff3d91cdb02c62782bdc9babd1"
       },
       "trims": [
         { "manufacturerId": 1634, "name": "Convenience", "modelCode": "VXACP" },
@@ -1153,7 +1083,7 @@
           ]
         },
         {
-          "label": "Engine: Atkinson cycle",
+          "label": "Engine: Atkinson-cycle",
           "cells": [
             { "manufacturerId": 1634, "value": "", "status": "N" },
             { "manufacturerId": 1635, "value": "", "status": "N" },
@@ -1359,7 +1289,7 @@
       "source": {
         "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26625&ModelYear=2027",
         "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26625&Range=Solterra&ModelYear=2027",
-        "sha256": "8d885cefcebdb6a2c61d22f014c39fe46e0da0f9a98b62875b2d5e03859eb0b4"
+        "sha256": "5e40b8f05c40ad5a8c26860cef958f754a6e24a0a2797d5e2019159f14b20f05"
       },
       "trims": [
         { "manufacturerId": 1612, "name": "Touring", "modelCode": "VUEAT" },
@@ -1511,7 +1441,7 @@
       "source": {
         "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26677&ModelYear=2027",
         "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26677&Range=Trailseeker&ModelYear=2027",
-        "sha256": "e0d36d766a264a5d221eda036c6811cefd7fd8f537da5da95f42b2a770d8be99"
+        "sha256": "8b4edb1587b304dd0ae4da6ce66b45bdfc5c11bc2c8294e62618f0e24e96ce9f"
       },
       "trims": [
         { "manufacturerId": 1618, "name": "Touring", "modelCode": "V2EATP" },
@@ -1624,7 +1554,7 @@
       "source": {
         "url": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26573&ModelYear=2027",
         "responseUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26573&Range=Uncharted&ModelYear=2027",
-        "sha256": "3573e25db4bcc461648eb2b115066083cb504ba1484753d46fd057ba97b83814"
+        "sha256": "86445bbf30cd1903fdd07f7c5e0f4d0f0cf7ef97c5fbc906bae696262183d917"
       },
       "trims": [
         { "manufacturerId": 1606, "name": "FWD", "modelCode": "V4EFWD" },

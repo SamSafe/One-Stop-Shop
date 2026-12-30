@@ -91,7 +91,8 @@ describe('Aston Martin Canadian public listings', () => {
     expect(get('AM682').bodyStyle).toBe('Convertible');
     expect(get('AM578').facts.horsepower.value).toBe(690);
     expect(get('AM578').facts.seats.value).toBe(4);
-    expect(get('AM810').facts.seats.value).toBe(5);
+    // Aston's current DBX GT equipment text no longer states a seat count.
+    expect(get('AM810').facts.seats.value).toBeNull();
     expect(get('AM810').manufacturerConfiguration?.transmission).toBe('Nine-speed automatic');
     expect(get('AM003A').fuel).toBe('Plug-in hybrid');
     expect(get('AM003A').facts.horsepower.value).toBe(1064);

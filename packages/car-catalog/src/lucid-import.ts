@@ -15,9 +15,9 @@ export const lucidCpqUrl = (
 ) =>
   `https://ext.cpq.lucidmotors.com/cpq/configurator/${model === 'air' ? 'v2' : 'v1'}/en-ca/${model}/${year}/${kind}`;
 export const lucidSelectionClientUrl =
-  'https://lucidmotors.com/configurator/_next/static/chunks/7364-f726cc0e6a8cb4ba.js';
+  'https://lucidmotors.com/configurator/_next/static/chunks/46-6d8133161dfce5f0.js';
 export const lucidSelectionClientSha256 =
-  '2e351296be6ef416e6f0ad44d89464acb532673ee7e1d104f5ffc8a0d10ddd13';
+  'aedaec7e208036b1175b655e14dd0287cd6e53ee01d69c6726c143b54dd5c20a';
 export const lucidReceiptSchema = z.strictObject({
   url: z.url().refine((s) => {
     const u = new URL(s);

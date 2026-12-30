@@ -41,9 +41,7 @@ describe('Canadian Polestar exact factory and new-stock import', () => {
     ).toHaveLength(11);
     expect(snapshot.retailers).toHaveLength(6);
     expect(snapshot.inventories).toHaveLength(18);
-    expect(new Set(snapshot.stockVehicles.map((row) => row.modelYear))).toEqual(
-      new Set(['2026', '2027']),
-    );
+    expect(new Set(snapshot.stockVehicles.map((row) => row.modelYear))).toEqual(new Set(['2027']));
     expect(catalog.cars.find((car) => car.id === 'honda-cr-v-2026-lx-fwd')).toBeDefined();
   });
   it('rejects missing models, selected configurations, transitions and retailer groups', () => {
@@ -133,29 +131,31 @@ describe('Canadian Polestar exact factory and new-stock import', () => {
     expect(polestarUnit('21.1–21.7 kWh/100 km', 'kWh/100 km')).toBeNull();
   });
   it('retains older new-stock configurations without copying current-year technical fields', () => {
-    const old = snapshot.inventories
-      .flatMap((group) => polestarInventoryRecords(snapshot, group))
-      .find((row) => row.vehicle.modelYear === '2026')!;
+    // No 2026 stock remains, so an older year is checked on a relabelled vehicle.
+    const old = structuredClone(
+      snapshot.inventories
+        .flatMap((group) => polestarInventoryRecords(snapshot, group))
+        .find((row) => row.vehicle.techData?.engineBev_TotalHp === '272 hp')!,
+    );
+    old.vehicle.modelYear = '2026';
     const facts = polestarStockFacts(old);
     expect(facts.horsepower.value).toBe(272);
-    expect(facts.electricRangeKm.value).toBe(499);
+    expect(facts.horsepower.source).toContain('2026');
     expect(facts.lengthMm.value).toBeNull();
     expect(facts.rechargeHours.value).toBeNull();
     expect(facts.electricCombinedKwh100km.value).toBeNull();
-    const id = polestarRecordId(polestarStockIdentity(old.vehicle));
-    expect(catalog.cars.find((car) => car.id === id)).toMatchObject({
-      year: 2026,
-      availability: { status: 'manufacturer-listed' },
-    });
+    expect(
+      catalog.cars.some((car) => car.id === polestarRecordId(polestarStockIdentity(old.vehicle))),
+    ).toBe(false);
   });
   it('deduplicates repeated equipped identities while preserving different paint and package identities', () => {
     const records = catalog.cars.filter(
       (car) => car.make === 'Polestar' && car.recordKind === 'retail-trim',
     );
-    expect(records).toHaveLength(120);
+    expect(records).toHaveLength(51);
     expect(new Set(records.map((car) => car.id)).size).toBe(records.length);
     expect(records.every((car) => car.facts.msrpCad.value !== null)).toBe(true);
-    expect(new Set(snapshot.stockVehicles.map(polestarStockIdentity)).size).toBe(112);
+    expect(new Set(snapshot.stockVehicles.map(polestarStockIdentity)).size).toBe(38);
   });
   it('rejects a wrong market/year and HTTP-success GraphQL errors', () => {
     const initial = snapshot.models[0]!.initial;

@@ -10,6 +10,8 @@ import {
   mercedesRollover,
   mercedesModelPage,
   mercedesMenuPlaceholders,
+  mercedesUnmappedCard,
+  mercedesUnmappedCards,
   mercedesReceiptSchema,
   mercedesRequireNoRegression,
   mercedesVanKinds,
@@ -86,7 +88,13 @@ async function capture(url: string) {
 const home = await capture(`${mercedesCarOrigin}/en/home`),
   menu: MercedesReference[] = [];
 const cars: MercedesSnapshot['cars'] = [];
-for (const listed of mercedesLineup(home.text)) {
+const listing = mercedesLineup(home.text);
+for (const card of mercedesUnmappedCards(home.text)) {
+  const identified = mercedesUnmappedCard(card, (await capture(card.page)).text);
+  if (identified) listing.push(identified);
+}
+listing.sort((a, b) => a.key.localeCompare(b.key));
+for (const listed of listing) {
   const page = await capture(listed.page),
     response = listed.builder ? await capture(listed.builder) : null,
     m = mercedesRollover(listed, page.text, response?.text ?? null);
@@ -132,7 +140,9 @@ const snapshot = validateMercedesSnapshot({
   overviewSource: home.source,
   menu,
   expectedCarKeys: menu.map((m) => m.key),
-  placeholders: mercedesMenuPlaceholders(home.text),
+  placeholders: mercedesMenuPlaceholders(home.text).filter(
+    (url) => !menu.some((m) => m.page === url),
+  ),
   selectors,
   cars,
   vans,

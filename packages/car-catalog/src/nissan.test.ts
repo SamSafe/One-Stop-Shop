@@ -40,16 +40,16 @@ describe('Nissan/Infiniti Canadian factory import', () => {
   it('reconciles both brands, all listed years, transmission variants and independently offered equipment packages', () => {
     const snapshot = validateNissanSnapshot(data);
     expect(snapshot.models).toHaveLength(25);
-    expect(snapshot.records).toHaveLength(101);
-    expect(snapshot.records.filter((row) => !row.optionPackage)).toHaveLength(99);
-    expect(snapshot.records.filter((row) => row.specification)).toHaveLength(56);
+    expect(snapshot.records).toHaveLength(103);
+    expect(snapshot.records.filter((row) => !row.optionPackage)).toHaveLength(101);
+    expect(snapshot.records.filter((row) => row.specification)).toHaveLength(60);
     expect(
       catalog.cars.filter(
         (car) =>
           car.manufacturerConfiguration &&
           /^(Nissan|Infiniti)\//.test(car.manufacturerConfiguration.id),
       ),
-    ).toHaveLength(101);
+    ).toHaveLength(103);
     expect(
       snapshot.records.filter((row) => row.modelName === 'Z' && row.year === 2027),
     ).toHaveLength(6);
@@ -60,7 +60,7 @@ describe('Nissan/Infiniti Canadian factory import', () => {
       'Tech Package',
     ]);
     expect(packages.every((row) => row.optionPackage!.price === '4200.0')).toBe(true);
-    expect(snapshot.brands.flatMap((brand) => brand.inventoryOnlyModels)).toHaveLength(35);
+    expect(snapshot.brands.flatMap((brand) => brand.inventoryOnlyModels)).toHaveLength(37);
     expect(
       snapshot.brands
         .flatMap((brand) => brand.inventoryOnlyModels)
@@ -125,8 +125,8 @@ describe('Nissan/Infiniti Canadian factory import', () => {
     expect(facts('42109').frontHeadroomMm.value).toBeNull();
   });
   it('keeps roof-specific cargo and headroom tied to the exact trim', () => {
-    const base = facts('42088', 'W6BG16'),
-      moonroof = facts('42088', 'W6CG16');
+    const base = facts('42114', 'W6BG17'),
+      moonroof = facts('42114', 'W6CG17');
     expect(base.cargoSeatsUpL.value).toBe(1033);
     expect(moonroof.cargoSeatsUpL.value).toBe(1028);
     expect(base.frontHeadroomMm.value).toBe(1044);
@@ -146,14 +146,19 @@ describe('Nissan/Infiniti Canadian factory import', () => {
     expect(plugIn.fuelCombinedL100km.value).toBeNull();
     expect(plugIn.cargoSeatsUpL.value).toBeNull();
     expect(facts('42111', 'S6EG17').fuelCombinedL100km.value).toBeNull();
-    expect(facts('42111', 'S6EG17').fuelCombinedL100km.note).toContain('Source conflict');
+    expect(facts('42111', 'S6EG17').fuelCombinedL100km.note).toContain('TBC');
+    const conflict = structuredClone(record('42088', 'W6BG16'));
+    conflict.gradeFuelConsumption!.combined!.value = '19.9';
+    const model = nissanSnapshot.models.find((m) => m.code === '42088')!;
+    expect(nissanFacts(conflict, model).fuelCombinedL100km.value).toBeNull();
+    expect(nissanFacts(conflict, model).fuelCombinedL100km.note).toContain('Source conflict');
   });
   it('retains previous/newer years without copying superseded specification pages', () => {
     expect(record('42089').specification).toBeNull();
     expect(record('42089').specificationGap).toContain('42105');
-    expect(record('42104').specification).toBeNull();
-    expect(record('42104').specificationGap).toContain('42095');
-    expect(record('42111').specificationGap).toContain('HTTP 404');
+    expect(record('42095').specification).toBeNull();
+    expect(record('42095').specificationGap).toContain('42104');
+    expect(record('42088').specificationGap).toContain('42114');
     expect(facts('42089').lengthMm.value).toBeNull();
     expect(facts('42089').msrpCad.value).not.toBeNull();
   });

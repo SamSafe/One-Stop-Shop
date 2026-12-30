@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { reactFlight } from './react-flight';
 
 const text = z.string().min(1);
 const money = z.number().finite().nonnegative();
@@ -293,14 +294,16 @@ export function rivianFactoryProfiles(r: RivianRules, initial: string[]) {
 
 export const rivianOrigin = 'https://rivian.com';
 export const rivianHomeUrl = `${rivianOrigin}/en-CA`;
+// The builder dropped its locale prefix and picks the market from the visitor's location.
+// The builder and rules schemas accept only en-CA, so a capture from elsewhere fails.
 export const rivianBuilderUrl = (model: string) =>
-  `${rivianOrigin}/en-CA/configurations/builder?MODEL=${model}`;
+  `${rivianOrigin}/configurations/builder/${model.toLowerCase()}`;
 export const rivianStockUrl = `${rivianOrigin}/configurations/api/v1/shop/search`;
 export const rivianRulesUrl = `${rivianOrigin}/configurations/api/v1/vehicle-ruleset`;
 export const rivianSeatingCopyUrl = `${rivianOrigin}/configurations/locales/en-CA/common.json`;
-export const rivianWheelClientUrl = `${rivianOrigin}/configurations/assets/BhH2asrd.js`;
+export const rivianWheelClientUrl = `${rivianOrigin}/configurations/assets/CknE3ibi.js`;
 export const rivianWheelClientSha256 =
-  'abeb11bfb182f7668f25f448bd0e88061e29533e2295dbba8fba0116586de638';
+  '4ea0351a7d6c5bd62bedf37a268297589f0b65fcb0919a70b794f15b63dc5407';
 export const rivianReceiptSchema = z.strictObject({
   url: z.url().refine((url) => new URL(url).origin === rivianOrigin),
   status: z.union([z.literal(200), z.literal(400)]),
@@ -582,6 +585,30 @@ export function validateRivianSnapshot(input: unknown): RivianSnapshot {
   return s;
 }
 
+/** Models whose Canadian navigation card offers "Design yours". */
+export function rivianOrderModels(html: string) {
+  if (!/<html lang="en-CA"/.test(html))
+    throw new Error('Rivian Canadian overview contract changed.');
+  return z
+    .array(
+      z.object({
+        cards: z
+          .array(
+            z.object({
+              type: z.string(),
+              sku: z.string().optional(),
+              actions: z.array(z.object({ label: z.string(), href: z.string() })).optional(),
+            }),
+          )
+          .optional(),
+      }),
+    )
+    .parse(reactFlight(html, 'Rivian').property('primaryItems'))
+    .flatMap((item) => item.cards ?? [])
+    .filter((c) => c.type === 'vehicle' && c.actions?.some((a) => a.label === 'Design yours'))
+    .map((c) => z.enum(['R1S', 'R1T']).parse(c.sku?.toUpperCase()))
+    .sort();
+}
 // The public builder embeds a JSON reference table in its React Router stream.
 // Decode the required anonymous loader only; no downloaded JavaScript is run.
 export function rivianBuilderLoader(html: string): unknown {

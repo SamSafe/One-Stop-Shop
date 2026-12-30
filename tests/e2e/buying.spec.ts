@@ -33,10 +33,10 @@ async function startReview(
 test('power, body and drivetrain limits with a performance ranking survive reload', async ({
   page,
 }) => {
-  await page.goto('/?q=2026%20Toyota%20GR86&kind=retail-trim');
+  await page.goto('/?q=2027%20Toyota%20GR86&kind=retail-trim');
   const chosen = page
     .getByRole('article')
-    .filter({ has: page.locator('#title-toyota-ca-2026-t86-znbb6m-a') });
+    .filter({ has: page.locator('#title-toyota-ca-2027-t86-znbb6m-a') });
   await revealCatalogFilters(page);
   await page.getByRole('combobox', { name: 'Max base MSRP', exact: true }).selectOption('50000');
   await page.getByRole('combobox', { name: 'Minimum seats', exact: true }).selectOption('4');

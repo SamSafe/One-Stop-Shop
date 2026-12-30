@@ -2,15 +2,6 @@
   "schemaVersion": 1,
   "sources": [
     {
-      "id": "toyota-ca-2026-gr86-interior-review",
-      "title": "2026 GR86 Canadian interior specifications",
-      "url": "https://toyotacanada.scene7.com/is/content/toyotacanada/2026%20GR86%20Product%20Information%20ENpdf?bfc=off&cdh=attachment",
-      "publisher": "Toyota Canada",
-      "reviewedAt": "2026-10-29",
-      "publishedAt": null,
-      "locator": "Product Information PDF page 3, Interior Dimensions: front/rear headroom and legroom in published millimetres. Applies only to the listed 2026 factory configurations; 2027 values require their own review."
-    },
-    {
       "id": "toyota-ca-2026-sienna-interior-review",
       "title": "2026 Sienna Canadian interior specifications",
       "url": "https://toyotacanada.scene7.com/is/content/toyotacanada/2026%20Sienna%20Product%20Information%20ENpdf?bfc=off&cdh=attachment",
@@ -210,15 +201,6 @@
     }
   ],
   "receipts": [
-    {
-      "sourceId": "toyota-ca-2026-gr86-interior-review",
-      "url": "https://toyotacanada.scene7.com/is/content/toyotacanada/2026%20GR86%20Product%20Information%20ENpdf?bfc=off&cdh=attachment",
-      "landingUrl": "https://media.toyota.ca/en/models/gr-86.html",
-      "sha256": "e330632a91b88d7f7d770351919bc0831620fd6305c936fe95e795025fd230d4",
-      "bytes": 187863,
-      "retrievedAt": "2026-10-29T18:36:55.233232+00:00",
-      "pagesReviewed": [3]
-    },
     {
       "sourceId": "toyota-ca-2026-sienna-interior-review",
       "url": "https://toyotacanada.scene7.com/is/content/toyotacanada/2026%20Sienna%20Product%20Information%20ENpdf?bfc=off&cdh=attachment",
@@ -709,39 +691,6 @@
     }
   ],
   "reviews": [
-    {
-      "sourceId": "toyota-ca-2026-gr86-interior-review",
-      "make": "Toyota",
-      "model": "GR86",
-      "year": 2026,
-      "fuel": "Gasoline",
-      "recordIds": [
-        "toyota-ca-2026-t86-znbb6m-a",
-        "toyota-ca-2026-t86-znbe6m-a",
-        "toyota-ca-2026-t86-znbf6t-a",
-        "toyota-ca-2026-t86-znbm8m-a"
-      ],
-      "scope": "Shared 2026 GR86 interior-dimension table; exact listed factory configurations only.",
-      "facts": {
-        "frontHeadroomMm": {
-          "value": 939.8,
-          "note": "Toyota Canada product information page 3: front headroom in published millimetres."
-        },
-        "rearHeadroomMm": {
-          "value": 850.9,
-          "note": "Toyota Canada product information page 3: rear headroom in published millimetres."
-        },
-        "frontLegroomMm": {
-          "value": 1054.1,
-          "note": "Toyota Canada product information page 3: front legroom in published millimetres."
-        },
-        "rearLegroomMm": {
-          "value": 759.5,
-          "note": "Toyota Canada product information page 3: rear legroom in published millimetres. Use a test drive to assess practical access and comfort."
-        }
-      },
-      "conflicts": []
-    },
     {
       "sourceId": "toyota-ca-2026-sienna-interior-review",
       "make": "Toyota",

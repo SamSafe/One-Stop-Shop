@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "market": "CA",
   "currency": "CAD",
-  "retrievedAt": "2026-10-26T00:26:19.341Z",
+  "retrievedAt": "2026-12-30T09:01:10.442Z",
   "overviewSource": {
     "url": "https://vinfastauto.ca/en",
     "status": 200,
-    "sha256": "98eb3f44e04ae7ea91ca488b2fcf8573323b37612e78c510d3d0789ea1516991",
-    "capturedAt": "2026-10-26T00:26:11.127Z",
+    "sha256": "65c6476ffbce9e6877e5333ced72cae3f813b352d221b649fa61c5f59b0621ec",
+    "capturedAt": "2026-12-30T09:01:01.600Z",
     "province": null
   },
   "pricingClient": {
     "url": "https://vinfastauto.ca/modules/custom/vinfast_price/assets/js/vinfast_price.js?tnax8z",
     "status": 200,
     "sha256": "941498c9d79528ab1df1d7555ddebd227e3e81c5ef0168ee9b8f13f54eb8b560",
-    "capturedAt": "2026-10-26T00:26:11.253Z",
+    "capturedAt": "2026-12-30T09:01:01.753Z",
     "province": null
   },
   "models": ["vf-8", "vf-9"],
@@ -25,8 +25,8 @@
       "source": {
         "url": "https://vinfastauto.ca/en/vehicles/vf-8",
         "status": 200,
-        "sha256": "bab25433785ee28a1f48e290046bdc43c212a4a6458d3005a68a5da5b4bf0f68",
-        "capturedAt": "2026-10-26T00:26:12.503Z",
+        "sha256": "9f591e7699f4eec0aa23e5478f2146bd0ad8106f92e480329e4723ff24993465",
+        "capturedAt": "2026-12-30T09:01:03.043Z",
         "province": "BC"
       },
       "cards": [
@@ -58,8 +58,8 @@
       "source": {
         "url": "https://vinfastauto.ca/en/vehicles/vf-8",
         "status": 200,
-        "sha256": "8cbce1b7ef30890cccb3299ad583d1d6a7abc69ccdd2c09013a4dcf2dcfb1dc8",
-        "capturedAt": "2026-10-26T00:26:14.010Z",
+        "sha256": "21290db106cc41ddd2155303cea36beb37f007f624c92f7460d3bc8431b75e57",
+        "capturedAt": "2026-12-30T09:01:04.254Z",
         "province": "ON"
       },
       "cards": [
@@ -91,8 +91,8 @@
       "source": {
         "url": "https://vinfastauto.ca/en/vehicles/vf-8",
         "status": 200,
-        "sha256": "48c60fa2cbab0351be91a468eb39478d132b7371ee2383b0cbb432c31b9b5d0f",
-        "capturedAt": "2026-10-26T00:26:15.146Z",
+        "sha256": "df4b8dcd83ac304684645a0bb7a3c7e13547ff5dc6e2ba2c49d566661398ac48",
+        "capturedAt": "2026-12-30T09:01:05.441Z",
         "province": "QC"
       },
       "cards": [
@@ -124,8 +124,8 @@
       "source": {
         "url": "https://vinfastauto.ca/en/vehicles/vf-9",
         "status": 200,
-        "sha256": "726768cec2eb3280e877d9e934d44168cd6afed6d9b59e3912542307233eeef2",
-        "capturedAt": "2026-10-26T00:26:16.669Z",
+        "sha256": "2bc8736b0b035556df16a7e20bf483268f444a4d59bbad5b029679ec57702c37",
+        "capturedAt": "2026-12-30T09:01:07.247Z",
         "province": "BC"
       },
       "cards": [
@@ -164,8 +164,8 @@
       "source": {
         "url": "https://vinfastauto.ca/en/vehicles/vf-9",
         "status": 200,
-        "sha256": "8ae67bb9385710ff55b7aba1b2072a1f4ddf9d72fbf7f496341628bd650b5349",
-        "capturedAt": "2026-10-26T00:26:17.837Z",
+        "sha256": "9e45e9fcfdccf7f0ce698323326d0eb00cbe542f8e95b0b9e564f498901eb4e4",
+        "capturedAt": "2026-12-30T09:01:08.840Z",
         "province": "ON"
       },
       "cards": [
@@ -204,8 +204,8 @@
       "source": {
         "url": "https://vinfastauto.ca/en/vehicles/vf-9",
         "status": 200,
-        "sha256": "d194526defd969981fc778adcd1e4e1a8eb23c3c804b9feb88dd1dd7e05cbf6b",
-        "capturedAt": "2026-10-26T00:26:19.341Z",
+        "sha256": "7ddabc681e642e85f0dec0bc41873948455ba76d52e5e8ac3216101085064095",
+        "capturedAt": "2026-12-30T09:01:10.442Z",
         "province": "QC"
       },
       "cards": [

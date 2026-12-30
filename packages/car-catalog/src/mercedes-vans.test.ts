@@ -37,22 +37,21 @@ describe('Canadian Mercedes passenger/crew van new-stock evidence', () => {
   it('reconciles every published Canadian dealer, bounded query page and distinct new-vehicle identity', () => {
     expect(validateMercedesVanStockSnapshot(snapshot, base).dealers).toHaveLength(54);
     expect(snapshot.groups).toHaveLength(18);
-    expect(snapshot.groups.reduce((n, g) => n + g.pages.length, 0)).toBe(19);
-    expect(snapshot.groups.reduce((n, g) => n + g.total, 0)).toBe(81);
-    expect(snapshot.observations).toHaveLength(81);
-    expect(new Set(snapshot.observations.map((r) => r.id)).size).toBe(81);
-    expect(new Set(snapshot.observations.map((r) => r.key)).size).toBe(13);
+    expect(snapshot.groups.reduce((n, g) => n + g.pages.length, 0)).toBe(18);
+    expect(snapshot.groups.reduce((n, g) => n + g.total, 0)).toBe(40);
+    expect(snapshot.observations).toHaveLength(40);
+    expect(new Set(snapshot.observations.map((r) => r.id)).size).toBe(40);
+    expect(new Set(snapshot.observations.map((r) => r.key)).size).toBe(9);
     expect(snapshot.modelCodes).toHaveLength(70);
-    expect(snapshot.archives).toHaveLength(5);
-    expect(snapshot.retrievedAt).toBe('2026-10-23T18:54:30.794Z');
+    expect(snapshot.archives).toHaveLength(9);
+    expect(snapshot.retrievedAt).toBe('2026-12-30T16:16:12.795Z');
     expect(JSON.stringify(snapshot)).not.toMatch(/"(?:vin|headers|cookie|email|properties)"/i);
   });
   it('uses page numbers in requests, row offsets in responses and the native dealer/model restrictions', () => {
-    const group = snapshot.groups.find((g) => g.pages.length === 2)!;
-    expect(group.total).toBe(19);
-    expect(group.pages[1]!.page).toBe(1);
-    expect(group.pages[1]!.offset).toBe(12);
-    expect(group.pages[1]!.ids).toHaveLength(7);
+    const group = snapshot.groups.find((g) => g.total === 11)!;
+    expect(group.pages).toHaveLength(1);
+    expect(group.pages[0]).toMatchObject({ page: 0, offset: 0 });
+    expect(group.pages[0]!.ids).toHaveLength(11);
     const dealers = group.dealerIds.map((id) => snapshot.dealers.find((d) => d.id === id)!);
     const url = new URL(mercedesVanStockUrl(snapshot.modelCodes, dealers, 1));
     expect(url.searchParams.get('start')).toBe('1');
@@ -64,15 +63,15 @@ describe('Canadian Mercedes passenger/crew van new-stock evidence', () => {
     expect(() => mercedesVanStockUrl(snapshot.modelCodes, dealers, -1)).toThrow(/context/);
   });
   it('adds exact older bare-model MSRP without substituting the configured inventory amount', () => {
-    for (const [code, amount] of [
-      ['2CV144H', 74640],
-      ['2CV144S', 70660],
-      ['2P144A', 93730],
-      ['2P144H', 84290],
-      ['2P144S', 80200],
+    for (const [code, year, amount] of [
+      ['2CV144S', 2025, 70660],
+      ['2P144S', 2025, 80200],
+      ['DCVA2L', 2026, 89690],
+      ['DCVH2L', 2026, 79970],
+      ['DPVS2S', 2026, 78380],
     ] as const) {
-      const c = car(code);
-      expect(c.year).toBe(2025);
+      const c = car(code, year);
+      expect(c.year).toBe(year);
       expect(c.facts.msrpCad.value).toBe(amount);
       expect(c.facts.msrpCad.note).toContain(
         'Confirm the selected equipment and dealer price for an individual stock vehicle',
@@ -80,13 +79,13 @@ describe('Canadian Mercedes passenger/crew van new-stock evidence', () => {
       expect(c.availability.status).toBe('manufacturer-listed');
       expect(c.variant).toContain('Observed new stock');
       const source = catalog.sources.find((s) => s.id === c.facts.msrpCad.source)!;
-      expect(source.url).toContain(`year=2025&class=SPRINTER&model=${code}`);
+      expect(source.url).toContain(`year=${year}&class=SPRINTER&model=${code}`);
       expect(c.facts.seats.value).toBeNull();
       expect(c.facts.heightMm.value).toBeNull();
     }
-    expect(car('2P144A').drivetrain).toBe('AWD');
+    expect(car('DCVA2L', 2026).drivetrain).toBe('AWD');
     expect(car('2P144S').drivetrain).toBe('Not verified');
-    expect(car('2CV144H').trim).toContain('High Output');
+    expect(car('DCVH2L', 2026).trim).toContain('High Output');
     expect(car('2CV144S').trim).toContain('Standard Output');
     const mutated = structuredClone(snapshot);
     mutated.observations.forEach((r) => (r.publishedMsrp = 1));
@@ -110,7 +109,9 @@ describe('Canadian Mercedes passenger/crew van new-stock evidence', () => {
     expect(highRoof.optionCodes).toContain('0:D03');
     expect(highRoof.publishedMsrp).not.toBe(car('DPVS2S', 2026).facts.msrpCad.value);
     expect(car('DPVS2S', 2026).facts.msrpCad.value).toBe(78380);
-    expect(car('DPVS2S', 2026).facts.seats.value).toBe(12);
+    // The factory selector now lists 2027 only, so no exact 2026 seating remains.
+    expect(car('DPVS2S', 2026).facts.seats.value).toBeNull();
+    expect(car('DPVS2S', 2027).facts.seats.value).toBe(12);
     expect(car('DPVS2S', 2026).availability.note).toContain('varying optional equipment');
     expect(catalog.cars.some((c) => c.make === 'Mercedes-Benz' && c.model === 'Metris')).toBe(
       false,
@@ -126,7 +127,7 @@ describe('Canadian Mercedes passenger/crew van new-stock evidence', () => {
     group.groups.pop();
     expect(() => validateMercedesVanStockSnapshot(group, base)).toThrow(/dealer search coverage/);
     const page = structuredClone(snapshot);
-    page.groups.find((g) => g.pages.length === 2)!.pages.pop();
+    page.groups.find((g) => g.total === 11)!.total = 13;
     expect(() => validateMercedesVanStockSnapshot(page, base)).toThrow(/page count/);
     const rows = structuredClone(snapshot);
     rows.groups.find((g) => g.total > 0)!.pages[0]!.ids.pop();
@@ -150,7 +151,7 @@ describe('Canadian Mercedes passenger/crew van new-stock evidence', () => {
     query.groups[0]!.pages[0]!.source.url += '&year=2026';
     expect(() => validateMercedesVanStockSnapshot(query, base)).toThrow(/HTTP\/URL context/);
     const offset = structuredClone(snapshot);
-    offset.groups.find((g) => g.pages.length === 2)!.pages[1]!.offset = 1;
+    offset.groups[0]!.pages[0]!.offset = 1;
     expect(() => validateMercedesVanStockSnapshot(offset, base)).toThrow(/page index/);
     const y = structuredClone(snapshot);
     y.archives[0]!.content.year = 2026;
@@ -159,7 +160,7 @@ describe('Canadian Mercedes passenger/crew van new-stock evidence', () => {
     engine.archives[0]!.content.cylinder = '4CYLGAS';
     expect(() => validateMercedesVanStockSnapshot(engine, base)).toThrow(/powertrain conflict/);
     const date = structuredClone(snapshot);
-    date.retrievedAt = '2026-10-24T18:54:30.794Z';
+    date.retrievedAt = '2026-12-31T16:16:12.795Z';
     expect(() => validateMercedesVanStockSnapshot(date, base)).toThrow(/review date/);
     const reviewed = structuredClone(snapshot);
     const common = reviewed.clients.find((client) => client.url.endsWith('/platform/common.js'))!;
@@ -188,10 +189,17 @@ describe('Canadian Mercedes passenger/crew van new-stock evidence', () => {
   });
   it('does not lose previously observed model-year profiles or Canadian dealer search contexts during refresh', () => {
     const lost = structuredClone(snapshot);
-    lost.observations = lost.observations.filter((r) => r.key !== '2025/2P144A');
+    lost.observations = lost.observations.filter((r) => r.key !== '2025/2P144S');
     expect(() => mercedesVanStockNoRegression(snapshot, lost)).toThrow(
       /lose an observed new model-year/,
     );
+    // A van reviewed as sold out may leave.
+    const earlier = structuredClone(snapshot);
+    earlier.observations.push({
+      ...earlier.observations.find((r) => r.available && !r.reserved)!,
+      key: '2025/2P144A',
+    });
+    expect(() => mercedesVanStockNoRegression(earlier, snapshot)).not.toThrow();
     const dealer = structuredClone(snapshot);
     dealer.dealers.pop();
     expect(() => mercedesVanStockNoRegression(snapshot, dealer)).toThrow(/dealer search context/);

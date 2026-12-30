@@ -80,7 +80,7 @@ test('Rivian factory packages, six-seat layouts and older new stock keep their o
   await truck.getByRole('button', { name: 'Specs & sources' }).click();
   await expect(
     truck.getByRole('link', { name: /Base MSRP: .*Source: Rivian Canada/ }),
-  ).toHaveAttribute('href', 'https://rivian.com/en-CA/configurations/builder?MODEL=R1T');
+  ).toHaveAttribute('href', 'https://rivian.com/configurations/builder/r1t');
   await truck.getByRole('checkbox', { name: /Compare/ }).check();
   await page
     .getByRole('searchbox', { name: 'Search cars' })
@@ -111,20 +111,19 @@ test('Rivian factory packages, six-seat layouts and older new stock keep their o
   await page.getByRole('searchbox', { name: 'Search cars' }).fill('R1S');
   const older = page
     .getByRole('article')
-    .filter({ has: page.locator('.price-row').filter({ hasText: '$139,990' }) })
+    .filter({ has: page.locator('.price-row').filter({ hasText: '$148,990' }) })
     .first();
   await expect(older).toContainText('Observed new stock');
   await older.getByRole('button', { name: 'Specs & sources' }).click();
   await expect(
     older.getByRole('link', { name: /Base MSRP: .*Source: Rivian Canada/ }),
   ).toHaveAttribute('href', 'https://rivian.com/configurations/api/v1/vehicle-ruleset');
-  await expect(older).not.toContainText('$139,290');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(
     true,
   );
 });
 
-test('Genesis regional all-inclusive prices keep their basis, missing fees and preorder status', async ({
+test('Genesis regional all-inclusive prices keep their basis and missing fees', async ({
   page,
 }) => {
   await page.goto('/?trims=all');
@@ -174,12 +173,9 @@ test('Genesis regional all-inclusive prices keep their basis, missing fees and p
   await expect(page.getByRole('article').locator('.published-price')).toHaveCount(0);
   await page.getByRole('button', { name: 'Specs & sources' }).click();
   await expect(page.getByRole('article')).toContainText('fee amounts are missing');
-  await page.getByLabel('Availability evidence', { exact: true }).selectOption('announced');
   await page.getByRole('searchbox', { name: 'Search cars' }).fill('Magma');
   await expect(page.getByRole('article')).toHaveCount(1);
-  await expect(page.getByRole('article').locator('.published-price')).toHaveCount(0);
-  await page.getByRole('button', { name: 'Specs & sources' }).click();
-  await expect(page.getByRole('article')).toContainText('preorder');
+  await expect(page.getByRole('article').locator('.published-price')).toContainText('$99,630');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(
     true,
   );
@@ -276,13 +272,13 @@ test('BMW Canadian MSRP, mild hybrids, electric models and older new stock retai
   );
   await page.getByLabel('Model year', { exact: true }).selectOption('2026');
   await page.getByLabel('Powertrain', { exact: true }).selectOption('Hybrid');
-  await page.getByRole('searchbox', { name: 'Search cars' }).fill('M340i xDrive Sedan');
+  await page.getByRole('searchbox', { name: 'Search cars' }).fill('X3 30 xDrive');
   await expect(page.getByRole('article')).toHaveCount(2);
-  const mild = page.locator('article[aria-labelledby="title-bmw-ca-2026-2634-63ft-s02tb"]');
+  const mild = page.locator('article[aria-labelledby="title-bmw-ca-2026-26c4-57gp-s02te"]');
   await expect(mild).toContainText('48 V mild hybrid');
-  await expect(mild).toContainText('$74,500');
+  await expect(mild).toContainText('$60,400');
   await mild.getByRole('button', { name: 'Specs & sources' }).click();
-  await expect(mild).toContainText('386');
+  await expect(mild).toContainText('255');
   await page.getByLabel('Model year', { exact: true }).selectOption('2027');
   await page.getByLabel('Powertrain', { exact: true }).selectOption('Electric');
   await page.getByRole('searchbox', { name: 'Search cars' }).fill('iX3 50 xDrive');
@@ -294,7 +290,7 @@ test('BMW Canadian MSRP, mild hybrids, electric models and older new stock retai
   await page.getByLabel('Max base MSRP', { exact: true }).selectOption('all');
   await page.getByLabel('Powertrain', { exact: true }).selectOption('all');
   await page.getByLabel('Model year', { exact: true }).selectOption('2025');
-  await page.getByRole('searchbox', { name: 'Search cars' }).fill('530i xDrive Sedan');
+  await page.getByRole('searchbox', { name: 'Search cars' }).fill('X2 xDrive28i');
   await expect(page.getByRole('article')).toHaveCount(1);
   await expect(page.getByRole('article')).toContainText('Not verified');
   await expect(page.getByRole('article')).toContainText('manufacturer-listed');
@@ -303,9 +299,7 @@ test('BMW Canadian MSRP, mild hybrids, electric models and older new stock retai
   );
 });
 
-test('Polestar configured prices, EPA fields and older new-stock years remain distinct', async ({
-  page,
-}) => {
+test('Polestar configured prices, EPA fields and new stock remain distinct', async ({ page }) => {
   await page.goto('/');
   await revealCatalogFilters(page);
   await page.getByLabel('Record type', { exact: true }).selectOption('retail-trim');
@@ -342,22 +336,21 @@ test('Polestar configured prices, EPA fields and older new-stock years remain di
   await expect(performance).toContainText('$120,000');
   await performance.getByRole('button', { name: 'Specs & sources' }).click();
   await expect(performance).toContainText('680');
-  await page.getByLabel('Model year', { exact: true }).selectOption('2026');
-  await page.getByRole('searchbox', { name: 'Search cars' }).fill('4 coupe');
-  await expect(page.getByRole('article')).toHaveCount(7);
-  const older = page.getByRole('article').first();
-  await expect(older).toContainText('manufacturer-listed');
-  await older.getByRole('button', { name: 'Specs & sources' }).click();
-  await expect(older).toContainText('499');
+  await page.getByRole('searchbox', { name: 'Search cars' }).fill('4 coupe Rear motor');
+  const stock = page.locator('article[aria-labelledby="title-polestar-ca-2027-53ca962c2c1ba20b"]');
+  await expect(stock).toContainText('$73,300');
+  await expect(stock).toContainText('manufacturer-listed');
+  await stock.getByRole('button', { name: 'Specs & sources' }).click();
+  await expect(stock).toContainText('499');
   await expect(
-    older.getByRole('link', { name: /Base MSRP: .*Source: Polestar Canada/ }),
+    stock.getByRole('link', { name: /Base MSRP: .*Source: Polestar Canada/ }),
   ).toHaveAttribute('href', 'https://www.polestar.com/en-ca/stock-cars/polestar-4-coupe/');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(
     true,
   );
 });
 
-test('Mitsubishi mild hybrids, PHEVs, EVs and older inventory families keep distinct factory evidence', async ({
+test('Mitsubishi mild hybrids, PHEVs, EVs and overlapping model years keep distinct factory evidence', async ({
   page,
 }) => {
   await page.goto('/');
@@ -401,18 +394,17 @@ test('Mitsubishi mild hybrids, PHEVs, EVs and older inventory families keep dist
   await page.getByRole('button', { name: 'Specs & sources' }).click();
   await expect(page.getByRole('article')).toContainText('454');
   await expect(page.getByRole('article')).toContainText('Combined gasoline-equivalent energy');
-  await page.getByLabel('Powertrain', { exact: true }).selectOption('all');
-  await page.getByLabel('Availability evidence', { exact: true }).selectOption('not-checked');
-  await page.getByLabel('Model year', { exact: true }).selectOption('2025');
+  await page.getByLabel('Max base MSRP', { exact: true }).selectOption('all');
+  await page.getByLabel('Powertrain', { exact: true }).selectOption('Hybrid');
   await page.getByRole('searchbox', { name: 'Search cars' }).fill('Outlander');
-  await expect(page.getByRole('article')).toHaveCount(6);
-  await expect(page.getByRole('article').filter({ hasText: 'ES S-AWC' })).toContainText('$35,598');
+  await expect(page.getByRole('article')).toHaveCount(7);
+  await expect(page.getByRole('article').filter({ hasText: 'ES S-AWC' })).toContainText('$37,398');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(
     true,
   );
 });
 
-test('Volkswagen transmissions keep exact fuel figures and passenger ID. Buzz variants retain seats and EV units', async ({
+test('Volkswagen drivetrains keep exact fuel figures and passenger ID. Buzz variants retain seats and EV units', async ({
   page,
 }) => {
   await page.goto('/');
@@ -422,21 +414,21 @@ test('Volkswagen transmissions keep exact fuel figures and passenger ID. Buzz va
     .getByLabel('Availability evidence', { exact: true })
     .selectOption('manufacturer-listed');
   await page.getByLabel('Make', { exact: true }).selectOption('Volkswagen');
-  await page.getByLabel('Model year', { exact: true }).selectOption('2026');
-  await page.getByRole('searchbox', { name: 'Search cars' }).fill('Jetta GLI');
+  await page.getByLabel('Model year', { exact: true }).selectOption('2027');
+  await page.getByRole('searchbox', { name: 'Search cars' }).fill('Taos Trendline');
   await expect(page.getByRole('article')).toHaveCount(2);
-  const manual = page.getByRole('article').filter({ hasText: '6-speed Manual' });
-  await expect(manual).toHaveCount(1);
-  await expect(manual).toContainText('$35,395');
-  await manual.getByRole('button', { name: 'Specs & sources' }).click();
+  const front = page.getByRole('article').filter({ hasNotText: '4MOTION' });
+  await expect(front).toHaveCount(1);
+  await expect(front).toContainText('$30,595');
+  await front.getByRole('button', { name: 'Specs & sources' }).click();
   await expect(
-    manual.getByRole('link', { name: /Base MSRP: .*Source: Volkswagen Canada/ }),
-  ).toHaveAttribute('href', /modelId-app=BU59V2&modelVersion-app=0&modelYear-app=2026/);
+    front.getByRole('link', { name: /Base MSRP: .*Source: Volkswagen Canada/ }),
+  ).toHaveAttribute('href', /modelId-app=CL22SZ&modelVersion-app=1&modelYear-app=2027/);
   for (const article of await page.getByRole('article').all())
     await article.getByRole('checkbox', { name: /^Compare / }).check();
   await page.getByRole('button', { name: /^Compare 2 cars/ }).click();
-  await expect(page.getByRole('row', { name: /^Combined consumption/ })).toContainText('8.1');
-  await expect(page.getByRole('row', { name: /^Combined consumption/ })).toContainText('8.2');
+  await expect(page.getByRole('row', { name: /^Combined consumption/ })).toContainText('7.8');
+  await expect(page.getByRole('row', { name: /^Combined consumption/ })).toContainText('8.3');
   await page.goto('/');
   await revealCatalogFilters(page);
   await page.getByLabel('Record type', { exact: true }).selectOption('retail-trim');

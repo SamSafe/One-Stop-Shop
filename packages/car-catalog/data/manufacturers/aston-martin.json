@@ -1,61 +1,61 @@
 {
   "schemaVersion": 1,
   "market": "CA",
-  "retrievedAt": "2026-10-30T20:33:24.740Z",
+  "retrievedAt": "2026-12-30T09:23:15.925Z",
   "sources": {
     "bootstrap": {
       "url": "https://configurator.astonmartin.com/",
       "status": 200,
-      "sha256": "3c8025e5ab93fc0a233eda2b81b53b82b6f19ea2ae2054e9584728e3742604ce",
-      "capturedAt": "2026-10-30T20:33:21.331Z"
+      "sha256": "0d78412b44f6034d485481b3614e6bf18f6fb03dae0c8a53cbd7901a104b6145",
+      "capturedAt": "2026-12-30T09:23:11.336Z"
     },
     "countries": {
       "url": "https://configurator.astonmartin.com/data/api/country-list",
       "status": 200,
-      "sha256": "a238521e6f8d214bcea3066ef6829a2a7e2c03bc26db098af9da72c4ac1cff8c",
-      "capturedAt": "2026-10-30T20:33:21.554Z"
+      "sha256": "54a568836703af188f3e0534c5b81aef718dc099588974d17fe103d218fae495",
+      "capturedAt": "2026-12-30T09:23:11.532Z"
     },
     "menu": {
       "url": "https://configurator.astonmartin.com/models/products/CA",
       "status": 200,
       "sha256": "cd502cde54c8a9b8cf689a93696b7f7084f2b0b30b0ef7cdece04bb4f5f71e2f",
-      "capturedAt": "2026-10-30T20:33:21.591Z"
+      "capturedAt": "2026-12-30T09:23:11.570Z"
     },
     "translations": {
       "url": "https://configurator.astonmartin.com/static/assets/translations/en.json",
       "status": 200,
-      "sha256": "a64223bdbd4d941976875d3fc53f34b5d949f425bd9285226abc5ecf03613675",
-      "capturedAt": "2026-10-30T20:33:21.706Z"
+      "sha256": "197b8518f4fce7edb2e7aa3eccfbf94497ea20c37753d3ef827c71fe5bf3b105",
+      "capturedAt": "2026-12-30T09:23:11.673Z"
     },
     "client": {
-      "url": "https://configurator.astonmartin.com/chunk-2CDO63CM.js",
+      "url": "https://configurator.astonmartin.com/chunk-BliGpc-2.js",
       "status": 200,
-      "sha256": "bf2f53c7882fdd40fd58e611039361d2d759366e575ad886fe828a608c1d2bb6",
-      "capturedAt": "2026-10-30T20:33:21.818Z"
+      "sha256": "50d12d7a97655be3c62790fa81c1d6d331172e66910f11c280068cc245bc0776",
+      "capturedAt": "2026-12-30T09:23:11.782Z"
     },
     "entryClient": {
-      "url": "https://configurator.astonmartin.com/main-7MUIX7YT.js",
+      "url": "https://configurator.astonmartin.com/main-WNI6OUD3.js",
       "status": 200,
-      "sha256": "42d8513879174ad26d082eb3caebd154ea8dc447a8aad859c5cc7471318adb82",
-      "capturedAt": "2026-10-30T20:33:21.865Z"
+      "sha256": "c9a0ded5c2da88a244bfeb01f34e74d1490701c275145db69887893670738b75",
+      "capturedAt": "2026-12-30T09:23:11.833Z"
     },
     "valen": {
       "url": "https://www.astonmartin.com/en/our-world/news/2026/8/14/aston-martin-valen-the-most-powerful-front-engined-supercar",
       "status": 200,
-      "sha256": "d6f618db0db9795ee3f5429ba9362de55b8e09cd4f98c5be349b43c3d8e04f36",
-      "capturedAt": "2026-10-30T20:33:23.091Z"
+      "sha256": "11756ff0436ff0d6ef5e273901a4cafa98821c0c873bd9e3fa99ed0dc064769e",
+      "capturedAt": "2026-12-30T09:23:12.981Z"
     },
     "valhalla": {
       "url": "https://www.astonmartin.com/en/models/valhalla",
       "status": 200,
-      "sha256": "3d9fe8d6e1f69970a24340f6411d5e3a84e813ece06405c91f068387845911bd",
-      "capturedAt": "2026-10-30T20:33:24.531Z"
+      "sha256": "72297dd3a666317f25694c8bdade966879e664f560b347cbd69c54b56af8363e",
+      "capturedAt": "2026-12-30T09:23:14.214Z"
     },
     "valhallaSpider": {
       "url": "https://www.astonmartin.com/en/models/valhalla-spider",
       "status": 200,
-      "sha256": "bcf3175703e0f474157b408bf025fb0cae1f303d1e72730dc1c542e33f09e50d",
-      "capturedAt": "2026-10-30T20:33:24.254Z"
+      "sha256": "f4ae95cea5702bc77e6a34780a8be2493679cb6e4cbecaee9e9035bdb647f331",
+      "capturedAt": "2026-12-30T09:23:15.411Z"
     }
   },
   "menuIds": [
@@ -82,14 +82,12 @@
     "AU",
     "AZ",
     "BE",
-    "BG",
     "BH",
     "BR",
     "CA",
     "CH",
     "CL",
     "CN",
-    "CY",
     "CZ",
     "DE",
     "DK",
@@ -134,6 +132,8 @@
     "US",
     "VN",
     "ZA",
+    "BG",
+    "CY",
     "MO",
     "MC",
     "JE"
@@ -153,8 +153,8 @@
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM003A?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "6bf1cc3c513b0774e7930ec4cbeabbb9a93802d05bf84af5f6ec6a9b6d09636b",
-          "capturedAt": "2026-10-30T20:33:24.309Z"
+          "sha256": "97a3042e9a04b39e150b59db997f7f04c1282145f7dcc0bd55a849744ce4cbe7",
+          "capturedAt": "2026-12-30T09:23:15.475Z"
         },
         "selectedOptionCount": 48,
         "modelYearPublished": false,
@@ -175,8 +175,8 @@
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM004?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "2f70acf7b1a3b5d522f8b1cad6bed1713ee0428da3eee891303282a2c3a5e1c7",
-          "capturedAt": "2026-10-30T20:33:24.354Z"
+          "sha256": "4e72335d75eaab29d224bc8d3a9f0321f18e126bd5a327e98df3b20e97b9a95f",
+          "capturedAt": "2026-12-30T09:23:15.528Z"
         },
         "selectedOptionCount": 53,
         "modelYearPublished": false,
@@ -197,8 +197,8 @@
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM374?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "1113b62aa3237216265e73a6cae09773d95e66bb07be64ba810965ca0d8360c3",
-          "capturedAt": "2026-10-30T20:33:24.399Z"
+          "sha256": "03a85840d6e5004539179a588482bad6262b5dfea2c473ffcc4daad4a95acf2a",
+          "capturedAt": "2026-12-30T09:23:15.574Z"
         },
         "selectedOptionCount": 70,
         "modelYearPublished": false,
@@ -219,8 +219,8 @@
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM384?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "b185cc2c0b1a7167202c45f374ba380c12c1b3cf32066c4e65320e3a96a9c947",
-          "capturedAt": "2026-10-30T20:33:24.440Z"
+          "sha256": "4839bd47da7d094881fca906bdb725930e7f61d282e9a621b104a1a6d8f7b88c",
+          "capturedAt": "2026-12-30T09:23:15.616Z"
         },
         "selectedOptionCount": 69,
         "modelYearPublished": false,
@@ -283,14 +283,14 @@
       "convertible": false,
       "role": "menu-offer",
       "powerBhp": 717,
-      "seats": 5,
+      "seats": null,
       "transmission": "Nine-speed automatic",
       "configuration": {
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM810?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "5c16eeec2e48b5a27e3e6356105881e88da8d13b8f49a28dd1cd5681fed5fcf2",
-          "capturedAt": "2026-10-30T20:33:24.486Z"
+          "sha256": "8bf00e984595be6d2380928cf7c304af0e9395b8380531a5c56580ced7efc96f",
+          "capturedAt": "2026-12-30T09:23:15.663Z"
         },
         "selectedOptionCount": 71,
         "modelYearPublished": false,
@@ -311,8 +311,8 @@
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM842?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "95ad8833acdd50884067e5b739a44ad63503e5d152e810c0eed2423a512bfa0a",
-          "capturedAt": "2026-10-30T20:33:24.530Z"
+          "sha256": "c3db410014e715bbb0a6ab7cb96e576b54c445d10117fcd9c2631538209cddae",
+          "capturedAt": "2026-12-30T09:23:15.708Z"
         },
         "selectedOptionCount": 68,
         "modelYearPublished": false,
@@ -345,8 +345,8 @@
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM548?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "ac7d969a292ed91d063aa31fbbd3be1ffbd1d8a9eb86bbaf864e15c7f5cb265f",
-          "capturedAt": "2026-10-30T20:33:24.575Z"
+          "sha256": "992c184055c73604b14e506ac52a50e9befa2cae3abf95f9007434a3b2dc8e89",
+          "capturedAt": "2026-12-30T09:23:15.753Z"
         },
         "selectedOptionCount": 70,
         "modelYearPublished": false,
@@ -367,8 +367,8 @@
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM578?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "537b1e11f56862382908c44b84a302eb1e36a57edab05090853b6dcf2f3163c1",
-          "capturedAt": "2026-10-30T20:33:24.615Z"
+          "sha256": "3d261e07bcfaa00c9987ea6fb4504e9375c01be7cf8a69397a688ca32778f05f",
+          "capturedAt": "2026-12-30T09:23:15.797Z"
         },
         "selectedOptionCount": 73,
         "modelYearPublished": false,
@@ -389,8 +389,8 @@
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM662?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "9e49339192936cb148f1787dafcddc2bbb7ee758084c71a0ee51fb0832e6c1f8",
-          "capturedAt": "2026-10-30T20:33:24.655Z"
+          "sha256": "c1b37c0f7f46c5cfb09ad3e8d1319e0a8309babcf4022e0d1665614c33123934",
+          "capturedAt": "2026-12-30T09:23:15.838Z"
         },
         "selectedOptionCount": 77,
         "modelYearPublished": false,
@@ -411,8 +411,8 @@
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM682?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "859b6edf5aa82f6751c045bcba2258090037b023d4cc54afa4adbadf5897b041",
-          "capturedAt": "2026-10-30T20:33:24.698Z"
+          "sha256": "1cbb830099ef96cac361071d275b32312ba910cb8f065142ed5066d7337f113d",
+          "capturedAt": "2026-12-30T09:23:15.880Z"
         },
         "selectedOptionCount": 77,
         "modelYearPublished": false,
@@ -433,8 +433,8 @@
         "source": {
           "url": "https://configurator.astonmartin.com/rules/configuration/AM390?options=NoIgsgEgCgwg8gEQKIBkDiAVBAlFIC6QA&country=CA",
           "status": 200,
-          "sha256": "6522917f679dc89a6c435c4079e1f289f882017bd0a239aca054b4c256e907a8",
-          "capturedAt": "2026-10-30T20:33:24.740Z"
+          "sha256": "40d8d596099a15baca15df221949492e720f897d09fef54a8cf2b4383e8189fb",
+          "capturedAt": "2026-12-30T09:23:15.925Z"
         },
         "selectedOptionCount": 79,
         "modelYearPublished": false,

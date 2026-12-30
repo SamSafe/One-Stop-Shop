@@ -194,7 +194,7 @@ export function addMercedesRetail(base: Catalog, snapshot: MercedesSnapshot): Ca
             : 'manufacturer-listed',
         checkedAt: on,
         source: overviewId,
-        note: `${reference.inactive ? 'Menu flags this model inactive; current offering needs review.' : reference.comingSoon ? 'Menu flags this model coming soon; current sale availability is not verified.' : reference.menuYear ? 'The current manufacturer menu lists this model; its model page states this model year.' : 'Exact Canadian model year is explicitly listed in the current manufacturer menu.'} ${row.builder ? 'Base factory builder is published.' : 'No current builder link is published for this menu entry.'} Package combinations, remaining new stock, order acceptance and delivery require confirmation.`,
+        note: `${reference.inactive ? 'Menu flags this model inactive; current offering needs review.' : reference.comingSoon ? 'Menu flags this model coming soon; current sale availability is not verified.' : reference.menuYear ? 'The current manufacturer menu lists this model; its model page states this model year.' : reference.unmappedCard ? 'The current manufacturer menu links this model without naming it; its model page states this model and year.' : 'Exact Canadian model year is explicitly listed in the current manufacturer menu.'} ${row.builder ? 'Base factory builder is published.' : 'No current builder link is published for this menu entry.'} Package combinations, remaining new stock, order acceptance and delivery require confirmation.`,
       },
       sourceIds: [overviewId, pageId(row.key), ...(row.builder ? [buildId(row.key)] : [])],
       facts: mercedesCarFacts(row, reference),

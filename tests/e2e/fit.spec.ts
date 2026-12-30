@@ -2,9 +2,10 @@ import { test, expect } from '@playwright/test';
 import type { Page, Locator } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-const gr86 = 'toyota-ca-2026-t86-znbb6m-a';
-const premium = 'toyota-ca-2026-t86-znbf6t-a';
-const coupeView = '/?q=2026%20Toyota%20GR86&kind=retail-trim';
+const gr86 = 'toyota-ca-2027-t86-znbb6m-a';
+const rav4 = 'toyota-ca-2026-rah-bbrahc-a';
+const rav4Xse = 'toyota-ca-2026-rah-xbrahc-b';
+const coupeView = '/?q=2027%20Toyota%20GR86&kind=retail-trim';
 const card = (page: Page, id = gr86) => page.locator(`article[aria-labelledby="title-${id}"]`);
 const breakdown = (parent: Locator) => parent.locator('.fit-breakdown');
 async function openFit(parent: Locator) {
@@ -129,21 +130,22 @@ for (const theme of ['light', 'dark']) {
   }) => {
     const errors: string[] = [];
     page.on('pageerror', (error) => errors.push(error.message));
-    const weighted = `${coupeView}&price=2&efficiency=0&power=5&room=3&cargo=2`;
+    const weighted =
+      '/?q=2026%20Toyota%20RAV4&kind=retail-trim&trims=all&price=2&efficiency=0&power=5&room=3&cargo=2';
     await page.goto(weighted);
     await page.getByRole('combobox', { name: 'Appearance', exact: true }).selectOption(theme);
-    const expanded = await openFit(card(page));
+    const expanded = await openFit(card(page, rav4));
     await expect(expanded.locator('.fit-points')).toHaveCount(4);
-    await expect(expanded.locator('[data-priority="room"]')).toContainText('759.5 mm');
+    await expect(expanded.locator('[data-priority="room"]')).toContainText('960 mm');
     await expect(expanded.locator('[data-priority="room"]').getByRole('link')).toHaveAttribute(
       'href',
       /toyotacanada\.scene7\.com/,
     );
     for (const width of [320, 820, 1440]) {
       await page.setViewportSize({ width, height: 900 });
-      await noOverflow(page, breakdown(card(page)));
+      await noOverflow(page, breakdown(card(page, rav4)));
     }
-    await page.goto(`${weighted}&compare=${gr86},${premium}`);
+    await page.goto(`${weighted}&compare=${rav4},${rav4Xse}`);
     const dialog = page.getByRole('dialog', { name: 'Compare specifications', exact: true });
     const cells = dialog.locator('.score-table-row > td');
     await expect(cells).toHaveCount(2);

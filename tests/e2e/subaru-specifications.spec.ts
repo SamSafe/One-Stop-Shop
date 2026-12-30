@@ -74,9 +74,7 @@ test('Subaru EVs show bounded range and peak power while missing consumption rem
   await expect(dialog.getByRole('row', { name: /^Electric driving range/ })).toBeVisible();
 });
 
-test('conflicting WRX fuel units and incomplete Outback cylinder evidence stay explicit', async ({
-  page,
-}) => {
+test('conflicting WRX fuel units and an unrated Outback stay explicit', async ({ page }) => {
   await page.goto('/');
   await revealCatalogFilters(page);
   await page.getByLabel('Record type', { exact: true }).selectOption('retail-trim');
@@ -90,7 +88,7 @@ test('conflicting WRX fuel units and incomplete Outback cylinder evidence stay e
   await expect(
     car.getByRole('link', { name: /^Highway consumption: Not verified/ }),
   ).toHaveAttribute('href', /subaru\.ca/);
-  await search.fill('2026 Subaru Outback Touring');
+  await search.fill('2027 Subaru Outback Touring');
   await expect(page.getByRole('article')).toHaveCount(1);
   car = page.getByRole('article');
   await expect(car.locator('.fit-score > strong')).toContainText('—');

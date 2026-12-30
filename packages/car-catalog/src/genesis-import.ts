@@ -307,10 +307,18 @@ export function genesisPublishedPrice(row: GenesisRecord) {
     ) / 100
   );
 }
+// Reviewed 30 December 2026: the selector and trim query no longer offer these 2026 trims
+// (G70 Prestige 2.5T, Electrified GV70, GV80 2.5T, GV70 Advanced, G80 Prestige Black,
+// G70 Graphite 3.3T and G80 2.5T).
+const withdrawnTrims = [1022, 1025, 1036, 1017, 1030, 1045, 1026].map((id) => `2026/${id}`);
+// The home page still links these withdrawn model years.
+const staleOverviewLinks = ['G80 Prestige Black/2026', 'Electrified GV70/2026'];
 export function genesisRequireNoRegression(previous: GenesisSnapshot, next: GenesisSnapshot) {
   const rows = new Map(next.records.map((r) => [genesisRecordKey(r), r]));
   for (const old of previous.records) {
     const current = rows.get(genesisRecordKey(old));
+    if (!current && withdrawnTrims.includes(`${old.trim.modelYear}/${old.trim.extTrimId}`))
+      continue;
     if (!current)
       throw new Error(
         'Genesis previous offering needs current ordering/stock reconciliation before removal.',
@@ -344,6 +352,7 @@ export function validateGenesisSnapshot(input: unknown): GenesisSnapshot {
     throw new Error('Genesis selector families were omitted.');
   for (const reference of data.overviewReferences)
     if (
+      !staleOverviewLinks.includes(`${reference.modelName}/${reference.year}`) &&
       !data.records.some(
         (r) => r.trim.modelNameEn === reference.modelName && r.trim.modelYear === reference.year,
       )

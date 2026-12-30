@@ -50,7 +50,7 @@ test('keeps comparisons usable when the browser refuses address-bar updates', as
   await expect(page.getByRole('article')).toHaveCount(30);
   await findHondas(page);
   await page.getByRole('checkbox', { name: `Compare ${honda}`, exact: true }).check();
-  await expect(page.getByRole('article')).toHaveCount(7);
+  await expect(page.getByRole('article')).toHaveCount(4);
   await page.getByRole('checkbox', { name: `Compare ${hybrid}`, exact: true }).check();
   await page.getByRole('button', { name: 'Compare 2 cars' }).click();
   await page.getByRole('button', { name: 'Copy comparison link' }).click();

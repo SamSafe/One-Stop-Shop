@@ -98,7 +98,7 @@ describe('exact Subaru specification evidence', () => {
     expect(owned(1562).facts.cargoSeatsUpL.value).toBe(838);
     expect(owned(1563).facts.cargoSeatsUpL.value).toBe(779);
     expect(owned(1564).facts.rearLegroomMm.value).toBe(1000);
-    expect(owned(1584).facts.horsepower.value).toBe(260);
+    expect(owned(1631).facts.horsepower.value).toBe(260);
     expect(owned(1623).drivetrain).toBe('RWD');
     expect(owned(1606).drivetrain).toBe('FWD');
     expect(owned(1608).drivetrain).toBe('AWD');
@@ -135,15 +135,21 @@ describe('exact Subaru specification evidence', () => {
     expect(owned(1595).governmentRating).toBeUndefined();
     const gaps = subaruSpecificationsReviewGaps(subaruSpecificationsSnapshot);
     expect(gaps.find((gap) => gap.manufacturerId === 1595)?.conflicts).toHaveLength(2);
-    expect(gaps.find((gap) => gap.manufacturerId === 1582)?.reason).toContain('cylinder');
-    expect(owned(1582).facts.fuelCombinedL100km.value).toBeNull();
+    const unmarked = structuredClone(subaruSpecificationsSnapshot);
+    unmarked.models
+      .find((model) => model.model === 'Forester')!
+      .rows.find((row) => row.label.startsWith('Engine layout:'))!
+      .cells.find((cell) => cell.manufacturerId === 1564)!.status = 'N';
+    expect(
+      subaruSpecificationsReviewGaps(unmarked).find((gap) => gap.manufacturerId === 1564)?.reason,
+    ).toContain('cylinder');
   });
 
   it('uses reviewed government combined ratings while retaining manufacturer city/highway values and public rating IDs', () => {
     const reviewed = reviewedRatingLinksSchema
       .parse(audit)
       .links.filter((link) => link.evidenceProvider === 'subaru-specifications');
-    expect(reviewed).toHaveLength(18);
+    expect(reviewed).toHaveLength(12);
     for (const link of reviewed) {
       const car = catalog.cars.find((car) => car.id === link.retailId)!,
         original = retailCatalog.cars.find((car) => car.id === link.retailId)!;
@@ -156,7 +162,7 @@ describe('exact Subaru specification evidence', () => {
     }
     expect(owned(1625).facts.fuelCombinedL100km.value).toBe(10.5);
     expect(owned(1623).facts.fuelCombinedL100km.value).toBe(9.6);
-    expect(owned(1579).facts.fuelCombinedL100km.value).toBe(8);
+    expect(owned(1634).facts.fuelCombinedL100km.value).toBe(8.1);
   });
 
   it('rejects stale standard-feature evidence, fuel modes and transmission kinds before joining', () => {

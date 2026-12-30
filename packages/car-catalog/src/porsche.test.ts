@@ -7,6 +7,7 @@ import {
   porscheFactorySchema,
   porscheLineup,
   porscheDetail,
+  porscheEquipment,
   porscheNoRegression,
   porscheSelectionUrl,
   validatePorscheSnapshot,
@@ -45,7 +46,7 @@ const car = (code: string, rear = false, trans?: string) =>
         )!.data,
       ),
   )!;
-function stream(value: unknown, locale = 'en-CA') {
+function referenceTable(value: unknown) {
   const table: unknown[] = [],
     seen = new WeakMap<object, number>();
   function encode(v: unknown): number {
@@ -65,7 +66,13 @@ function stream(value: unknown, locale = 'en-CA') {
             : v;
     return i;
   }
-  encode({ loaderData: { root: { locale }, 'customer-configurator': value } });
+  encode(value);
+  return table;
+}
+function stream(value: unknown, locale = 'en-CA') {
+  const table = referenceTable({
+    loaderData: { root: { locale }, 'customer-configurator': value },
+  });
   return `<script>window.__reactRouterContext.streamController.enqueue(${JSON.stringify(JSON.stringify(table))})</script>`;
 }
 function factoryFixture() {
@@ -86,40 +93,41 @@ function factoryFixture() {
       transmissionOption: p.transmission,
     },
     views: {
-      optionsList: [
-        {
-          categories: [
-            {
-              groups: [
-                {
-                  title: 'Transmission',
-                  selectedOptions: [p.transmission!.id],
-                  items: p.transmissionChoices.map((t) => ({
-                    id: t.id,
-                    title: t.title,
-                    priceNumeric: t.priceCad,
-                    isSelected: t.id === p.transmission!.id,
-                  })),
-                },
-                {
-                  title: 'Rear seating',
-                  selectedOptions: [],
-                  items: [
-                    {
-                      id: '3UG',
-                      title: 'Rear Seats',
-                      priceNumeric: 0,
-                      isSelected: false,
-                      description: p.rearSeatOption!.description,
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
+      selection: {
+        modelKey: 'builder-model',
+        selectedIds: [...p.selectedOptions],
+        prices: {
+          options: Object.fromEntries([
+            ...p.transmissionChoices.map((t) => [t.id, { raw: t.priceCad }]),
+            ['3UG', { raw: p.rearSeatOption!.priceCad }],
+          ]),
         },
-      ],
+      },
     },
+  };
+}
+const routeData = (route: string, data: unknown) =>
+  JSON.stringify(referenceTable({ [route]: { data } }));
+function equipmentFixture(rearSeats = true) {
+  const p = model('9921B2').initial!.data;
+  return {
+    optionModel: routeData('customer-configurator-model', {
+      model: {
+        key: 'builder-model',
+        model: {
+          options: [
+            ...p.transmissionChoices.map((t) => ({ item: { id: t.id, title: t.title } })),
+            ...(rearSeats ? [{ item: { id: '3UG', title: 'Rear Seats' } }] : []),
+          ],
+          groups: [{ title: 'Transmission', optionIds: p.transmissionChoices.map((t) => t.id) }],
+        },
+      },
+    }),
+    rearSeat: routeData('customer-option', {
+      optionId: '3UG',
+      title: 'Rear Seats',
+      description: p.rearSeatOption!.description,
+    }),
   };
 }
 describe('Canadian Porsche exact model years and native equipment selections', () => {
@@ -297,16 +305,27 @@ describe('Canadian Porsche exact model years and native equipment selections', (
     );
   });
   it('requires the exact Canadian model/year, CAD price basis and selected option reconciliation', () => {
-    const fixture = factoryFixture();
-    expect(porscheFactory(stream(fixture), model('9921B2').reference).transmission!.id).toBe('G1F');
+    const fixture = factoryFixture(),
+      { optionModel, rearSeat } = equipmentFixture(),
+      equipment = porscheEquipment(optionModel, rearSeat),
+      read = (change = equipment) =>
+        porscheFactory(stream(fixture), model('9921B2').reference, change);
+    expect(read()).toEqual(model('9921B2').initial!.data);
+    expect(() => read({ ...equipment, key: 'other-model' })).toThrow(/different builder model/);
     fixture.catalog.modelYear = 2026;
-    expect(() => porscheFactory(stream(fixture), model('9921B2').reference)).toThrow(/model\/year/);
+    expect(() => read()).toThrow(/model\/year/);
     fixture.catalog.modelYear = 2027;
     fixture.configuration.prices.main.options.raw = 500;
     fixture.configuration.prices.main.options.gross = '$500';
-    expect(() => porscheFactory(stream(fixture), model('9921B2').reference)).toThrow(
-      /unreviewed priced equipment/,
+    expect(() => read()).toThrow(/unreviewed priced equipment/);
+  });
+  it('requires a rear-seat description exactly when the catalogue offers rear seats', () => {
+    const { optionModel, rearSeat } = equipmentFixture();
+    expect(() => porscheEquipment(optionModel, null)).toThrow(/rear-seat description/);
+    expect(() => porscheEquipment(equipmentFixture(false).optionModel, rearSeat)).toThrow(
+      /rear-seat description/,
     );
+    expect(porscheEquipment(equipmentFixture(false).optionModel, null).rear).toBeNull();
   });
   it('accepts displayed whole-dollar tax rounding while rejecting source price conflicts', () => {
     const f = structuredClone(model('992442').initial!.data);

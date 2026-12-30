@@ -21,17 +21,17 @@ const row = (code: string, line?: number, style?: number) =>
 const stock = (code: string) => snapshot.inventory.references.find((r) => r.code === code);
 describe('Canadian MINI factory selections and new-stock reconciliation', () => {
   it('retains every current selector reference and older stock code without exposing vehicle identifiers', () => {
-    expect(validateMiniSnapshot(snapshot).models).toHaveLength(39);
+    expect(validateMiniSnapshot(snapshot).models).toHaveLength(37);
     expect(snapshot.currentModelKeys).toHaveLength(27);
     expect(snapshot.selectorReferenceCount).toBe(29);
     expect(snapshot.records.filter((r) => !r.stockBaseOnly)).toHaveLength(98);
-    expect(snapshot.records.filter((r) => r.stockBaseOnly)).toHaveLength(12);
-    expect(snapshot.inventory.references).toHaveLength(36);
-    // Two complete stock passes (price ascending, then descending) cover every vehicle.
-    expect(snapshot.inventory.sources).toHaveLength(84);
-    expect(snapshot.inventory.total).toBe(1481);
-    expect(snapshot.inventory.returnedRows).toBe(2962);
-    expect(snapshot.inventory.distinctVehicles).toBe(1481);
+    expect(snapshot.records.filter((r) => r.stockBaseOnly)).toHaveLength(10);
+    expect(snapshot.inventory.references).toHaveLength(35);
+    // One complete stock pass covered every vehicle.
+    expect(snapshot.inventory.sources).toHaveLength(36);
+    expect(snapshot.inventory.total).toBe(1264);
+    expect(snapshot.inventory.returnedRows).toBe(1264);
+    expect(snapshot.inventory.distinctVehicles).toBe(1264);
     const partial = structuredClone(snapshot);
     partial.inventory.sources.pop();
     expect(() => validateMiniSnapshot(partial)).toThrow(/reconcile/);
@@ -42,8 +42,8 @@ describe('Canadian MINI factory selections and new-stock reconciliation', () => 
       new Set([2025, 2026, 2027]),
     );
     const cars = catalog.cars.filter((c) => c.make === 'MINI' && c.recordKind === 'retail-trim');
-    expect(cars).toHaveLength(203);
-    expect(cars.filter((c) => c.facts.msrpCad.value !== null)).toHaveLength(199);
+    expect(cars).toHaveLength(201);
+    expect(cars.filter((c) => c.facts.msrpCad.value !== null)).toHaveLength(198);
     expect(JSON.stringify(snapshot)).not.toMatch(/"(?:VIN|RDayAF|cookie|headers|x-api-key)"/i);
     expect(catalog.cars.find((c) => c.id === 'honda-cr-v-2026-lx-fwd')).toBeDefined();
   });
@@ -152,11 +152,9 @@ describe('Canadian MINI factory selections and new-stock reconciliation', () => 
     expect(electric.rechargeHours.value).toBe(7.5);
     expect(electric.rechargeHours.note).toContain('9.6 kW');
     expect(electric.electricRangeKm.value).toBeNull();
-    const older = miniFacts(model('25YE'), row('25YE'), [], stock('25YE'));
-    expect(older.rechargeHours.value).toBeNull();
   });
   it('quarantines stale manual tables and conflicting AG identities while retaining observed stock years', () => {
-    for (const code of ['25HC', '25HE', '25VA']) {
+    for (const code of ['25HC', '27HN']) {
       expect(stock(code)!.transmissions).toEqual(['Automatic']);
       const facts = miniFacts(model(code), row(code), [], stock(code));
       expect(facts.msrpCad.value).toBeNull();
@@ -181,6 +179,7 @@ describe('Canadian MINI factory selections and new-stock reconciliation', () => 
   it('accepts only the reviewed unavailable SKU source and never substitutes a supplier or sibling price', () => {
     const m = model('27YQ');
     expect(miniReviewedLineFailure(m.lineSource, m.code)).toBe(true);
+    expect(miniReviewedLineFailure(model('27HN').lineSource, '27HN')).toBe(true);
     expect(miniReviewedLineFailure({ ...m.lineSource, status: 503 }, m.code)).toBe(false);
     expect(miniReviewedLineFailure(m.lineSource, '27YD')).toBe(false);
     expect(stock('27YQ')!.supplierBasePrices).toContain(46290);

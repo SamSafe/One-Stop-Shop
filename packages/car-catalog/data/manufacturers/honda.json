@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-10-21T07:09:43.117Z",
+  "retrievedAt": "2026-12-30T08:59:36.060Z",
   "brands": [
     {
       "brand": "honda",
       "source": {
         "url": "https://www.honda.ca/en/vehicles",
-        "sha256": "6760eff9f1a07e0a6be216ba09ccea59741fca59a92baca1deefe7a6b9fecb08"
+        "sha256": "2cd04767c3799977577f8decee7f2be9f7cea150c89f980c632c60fd843f8d69"
       },
       "expectedModels": [
         "prologue",
@@ -28,7 +28,7 @@
       "brand": "acura",
       "source": {
         "url": "https://www.acura.ca/en/vehicles",
-        "sha256": "4eef9741064c9f0e5f37a90812071bc5bcb36d675c7f437bfea831cc05dfcd33"
+        "sha256": "a18e371010f893e0f93739b923132cdcbf0a26e4577ffe74e63078286f031615"
       },
       "expectedModels": ["integra", "adx", "tlx", "rdx", "mdx", "zdx"]
     }
@@ -75,13 +75,14 @@
           "year": 2027,
           "announced": false,
           "excludedProvinces": [],
-          "expectedTrimIds": ["10960", "10962", "10963"],
+          "expectedTrimIds": ["10960", "10961", "10962", "10963"],
           "expectedConfigurationKeys": [
             "lx_10960/11008-Automatic",
+            "sport_l_10961/11009-Automatic",
             "sport_hybrid_10962/11010-Automatic",
             "sport_touring_hybrid_10963/11011-Default"
           ],
-          "pricingOnlyConfigurationKeys": ["sport_l_10961/11009-Automatic"]
+          "pricingOnlyConfigurationKeys": []
         }
       ]
     },
@@ -121,12 +122,13 @@
           "year": 2027,
           "announced": false,
           "excludedProvinces": [],
-          "expectedTrimIds": ["10965", "10966"],
+          "expectedTrimIds": ["10964", "10965", "10966"],
           "expectedConfigurationKeys": [
+            "sport_l_10964/11012-CVT",
             "sport_hybrid_10965/11013-Default",
             "sport_touring_hybrid_10966/11014-Default"
           ],
-          "pricingOnlyConfigurationKeys": ["sport_l_10964/11012-CVT"]
+          "pricingOnlyConfigurationKeys": []
         }
       ]
     },
@@ -136,11 +138,11 @@
       "name": "Type R",
       "years": [
         {
-          "year": 2026,
+          "year": 2027,
           "announced": false,
           "excludedProvinces": [],
-          "expectedTrimIds": ["10936"],
-          "expectedConfigurationKeys": ["type_r_10936/10985-Automatic"],
+          "expectedTrimIds": ["10955"],
+          "expectedConfigurationKeys": ["type_r_10955/11003-Manual"],
           "pricingOnlyConfigurationKeys": []
         }
       ]
@@ -154,11 +156,21 @@
           "year": 2026,
           "announced": false,
           "excludedProvinces": [],
-          "expectedTrimIds": ["10929", "10930", "10931"],
+          "expectedTrimIds": ["10930", "10931"],
           "expectedConfigurationKeys": [
-            "se_10929/10977-Automatic",
             "sport_l_hybrid_10930/10978-Automatic",
             "touring_hybrid_10931/10979-Automatic"
+          ],
+          "pricingOnlyConfigurationKeys": ["se_10929/10977-Automatic"]
+        },
+        {
+          "year": 2027,
+          "announced": false,
+          "excludedProvinces": [],
+          "expectedTrimIds": ["10973", "10974"],
+          "expectedConfigurationKeys": [
+            "sport_l_hybrid_10973/11021-Automatic",
+            "touring_hybrid_10974/11022-Automatic"
           ],
           "pricingOnlyConfigurationKeys": []
         }
@@ -190,22 +202,6 @@
       "name": "CR-V",
       "years": [
         {
-          "year": 2026,
-          "announced": false,
-          "excludedProvinces": [],
-          "expectedTrimIds": ["10901", "10902", "10903", "10904", "10905", "10906", "10907"],
-          "expectedConfigurationKeys": [
-            "lx_2wd_10901/10949-CVT",
-            "lx_awd_10902/10950-CVT",
-            "sport_10903/10951-CVT",
-            "sport_hybrid_10904/10952-Default",
-            "trailsport_hybrid_10905/10953-Default",
-            "ex_l_hybrid_10906/10954-Default",
-            "touring_hybrid_10907/10955-Default"
-          ],
-          "pricingOnlyConfigurationKeys": []
-        },
-        {
           "year": 2027,
           "announced": false,
           "excludedProvinces": [],
@@ -220,6 +216,23 @@
             "touring_hybrid_10953/11001-Default"
           ],
           "pricingOnlyConfigurationKeys": []
+        },
+        {
+          "year": 2026,
+          "announced": false,
+          "excludedProvinces": [],
+          "expectedTrimIds": ["10901", "10902", "10903"],
+          "expectedConfigurationKeys": [
+            "lx_2wd_10901/10949-CVT",
+            "lx_awd_10902/10950-CVT",
+            "sport_10903/10951-CVT"
+          ],
+          "pricingOnlyConfigurationKeys": [
+            "sport_hybrid_10904/10952-Default",
+            "trailsport_hybrid_10905/10953-Default",
+            "ex_l_hybrid_10906/10954-Default",
+            "touring_hybrid_10907/10955-Default"
+          ]
         }
       ]
     },
@@ -228,19 +241,6 @@
       "key": "passport",
       "name": "Passport",
       "years": [
-        {
-          "year": 2026,
-          "announced": false,
-          "excludedProvinces": [],
-          "expectedTrimIds": ["10890", "10891", "10892", "10893"],
-          "expectedConfigurationKeys": [
-            "trailsport_10890/10938-Automatic",
-            "trailsport_blackout_10891/10939-Automatic",
-            "trailsport_touring_10892/10940-Automatic",
-            "trailsport_touring_blackout_10893/10941-Automatic"
-          ],
-          "pricingOnlyConfigurationKeys": []
-        },
         {
           "year": 2027,
           "announced": false,
@@ -251,6 +251,19 @@
             "trailsport_blackout_10957/11005-Automatic",
             "trailsport_touring_10958/11006-Automatic",
             "trailsport_touring_blackout_10959/11007-Automatic"
+          ],
+          "pricingOnlyConfigurationKeys": []
+        },
+        {
+          "year": 2026,
+          "announced": false,
+          "excludedProvinces": [],
+          "expectedTrimIds": ["10890", "10891", "10892", "10893"],
+          "expectedConfigurationKeys": [
+            "trailsport_10890/10938-Automatic",
+            "trailsport_blackout_10891/10939-Automatic",
+            "trailsport_touring_10892/10940-Automatic",
+            "trailsport_touring_blackout_10893/10941-Automatic"
           ],
           "pricingOnlyConfigurationKeys": []
         }
@@ -458,7 +471,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10933&AcceptLanguage=en",
-        "sha256": "8456dbc6445fea3adefc8db050a1e6d795519f0e918b33c783caedf6acc8bff6"
+        "sha256": "ccb3f0cde8dd36338a13896b5a201cfe02991e382aa34356619b7094f27a4556"
       },
       "specifications": [
         {
@@ -529,7 +542,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10934&AcceptLanguage=en",
-        "sha256": "456c67f3dda2a145daf8f44a34682846ea16f7aca37d85331ebd07b0112117a6"
+        "sha256": "887d421f100a99eb0de25268e8e6d1998b2e13debda6dc713d1c536e737e4c93"
       },
       "specifications": [
         {
@@ -600,7 +613,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10935&AcceptLanguage=en",
-        "sha256": "459f90f95f8919c98fabd451f4b7920a033b13b831c1c3c57de2381afa89ec1a"
+        "sha256": "6348549516e720be77debbd1286db66ef15468a6186426ff9bf30e23918a80b1"
       },
       "specifications": [
         {
@@ -671,7 +684,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10908&AcceptLanguage=en",
-        "sha256": "7ebd49b35195bf1b33fee7f03da0254f1346647425062baa35b13e320df88644"
+        "sha256": "1996cadbf8c01f1a82897a3e14abfda21b9177e00eb754eaee66dacdaab9d763"
       },
       "specifications": [
         {
@@ -758,7 +771,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10909&AcceptLanguage=en",
-        "sha256": "eb45e85bf3abdb20c237963dd080de59fa23bf42e3735c62210662378c337fa7"
+        "sha256": "cd1747b6e7427aa9c9dbe35ac1b4bdb07a065fd4741ccff20c7d23e3b4acf1fe"
       },
       "specifications": [
         {
@@ -845,7 +858,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10910&AcceptLanguage=en",
-        "sha256": "0cca73e7261db7f13303468564feb6eaed82997e17440917e4da43daa8873816"
+        "sha256": "794e83b96e1a85cf12305c766a1db29fa6c7bf925bd191731737728674bbba25"
       },
       "specifications": [
         {
@@ -928,7 +941,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10911&AcceptLanguage=en",
-        "sha256": "96420d16fe259a517db1f2f50660c1eaedcc2ebdd3415a20c12c081194966d98"
+        "sha256": "d4fdcf4c2d0c6460523d89d3d8e41d100f246cf9669d1a1560dfa23d88deb2a7"
       },
       "specifications": [
         {
@@ -1007,11 +1020,11 @@
       "pricingTransmissionKey": "11008-Automatic",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "13c7a5fcdec4364066bc6f5a5cec0502ba1903316f42236121083c6cd336a303"
+        "sha256": "5b2503574b71fc572bd5d5e8ea41abbacc0462ba96eee3187dfd044f3c367a03"
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10960&AcceptLanguage=en",
-        "sha256": "bde45007db611eeb42b3c4f42de4944dc3190f11a70d916c45d21f59eb0d95f4"
+        "sha256": "b00f9227657f55746f3fcd0cf9ff4fedf4a12ba8ce5de577dc40229c562f19e4"
       },
       "specifications": [
         {
@@ -1092,6 +1105,106 @@
       "modelKey": "civic_sedan",
       "modelName": "Civic Sedan",
       "year": 2027,
+      "trimId": "10961",
+      "trimKey": "sport_l_10961",
+      "trimName": "Sport-L - Coming Soon",
+      "transmissionId": "11009",
+      "transmissionKey": "11009-Automatic",
+      "transmissionName": "CVT",
+      "modelCode": "FE2F9VJN",
+      "buildable": true,
+      "announced": false,
+      "excludedProvinces": [],
+      "bodyTags": ["Cars", "Built in Canada"],
+      "msrpCad": 33550,
+      "pricingTransmissionKey": "11009-Automatic",
+      "pricingSource": {
+        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
+        "sha256": "5b2503574b71fc572bd5d5e8ea41abbacc0462ba96eee3187dfd044f3c367a03"
+      },
+      "specificationsSource": {
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10961&AcceptLanguage=en",
+        "sha256": "e71b974d48b0e73f77f20d073856b30e46452f9a445e06869236ab6a0d9ba3b2"
+      },
+      "specifications": [
+        {
+          "TrimId": 10961,
+          "Label": "ENGINEERING",
+          "Name": "engineering",
+          "Specs": [
+            {
+              "Label": "Drivetrain",
+              "Name": "drivetrain",
+              "Value": "Front-wheel drive<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a> (FWD)"
+            },
+            {
+              "Label": "Engine type",
+              "Name": "engine_type",
+              "Value": "2.0-litre inline 4-cylinder"
+            },
+            {
+              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
+              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
+              "Value": "150 @ 6400"
+            },
+            {
+              "Label": "Two-motor hybrid system",
+              "Name": "two_motor_hybrid_system",
+              "Value": "&nbsp;"
+            },
+            {
+              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
+              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
+              "Value": "&nbsp;"
+            }
+          ]
+        },
+        {
+          "TrimId": 10961,
+          "Label": "FUEL ECONOMY",
+          "Name": "fuel_economy",
+          "Specs": [
+            {
+              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
+              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
+              "Value": "7.6/6.0/6.9"
+            }
+          ]
+        },
+        {
+          "TrimId": 10961,
+          "Label": "SEATING",
+          "Name": "seating",
+          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
+        },
+        {
+          "TrimId": 10961,
+          "Label": "DIMENSIONS",
+          "Name": "dimensions",
+          "Specs": [
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1414.97" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4694.2" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "1800" },
+            { "Label": "Cargo volume (L)", "Name": "cargo_volume__l_", "Value": "419" },
+            {
+              "Label": "Headroom – front/2nd row (mm)",
+              "Name": "headroom_–_front_2nd_row__mm_",
+              "Value": "956/942"
+            },
+            {
+              "Label": "Legroom – front/2nd row (mm)",
+              "Name": "legroom_–_front_2nd_row__mm_",
+              "Value": "1074/950"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "honda",
+      "modelKey": "civic_sedan",
+      "modelName": "Civic Sedan",
+      "year": 2027,
       "trimId": "10962",
       "trimKey": "sport_hybrid_10962",
       "trimName": "Sport Hybrid",
@@ -1107,11 +1220,11 @@
       "pricingTransmissionKey": "11010-Automatic",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "13c7a5fcdec4364066bc6f5a5cec0502ba1903316f42236121083c6cd336a303"
+        "sha256": "5b2503574b71fc572bd5d5e8ea41abbacc0462ba96eee3187dfd044f3c367a03"
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10962&AcceptLanguage=en",
-        "sha256": "5d55f91c5157f63cb549138bdeafd8aa290552476b4467498a8deb58db9271c4"
+        "sha256": "d4d36a3a9217047552cbf750ec9c2403cba0d9e02ca39a4c6b33283425c784c2"
       },
       "specifications": [
         {
@@ -1203,11 +1316,11 @@
       "pricingTransmissionKey": "11011-Default",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "13c7a5fcdec4364066bc6f5a5cec0502ba1903316f42236121083c6cd336a303"
+        "sha256": "5b2503574b71fc572bd5d5e8ea41abbacc0462ba96eee3187dfd044f3c367a03"
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10963&AcceptLanguage=en",
-        "sha256": "a6300508fae9fd6501bc63aa87ec38c3859e834be549d46ddbf4a2f885753100"
+        "sha256": "67f8ad09089d46b486fa4761886feca1fd0c2173139bfc4ed79139c2d16d00eb"
       },
       "specifications": [
         {
@@ -1303,7 +1416,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10912&AcceptLanguage=en",
-        "sha256": "ea9b6f441ab22b7f4e8e8f5693d70785a88c2c51efaac1da935f0a4bff66a178"
+        "sha256": "99490f084987671caa05e060ff8415efea693f2e555c293da71ac2667032b6a2"
       },
       "specifications": [
         {
@@ -1389,7 +1502,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10913&AcceptLanguage=en",
-        "sha256": "6404f3951b27c1b39bede9d4db7b13c24a8b6d8ac9d34cc24e2a1387d2091a78"
+        "sha256": "46de7962a9a45f9956d24934f74aa3414d72124031bc98f748ed39429968af9b"
       },
       "specifications": [
         {
@@ -1489,7 +1602,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10914&AcceptLanguage=en",
-        "sha256": "ef44e599c7de8aa271b287e50604358bfa78fa41fdc5864529c95f31c76f7731"
+        "sha256": "598151fa0b9f61a128d961dea42fea71ad1c6704ad12162f2ef4ce0a0de19bd6"
       },
       "specifications": [
         {
@@ -1585,7 +1698,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10915&AcceptLanguage=en",
-        "sha256": "b46cca50e2382bb91972726dd0da7dd2b45a0aab99a03d1068e61db82c7b5c19"
+        "sha256": "4408434be5eb76ab33500e4f6df0f06541da575e1b481d5ac42eb5f69df3ccce"
       },
       "specifications": [
         {
@@ -1662,6 +1775,110 @@
       "modelKey": "civic_hatchback",
       "modelName": "Civic Hatchback",
       "year": 2027,
+      "trimId": "10964",
+      "trimKey": "sport_l_10964",
+      "trimName": "Sport-L - Coming Soon",
+      "transmissionId": "11012",
+      "transmissionKey": "11012-CVT",
+      "transmissionName": "CVT",
+      "modelCode": "FL2H9VEN",
+      "buildable": true,
+      "announced": false,
+      "excludedProvinces": [],
+      "bodyTags": ["Cars"],
+      "msrpCad": 35300,
+      "pricingTransmissionKey": "11012-CVT",
+      "pricingSource": {
+        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
+        "sha256": "efa71a8bf5617b48f371ee54f4dcf2ccc5c96b0754de6bc4e0a889f49ecde222"
+      },
+      "specificationsSource": {
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10964&AcceptLanguage=en",
+        "sha256": "151811e53fec2c38924d45f0cd10c52b4621d1d118b5fdaafc8846fc74708c3d"
+      },
+      "specifications": [
+        {
+          "TrimId": 10964,
+          "Label": "ENGINEERING",
+          "Name": "engineering",
+          "Specs": [
+            {
+              "Label": "Drivetrain",
+              "Name": "drivetrain",
+              "Value": "Front-wheel drive<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a> (FWD)"
+            },
+            {
+              "Label": "Engine type",
+              "Name": "engine_type",
+              "Value": "2.0-litre inline 4-cylinder"
+            },
+            {
+              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
+              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
+              "Value": "150 @ 6400"
+            },
+            {
+              "Label": "Two-motor hybrid system",
+              "Name": "two_motor_hybrid_system",
+              "Value": "&nbsp;"
+            },
+            {
+              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
+              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
+              "Value": "&nbsp;"
+            }
+          ]
+        },
+        {
+          "TrimId": 10964,
+          "Label": "FUEL ECONOMY",
+          "Name": "fuel_economy",
+          "Specs": [
+            {
+              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
+              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
+              "Value": "7.7/6.1/7.0"
+            }
+          ]
+        },
+        {
+          "TrimId": 10964,
+          "Label": "SEATING",
+          "Name": "seating",
+          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
+        },
+        {
+          "TrimId": 10964,
+          "Label": "DIMENSIONS",
+          "Name": "dimensions",
+          "Specs": [
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1414.78" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4546.6" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "1800.86" },
+            {
+              "Label": "Cargo volume<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "693.8"
+            },
+            {
+              "Label": "Headroom – front/2nd row (mm)",
+              "Name": "headroom_–_front_2nd_row__mm_",
+              "Value": "998.2 / 994.3"
+            },
+            {
+              "Label": "Legroom – front/2nd row (mm)",
+              "Name": "legroom_–_front_2nd_row__mm_",
+              "Value": "1074.42 / 949.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "honda",
+      "modelKey": "civic_hatchback",
+      "modelName": "Civic Hatchback",
+      "year": 2027,
       "trimId": "10965",
       "trimKey": "sport_hybrid_10965",
       "trimName": "Sport Hybrid",
@@ -1677,11 +1894,11 @@
       "pricingTransmissionKey": "11013-Default",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "ee8b6fb3aa565767594464f1cd0d3fc9cc363696084e4dda6fead93edf287d04"
+        "sha256": "efa71a8bf5617b48f371ee54f4dcf2ccc5c96b0754de6bc4e0a889f49ecde222"
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10965&AcceptLanguage=en",
-        "sha256": "2e34ae34e16441f6ee1fec106e105447e6f8c6f305e678b188c580f68484a7f2"
+        "sha256": "863c5d4c1c421c4b570e04bd83a43f4cfbfa24f2fc54071ac274c5a76943c42a"
       },
       "specifications": [
         {
@@ -1777,11 +1994,11 @@
       "pricingTransmissionKey": "11014-Default",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "ee8b6fb3aa565767594464f1cd0d3fc9cc363696084e4dda6fead93edf287d04"
+        "sha256": "efa71a8bf5617b48f371ee54f4dcf2ccc5c96b0754de6bc4e0a889f49ecde222"
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10966&AcceptLanguage=en",
-        "sha256": "f71adc5499360e8b80245560ed3d25df8560fdabde946d6f279d2e7b1fb63f46"
+        "sha256": "eed4488791ea003f4755fec0d6cf0b1965a0fc9d0f85b781c53cf069ebfd7b3c"
       },
       "specifications": [
         {
@@ -1861,14 +2078,14 @@
       "brand": "honda",
       "modelKey": "civic_type_r",
       "modelName": "Type R",
-      "year": 2026,
-      "trimId": "10936",
-      "trimKey": "type_r_10936",
+      "year": 2027,
+      "trimId": "10955",
+      "trimKey": "type_r_10955",
       "trimName": "Type R - LOW INVENTORY",
-      "transmissionId": "10985",
-      "transmissionKey": "10985-Automatic",
+      "transmissionId": "11003",
+      "transmissionKey": "11003-Manual",
       "transmissionName": "Manual",
-      "modelCode": "FL5G4TG",
+      "modelCode": "FL5G4VG",
       "buildable": false,
       "announced": false,
       "excludedProvinces": [
@@ -1887,19 +2104,19 @@
         "YT"
       ],
       "bodyTags": ["Cars"],
-      "msrpCad": 53850,
-      "pricingTransmissionKey": "10985-Automatic",
+      "msrpCad": 54850,
+      "pricingTransmissionKey": "11003-Manual",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "f3f87f5f276783f2d00476345248ff3c704a84c29cd125767a0822330ea406c4"
+        "sha256": "e3aeca2096017e05300b66ca68e4bcb77a3093fabd297411224a0213b16fe1a1"
       },
       "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10936&AcceptLanguage=en",
-        "sha256": "0a6983bf7486a2df315dbd462a579ed5a77927a5ad851b7223a77e9ec98a4c70"
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10955&AcceptLanguage=en",
+        "sha256": "43f9dae067807faf865d3478cad822b39cc718233cb6b2f8747f013f5c6c5a84"
       },
       "specifications": [
         {
-          "TrimId": 10936,
+          "TrimId": 10955,
           "Label": "ENGINEERING",
           "Name": "engineering",
           "Specs": [
@@ -1921,7 +2138,7 @@
           ]
         },
         {
-          "TrimId": 10936,
+          "TrimId": 10955,
           "Label": "FUEL ECONOMY",
           "Name": "fuel_economy",
           "Specs": [
@@ -1933,13 +2150,13 @@
           ]
         },
         {
-          "TrimId": 10936,
+          "TrimId": 10955,
           "Label": "SEATING",
           "Name": "seating",
           "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "4" }]
         },
         {
-          "TrimId": 10936,
+          "TrimId": 10955,
           "Label": "DIMENSIONS",
           "Name": "dimensions",
           "Specs": [
@@ -1970,110 +2187,6 @@
       "modelKey": "accord_sedan",
       "modelName": "Accord",
       "year": 2026,
-      "trimId": "10929",
-      "trimKey": "se_10929",
-      "trimName": "SE",
-      "transmissionId": "10977",
-      "transmissionKey": "10977-Automatic",
-      "transmissionName": "CVT",
-      "modelCode": "CY1F4TJV",
-      "buildable": true,
-      "announced": false,
-      "excludedProvinces": [],
-      "bodyTags": ["Cars"],
-      "msrpCad": 38600,
-      "pricingTransmissionKey": "10977-Automatic",
-      "pricingSource": {
-        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "4024d2243b1e6c31531fcd53d15e4065265a351b727a7383a62e94b5a5ffe6ff"
-      },
-      "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10929&AcceptLanguage=en",
-        "sha256": "1de6dfbe7584b018683e3cfc9c45a61e32875453fc2369144b79b5d5d330c6b9"
-      },
-      "specifications": [
-        {
-          "TrimId": 10929,
-          "Label": "ENGINEERING",
-          "Name": "engineering",
-          "Specs": [
-            {
-              "Label": "Drivetrain",
-              "Name": "drivetrain",
-              "Value": "Front-wheel drive<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a> (FWD)"
-            },
-            {
-              "Label": "Engine type",
-              "Name": "engine_type",
-              "Value": "1.5-litre inline 4-cylinder with Turbocharger"
-            },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "192 @ 6000"
-            },
-            {
-              "Label": "Two-motor hybrid system",
-              "Name": "two_motor_hybrid_system",
-              "Value": "&nbsp;"
-            },
-            {
-              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
-              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
-              "Value": "&nbsp;"
-            }
-          ]
-        },
-        {
-          "TrimId": 10929,
-          "Label": "FUEL ECONOMY",
-          "Name": "fuel_economy",
-          "Specs": [
-            {
-              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "8.1/6.4/7.3"
-            }
-          ]
-        },
-        {
-          "TrimId": 10929,
-          "Label": "SEATING",
-          "Name": "seating",
-          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
-        },
-        {
-          "TrimId": 10929,
-          "Label": "DIMENSIONS",
-          "Name": "dimensions",
-          "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1449" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4971" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "1862" },
-            {
-              "Label": "Cargo volume<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
-              "Name": "cargo_volume<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
-              "Value": "473"
-            },
-            {
-              "Label": "Headroom – front/2nd row (mm)",
-              "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "953 / 944"
-            },
-            {
-              "Label": "Legroom – front/2nd row (mm)",
-              "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1074 / 1037"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "brand": "honda",
-      "modelKey": "accord_sedan",
-      "modelName": "Accord",
-      "year": 2026,
       "trimId": "10930",
       "trimKey": "sport_l_hybrid_10930",
       "trimName": "SPORT-L HYBRID",
@@ -2093,7 +2206,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10930&AcceptLanguage=en",
-        "sha256": "6ed90aa2b625f48154cb19e47d66ac8f8bbe24e8cc6f8705087df657eff930f9"
+        "sha256": "3c0ed5694142949a883cfd49f7be79def39d6fc2c73c6772debe2b2a3e759354"
       },
       "specifications": [
         {
@@ -2111,16 +2224,16 @@
               "Name": "engine_type",
               "Value": "2.0-litre inline 4-cylinder"
             },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "&nbsp;"
-            },
             { "Label": "Two-motor hybrid system", "Name": "two_motor_hybrid_system", "Value": "•" },
             {
               "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
               "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
               "Value": "204"
+            },
+            {
+              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
+              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
+              "Value": "&nbsp;"
             }
           ]
         },
@@ -2193,7 +2306,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10931&AcceptLanguage=en",
-        "sha256": "1c3e157aa456a0521dea42271f27777cd1bf27094b15f762b828800be718aec3"
+        "sha256": "f40126151b6e6db2e866540aeb3b338413bd00b1cfca8114038277135388cfdb"
       },
       "specifications": [
         {
@@ -2211,16 +2324,16 @@
               "Name": "engine_type",
               "Value": "2.0-litre inline 4-cylinder"
             },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "&nbsp;"
-            },
             { "Label": "Two-motor hybrid system", "Name": "two_motor_hybrid_system", "Value": "•" },
             {
               "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
               "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
               "Value": "204"
+            },
+            {
+              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
+              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
+              "Value": "&nbsp;"
             }
           ]
         },
@@ -2271,6 +2384,196 @@
     },
     {
       "brand": "honda",
+      "modelKey": "accord_sedan",
+      "modelName": "Accord",
+      "year": 2027,
+      "trimId": "10973",
+      "trimKey": "sport_l_hybrid_10973",
+      "trimName": "SPORT-L HYBRID",
+      "transmissionId": "11021",
+      "transmissionKey": "11021-Automatic",
+      "transmissionName": "e-CVT",
+      "modelCode": "CY2F7VJQ",
+      "buildable": true,
+      "announced": false,
+      "excludedProvinces": [],
+      "bodyTags": ["Cars", "Hybrids"],
+      "msrpCad": 44100,
+      "pricingTransmissionKey": "11021-Automatic",
+      "pricingSource": {
+        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
+        "sha256": "69a40fb4fe82747631b222be955f3393349190846c9501f55a274e5df0514126"
+      },
+      "specificationsSource": {
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10973&AcceptLanguage=en",
+        "sha256": "9ec69574034ec708b11187c1d0853a9b5a864cabda12be85af163fee882419ba"
+      },
+      "specifications": [
+        {
+          "TrimId": 10973,
+          "Label": "ENGINEERING",
+          "Name": "engineering",
+          "Specs": [
+            {
+              "Label": "Drivetrain",
+              "Name": "drivetrain",
+              "Value": "Front-wheel drive<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a> (FWD)"
+            },
+            {
+              "Label": "Engine type",
+              "Name": "engine_type",
+              "Value": "2.0-litre inline 4-cylinder"
+            },
+            { "Label": "Two-motor hybrid system", "Name": "two_motor_hybrid_system", "Value": "•" },
+            {
+              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
+              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
+              "Value": "204"
+            }
+          ]
+        },
+        {
+          "TrimId": 10973,
+          "Label": "FUEL ECONOMY",
+          "Name": "fuel_economy",
+          "Specs": [
+            {
+              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
+              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
+              "Value": "5.0/5.7/5.3"
+            }
+          ]
+        },
+        {
+          "TrimId": 10973,
+          "Label": "SEATING",
+          "Name": "seating",
+          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
+        },
+        {
+          "TrimId": 10973,
+          "Label": "DIMENSIONS",
+          "Name": "dimensions",
+          "Specs": [
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1449" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4971" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "1862" },
+            {
+              "Label": "Cargo volume<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "473"
+            },
+            {
+              "Label": "Headroom – front/2nd row (mm)",
+              "Name": "headroom_–_front_2nd_row__mm_",
+              "Value": "953 / 944"
+            },
+            {
+              "Label": "Legroom – front/2nd row (mm)",
+              "Name": "legroom_–_front_2nd_row__mm_",
+              "Value": "1074 / 1037"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "honda",
+      "modelKey": "accord_sedan",
+      "modelName": "Accord",
+      "year": 2027,
+      "trimId": "10974",
+      "trimKey": "touring_hybrid_10974",
+      "trimName": "TOURING HYBRID",
+      "transmissionId": "11022",
+      "transmissionKey": "11022-Automatic",
+      "transmissionName": "e-CVT",
+      "modelCode": "CY2F8VKP",
+      "buildable": true,
+      "announced": false,
+      "excludedProvinces": [],
+      "bodyTags": ["Cars", "Hybrids"],
+      "msrpCad": 46600,
+      "pricingTransmissionKey": "11022-Automatic",
+      "pricingSource": {
+        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
+        "sha256": "69a40fb4fe82747631b222be955f3393349190846c9501f55a274e5df0514126"
+      },
+      "specificationsSource": {
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10974&AcceptLanguage=en",
+        "sha256": "235a94e3342fdcd995f28f5df72887512c4fd7c1ab5b8b21655008b84d805e0e"
+      },
+      "specifications": [
+        {
+          "TrimId": 10974,
+          "Label": "ENGINEERING",
+          "Name": "engineering",
+          "Specs": [
+            {
+              "Label": "Drivetrain",
+              "Name": "drivetrain",
+              "Value": "Front-wheel drive<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a> (FWD)"
+            },
+            {
+              "Label": "Engine type",
+              "Name": "engine_type",
+              "Value": "2.0-litre inline 4-cylinder"
+            },
+            { "Label": "Two-motor hybrid system", "Name": "two_motor_hybrid_system", "Value": "•" },
+            {
+              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
+              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
+              "Value": "204"
+            }
+          ]
+        },
+        {
+          "TrimId": 10974,
+          "Label": "FUEL ECONOMY",
+          "Name": "fuel_economy",
+          "Specs": [
+            {
+              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
+              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
+              "Value": "5.0/5.7/5.3"
+            }
+          ]
+        },
+        {
+          "TrimId": 10974,
+          "Label": "SEATING",
+          "Name": "seating",
+          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
+        },
+        {
+          "TrimId": 10974,
+          "Label": "DIMENSIONS",
+          "Name": "dimensions",
+          "Specs": [
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1449" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4971" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "1862" },
+            {
+              "Label": "Cargo volume<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "473"
+            },
+            {
+              "Label": "Headroom – front/2nd row (mm)",
+              "Name": "headroom_–_front_2nd_row__mm_",
+              "Value": "953 / 944"
+            },
+            {
+              "Label": "Legroom – front/2nd row (mm)",
+              "Name": "legroom_–_front_2nd_row__mm_",
+              "Value": "1074 / 1037"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "honda",
       "modelKey": "hr_v",
       "modelName": "HR-V",
       "year": 2027,
@@ -2285,15 +2588,15 @@
       "announced": false,
       "excludedProvinces": [],
       "bodyTags": ["SUV"],
-      "msrpCad": 30800,
+      "msrpCad": 30900,
       "pricingTransmissionKey": "10986-Automatic",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "1ad49a7b903d2d2ec004fff138a7d316ae4a9cf634d283465759fd9532d53785"
+        "sha256": "8de71498cc0964966c8e64c3d95f4e21510b7ecf6b1952877334f4a028fe65c0"
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10937&AcceptLanguage=en",
-        "sha256": "3407249ef76bb0277a8f8913681f2aab275dc4cf4781bd882e40c990f16d8977"
+        "sha256": "a0f08f5af9dafb38bcacb000e16cdd3da10bb294f4ee92d86fa50fc507c0c285"
       },
       "specifications": [
         {
@@ -2377,15 +2680,15 @@
       "announced": false,
       "excludedProvinces": [],
       "bodyTags": ["SUV"],
-      "msrpCad": 33100,
+      "msrpCad": 33200,
       "pricingTransmissionKey": "10987-Automatic",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "1ad49a7b903d2d2ec004fff138a7d316ae4a9cf634d283465759fd9532d53785"
+        "sha256": "8de71498cc0964966c8e64c3d95f4e21510b7ecf6b1952877334f4a028fe65c0"
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10938&AcceptLanguage=en",
-        "sha256": "d6d489682fcf15bb5691dd3bba45ce625f42878a9592e1ab47f4d7d3aeadb9ef"
+        "sha256": "6bdf9b57a49fe82df3a8f6fcd26e6155eba09e652c9644f36453f7949edf0c5b"
       },
       "specifications": [
         {
@@ -2469,15 +2772,15 @@
       "announced": false,
       "excludedProvinces": [],
       "bodyTags": ["SUV"],
-      "msrpCad": 36400,
+      "msrpCad": 36500,
       "pricingTransmissionKey": "10988-Automatic",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "1ad49a7b903d2d2ec004fff138a7d316ae4a9cf634d283465759fd9532d53785"
+        "sha256": "8de71498cc0964966c8e64c3d95f4e21510b7ecf6b1952877334f4a028fe65c0"
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10939&AcceptLanguage=en",
-        "sha256": "376fc16cf718d6234b98654df1d0009dfb7b5843b3055fbd201c61ef377b211a"
+        "sha256": "3ad4ea88486a76b1b14f753ebb0783b9f0ec380bcb91f89b2eeeb1deb468c941"
       },
       "specifications": [
         {
@@ -2561,15 +2864,15 @@
       "announced": false,
       "excludedProvinces": [],
       "bodyTags": ["SUV"],
-      "msrpCad": 39200,
+      "msrpCad": 39300,
       "pricingTransmissionKey": "10989-Automatic",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "1ad49a7b903d2d2ec004fff138a7d316ae4a9cf634d283465759fd9532d53785"
+        "sha256": "8de71498cc0964966c8e64c3d95f4e21510b7ecf6b1952877334f4a028fe65c0"
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10940&AcceptLanguage=en",
-        "sha256": "52f3210eb349de2f6046c51070b3eb65b06c4a2c1627e2ed8d8176687d89dc42"
+        "sha256": "dd04e6531e9d9d4ff8aac38cb1a832931088436ba36f320e09044f6a37c0a0d1"
       },
       "specifications": [
         {
@@ -2641,753 +2944,6 @@
       "brand": "honda",
       "modelKey": "cr-v",
       "modelName": "CR-V",
-      "year": 2026,
-      "trimId": "10901",
-      "trimKey": "lx_2wd_10901",
-      "trimName": "LX 2WD",
-      "transmissionId": "10949",
-      "transmissionKey": "10949-CVT",
-      "transmissionName": "CVT",
-      "modelCode": "RS3H2TES",
-      "buildable": true,
-      "announced": false,
-      "excludedProvinces": [],
-      "bodyTags": ["SUV", "Built in Canada"],
-      "msrpCad": 37075,
-      "pricingTransmissionKey": "10949-CVT",
-      "pricingSource": {
-        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "13f1cca60b6bf735e5c718675fb28dfe91e8c5133d154acd434e955dfc92273b"
-      },
-      "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10901&AcceptLanguage=en",
-        "sha256": "85e3fd02a9bf0ed6edc44d775a4bb851f01e890ab2514fe9f920f0cf56454a26"
-      },
-      "specifications": [
-        {
-          "TrimId": 10901,
-          "Label": "ENGINEERING",
-          "Name": "engineering",
-          "Specs": [
-            {
-              "Label": "Drivetrain",
-              "Name": "drivetrain",
-              "Value": "Available Real Time AWD™ with Intelligent Control System™<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
-            },
-            {
-              "Label": "Engine type",
-              "Name": "engine_type",
-              "Value": "1.5-litre inline 4-cylinder with Turbocharger"
-            },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "190 @ 6000"
-            },
-            {
-              "Label": "Two-motor hybrid system",
-              "Name": "two_motor_hybrid_system",
-              "Value": "&nbsp;"
-            },
-            {
-              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
-              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
-              "Value": "&nbsp;"
-            }
-          ]
-        },
-        {
-          "TrimId": 10901,
-          "Label": "FUEL ECONOMY",
-          "Name": "fuel_economy",
-          "Specs": [
-            {
-              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "8.4/7.1/7.8"
-            },
-            {
-              "Label": "Real Time AWD™ (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "real_time_awd__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "9.1/7.6/8.4"
-            }
-          ]
-        },
-        {
-          "TrimId": 10901,
-          "Label": "SEATING",
-          "Name": "seating",
-          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
-        },
-        {
-          "TrimId": 10901,
-          "Label": "DIMENSIONS",
-          "Name": "dimensions",
-          "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1680 (FWD)" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4695" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2150" },
-            {
-              "Label": "Cargo volume – rear seats up/down (L)",
-              "Name": "cargo_volume_–_rear_seats_up_down__l_",
-              "Value": "1113/2166"
-            },
-            {
-              "Label": "Headroom – front/2nd row (mm)",
-              "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "1016/970"
-            },
-            {
-              "Label": "Legroom – front/2nd row (mm)",
-              "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1049/1042"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "brand": "honda",
-      "modelKey": "cr-v",
-      "modelName": "CR-V",
-      "year": 2026,
-      "trimId": "10902",
-      "trimKey": "lx_awd_10902",
-      "trimName": "LX AWD",
-      "transmissionId": "10950",
-      "transmissionKey": "10950-CVT",
-      "transmissionName": "CVT",
-      "modelCode": "RS4H2TES",
-      "buildable": true,
-      "announced": false,
-      "excludedProvinces": [],
-      "bodyTags": ["SUV", "Built in Canada"],
-      "msrpCad": 39875,
-      "pricingTransmissionKey": "10950-CVT",
-      "pricingSource": {
-        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "13f1cca60b6bf735e5c718675fb28dfe91e8c5133d154acd434e955dfc92273b"
-      },
-      "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10902&AcceptLanguage=en",
-        "sha256": "26e5ba46115014393ab90e901ece9d36f4317e3b90fbb753b7f7d3706111a1a5"
-      },
-      "specifications": [
-        {
-          "TrimId": 10902,
-          "Label": "ENGINEERING",
-          "Name": "engineering",
-          "Specs": [
-            {
-              "Label": "Drivetrain",
-              "Name": "drivetrain",
-              "Value": "Real Time AWD™ with Intelligent Control System™<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
-            },
-            {
-              "Label": "Engine type",
-              "Name": "engine_type",
-              "Value": "1.5-litre inline 4-cylinder with Turbocharger"
-            },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "190 @ 6000"
-            },
-            {
-              "Label": "Two-motor hybrid system",
-              "Name": "two_motor_hybrid_system",
-              "Value": "&nbsp;"
-            },
-            {
-              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
-              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
-              "Value": "&nbsp;"
-            }
-          ]
-        },
-        {
-          "TrimId": 10902,
-          "Label": "FUEL ECONOMY",
-          "Name": "fuel_economy",
-          "Specs": [
-            {
-              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "8.4/7.1/7.8"
-            },
-            {
-              "Label": "Real Time AWD™ (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "real_time_awd__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "9.1/7.6/8.4"
-            }
-          ]
-        },
-        {
-          "TrimId": 10902,
-          "Label": "SEATING",
-          "Name": "seating",
-          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
-        },
-        {
-          "TrimId": 10902,
-          "Label": "DIMENSIONS",
-          "Name": "dimensions",
-          "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1690 (Real Time AWD™)" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4695" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2150" },
-            {
-              "Label": "Cargo volume – rear seats up/down (L)",
-              "Name": "cargo_volume_–_rear_seats_up_down__l_",
-              "Value": "1113/2166"
-            },
-            {
-              "Label": "Headroom – front/2nd row (mm)",
-              "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "1016/970"
-            },
-            {
-              "Label": "Legroom – front/2nd row (mm)",
-              "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1049/1042"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "brand": "honda",
-      "modelKey": "cr-v",
-      "modelName": "CR-V",
-      "year": 2026,
-      "trimId": "10903",
-      "trimKey": "sport_10903",
-      "trimName": "SPORT",
-      "transmissionId": "10951",
-      "transmissionKey": "10951-CVT",
-      "transmissionName": "CVT",
-      "modelCode": "RS4H5TJS",
-      "buildable": true,
-      "announced": false,
-      "excludedProvinces": [],
-      "bodyTags": ["SUV", "Built in Canada"],
-      "msrpCad": 43475,
-      "pricingTransmissionKey": "10951-CVT",
-      "pricingSource": {
-        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "13f1cca60b6bf735e5c718675fb28dfe91e8c5133d154acd434e955dfc92273b"
-      },
-      "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10903&AcceptLanguage=en",
-        "sha256": "b62070706422371b68a02933e503a8da8a112b9c5445d4edebd498e9f521c8be"
-      },
-      "specifications": [
-        {
-          "TrimId": 10903,
-          "Label": "ENGINEERING",
-          "Name": "engineering",
-          "Specs": [
-            {
-              "Label": "Drivetrain",
-              "Name": "drivetrain",
-              "Value": "Real Time AWD™ with Intelligent Control System™<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
-            },
-            {
-              "Label": "Engine type",
-              "Name": "engine_type",
-              "Value": "1.5-litre inline 4-cylinder with Turbocharger"
-            },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "190 @ 6000"
-            },
-            {
-              "Label": "Two-motor hybrid system",
-              "Name": "two_motor_hybrid_system",
-              "Value": "&nbsp;"
-            },
-            {
-              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
-              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
-              "Value": "&nbsp;"
-            }
-          ]
-        },
-        {
-          "TrimId": 10903,
-          "Label": "FUEL ECONOMY",
-          "Name": "fuel_economy",
-          "Specs": [
-            {
-              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "&nbsp;"
-            },
-            {
-              "Label": "Real Time AWD™ (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "real_time_awd__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "9.1/7.6/8.4"
-            }
-          ]
-        },
-        {
-          "TrimId": 10903,
-          "Label": "SEATING",
-          "Name": "seating",
-          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
-        },
-        {
-          "TrimId": 10903,
-          "Label": "DIMENSIONS",
-          "Name": "dimensions",
-          "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1690" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4695" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2150" },
-            {
-              "Label": "Cargo volume – rear seats up/down (L)",
-              "Name": "cargo_volume_–_rear_seats_up_down__l_",
-              "Value": "1113/2166"
-            },
-            {
-              "Label": "Headroom – front/2nd row (mm)",
-              "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "970/970"
-            },
-            {
-              "Label": "Legroom – front/2nd row (mm)",
-              "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1049/1042"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "brand": "honda",
-      "modelKey": "cr-v",
-      "modelName": "CR-V",
-      "year": 2026,
-      "trimId": "10904",
-      "trimKey": "sport_hybrid_10904",
-      "trimName": "SPORT HYBRID",
-      "transmissionId": "10952",
-      "transmissionKey": "10952-Default",
-      "transmissionName": "e-CVT",
-      "modelCode": "RS6H5TJGX",
-      "buildable": true,
-      "announced": false,
-      "excludedProvinces": [],
-      "bodyTags": ["SUV", "Hybrids", "Built in Canada"],
-      "msrpCad": 46000,
-      "pricingTransmissionKey": "10952-Default",
-      "pricingSource": {
-        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "13f1cca60b6bf735e5c718675fb28dfe91e8c5133d154acd434e955dfc92273b"
-      },
-      "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10904&AcceptLanguage=en",
-        "sha256": "818cea50b0bcebaefd3c01f8925311e86c70ee2ce991d181811cfb7f6fad676a"
-      },
-      "specifications": [
-        {
-          "TrimId": 10904,
-          "Label": "ENGINEERING",
-          "Name": "engineering",
-          "Specs": [
-            {
-              "Label": "Drivetrain",
-              "Name": "drivetrain",
-              "Value": "Real Time AWD™ with Intelligent Control System™<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
-            },
-            {
-              "Label": "Engine type",
-              "Name": "engine_type",
-              "Value": "2.0-litre inline 4-cylinder"
-            },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "&nbsp;"
-            },
-            { "Label": "Two-motor hybrid system", "Name": "two_motor_hybrid_system", "Value": "•" },
-            {
-              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
-              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
-              "Value": "204"
-            }
-          ]
-        },
-        {
-          "TrimId": 10904,
-          "Label": "FUEL ECONOMY",
-          "Name": "fuel_economy",
-          "Specs": [
-            {
-              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "&nbsp;"
-            },
-            {
-              "Label": "Real Time AWD™ (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "real_time_awd__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "6.0/6.9/6.4"
-            }
-          ]
-        },
-        {
-          "TrimId": 10904,
-          "Label": "SEATING",
-          "Name": "seating",
-          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
-        },
-        {
-          "TrimId": 10904,
-          "Label": "DIMENSIONS",
-          "Name": "dimensions",
-          "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1690" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4695" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2150" },
-            {
-              "Label": "Cargo volume – rear seats up/down (L)",
-              "Name": "cargo_volume_–_rear_seats_up_down__l_",
-              "Value": "1028/2030"
-            },
-            {
-              "Label": "Headroom – front/2nd row (mm)",
-              "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "970/970"
-            },
-            {
-              "Label": "Legroom – front/2nd row (mm)",
-              "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1049/1042"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "brand": "honda",
-      "modelKey": "cr-v",
-      "modelName": "CR-V",
-      "year": 2026,
-      "trimId": "10905",
-      "trimKey": "trailsport_hybrid_10905",
-      "trimName": "TRAILSPORT HYBRID",
-      "transmissionId": "10953",
-      "transmissionKey": "10953-Default",
-      "transmissionName": "e-CVT",
-      "modelCode": "RS6H6TJG",
-      "buildable": true,
-      "announced": false,
-      "excludedProvinces": [],
-      "bodyTags": ["SUV", "TrailSport", "Hybrids", "Built in Canada"],
-      "msrpCad": 47400,
-      "pricingTransmissionKey": "10953-Default",
-      "pricingSource": {
-        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "13f1cca60b6bf735e5c718675fb28dfe91e8c5133d154acd434e955dfc92273b"
-      },
-      "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10905&AcceptLanguage=en",
-        "sha256": "2b1afbddd34e5869bec6ea7fec6fa792c216ca19288b0e0b8c35f5aa76a3c62c"
-      },
-      "specifications": [
-        {
-          "TrimId": 10905,
-          "Label": "ENGINEERING",
-          "Name": "engineering",
-          "Specs": [
-            {
-              "Label": "Drivetrain",
-              "Name": "drivetrain",
-              "Value": "Real Time AWD™ with Intelligent Control System™<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
-            },
-            {
-              "Label": "Engine type",
-              "Name": "engine_type",
-              "Value": "2.0-litre inline 4-cylinder"
-            },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "&nbsp;"
-            },
-            { "Label": "Two-motor hybrid system", "Name": "two_motor_hybrid_system", "Value": "•" },
-            {
-              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
-              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
-              "Value": "204"
-            }
-          ]
-        },
-        {
-          "TrimId": 10905,
-          "Label": "FUEL ECONOMY",
-          "Name": "fuel_economy",
-          "Specs": [
-            {
-              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "&nbsp;"
-            },
-            {
-              "Label": "Real Time AWD™ (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "real_time_awd__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "6.3/7.2/6.7"
-            }
-          ]
-        },
-        {
-          "TrimId": 10905,
-          "Label": "SEATING",
-          "Name": "seating",
-          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
-        },
-        {
-          "TrimId": 10905,
-          "Label": "DIMENSIONS",
-          "Name": "dimensions",
-          "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1690" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4695" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2150" },
-            {
-              "Label": "Cargo volume – rear seats up/down (L)",
-              "Name": "cargo_volume_–_rear_seats_up_down__l_",
-              "Value": "1028/2030"
-            },
-            {
-              "Label": "Headroom – front/2nd row (mm)",
-              "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "970/970"
-            },
-            {
-              "Label": "Legroom – front/2nd row (mm)",
-              "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1049/1042"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "brand": "honda",
-      "modelKey": "cr-v",
-      "modelName": "CR-V",
-      "year": 2026,
-      "trimId": "10906",
-      "trimKey": "ex_l_hybrid_10906",
-      "trimName": "EX-L HYBRID",
-      "transmissionId": "10954",
-      "transmissionKey": "10954-Default",
-      "transmissionName": "e-CVT",
-      "modelCode": "RS6H7TJGX",
-      "buildable": true,
-      "announced": false,
-      "excludedProvinces": [],
-      "bodyTags": ["SUV", "Hybrids", "Built in Canada"],
-      "msrpCad": 48800,
-      "pricingTransmissionKey": "10954-Default",
-      "pricingSource": {
-        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "13f1cca60b6bf735e5c718675fb28dfe91e8c5133d154acd434e955dfc92273b"
-      },
-      "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10906&AcceptLanguage=en",
-        "sha256": "ac3cae3160bb2f8a59149782f48ad94c0247bd58881826b3f2d4502f7225e760"
-      },
-      "specifications": [
-        {
-          "TrimId": 10906,
-          "Label": "ENGINEERING",
-          "Name": "engineering",
-          "Specs": [
-            {
-              "Label": "Drivetrain",
-              "Name": "drivetrain",
-              "Value": "Real Time AWD™ with Intelligent Control System™<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
-            },
-            {
-              "Label": "Engine type",
-              "Name": "engine_type",
-              "Value": "2.0-litre inline 4-cylinder"
-            },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "&nbsp;"
-            },
-            { "Label": "Two-motor hybrid system", "Name": "two_motor_hybrid_system", "Value": "•" },
-            {
-              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
-              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
-              "Value": "204"
-            }
-          ]
-        },
-        {
-          "TrimId": 10906,
-          "Label": "FUEL ECONOMY",
-          "Name": "fuel_economy",
-          "Specs": [
-            {
-              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "&nbsp;"
-            },
-            {
-              "Label": "Real Time AWD™ (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "real_time_awd__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "6.0/6.9/6.4"
-            }
-          ]
-        },
-        {
-          "TrimId": 10906,
-          "Label": "SEATING",
-          "Name": "seating",
-          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
-        },
-        {
-          "TrimId": 10906,
-          "Label": "DIMENSIONS",
-          "Name": "dimensions",
-          "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1690" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4695" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2150" },
-            {
-              "Label": "Cargo volume – rear seats up/down (L)",
-              "Name": "cargo_volume_–_rear_seats_up_down__l_",
-              "Value": "1028/2030"
-            },
-            {
-              "Label": "Headroom – front/2nd row (mm)",
-              "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "970/970"
-            },
-            {
-              "Label": "Legroom – front/2nd row (mm)",
-              "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1049/1042"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "brand": "honda",
-      "modelKey": "cr-v",
-      "modelName": "CR-V",
-      "year": 2026,
-      "trimId": "10907",
-      "trimKey": "touring_hybrid_10907",
-      "trimName": "TOURING HYBRID",
-      "transmissionId": "10955",
-      "transmissionKey": "10955-Default",
-      "transmissionName": "e-CVT",
-      "modelCode": "RS6H9TKGX",
-      "buildable": true,
-      "announced": false,
-      "excludedProvinces": [],
-      "bodyTags": ["SUV", "Hybrids", "Built in Canada"],
-      "msrpCad": 51300,
-      "pricingTransmissionKey": "10955-Default",
-      "pricingSource": {
-        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "13f1cca60b6bf735e5c718675fb28dfe91e8c5133d154acd434e955dfc92273b"
-      },
-      "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10907&AcceptLanguage=en",
-        "sha256": "cd23ad004cc4926876696a7a6406f1c49d4091d9597f14c412e3434c183940d0"
-      },
-      "specifications": [
-        {
-          "TrimId": 10907,
-          "Label": "ENGINEERING",
-          "Name": "engineering",
-          "Specs": [
-            {
-              "Label": "Drivetrain",
-              "Name": "drivetrain",
-              "Value": "Real Time AWD™ with Intelligent Control System™<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
-            },
-            {
-              "Label": "Engine type",
-              "Name": "engine_type",
-              "Value": "2.0-litre inline 4-cylinder"
-            },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "&nbsp;"
-            },
-            { "Label": "Two-motor hybrid system", "Name": "two_motor_hybrid_system", "Value": "•" },
-            {
-              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
-              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
-              "Value": "204"
-            }
-          ]
-        },
-        {
-          "TrimId": 10907,
-          "Label": "FUEL ECONOMY",
-          "Name": "fuel_economy",
-          "Specs": [
-            {
-              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "&nbsp;"
-            },
-            {
-              "Label": "Real Time AWD™ (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
-              "Name": "real_time_awd__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
-              "Value": "6.0/6.9/6.4"
-            }
-          ]
-        },
-        {
-          "TrimId": 10907,
-          "Label": "SEATING",
-          "Name": "seating",
-          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
-        },
-        {
-          "TrimId": 10907,
-          "Label": "DIMENSIONS",
-          "Name": "dimensions",
-          "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1690" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4695" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2150" },
-            {
-              "Label": "Cargo volume – rear seats up/down (L)",
-              "Name": "cargo_volume_–_rear_seats_up_down__l_",
-              "Value": "1028/2030"
-            },
-            {
-              "Label": "Headroom – front/2nd row (mm)",
-              "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "970/970"
-            },
-            {
-              "Label": "Legroom – front/2nd row (mm)",
-              "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1049/1042"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "brand": "honda",
-      "modelKey": "cr-v",
-      "modelName": "CR-V",
       "year": 2027,
       "trimId": "10947",
       "trimKey": "lx_2wd_10947",
@@ -3408,7 +2964,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10947&AcceptLanguage=en",
-        "sha256": "a7da152ec092bfb86cbe0adfe69e94fdf79c6b7577553735ba1c66502c4d7e9e"
+        "sha256": "6b44d5fb7add98af1aafd43828409a5e9d70a6f36b6ad050e33d6d60830e869a"
       },
       "specifications": [
         {
@@ -3517,7 +3073,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10948&AcceptLanguage=en",
-        "sha256": "2aea9c8f9339a421c4de7ee78ce8c6604e1a6c33821e2d4d15a34d3e1320dbb3"
+        "sha256": "9b8f5c9539d78fe7a672ebaf6b05f0273040348a658afdf994c13892bd6f0873"
       },
       "specifications": [
         {
@@ -3626,7 +3182,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10949&AcceptLanguage=en",
-        "sha256": "8c12727a79e975cee0a80f7c74167a2308b169d0a6c10c47c59680b1bbbb159b"
+        "sha256": "5924c1ef4891e6e22f04721ca13325f8f08443d8d327fb76426d6925d98135d1"
       },
       "specifications": [
         {
@@ -3735,7 +3291,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10950&AcceptLanguage=en",
-        "sha256": "384ffea79dd43be3fea59c0f0dffaca8120cf01ae31fb2c5cd815fa58ab772e1"
+        "sha256": "3d1c36f06d7364cde59292eed712715418ae513036b6a68ba1c92a7a371cee81"
       },
       "specifications": [
         {
@@ -3840,7 +3396,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10951&AcceptLanguage=en",
-        "sha256": "71d4bf5df4bcc7e6be5fbd7c9696bc7b41145dbd90b98a3fe3d95a5b8eb056dd"
+        "sha256": "edbd51cb4416a4035e8f558fff1ace9f1d8ea3ab7cfa36bcc2da841949fa101e"
       },
       "specifications": [
         {
@@ -3945,7 +3501,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10952&AcceptLanguage=en",
-        "sha256": "c3fc7dbcb3d896c244abc5e86c8e5e2d13e576ddeda31b1cdc57a492120efc26"
+        "sha256": "9379c72dc32a3ef64d5cd68900549586a379679876cd6182e808c1ffaf3b07eb"
       },
       "specifications": [
         {
@@ -4050,7 +3606,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10953&AcceptLanguage=en",
-        "sha256": "fee8a20aad61b73770e4140fdbd551db6245790ab1759dab40966b7882a4032d"
+        "sha256": "5b0c9289690a9d41ba90ab5d00041f8467de42e6061b39a81f42419f726e1492"
       },
       "specifications": [
         {
@@ -4133,360 +3689,327 @@
     },
     {
       "brand": "honda",
-      "modelKey": "passport",
-      "modelName": "Passport",
+      "modelKey": "cr-v",
+      "modelName": "CR-V",
       "year": 2026,
-      "trimId": "10890",
-      "trimKey": "trailsport_10890",
-      "trimName": "TRAILSPORT",
-      "transmissionId": "10938",
-      "transmissionKey": "10938-Automatic",
-      "transmissionName": "Automatic",
-      "modelCode": "YF9H5TK",
+      "trimId": "10901",
+      "trimKey": "lx_2wd_10901",
+      "trimName": "LX 2WD",
+      "transmissionId": "10949",
+      "transmissionKey": "10949-CVT",
+      "transmissionName": "CVT",
+      "modelCode": "RS3H2TES",
       "buildable": true,
       "announced": false,
       "excludedProvinces": [],
-      "bodyTags": ["SUV", "TrailSport"],
-      "msrpCad": 57090,
-      "pricingTransmissionKey": "10938-Automatic",
+      "bodyTags": ["SUV", "Built in Canada"],
+      "msrpCad": 37075,
+      "pricingTransmissionKey": "10949-CVT",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "90c9b5ddeeea62f38a27c5c0538821d734db5e9c90c52e6a4afd24c0c32bebc9"
+        "sha256": "13f1cca60b6bf735e5c718675fb28dfe91e8c5133d154acd434e955dfc92273b"
       },
       "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10890&AcceptLanguage=en",
-        "sha256": "b8b28435b11cbd86cb4d123d12b7ad4ff51c10842657506c50f9cc9aa0ccdd7e"
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10901&AcceptLanguage=en",
+        "sha256": "fdfad899e6f76936ab87bec63d846ddd7ad6790ac5c2de88b3c7c524416c085e"
       },
       "specifications": [
         {
-          "TrimId": 10890,
+          "TrimId": 10901,
           "Label": "ENGINEERING",
           "Name": "engineering",
           "Specs": [
             {
               "Label": "Drivetrain",
               "Name": "drivetrain",
-              "Value": "Intelligent Variable Torque Management (i-VTM4™) AWD system<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
+              "Value": "Available Real Time AWD™ with Intelligent Control System™<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
             },
-            { "Label": "Engine type", "Name": "engine_type", "Value": "3.5-litre, V6" },
+            {
+              "Label": "Engine type",
+              "Name": "engine_type",
+              "Value": "1.5-litre inline 4-cylinder with Turbocharger"
+            },
             {
               "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
               "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "285 @ 6100"
+              "Value": "190 @ 6000"
+            },
+            {
+              "Label": "Two-motor hybrid system",
+              "Name": "two_motor_hybrid_system",
+              "Value": "&nbsp;"
+            },
+            {
+              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
+              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
+              "Value": "&nbsp;"
             }
           ]
         },
         {
-          "TrimId": 10890,
-          "Label": "DRIVETRAIN",
-          "Name": "drivetrain",
+          "TrimId": 10901,
+          "Label": "FUEL ECONOMY",
+          "Name": "fuel_economy",
           "Specs": [
             {
-              "Label": "City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>",
-              "Name": "city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>",
-              "Value": "12.6/9.9/11.4"
+              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
+              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
+              "Value": "8.4/7.1/7.8"
+            },
+            {
+              "Label": "Real Time AWD™ (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
+              "Name": "real_time_awd__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
+              "Value": "9.1/7.6/8.4"
             }
           ]
         },
         {
-          "TrimId": 10890,
+          "TrimId": 10901,
+          "Label": "SEATING",
+          "Name": "seating",
+          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
+        },
+        {
+          "TrimId": 10901,
           "Label": "DIMENSIONS",
           "Name": "dimensions",
           "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1857" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4864" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2019" },
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1680 (FWD)" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4695" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2150" },
             {
-              "Label": "Cargo volume behind 2nd row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
-              "Name": "cargo_volume_behind_2nd_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
-              "Value": "1246"
-            },
-            {
-              "Label": "Cargo volume behind front row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
-              "Name": "cargo_volume_behind_front_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
-              "Value": "2356"
+              "Label": "Cargo volume – rear seats up/down (L)",
+              "Name": "cargo_volume_–_rear_seats_up_down__l_",
+              "Value": "1113/2166"
             },
             {
               "Label": "Headroom – front/2nd row (mm)",
               "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "994/1007"
+              "Value": "1016/970"
             },
             {
               "Label": "Legroom – front/2nd row (mm)",
               "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1043/1039"
-            },
-            { "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }
+              "Value": "1049/1042"
+            }
           ]
         }
       ]
     },
     {
       "brand": "honda",
-      "modelKey": "passport",
-      "modelName": "Passport",
+      "modelKey": "cr-v",
+      "modelName": "CR-V",
       "year": 2026,
-      "trimId": "10891",
-      "trimKey": "trailsport_blackout_10891",
-      "trimName": "TRAILSPORT BLACKOUT",
-      "transmissionId": "10939",
-      "transmissionKey": "10939-Automatic",
-      "transmissionName": "Automatic",
-      "modelCode": "YF9H5TKX",
+      "trimId": "10902",
+      "trimKey": "lx_awd_10902",
+      "trimName": "LX AWD",
+      "transmissionId": "10950",
+      "transmissionKey": "10950-CVT",
+      "transmissionName": "CVT",
+      "modelCode": "RS4H2TES",
       "buildable": true,
       "announced": false,
       "excludedProvinces": [],
-      "bodyTags": ["SUV", "TrailSport"],
-      "msrpCad": 58290,
-      "pricingTransmissionKey": "10939-Automatic",
+      "bodyTags": ["SUV", "Built in Canada"],
+      "msrpCad": 39875,
+      "pricingTransmissionKey": "10950-CVT",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "90c9b5ddeeea62f38a27c5c0538821d734db5e9c90c52e6a4afd24c0c32bebc9"
+        "sha256": "13f1cca60b6bf735e5c718675fb28dfe91e8c5133d154acd434e955dfc92273b"
       },
       "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10891&AcceptLanguage=en",
-        "sha256": "6684a5542348c9f83a6cd4d81989f317b4e0c04888a9ddb81b813a4aa48e5792"
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10902&AcceptLanguage=en",
+        "sha256": "332cff2d14b2a472a67b5a4bc93de39782e15f7f78c0458b63fa08345fc3657b"
       },
       "specifications": [
         {
-          "TrimId": 10891,
+          "TrimId": 10902,
           "Label": "ENGINEERING",
           "Name": "engineering",
           "Specs": [
             {
               "Label": "Drivetrain",
               "Name": "drivetrain",
-              "Value": "Intelligent Variable Torque Management (i-VTM4™) AWD system<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
+              "Value": "Real Time AWD™ with Intelligent Control System™<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
             },
-            { "Label": "Engine type", "Name": "engine_type", "Value": "3.5-litre, V6" },
+            {
+              "Label": "Engine type",
+              "Name": "engine_type",
+              "Value": "1.5-litre inline 4-cylinder with Turbocharger"
+            },
             {
               "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
               "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "285 @ 6100"
+              "Value": "190 @ 6000"
+            },
+            {
+              "Label": "Two-motor hybrid system",
+              "Name": "two_motor_hybrid_system",
+              "Value": "&nbsp;"
+            },
+            {
+              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
+              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
+              "Value": "&nbsp;"
             }
           ]
         },
         {
-          "TrimId": 10891,
-          "Label": "DRIVETRAIN",
-          "Name": "drivetrain",
+          "TrimId": 10902,
+          "Label": "FUEL ECONOMY",
+          "Name": "fuel_economy",
           "Specs": [
             {
-              "Label": "City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>",
-              "Name": "city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>",
-              "Value": "12.6/9.9/11.4"
+              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
+              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
+              "Value": "8.4/7.1/7.8"
+            },
+            {
+              "Label": "Real Time AWD™ (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
+              "Name": "real_time_awd__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
+              "Value": "9.1/7.6/8.4"
             }
           ]
         },
         {
-          "TrimId": 10891,
+          "TrimId": 10902,
+          "Label": "SEATING",
+          "Name": "seating",
+          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
+        },
+        {
+          "TrimId": 10902,
           "Label": "DIMENSIONS",
           "Name": "dimensions",
           "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1857" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4864" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2019" },
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1690 (Real Time AWD™)" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4695" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2150" },
             {
-              "Label": "Cargo volume behind 2nd row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
-              "Name": "cargo_volume_behind_2nd_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
-              "Value": "1246"
-            },
-            {
-              "Label": "Cargo volume behind front row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
-              "Name": "cargo_volume_behind_front_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
-              "Value": "2356"
+              "Label": "Cargo volume – rear seats up/down (L)",
+              "Name": "cargo_volume_–_rear_seats_up_down__l_",
+              "Value": "1113/2166"
             },
             {
               "Label": "Headroom – front/2nd row (mm)",
               "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "994/1007"
+              "Value": "1016/970"
             },
             {
               "Label": "Legroom – front/2nd row (mm)",
               "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1043/1039"
-            },
-            { "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }
+              "Value": "1049/1042"
+            }
           ]
         }
       ]
     },
     {
       "brand": "honda",
-      "modelKey": "passport",
-      "modelName": "Passport",
+      "modelKey": "cr-v",
+      "modelName": "CR-V",
       "year": 2026,
-      "trimId": "10892",
-      "trimKey": "trailsport_touring_10892",
-      "trimName": "TRAILSPORT TOURING",
-      "transmissionId": "10940",
-      "transmissionKey": "10940-Automatic",
-      "transmissionName": "Automatic",
-      "modelCode": "YF9H8TKN",
+      "trimId": "10903",
+      "trimKey": "sport_10903",
+      "trimName": "SPORT",
+      "transmissionId": "10951",
+      "transmissionKey": "10951-CVT",
+      "transmissionName": "CVT",
+      "modelCode": "RS4H5TJS",
       "buildable": true,
       "announced": false,
       "excludedProvinces": [],
-      "bodyTags": ["SUV", "TrailSport"],
-      "msrpCad": 60640,
-      "pricingTransmissionKey": "10940-Automatic",
+      "bodyTags": ["SUV", "Built in Canada"],
+      "msrpCad": 43475,
+      "pricingTransmissionKey": "10951-CVT",
       "pricingSource": {
         "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "90c9b5ddeeea62f38a27c5c0538821d734db5e9c90c52e6a4afd24c0c32bebc9"
+        "sha256": "13f1cca60b6bf735e5c718675fb28dfe91e8c5133d154acd434e955dfc92273b"
       },
       "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10892&AcceptLanguage=en",
-        "sha256": "b00d3dfe81fe9bb11b16c7371870f48219c91d900e67b8b2463ba685fc3db188"
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10903&AcceptLanguage=en",
+        "sha256": "fbed6f74ca3f6742e7c564f7fae782ce6bdf3ed682970efa10e4892faee7efc8"
       },
       "specifications": [
         {
-          "TrimId": 10892,
+          "TrimId": 10903,
           "Label": "ENGINEERING",
           "Name": "engineering",
           "Specs": [
             {
               "Label": "Drivetrain",
               "Name": "drivetrain",
-              "Value": "Intelligent Variable Torque Management (i-VTM4™) AWD system<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
+              "Value": "Real Time AWD™ with Intelligent Control System™<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
             },
-            { "Label": "Engine type", "Name": "engine_type", "Value": "3.5-litre, V6" },
+            {
+              "Label": "Engine type",
+              "Name": "engine_type",
+              "Value": "1.5-litre inline 4-cylinder with Turbocharger"
+            },
             {
               "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
               "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "285 @ 6100"
+              "Value": "190 @ 6000"
+            },
+            {
+              "Label": "Two-motor hybrid system",
+              "Name": "two_motor_hybrid_system",
+              "Value": "&nbsp;"
+            },
+            {
+              "Label": "Combined total horsepower<a href=\"/en/disclaimers#Honda_combined_horsepower\" target=\"_blank\">*</a>",
+              "Name": "combined_total_horsepower<a_href=__en_disclaimers#honda_combined_horsepower__target=__blank_>_<_a>",
+              "Value": "&nbsp;"
             }
           ]
         },
         {
-          "TrimId": 10892,
-          "Label": "DRIVETRAIN",
-          "Name": "drivetrain",
+          "TrimId": 10903,
+          "Label": "FUEL ECONOMY",
+          "Name": "fuel_economy",
           "Specs": [
             {
-              "Label": "City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>",
-              "Name": "city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>",
-              "Value": "12.6/9.9/11.4"
+              "Label": "Front-wheel drive (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
+              "Name": "front_wheel_drive__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
+              "Value": "&nbsp;"
+            },
+            {
+              "Label": "Real Time AWD™ (City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>)",
+              "Name": "real_time_awd__city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>_",
+              "Value": "9.1/7.6/8.4"
             }
           ]
         },
         {
-          "TrimId": 10892,
+          "TrimId": 10903,
+          "Label": "SEATING",
+          "Name": "seating",
+          "Specs": [{ "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }]
+        },
+        {
+          "TrimId": 10903,
           "Label": "DIMENSIONS",
           "Name": "dimensions",
           "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1857" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4864" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2019" },
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1690" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4695" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2150" },
             {
-              "Label": "Cargo volume behind 2nd row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
-              "Name": "cargo_volume_behind_2nd_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
-              "Value": "1246"
-            },
-            {
-              "Label": "Cargo volume behind front row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
-              "Name": "cargo_volume_behind_front_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
-              "Value": "2356"
+              "Label": "Cargo volume – rear seats up/down (L)",
+              "Name": "cargo_volume_–_rear_seats_up_down__l_",
+              "Value": "1113/2166"
             },
             {
               "Label": "Headroom – front/2nd row (mm)",
               "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "994/1007"
+              "Value": "970/970"
             },
             {
               "Label": "Legroom – front/2nd row (mm)",
               "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1043/1039"
-            },
-            { "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }
-          ]
-        }
-      ]
-    },
-    {
-      "brand": "honda",
-      "modelKey": "passport",
-      "modelName": "Passport",
-      "year": 2026,
-      "trimId": "10893",
-      "trimKey": "trailsport_touring_blackout_10893",
-      "trimName": "TRAILSPORT TOURING BLACKOUT",
-      "transmissionId": "10941",
-      "transmissionKey": "10941-Automatic",
-      "transmissionName": "Automatic",
-      "modelCode": "YF9H8TKNX",
-      "buildable": true,
-      "announced": false,
-      "excludedProvinces": [],
-      "bodyTags": ["SUV", "TrailSport"],
-      "msrpCad": 61840,
-      "pricingTransmissionKey": "10941-Automatic",
-      "pricingSource": {
-        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
-        "sha256": "90c9b5ddeeea62f38a27c5c0538821d734db5e9c90c52e6a4afd24c0c32bebc9"
-      },
-      "specificationsSource": {
-        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10893&AcceptLanguage=en",
-        "sha256": "ebbe3aab84e43eb27ee1139bf5ed5d5dee7d8505f3efd8a643bd654ff371a208"
-      },
-      "specifications": [
-        {
-          "TrimId": 10893,
-          "Label": "ENGINEERING",
-          "Name": "engineering",
-          "Specs": [
-            {
-              "Label": "Drivetrain",
-              "Name": "drivetrain",
-              "Value": "Intelligent Variable Torque Management (i-VTM4™) AWD system<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
-            },
-            { "Label": "Engine type", "Name": "engine_type", "Value": "3.5-litre, V6" },
-            {
-              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
-              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
-              "Value": "285 @ 6100"
+              "Value": "1049/1042"
             }
-          ]
-        },
-        {
-          "TrimId": 10893,
-          "Label": "DRIVETRAIN",
-          "Name": "drivetrain",
-          "Specs": [
-            {
-              "Label": "City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>",
-              "Name": "city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>",
-              "Value": "12.6/9.9/11.4"
-            }
-          ]
-        },
-        {
-          "TrimId": 10893,
-          "Label": "DIMENSIONS",
-          "Name": "dimensions",
-          "Specs": [
-            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1857" },
-            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4864" },
-            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2019" },
-            {
-              "Label": "Cargo volume behind 2nd row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
-              "Name": "cargo_volume_behind_2nd_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
-              "Value": "1246"
-            },
-            {
-              "Label": "Cargo volume behind front row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
-              "Name": "cargo_volume_behind_front_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
-              "Value": "2356"
-            },
-            {
-              "Label": "Headroom – front/2nd row (mm)",
-              "Name": "headroom_–_front_2nd_row__mm_",
-              "Value": "994/1007"
-            },
-            {
-              "Label": "Legroom – front/2nd row (mm)",
-              "Name": "legroom_–_front_2nd_row__mm_",
-              "Value": "1043/1039"
-            },
-            { "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }
           ]
         }
       ]
@@ -4515,7 +4038,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10956&AcceptLanguage=en",
-        "sha256": "7750f7a3acb8032f4858694945ad3eae1f2bdec9a4db8d983a9b1a1db95b8946"
+        "sha256": "7fa0240a1b83303f430ad153e593a78194fdb5d8ddca3c36c468966017cc8b6c"
       },
       "specifications": [
         {
@@ -4605,7 +4128,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10957&AcceptLanguage=en",
-        "sha256": "01f5c2342f6ffba8a70381958b82977ebd4dbea4015b8dafd69e489e65468893"
+        "sha256": "bcbbd02eb7ba74faff9a996058e7432e3021cdcf9db2d2af0a4868cc8eaa992f"
       },
       "specifications": [
         {
@@ -4695,7 +4218,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10958&AcceptLanguage=en",
-        "sha256": "256e6d396d893f0a52813d24038113bed19495c8a8a5e4c9f3e16f9ae8b2ec7d"
+        "sha256": "0b6b5d0b2bb7824ed91a98212cb4a9492f7ab23d42f3b90b49af8ab71ffab8cd"
       },
       "specifications": [
         {
@@ -4785,7 +4308,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10959&AcceptLanguage=en",
-        "sha256": "b3d56b5f3537f13c637e1465a3a8f4644e865f2f575242bee03fe8952a27d820"
+        "sha256": "6dd56353d033d72a2215aefdf0531867a9493941da4f5a4f164decabfcdd1615"
       },
       "specifications": [
         {
@@ -4853,6 +4376,366 @@
     },
     {
       "brand": "honda",
+      "modelKey": "passport",
+      "modelName": "Passport",
+      "year": 2026,
+      "trimId": "10890",
+      "trimKey": "trailsport_10890",
+      "trimName": "TRAILSPORT",
+      "transmissionId": "10938",
+      "transmissionKey": "10938-Automatic",
+      "transmissionName": "Automatic",
+      "modelCode": "YF9H5TK",
+      "buildable": true,
+      "announced": false,
+      "excludedProvinces": [],
+      "bodyTags": ["SUV", "TrailSport"],
+      "msrpCad": 57090,
+      "pricingTransmissionKey": "10938-Automatic",
+      "pricingSource": {
+        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
+        "sha256": "90c9b5ddeeea62f38a27c5c0538821d734db5e9c90c52e6a4afd24c0c32bebc9"
+      },
+      "specificationsSource": {
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10890&AcceptLanguage=en",
+        "sha256": "68083274602ae56b82351d291d6a7660a6dd119159ed19bcf62f1b3ab0b80847"
+      },
+      "specifications": [
+        {
+          "TrimId": 10890,
+          "Label": "ENGINEERING",
+          "Name": "engineering",
+          "Specs": [
+            {
+              "Label": "Drivetrain",
+              "Name": "drivetrain",
+              "Value": "Intelligent Variable Torque Management (i-VTM4™) AWD system<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
+            },
+            { "Label": "Engine type", "Name": "engine_type", "Value": "3.5-litre, V6" },
+            {
+              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
+              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
+              "Value": "285 @ 6100"
+            }
+          ]
+        },
+        {
+          "TrimId": 10890,
+          "Label": "DRIVETRAIN",
+          "Name": "drivetrain",
+          "Specs": [
+            {
+              "Label": "City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>",
+              "Name": "city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>",
+              "Value": "12.6/9.9/11.4"
+            }
+          ]
+        },
+        {
+          "TrimId": 10890,
+          "Label": "DIMENSIONS",
+          "Name": "dimensions",
+          "Specs": [
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1857" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4864" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2019" },
+            {
+              "Label": "Cargo volume behind 2nd row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume_behind_2nd_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "1246"
+            },
+            {
+              "Label": "Cargo volume behind front row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume_behind_front_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "2356"
+            },
+            {
+              "Label": "Headroom – front/2nd row (mm)",
+              "Name": "headroom_–_front_2nd_row__mm_",
+              "Value": "994/1007"
+            },
+            {
+              "Label": "Legroom – front/2nd row (mm)",
+              "Name": "legroom_–_front_2nd_row__mm_",
+              "Value": "1043/1039"
+            },
+            { "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "honda",
+      "modelKey": "passport",
+      "modelName": "Passport",
+      "year": 2026,
+      "trimId": "10891",
+      "trimKey": "trailsport_blackout_10891",
+      "trimName": "TRAILSPORT BLACKOUT",
+      "transmissionId": "10939",
+      "transmissionKey": "10939-Automatic",
+      "transmissionName": "Automatic",
+      "modelCode": "YF9H5TKX",
+      "buildable": true,
+      "announced": false,
+      "excludedProvinces": [],
+      "bodyTags": ["SUV", "TrailSport"],
+      "msrpCad": 58290,
+      "pricingTransmissionKey": "10939-Automatic",
+      "pricingSource": {
+        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
+        "sha256": "90c9b5ddeeea62f38a27c5c0538821d734db5e9c90c52e6a4afd24c0c32bebc9"
+      },
+      "specificationsSource": {
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10891&AcceptLanguage=en",
+        "sha256": "ba708ffb778b9b5de336d69ca97cfa36b9d377d340fdf6e857230d127d810181"
+      },
+      "specifications": [
+        {
+          "TrimId": 10891,
+          "Label": "ENGINEERING",
+          "Name": "engineering",
+          "Specs": [
+            {
+              "Label": "Drivetrain",
+              "Name": "drivetrain",
+              "Value": "Intelligent Variable Torque Management (i-VTM4™) AWD system<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
+            },
+            { "Label": "Engine type", "Name": "engine_type", "Value": "3.5-litre, V6" },
+            {
+              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
+              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
+              "Value": "285 @ 6100"
+            }
+          ]
+        },
+        {
+          "TrimId": 10891,
+          "Label": "DRIVETRAIN",
+          "Name": "drivetrain",
+          "Specs": [
+            {
+              "Label": "City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>",
+              "Name": "city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>",
+              "Value": "12.6/9.9/11.4"
+            }
+          ]
+        },
+        {
+          "TrimId": 10891,
+          "Label": "DIMENSIONS",
+          "Name": "dimensions",
+          "Specs": [
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1857" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4864" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2019" },
+            {
+              "Label": "Cargo volume behind 2nd row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume_behind_2nd_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "1246"
+            },
+            {
+              "Label": "Cargo volume behind front row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume_behind_front_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "2356"
+            },
+            {
+              "Label": "Headroom – front/2nd row (mm)",
+              "Name": "headroom_–_front_2nd_row__mm_",
+              "Value": "994/1007"
+            },
+            {
+              "Label": "Legroom – front/2nd row (mm)",
+              "Name": "legroom_–_front_2nd_row__mm_",
+              "Value": "1043/1039"
+            },
+            { "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "honda",
+      "modelKey": "passport",
+      "modelName": "Passport",
+      "year": 2026,
+      "trimId": "10892",
+      "trimKey": "trailsport_touring_10892",
+      "trimName": "TRAILSPORT TOURING",
+      "transmissionId": "10940",
+      "transmissionKey": "10940-Automatic",
+      "transmissionName": "Automatic",
+      "modelCode": "YF9H8TKN",
+      "buildable": true,
+      "announced": false,
+      "excludedProvinces": [],
+      "bodyTags": ["SUV", "TrailSport"],
+      "msrpCad": 60640,
+      "pricingTransmissionKey": "10940-Automatic",
+      "pricingSource": {
+        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
+        "sha256": "90c9b5ddeeea62f38a27c5c0538821d734db5e9c90c52e6a4afd24c0c32bebc9"
+      },
+      "specificationsSource": {
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10892&AcceptLanguage=en",
+        "sha256": "fa345e2a3889cb1a67b42dff26832ac5717466ad52742564b67e2ca0ebbd001e"
+      },
+      "specifications": [
+        {
+          "TrimId": 10892,
+          "Label": "ENGINEERING",
+          "Name": "engineering",
+          "Specs": [
+            {
+              "Label": "Drivetrain",
+              "Name": "drivetrain",
+              "Value": "Intelligent Variable Torque Management (i-VTM4™) AWD system<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
+            },
+            { "Label": "Engine type", "Name": "engine_type", "Value": "3.5-litre, V6" },
+            {
+              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
+              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
+              "Value": "285 @ 6100"
+            }
+          ]
+        },
+        {
+          "TrimId": 10892,
+          "Label": "DRIVETRAIN",
+          "Name": "drivetrain",
+          "Specs": [
+            {
+              "Label": "City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>",
+              "Name": "city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>",
+              "Value": "12.6/9.9/11.4"
+            }
+          ]
+        },
+        {
+          "TrimId": 10892,
+          "Label": "DIMENSIONS",
+          "Name": "dimensions",
+          "Specs": [
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1857" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4864" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2019" },
+            {
+              "Label": "Cargo volume behind 2nd row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume_behind_2nd_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "1246"
+            },
+            {
+              "Label": "Cargo volume behind front row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume_behind_front_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "2356"
+            },
+            {
+              "Label": "Headroom – front/2nd row (mm)",
+              "Name": "headroom_–_front_2nd_row__mm_",
+              "Value": "994/1007"
+            },
+            {
+              "Label": "Legroom – front/2nd row (mm)",
+              "Name": "legroom_–_front_2nd_row__mm_",
+              "Value": "1043/1039"
+            },
+            { "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "honda",
+      "modelKey": "passport",
+      "modelName": "Passport",
+      "year": 2026,
+      "trimId": "10893",
+      "trimKey": "trailsport_touring_blackout_10893",
+      "trimName": "TRAILSPORT TOURING BLACKOUT",
+      "transmissionId": "10941",
+      "transmissionKey": "10941-Automatic",
+      "transmissionName": "Automatic",
+      "modelCode": "YF9H8TKNX",
+      "buildable": true,
+      "announced": false,
+      "excludedProvinces": [],
+      "bodyTags": ["SUV", "TrailSport"],
+      "msrpCad": 61840,
+      "pricingTransmissionKey": "10941-Automatic",
+      "pricingSource": {
+        "url": "https://api.honda.ca/financials-worksheets/H/Live/website/price-calculator/ON",
+        "sha256": "90c9b5ddeeea62f38a27c5c0538821d734db5e9c90c52e6a4afd24c0c32bebc9"
+      },
+      "specificationsSource": {
+        "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10893&AcceptLanguage=en",
+        "sha256": "e69495b16382cba5b85b6e397dbaf8f6ea544675495107741442233d14a13946"
+      },
+      "specifications": [
+        {
+          "TrimId": 10893,
+          "Label": "ENGINEERING",
+          "Name": "engineering",
+          "Specs": [
+            {
+              "Label": "Drivetrain",
+              "Name": "drivetrain",
+              "Value": "Intelligent Variable Torque Management (i-VTM4™) AWD system<a href=\"/en/disclaimers#Honda_Product_Feature_Disclaimers\" target=\"_blank\">*</a>"
+            },
+            { "Label": "Engine type", "Name": "engine_type", "Value": "3.5-litre, V6" },
+            {
+              "Label": "Horsepower @ rpm<a href=\"/en/disclaimers#Honda_horsepower\" target=\"_blank\">*</a>",
+              "Name": "horsepower_@_rpm<a_href=__en_disclaimers#honda_horsepower__target=__blank_>_<_a>",
+              "Value": "285 @ 6100"
+            }
+          ]
+        },
+        {
+          "TrimId": 10893,
+          "Label": "DRIVETRAIN",
+          "Name": "drivetrain",
+          "Specs": [
+            {
+              "Label": "City/Hwy/Combined<a href=\"/en/disclaimers#Honda_fuel_econ\" target=\"_blank\">*</a>",
+              "Name": "city_hwy_combined<a_href=__en_disclaimers#honda_fuel_econ__target=__blank_>_<_a>",
+              "Value": "12.6/9.9/11.4"
+            }
+          ]
+        },
+        {
+          "TrimId": 10893,
+          "Label": "DIMENSIONS",
+          "Name": "dimensions",
+          "Specs": [
+            { "Label": "Height (mm)", "Name": "height__mm_", "Value": "1857" },
+            { "Label": "Length (mm)", "Name": "length__mm_", "Value": "4864" },
+            { "Label": "Width (mm)", "Name": "width__mm_", "Value": "2019" },
+            {
+              "Label": "Cargo volume behind 2nd row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume_behind_2nd_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "1246"
+            },
+            {
+              "Label": "Cargo volume behind front row<a href=\"/en/disclaimers#rear_cargo\" target=\"_blank\">*</a> (L)",
+              "Name": "cargo_volume_behind_front_row<a_href=__en_disclaimers#rear_cargo__target=__blank_>_<_a>__l_",
+              "Value": "2356"
+            },
+            {
+              "Label": "Headroom – front/2nd row (mm)",
+              "Name": "headroom_–_front_2nd_row__mm_",
+              "Value": "994/1007"
+            },
+            {
+              "Label": "Legroom – front/2nd row (mm)",
+              "Name": "legroom_–_front_2nd_row__mm_",
+              "Value": "1043/1039"
+            },
+            { "Label": "Seating capacity", "Name": "seating_capacity", "Value": "5" }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "honda",
       "modelKey": "pilot",
       "modelName": "Pilot",
       "year": 2026,
@@ -4875,7 +4758,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10924&AcceptLanguage=en",
-        "sha256": "ae62607594990a17e71782a925d8d4945a72b12437fe7678a241ea476a85d15b"
+        "sha256": "a62992c3225c3f3a8db06fa4482d5704cd6143d35a5cad0abc1e0dc8c57ca053"
       },
       "specifications": [
         {
@@ -4970,7 +4853,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10925&AcceptLanguage=en",
-        "sha256": "2d199106326a66b0847e1938f93bcf9154f6f7f48fb8d37a31b07d32ccdce60e"
+        "sha256": "2eb28cbab4e10ef930dac99135bfaf7434e714617ce103c353ed8122404ba7c4"
       },
       "specifications": [
         {
@@ -5065,7 +4948,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10926&AcceptLanguage=en",
-        "sha256": "9fa40eec6fa7683ebce3cb63b96a37af52c9c0d4dbb49f05edc243f5a916ef0f"
+        "sha256": "646289d4ecaea2a0c0098c3ac86911ddb4d9e08afd588a1ee613f027cb03919f"
       },
       "specifications": [
         {
@@ -5160,7 +5043,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10927&AcceptLanguage=en",
-        "sha256": "92ebe75cea0f86798bf7ae392aab10d45819aae242df992bbc403a44ba2cf892"
+        "sha256": "ec0e86c352f935c940aa83acad526a2a19c852f59f37f522e4ca1b9e6c8c877a"
       },
       "specifications": [
         {
@@ -5255,7 +5138,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10928&AcceptLanguage=en",
-        "sha256": "46450d4efcdfb2c140be6732800ebbaf97b926e1ccaacd85675b844a8f473ef9"
+        "sha256": "a13ad2a6cd9aed940dfb46a13ab53dfb79443f9cbe0c917cabe6743cc19ac041"
       },
       "specifications": [
         {
@@ -5350,7 +5233,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10916&AcceptLanguage=en",
-        "sha256": "9b1ba248b7af7405c1ddc1778d6355715343c61b7e69d710bac089b27ba76e82"
+        "sha256": "94354e8a8a34e5026a2f8432ee9f965058a3603478f28550e91361ce56b506d1"
       },
       "specifications": [
         {
@@ -5444,7 +5327,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10917&AcceptLanguage=en",
-        "sha256": "2ba6086d757b1558ac6a95d95275c525d2d0c513c4e22e6c257166fdcc9f77c2"
+        "sha256": "9611f30405fa2263cf88a79b69ac5297d2aa940ae4f571beccdcb4154ed7f4fc"
       },
       "specifications": [
         {
@@ -5538,7 +5421,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10918&AcceptLanguage=en",
-        "sha256": "c04b2cc90b5437389414d0b4a1510cdce1c10d7d08862bab865f9fc86ce17ecc"
+        "sha256": "eb5cde1ed366d74a2adff3096efc966c2a2f85c33df70db3be7d10f01d9146b7"
       },
       "specifications": [
         {
@@ -5632,7 +5515,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10919&AcceptLanguage=en",
-        "sha256": "6b2e287f91bf564f3e1149cff5c43679f07f473cd9875eb1c62a16c41763146c"
+        "sha256": "9a496c46a58832073659f8285c711f17408b97d6c54239f6249e620f544f0e62"
       },
       "specifications": [
         {
@@ -5726,7 +5609,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10941&AcceptLanguage=en",
-        "sha256": "4af9577d52667bf619094b5980b131730deb3bf44fc2a4bc213fff5793c72fac"
+        "sha256": "d588a04460a3274fa398a71ace526520f249f0d5e6d3abec1bc04738046ffeaf"
       },
       "specifications": [
         {
@@ -5820,7 +5703,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10942&AcceptLanguage=en",
-        "sha256": "75ebeb64d0ec95a7de7ca1bffbbb64501524249b1db4fd93eedd2e725695f1fd"
+        "sha256": "fd04fdbb15b1fe4632633c2fdd3fb75e3c5146a468cbb17d2fe8f194578cc448"
       },
       "specifications": [
         {
@@ -5914,7 +5797,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10943&AcceptLanguage=en",
-        "sha256": "6e8156c473f34b555fd27bdacaba3307fa4277b55e41626135f25add93f22ca7"
+        "sha256": "0af74ee535f3d9cd0f6dc292aa1bd5df8207c0ad0188fa5055b084a77d884e2e"
       },
       "specifications": [
         {
@@ -6008,7 +5891,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10944&AcceptLanguage=en",
-        "sha256": "ca9896d1e2b1f7742162ccab75605d20d5b00609eea628dccdd939255a3ed92a"
+        "sha256": "14064c3852d26dc80f29ff76f8df2c27bc28efdd327deecc939bee91c5470652"
       },
       "specifications": [
         {
@@ -6102,7 +5985,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10920&AcceptLanguage=en",
-        "sha256": "9a5104e0c1f9a627a2ea0ef6375c50d2286fdbc5af8c976c30185a7bce713d11"
+        "sha256": "1a728b318c6c63e80fa3f2d9a5c117e029e6efa3d0286efc029d9df968d5e953"
       },
       "specifications": [
         {
@@ -6182,7 +6065,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10921&AcceptLanguage=en",
-        "sha256": "862ead3becd9617c9ddc38b2a8ade8010efa0cd6354e8f3a20dedf21817dcc96"
+        "sha256": "3d7b2ecb8d9f688ce3d30114ec6db7311ff5c56869f5f3ac280ca57d813b81ae"
       },
       "specifications": [
         {
@@ -6262,7 +6145,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10922&AcceptLanguage=en",
-        "sha256": "c3c174320061f82ccd973064b02de3276d02dd18bff5b90359dbb43e19c3117c"
+        "sha256": "fa0cc0ecec555adf826c312e1096d03c5d17738a5f494de3e3edc3dd30fb61ed"
       },
       "specifications": [
         {
@@ -6342,7 +6225,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10923&AcceptLanguage=en",
-        "sha256": "db4fd90e683d16d0f7cbad020a950cedaa69de476aa03c1d9c010d692fbbedad"
+        "sha256": "b60a2e619ed5e04e42525999701a38826660a082c379b2d70526ee3958820215"
       },
       "specifications": [
         {
@@ -6433,7 +6316,7 @@
       },
       "specificationsSource": {
         "url": "https://api.honda.ca/models/H/Live/trims/specs/withcategories?trimIds=10945&AcceptLanguage=en",
-        "sha256": "1c4faf009f2bc5812963a15bdada6443f1336e4f87f530b18f5c71429b0b437c"
+        "sha256": "cdd30b33d90e17461110582f24936c23fe54d0b5480d5a6f635d3bc84a829521"
       },
       "specifications": [
         {
@@ -7127,7 +7010,7 @@
       "year": 2026,
       "trimId": "10337",
       "trimKey": "rdx_10337",
-      "trimName": "RDX",
+      "trimName": "RDX - LOW INVENTORY",
       "transmissionId": "10312",
       "transmissionKey": "10312-Automatic",
       "transmissionName": "Automatic",
@@ -7211,7 +7094,7 @@
       "year": 2026,
       "trimId": "10338",
       "trimKey": "a_spec_10338",
-      "trimName": "A-SPEC",
+      "trimName": "A-SPEC - LOW INVENTORY",
       "transmissionId": "10313",
       "transmissionKey": "10313-Automatic",
       "transmissionName": "Automatic",
@@ -7295,7 +7178,7 @@
       "year": 2026,
       "trimId": "10339",
       "trimKey": "platinum_elite_a_spec_10339",
-      "trimName": "Platinum Elite A-SPEC",
+      "trimName": "Platinum Elite A-SPEC - LOW INVENTORY",
       "transmissionId": "10314",
       "transmissionKey": "10314-Automatic",
       "transmissionName": "Automatic",

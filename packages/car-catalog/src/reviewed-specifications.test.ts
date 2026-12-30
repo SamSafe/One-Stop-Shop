@@ -135,12 +135,10 @@ describe('reviewed specification supplements', () => {
   });
   it('applies the reviewed Canadian tables only to their explicit factory identities', () => {
     const find = (id: string) => catalog.cars.find((car) => car.id === id)!;
-    expect(find('toyota-ca-2026-t86-znbb6m-a').facts.rearLegroomMm).toMatchObject({
-      value: 759.5,
-      source: 'toyota-ca-2026-gr86-interior-review',
+    expect(find('toyota-ca-2026-sih-grke1c-a').facts.rearLegroomMm).toMatchObject({
+      value: 1013,
+      source: 'toyota-ca-2026-sienna-interior-review',
     });
-    expect(find('toyota-ca-2027-t86-znbb6m-a').facts.rearLegroomMm.value).toBeNull();
-    expect(find('toyota-ca-2026-sih-grke1c-a').facts.rearLegroomMm.value).toBe(1013);
     expect(find('toyota-ca-2026-sih-grke1c-m').facts.rearLegroomMm.value).toBeNull();
     expect(find('toyota-ca-2026-sih-grke2c-a').facts.frontHeadroomMm).toMatchObject({
       value: null,
@@ -169,10 +167,10 @@ describe('reviewed specification supplements', () => {
     expect(hev.facts.horsepower.value).toBeNull();
     expect(phev.facts.cargoSeatsUpL.value).toBe(902);
     expect(phev.facts.horsepower.value).toBe(268);
-    expect(reviewed.sources).toHaveLength(23);
+    expect(reviewed.sources).toHaveLength(22);
     expect(
       reviewed.reviews.reduce((n, r) => n + r.recordIds.length * Object.keys(r.facts).length, 0),
-    ).toBe(682);
+    ).toBe(666);
     expect(reviewed.reviews.reduce((n, r) => n + r.recordIds.length * r.conflicts.length, 0)).toBe(
       6,
     );

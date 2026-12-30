@@ -70,7 +70,7 @@ describe('Lamborghini Canadian configurator carlines', () => {
         'manufacturer-listed',
       ],
     ]);
-    expect(snapshot.consumptionOnlyCarlines).toEqual(['MBV-21706-2026']);
+    expect(snapshot.consumptionOnlyCarlines).toEqual([]);
     expect(JSON.stringify(snapshot)).not.toMatch(/erak|"(?:vin|headers|cookie|email)"/i);
   });
 

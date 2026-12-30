@@ -80,7 +80,7 @@ for (const theme of ['light', 'dark']) {
 test('journal editing keeps save actions visible and returns focus to saved reviews', async ({
   page,
 }) => {
-  await page.goto('/?q=2026%20Toyota%20GR86&kind=retail-trim');
+  await page.goto('/?q=2027%20Toyota%20GR86&kind=retail-trim');
   await page
     .getByRole('article')
     .first()
