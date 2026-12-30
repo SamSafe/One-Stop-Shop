@@ -142,7 +142,7 @@ describe('Toyota/Lexus Canadian factory import', () => {
     const ev = tciSnapshot.records.find(
       (row) =>
         row.seriesCode === 'BZ4' &&
-        row.year === 2026 &&
+        row.year === 2027 &&
         row.dimensions.energyConsumptionRatingCombinedKWhPer100km === '18.6',
     )!;
     const car = catalog.cars.find((car) => car.id === tciRecordId(ev))!;
@@ -153,20 +153,22 @@ describe('Toyota/Lexus Canadian factory import', () => {
     const links = tciRatingLinks(manufacturerCatalog, tciSnapshot, nrcanSnapshot);
     const name = (id: string) =>
       nrcanSnapshot.records.find((row) => row.RecordId === links[id])?.Model;
-    expect(Object.keys(links)).toHaveLength(9);
+    expect(Object.keys(links)).toHaveLength(6);
     expect(name('toyota-ca-2026-rap-serapc-a')).toBe('RAV4 Plug-in Hybrid AWD SE');
     // A package with its own rating takes it; an appearance package keeps its trim's.
     expect(name('toyota-ca-2026-rap-xerapc-b')).toBe(
       'RAV4 Plug-in Hybrid AWD XSE Technology Package',
     );
-    expect(name('toyota-ca-2026-phv-acabuc-b')).toBe('Prius Plug-in Hybrid XSE');
+    expect(name('toyota-ca-2027-phv-acabuc-a')).toBe('Prius Plug-in Hybrid XSE');
     // XSE Premium has no rating of its own; C-HR, GR Corolla GRMN and Mirai are not joined.
     for (const id of [
-      'toyota-ca-2026-phv-acacuc-a',
-      'toyota-ca-2026-bz3-ababde-c',
-      'toyota-ca-2026-mir-amiras-a',
-    ])
+      'toyota-ca-2027-phv-acacuc-a',
+      'toyota-ca-2027-bz3-ababde-c',
+      'toyota-ca-2027-mir-amiras-a',
+    ]) {
+      expect(tciSnapshot.records.some((record) => tciRecordId(record) === id)).toBe(true);
       expect(links[id]).toBeUndefined();
+    }
     const prius = catalog.cars.find((car) => car.id === 'toyota-ca-2027-phv-acaauc-a')!;
     expect(prius.facts.fuelCombinedL100km.value).toBe(4.7);
     expect(prius.facts.electricCombinedKwh100km.value).toBe(16.2);

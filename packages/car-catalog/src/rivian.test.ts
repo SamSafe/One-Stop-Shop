@@ -8,6 +8,7 @@ import {
   rivianSelectionValid,
   rivianStockSelectionValid,
   rivianOptionPrice,
+  rivianOrderModels,
   rivianRequireNoRegression,
   validateRivianSnapshot,
   validateRivianRules,
@@ -20,18 +21,39 @@ describe('Canadian Rivian visible factory choices and dated new-stock evidence',
   it('reconciles current ordering, both stock years and delivery-point limitations without a national inventory claim', () => {
     expect(snapshot.listedOrderModels).toEqual(['R1S', 'R1T']);
     expect(snapshot.current.map((c) => c.expectedProfileKeys.length)).toEqual([46, 23]);
-    expect(snapshot.stock).toHaveLength(42);
+    expect(snapshot.stock).toHaveLength(43);
     expect(snapshot.searches).toHaveLength(26);
     expect(snapshot.searches.filter((s) => !s.error)).toHaveLength(8);
-    expect(snapshot.searches.reduce((n, q) => n + q.reportedRows, 0)).toBe(126);
+    expect(snapshot.searches.reduce((n, q) => n + q.reportedRows, 0)).toBe(116);
     expect(new Set(snapshot.stock.map((r) => r.modelYear))).toEqual(new Set([2026, 2027]));
     const profiles = rivianProfiles(snapshot);
-    expect(profiles).toHaveLength(104);
-    expect(profiles.filter((p) => p.stockOnly)).toHaveLength(35);
+    expect(profiles).toHaveLength(102);
+    expect(profiles.filter((p) => p.stockOnly)).toHaveLength(33);
     expect(
       catalog.cars.filter((c) => c.make === 'Rivian' && c.recordKind === 'retail-trim'),
-    ).toHaveLength(104);
+    ).toHaveLength(102);
     expect(JSON.stringify(snapshot)).not.toMatch(/"(?:VIN|cookie|headers|configId|x-api-key)"/i);
+  });
+  it('reads order models only from Canadian navigation cards that offer a build', () => {
+    const page = (lang: string, label = 'Design yours') =>
+      `<html lang="${lang}"><script>self.__next_f.push(${JSON.stringify([
+        1,
+        `0:${JSON.stringify({
+          primaryItems: [
+            {
+              cards: [
+                { type: 'vehicle', sku: 'r1t', actions: [{ label: 'Design yours', href: '/t' }] },
+                { type: 'vehicle', sku: 'r1s', actions: [{ label, href: '/s' }] },
+                { type: 'vehicle', sku: 'r2', actions: [{ label: 'Learn more', href: '/r2' }] },
+              ],
+            },
+            {},
+          ],
+        })}\n`,
+      ])})</script></html>`;
+    expect(rivianOrderModels(page('en-CA'))).toEqual(['R1S', 'R1T']);
+    expect(rivianOrderModels(page('en-CA', 'Learn more'))).toEqual(['R1T']);
+    expect(() => rivianOrderModels(page('en-US'))).toThrow(/Canadian/);
   });
   it('rejects omitted factory profiles', () => {
     const missing = structuredClone(snapshot);
@@ -126,12 +148,12 @@ describe('Canadian Rivian visible factory choices and dated new-stock evidence',
     ).toBe(false);
   });
   it('retains factory pricing before stock adjustments, discounts, paint and provincial charges', () => {
-    const row = snapshot.stock.find((r) => r.listingPrice === 139290)!;
+    const row = snapshot.stock.find((r) => r.listingPrice === 153590)!;
     const rules = snapshot.stockRules.find((r) => r.key === `${row.model}/${row.ruleset}`)!.rules;
     const selected = row.marketingOptions.map((o) => o.optionId);
-    expect(rivianFactoryPrice(rules, selected)).toBe(139990);
-    expect(rivianStockMsrp(rules, selected)).toBe(139990);
-    expect(row.finalPrice).toBe(139607);
+    expect(rivianFactoryPrice(rules, selected)).toBe(154690);
+    expect(rivianStockMsrp(rules, selected)).toBe(150990);
+    expect(row.finalPrice).toBe(153907);
     expect(row.vehicleDiscountAmount).toBe(2800);
     const repriced = structuredClone(snapshot);
     for (const entry of repriced.stockRules)
@@ -234,7 +256,7 @@ describe('Canadian Rivian visible factory choices and dated new-stock evidence',
 
   it('joins ratings only when the selected battery, motors, wheels and upgrades spell one name', () => {
     const links = rivianRatingLinks(manufacturerCatalog, snapshot, nrcanSnapshot);
-    expect(Object.keys(links)).toHaveLength(20);
+    expect(Object.keys(links)).toHaveLength(19);
     const rated = (id: number) => nrcanSnapshot.records.find((r) => r.RecordId === id)!;
     const linked = Object.entries(links).map(([id, record]) => ({
       car: catalog.cars.find((c) => c.id === id)!,
@@ -249,7 +271,7 @@ describe('Canadian Rivian visible factory choices and dated new-stock evidence',
     }
     expect(new Set(linked.map(({ rating }) => rating.Model))).toEqual(
       new Set([
-        'R1S Dual Standard (20" Wheels)',
+        'R1T Dual Standard (20" Wheels)',
         'R1S All-Terrain Dual Max (20" Wheels)',
         'R1S All-Terrain Performance Dual Max (20" Wheels)',
         'R1S Dual Max (22" Wheels)',
@@ -269,11 +291,11 @@ describe('Canadian Rivian visible factory choices and dated new-stock evidence',
     withoutPlus.records = withoutPlus.records.filter((r) => !/ Large Plus /.test(r.Model));
     expect(
       Object.keys(rivianRatingLinks(manufacturerCatalog, snapshot, withoutPlus)).length,
-    ).toBeGreaterThan(20);
+    ).toBeGreaterThan(19);
     // A renamed rating no longer matches the selected options.
     const renamed = structuredClone(nrcanSnapshot);
     for (const r of renamed.records)
-      if (r.Model === 'R1S Dual Standard (20" Wheels)') r.Model = 'R1S Dual Standard (21" Wheels)';
-    expect(Object.keys(rivianRatingLinks(manufacturerCatalog, snapshot, renamed))).toHaveLength(19);
+      if (r.Model === 'R1T Dual Standard (20" Wheels)') r.Model = 'R1T Dual Standard (21" Wheels)';
+    expect(Object.keys(rivianRatingLinks(manufacturerCatalog, snapshot, renamed))).toHaveLength(18);
   });
 });

@@ -39,7 +39,7 @@ describe('VinFast Canadian public price offers', () => {
     ]);
     expect(retailCatalog.cars.filter((c) => c.make === 'VinFast')).toHaveLength(1);
     expect(cars.filter((c) => c.recordKind === 'manufacturer-offer')).toHaveLength(3);
-    expect(snapshot.retrievedAt).toBe('2026-10-26T00:26:19.341Z');
+    expect(snapshot.retrievedAt).toBe('2026-12-30T09:01:10.442Z');
     expect(JSON.stringify(snapshot)).not.toMatch(/"(?:vin|headers|cookie|email|account)"/i);
   });
   it('keeps regional all-in prices, projected specifications and historical years separate', () => {
@@ -126,7 +126,7 @@ describe('VinFast Canadian public price offers', () => {
       (s: typeof snapshot) => (s.pages[0]!.source.status = 403),
       (s: typeof snapshot) => (s.pages[0]!.source.url += '?unreviewed=1'),
       (s: typeof snapshot) => (s.pricingClient.sha256 = '0'.repeat(64)),
-      (s: typeof snapshot) => (s.retrievedAt = '2026-10-27T00:00:00.000Z'),
+      (s: typeof snapshot) => (s.retrievedAt = '2026-12-31T00:00:00.000Z'),
       (s: typeof snapshot) => (s.overviewSource.capturedAt = '2026-10-20T00:00:00.000Z'),
     ]) {
       const copy = structuredClone(snapshot);

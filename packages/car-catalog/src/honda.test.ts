@@ -25,7 +25,7 @@ describe('Honda and Acura Canadian manufacturer import', () => {
     ).toHaveLength(snapshot.records.length);
     expect(
       snapshot.models.find((model) => model.key === 'cr-v')!.years.map((year) => year.year),
-    ).toEqual([2026, 2027]);
+    ).toEqual([2027, 2026]);
     expect(snapshot.records.every((record) => record.msrpCad !== null)).toBe(true);
   });
   it('rejects missing models, trims, transmissions and wrong specification identities', () => {
@@ -104,10 +104,16 @@ describe('Honda and Acura Canadian manufacturer import', () => {
     const keys = hondaSnapshot.models.flatMap((model) =>
       model.years.flatMap((year) => year.pricingOnlyConfigurationKeys),
     );
-    expect(keys).toEqual(['sport_l_10961/11009-Automatic', 'sport_l_10964/11012-CVT']);
+    expect(keys.toSorted()).toEqual([
+      'ex_l_hybrid_10906/10954-Default',
+      'se_10929/10977-Automatic',
+      'sport_hybrid_10904/10952-Default',
+      'touring_hybrid_10907/10955-Default',
+      'trailsport_hybrid_10905/10953-Default',
+    ]);
     expect(
-      hondaSnapshot.records.some(
-        (record) => record.trimId === '10961' || record.trimId === '10964',
+      hondaSnapshot.records.some((record) =>
+        ['10904', '10905', '10906', '10907', '10929'].includes(record.trimId),
       ),
     ).toBe(false);
   });

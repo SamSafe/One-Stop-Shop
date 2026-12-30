@@ -38,7 +38,7 @@ describe('Mazda Canadian factory import', () => {
     expect(snapshot.records).toHaveLength(
       snapshot.engines.reduce((sum, engine) => sum + engine.expectedOptionKeys.length, 0),
     );
-    expect(snapshot.records).toHaveLength(68);
+    expect(snapshot.records).toHaveLength(88);
     expect(
       catalog.cars.filter((car) => car.make === 'Mazda' && car.recordKind === 'retail-trim'),
     ).toHaveLength(snapshot.records.length);

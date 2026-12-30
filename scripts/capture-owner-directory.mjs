@@ -5,6 +5,7 @@ const folder = 'data/raw/owner-directory',
 const expected = new Set([
   '026e45b4-eb63-451f-b34f-d9308ea3a3d9',
   '8812228b-a6aa-4303-b3d0-66489225120d',
+  '3742215a-704c-4ee5-918a-ab2ca5748d61',
   '9df1b18d-d036-4783-a61c-99f1f75b3ac5',
   'd589f2bc-9a85-4f65-be2f-20f17debfcb1',
   'c98b9dc8-b23f-4cd8-8b19-e892da1e4688',
@@ -57,7 +58,7 @@ const selected = data.resources.filter(
     r.language?.includes('en') &&
     !r.name.startsWith('(Original'),
 );
-if (selected.length !== 6 || selected.some((r) => !expected.has(r.id)))
+if (selected.length !== expected.size || selected.some((r) => !expected.has(r.id)))
   throw new Error('Review changed Canadian dataset resources before refreshing.');
 await writeFile(`${folder}/package.json`, metadata);
 const sources = [];

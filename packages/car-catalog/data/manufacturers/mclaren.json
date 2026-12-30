@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
   "market": "CA",
-  "retrievedAt": "2026-10-30T20:35:45.537Z",
+  "retrievedAt": "2026-12-30T09:12:57.847Z",
   "sources": {
     "bootstrap": {
       "url": "https://configurator.mclaren.com/mclaren-ui/?model/gts",
       "status": 200,
       "sha256": "6dd77b5a4f33dd6a224475ebbf5ca44d07d1f4daed15f852ed28eba17be1b90c",
-      "capturedAt": "2026-10-30T20:35:22.820Z"
+      "capturedAt": "2026-12-30T09:12:33.004Z"
     },
     "client": {
       "url": "https://configurator.mclaren.com/mclaren-ui/assets/index-BNg9rp8r.js",
       "status": 200,
       "sha256": "c75be33d5426536b2150de6d8512d239ad652816ccfe7272561dc9827ceb038f",
-      "capturedAt": "2026-10-30T20:35:23.875Z"
+      "capturedAt": "2026-12-30T09:12:34.161Z"
     },
     "menu": {
       "url": "https://mclaren-cms.production.aws.mclaren.com/api/mainnav?site=1",
       "status": 200,
-      "sha256": "c1ca9bf3b9913bb01b32d3f9dcb9e69c046a14ff1fde413a412844b78662f713",
-      "capturedAt": "2026-10-30T20:35:27.990Z"
+      "sha256": "25d88b7304b457e6f7a555edb02fd1786dfa9e94cfca6a39565cffbe341f98ef",
+      "capturedAt": "2026-12-30T09:12:35.804Z"
     }
   },
   "navigation": [
@@ -87,19 +87,19 @@
           "url": "https://configurator.mclaren.com/configuration/ajaxLandingPageData.do?profileName=artura&country=CA&language=en",
           "status": 200,
           "sha256": "77d7552d9fbaa34561633615d49d792b6c9f9e042a1ecdcb80ae36a551a04bf5",
-          "capturedAt": "2026-10-30T20:35:29.024Z"
+          "capturedAt": "2026-12-30T09:12:38.355Z"
         },
         "initial": {
-          "url": "https://configurator.mclaren.com/configuration/ajaxGetInitialData.do?cacheControl=1793392529718&",
+          "url": "https://configurator.mclaren.com/configuration/ajaxGetInitialData.do?cacheControl=1798621959163&",
           "status": 200,
-          "sha256": "79ca7fdc6ba13059578a5e8188884ac5253fa5d095702588a907df7e3dd9cbe3",
-          "capturedAt": "2026-10-30T20:35:29.889Z"
+          "sha256": "1124f252cb739d11f8b87190d976fd43f218514420b8d1356d880e3b7a34ab77",
+          "capturedAt": "2026-12-30T09:12:39.381Z"
         },
         "general": {
-          "url": "https://configurator.mclaren.com/configuration/ajaxGetCharacteristics.do?instanceId=1&csticViewId=CSTIC_VIEW_0&cacheControl=1793392530246&",
+          "url": "https://configurator.mclaren.com/configuration/ajaxGetCharacteristics.do?instanceId=1&csticViewId=CSTIC_VIEW_0&cacheControl=1798621959690&",
           "status": 200,
           "sha256": "c5bb64774b53e43110b4f3b876f60ea7adc4028a1cc2fc25043971a60457f4b6",
-          "capturedAt": "2026-10-30T20:35:30.484Z"
+          "capturedAt": "2026-12-30T09:12:39.911Z"
         }
       }
     },
@@ -118,19 +118,19 @@
           "url": "https://configurator.mclaren.com/configuration/ajaxLandingPageData.do?profileName=artura-spider&country=CA&language=en",
           "status": 200,
           "sha256": "518e0c52b457d7b99caeedb24a4df1cfc83a2bd6c901a4116f3f9bcab03f5e9d",
-          "capturedAt": "2026-10-30T20:35:32.671Z"
+          "capturedAt": "2026-12-30T09:12:42.357Z"
         },
         "initial": {
-          "url": "https://configurator.mclaren.com/configuration/ajaxGetInitialData.do?cacheControl=1793392533291&",
+          "url": "https://configurator.mclaren.com/configuration/ajaxGetInitialData.do?cacheControl=1798621963082&",
           "status": 200,
-          "sha256": "18373b9479bfddb636cb200d59c313794afce9230dd524a9e5652fb12968643f",
-          "capturedAt": "2026-10-30T20:35:33.466Z"
+          "sha256": "627ba8a637266726b346f2a7f6934ce5cc4d09f473ceb0e1641ecb3975fab052",
+          "capturedAt": "2026-12-30T09:12:43.278Z"
         },
         "general": {
-          "url": "https://configurator.mclaren.com/configuration/ajaxGetCharacteristics.do?instanceId=1&csticViewId=CSTIC_VIEW_0&cacheControl=1793392533838&",
+          "url": "https://configurator.mclaren.com/configuration/ajaxGetCharacteristics.do?instanceId=1&csticViewId=CSTIC_VIEW_0&cacheControl=1798621963586&",
           "status": 200,
           "sha256": "8cd5f0ea73478f3b1319ae96db28c5cbbcb6617addd0bb99aa609d7547f92e7c",
-          "capturedAt": "2026-10-30T20:35:34.044Z"
+          "capturedAt": "2026-12-30T09:12:43.766Z"
         }
       }
     },
@@ -149,19 +149,19 @@
           "url": "https://configurator.mclaren.com/configuration/ajaxLandingPageData.do?profileName=750s&country=CA&language=en",
           "status": 200,
           "sha256": "0e36a4b67f46733d4d98adcac804e3b96d3c42999b2b8f528a1973d7ca944d48",
-          "capturedAt": "2026-10-30T20:35:36.264Z"
+          "capturedAt": "2026-12-30T09:12:48.505Z"
         },
         "initial": {
-          "url": "https://configurator.mclaren.com/configuration/ajaxGetInitialData.do?cacheControl=1793392536940&",
+          "url": "https://configurator.mclaren.com/configuration/ajaxGetInitialData.do?cacheControl=1798621969328&",
           "status": 200,
-          "sha256": "cb626f46e83e2f6a323fddeac1926af3de9fa94ecee58f20014545d4ee59820a",
-          "capturedAt": "2026-10-30T20:35:37.119Z"
+          "sha256": "73cddaeb427d832315c3becab927795becef2f97f6ed65f2d812a18fa74f501d",
+          "capturedAt": "2026-12-30T09:12:49.528Z"
         },
         "general": {
-          "url": "https://configurator.mclaren.com/configuration/ajaxGetCharacteristics.do?instanceId=1&csticViewId=CSTIC_VIEW_0&cacheControl=1793392537489&",
+          "url": "https://configurator.mclaren.com/configuration/ajaxGetCharacteristics.do?instanceId=1&csticViewId=CSTIC_VIEW_0&cacheControl=1798621969849&",
           "status": 200,
           "sha256": "9148b363ceded0773e009891f738ca14ab291f4fe5513d568c59c793e739ca36",
-          "capturedAt": "2026-10-30T20:35:37.692Z"
+          "capturedAt": "2026-12-30T09:12:50.011Z"
         }
       }
     },
@@ -180,19 +180,19 @@
           "url": "https://configurator.mclaren.com/configuration/ajaxLandingPageData.do?profileName=750s-spider&country=CA&language=en",
           "status": 200,
           "sha256": "3de11e96d39a8b3b9e256998c2362aff70b5179cae9fdb966700d3078e8c9c81",
-          "capturedAt": "2026-10-30T20:35:40.097Z"
+          "capturedAt": "2026-12-30T09:12:52.345Z"
         },
         "initial": {
-          "url": "https://configurator.mclaren.com/configuration/ajaxGetInitialData.do?cacheControl=1793392541094&",
+          "url": "https://configurator.mclaren.com/configuration/ajaxGetInitialData.do?cacheControl=1798621973184&",
           "status": 200,
-          "sha256": "c4ca799c2d357ebbd19d030b0f28ede4bd9e6a5aa5b58cf0b33856a4dec78583",
-          "capturedAt": "2026-10-30T20:35:41.266Z"
+          "sha256": "fbad27bdd3f9be3919144fed5d3e69f30423b4784f0711d3448b8b26aedb8e7d",
+          "capturedAt": "2026-12-30T09:12:53.408Z"
         },
         "general": {
-          "url": "https://configurator.mclaren.com/configuration/ajaxGetCharacteristics.do?instanceId=1&csticViewId=CSTIC_VIEW_0&cacheControl=1793392541625&",
+          "url": "https://configurator.mclaren.com/configuration/ajaxGetCharacteristics.do?instanceId=1&csticViewId=CSTIC_VIEW_0&cacheControl=1798621973723&",
           "status": 200,
           "sha256": "b6d4e0b0a2c1f437a2ebea9abbf28d2265432a2d7852ff2368f0b0e9e829e953",
-          "capturedAt": "2026-10-30T20:35:41.834Z"
+          "capturedAt": "2026-12-30T09:12:53.885Z"
         }
       }
     },
@@ -211,19 +211,19 @@
           "url": "https://configurator.mclaren.com/configuration/ajaxLandingPageData.do?profileName=gts&country=CA&language=en",
           "status": 200,
           "sha256": "4470c6fc73204d7d542265e8e8e8027a258b2b8ca5cf408b7e7deebd4446af26",
-          "capturedAt": "2026-10-30T20:35:44.160Z"
+          "capturedAt": "2026-12-30T09:12:56.438Z"
         },
         "initial": {
-          "url": "https://configurator.mclaren.com/configuration/ajaxGetInitialData.do?cacheControl=1793392544768&",
+          "url": "https://configurator.mclaren.com/configuration/ajaxGetInitialData.do?cacheControl=1798621977128&",
           "status": 200,
-          "sha256": "3f725f9ca23bd7615638b76165f72804f00ae84462e0f1f5d6bd3163a5e3395e",
-          "capturedAt": "2026-10-30T20:35:44.945Z"
+          "sha256": "ad306f7b76d49a8061293fe82c61eab114f2cc8609f7b8b8f0f07298dc768492",
+          "capturedAt": "2026-12-30T09:12:57.323Z"
         },
         "general": {
-          "url": "https://configurator.mclaren.com/configuration/ajaxGetCharacteristics.do?instanceId=1&csticViewId=CSTIC_VIEW_0&cacheControl=1793392545317&",
+          "url": "https://configurator.mclaren.com/configuration/ajaxGetCharacteristics.do?instanceId=1&csticViewId=CSTIC_VIEW_0&cacheControl=1798621977629&",
           "status": 200,
           "sha256": "06dee776bc08b9e01e6a94a47082d67d37aa6b64a060395cddf6fd681e14a18d",
-          "capturedAt": "2026-10-30T20:35:45.537Z"
+          "capturedAt": "2026-12-30T09:12:57.847Z"
         }
       }
     }

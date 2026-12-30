@@ -1,16 +1,17 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-10-30T19:49:12.224Z",
+  "retrievedAt": "2026-12-30T08:59:39.122Z",
   "lineup": {
     "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/GetShowroomsModelJson?prov=AB&lang=en",
-    "sha256": "d8a21a7966f0213bccd5b48f6fef8b1078d63d4aa55c7b52feb998aac0947c34"
+    "sha256": "6bead7ea411a8622ae0f2dedcbfd2bf7deb06bc7b58d37def173bc87325547fc"
   },
   "client": {
     "url": "https://www.hyundaicanada.com/blocks/build-and-price/buildAndPrice.bundle.js",
-    "sha256": "4479c61fb131c5e7c6e25f31a9590a93e8dcfaa29b29d262b1f339a74438f55b"
+    "sha256": "31ea7460952479f9c0142dbe9321135bdee401dddc04a7a816cb175ee33719aa"
   },
   "expectedModelIds": [
     "cca62b9d-9ae2-4018-81cb-22d93a81044a",
+    "b7778e9a-4fc9-6cd6-f7c5-83c40bc8f3aa",
     "18a14438-8ae3-44b1-ab4d-e315b9cbb050",
     "db796c8a-ae4f-3b7f-8e3f-b67dec5bbc9d",
     "db60f289-950f-4326-98d7-6cc173446e18",
@@ -25,6 +26,7 @@
     "48ab551a-00fd-4e1b-934d-5f06f361e2ee",
     "2175a17c-0ef0-409f-a5a4-ec2f932d5447",
     "ec3d0631-b108-425a-9e3a-636187c18a38",
+    "567e10fd-afc2-c0ad-83ef-b4a9500a9af4",
     "d55f878d-61e0-4a21-8a88-40437592eccd",
     "0acba46a-a832-a17a-fda7-7239a1ae1527",
     "d0736584-92f1-dcb1-d61b-6324e290915a"
@@ -37,7 +39,7 @@
       "name": "ELANTRA",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=48ab551a-00fd-4e1b-934d-5f06f361e2ee&prov=AB&language=en",
-        "sha256": "748885e935a087d3db958e626f4350e6d9be27e4e41c6e0dbf3b8d87fac8930a"
+        "sha256": "90440223c45d373561ded69376c17c892c446edbe45948d97bd898860d5e623c"
       },
       "expectedParentTrimIds": [
         "fdfb2547-2d96-47c7-bf9b-d5fa68fc3bb7",
@@ -56,7 +58,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=48ab551a-00fd-4e1b-934d-5f06f361e2ee&lang=en",
-          "sha256": "88fcfa24bfab76d17ede4c402092de7379f9cc9d894a15ac123c7dff0f79638d"
+          "sha256": "03104232d381d9cad7ada9cf37ac377d8dc9761f6d623f780d251d0e14dd1276"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -69,7 +71,7 @@
       "name": "ELANTRA N",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=2175a17c-0ef0-409f-a5a4-ec2f932d5447&prov=AB&language=en",
-        "sha256": "02d2c6aed2e28f700ff22f0fc3535d9ee13873507b703debd3ef1559f7549d2a"
+        "sha256": "753dda6e23044066035064f1c887e55b5ac92915bd8672f6e212faad7e244cf6"
       },
       "expectedParentTrimIds": [
         "461ebf3a-c454-40f7-82b7-4cb11d7a86f1",
@@ -86,7 +88,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=2175a17c-0ef0-409f-a5a4-ec2f932d5447&lang=en",
-          "sha256": "5a726565a7dd18aa8c7d050703953ab82dca788ae0841208185c36521486b0ff"
+          "sha256": "383341d408d175c60d1ea01b17ab23cb83ff84bd07a1e749e737f2b2258a5581"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -99,7 +101,7 @@
       "name": "IONIQ 5",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=8ee48e9e-535f-46b0-b80b-f6a884268ad1&prov=AB&language=en",
-        "sha256": "aa801d97837df8426650f7dad86cdd9620ca21e96c9ddacb02ae576bf5c161ad"
+        "sha256": "d88f5bf93cab0a7adc7e7d592974860c91db333d328cd365e96a27cee1acb010"
       },
       "expectedParentTrimIds": [
         "1341d283-0eea-4a3e-b3cc-4a319f9736d8",
@@ -113,7 +115,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=8ee48e9e-535f-46b0-b80b-f6a884268ad1&lang=en",
-          "sha256": "eda5c0a0584085abcf946781a937a1fb587dc5517dbb52a998e83f5351b8fd0d"
+          "sha256": "14effd464b1a5b2886a201937caf953c1eca4030d409560daa3fea7813020888"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -126,7 +128,7 @@
       "name": "IONIQ 9",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=d55f878d-61e0-4a21-8a88-40437592eccd&prov=AB&language=en",
-        "sha256": "6a391a5a980b7816a0f537eafce94464205ef47436aef46b40434a77c5fa84cd"
+        "sha256": "ed0464311df1d5e12ae415cf68aa338eb1fc615293d72ad4765a4cfb33236819"
       },
       "expectedParentTrimIds": [
         "46f9deb5-db62-41a0-9956-8e2c0cb3bce4",
@@ -143,7 +145,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=d55f878d-61e0-4a21-8a88-40437592eccd&lang=en",
-          "sha256": "cff81cf1f24e8e3e16118ee0edef830a190179cd97454d86326bdd352f0783af"
+          "sha256": "88b4c0bc0aff409999c3e8eabed616f7573f71d994cf5559b84f2e15a7025da2"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -156,7 +158,7 @@
       "name": "KONA",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=18a14438-8ae3-44b1-ab4d-e315b9cbb050&prov=AB&language=en",
-        "sha256": "45e62becccd8e32e0e255d271a0b7df8ccfe427f149b68839bced0e04d691520"
+        "sha256": "28fea8a9a825ce77c0659955f26a868168feebc4448da11180ebeee2849901e6"
       },
       "expectedParentTrimIds": [
         "1d0b4fd6-8e06-4559-849f-4d0559a7b13f",
@@ -175,7 +177,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=18a14438-8ae3-44b1-ab4d-e315b9cbb050&lang=en",
-          "sha256": "336897ccb3b61568ebc678d0d7cda68f564b19eeee99b49b53b86bfc0f28d1f6"
+          "sha256": "16e178872dad5e48958ada105b10795fd7755dfdca1313464cabfcf21f065e9e"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -188,7 +190,7 @@
       "name": "KONA Electric",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=a863bcf0-33ac-47f9-8d62-c51a92acfac8&prov=AB&language=en",
-        "sha256": "4e3008cb36ddd9beb56a35752962d4e430b1f643f9f3451afc36976637023556"
+        "sha256": "f1680ee15b4306fe70be72911dbcf794cabc455bf8aa113298050955c0fb95b1"
       },
       "expectedParentTrimIds": ["e50f68af-b3af-4e06-af05-eaeca8e39842"],
       "expectedTrimIds": [
@@ -199,7 +201,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=a863bcf0-33ac-47f9-8d62-c51a92acfac8&lang=en",
-          "sha256": "a56be8c35f4c77ba098f40ae726a6c6bb823323277a43657cda390534c724e42"
+          "sha256": "2ee6190a142eea4e326e662579b28993e57ebc33cb7e1ea4a900e684dee2cb99"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -212,7 +214,7 @@
       "name": "PALISADE",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=2e0e34bb-5195-40e7-80c8-fe605973b1d1&prov=AB&language=en",
-        "sha256": "ac995736ec8be2686b20c4a20d153dfa467f238d680ff4c034096f3b8199d64d"
+        "sha256": "f630af75507ddbee5476a4e2d35e9a85893851b854e59e431bc42d11194c4c21"
       },
       "expectedParentTrimIds": [
         "98ad5227-e42c-47e1-91ca-80470afb256e",
@@ -232,7 +234,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=2e0e34bb-5195-40e7-80c8-fe605973b1d1&lang=en",
-          "sha256": "1781e5b16ff52a7d89159eae4927e8a3d03ddbf74b7c165a1511f76f0de28c6a"
+          "sha256": "f82f2041de8cd2a7c1c79d133bef9759477b18de1f40c5294883395eb264864e"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -245,7 +247,7 @@
       "name": "SANTA FE",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=8be6af57-45ec-49a2-9e1b-3812d44c98cb&prov=AB&language=en",
-        "sha256": "fbea314f811c6e154ce48d418fefffb26b9c1a7d3f2b66457af91d8d3eac3b28"
+        "sha256": "e047047c298dd36f86dadcf54a15ad738260deb9dd5bcc7e6413087b9c516f56"
       },
       "expectedParentTrimIds": [
         "9523a7d9-5b69-4466-a201-64e4a4ae4d48",
@@ -261,7 +263,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=8be6af57-45ec-49a2-9e1b-3812d44c98cb&lang=en",
-          "sha256": "580e48a9b2df52d90eb5380e532d9588c38ed564fc9df019b5f2b607f7270aed"
+          "sha256": "56898d23b82305d5a2f0f51f41c296a40f2504630a3cc11e790d7a6cd6aa3018"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -274,7 +276,7 @@
       "name": "SONATA",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=ec3d0631-b108-425a-9e3a-636187c18a38&prov=AB&language=en",
-        "sha256": "e06db3244fa50fda01670495adb820699d57f341b71b61013eda6aec9812718a"
+        "sha256": "617f6ce757d61134f59f7fa224510ca69bc7abe702d129469a5fc83f023abdef"
       },
       "expectedParentTrimIds": [
         "1b99bbe8-a49c-4ca8-b6e1-5d5766f81bc0",
@@ -289,7 +291,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=ec3d0631-b108-425a-9e3a-636187c18a38&lang=en",
-          "sha256": "42aaeef26a51b6310eed995fe2a032526fdef7e417ebd58ed8c3d97379f74424"
+          "sha256": "0f7975af08dd04ae3e46672de5b0f777a495ae18ea191d7cfdda7d7029767eda"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -302,7 +304,7 @@
       "name": "TUCSON",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=db60f289-950f-4326-98d7-6cc173446e18&prov=AB&language=en",
-        "sha256": "f520a244c7d96491578495d60c2e0acc930dac7523aed90c27a77628ea275d35"
+        "sha256": "d972b5e42fe15447eba98bbc3055eebedda025782dc7e1957ca41109a2d73274"
       },
       "expectedParentTrimIds": [
         "caf5bc0d-1b70-4562-997a-c6c4bc99dbf1",
@@ -321,7 +323,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=db60f289-950f-4326-98d7-6cc173446e18&lang=en",
-          "sha256": "bcb975cc419f63ea07a703d04cefb19dc3720906d4c3a69f0b3bde19f1afd752"
+          "sha256": "aee897e3685d4a04bb6b2d2f542fedae786957813c7494a930b26275071599cd"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -334,7 +336,7 @@
       "name": "VENUE",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=cca62b9d-9ae2-4018-81cb-22d93a81044a&prov=AB&language=en",
-        "sha256": "d0d697b7fa0b15145d7890bec1a50f95c7d108b1d7d51dee980bc765d33d7db0"
+        "sha256": "29374f628285180a72232b29322fed044859010f3c933c62e24eedaa023e6e35"
       },
       "expectedParentTrimIds": [
         "fa92b82a-b641-4ade-a08e-f0bf4fb4cfdc",
@@ -349,7 +351,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=cca62b9d-9ae2-4018-81cb-22d93a81044a&lang=en",
-          "sha256": "4a57c6581d9db5c04e2144b7032cc25834e2c6f041b80437f743fc759cde6d57"
+          "sha256": "65022547fdd0b5abfd7a580b33a4ac3c63d7d8df38cd54ba12c6ae0f0f5871cf"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -362,7 +364,7 @@
       "name": "IONIQ 5",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=7aba3521-6fb5-ea8e-69bc-03a6892662a0&prov=AB&language=en",
-        "sha256": "06b6f8b32646dd34e3dc37a7b9de75798af274a7228d9715f07db82ae556a4f7"
+        "sha256": "2dbcf5a69be19c679897231945f1ccc46510327ee666774e5f6408dad8139c45"
       },
       "expectedParentTrimIds": [
         "a90e1c4b-800f-1818-c437-80e4c98db688",
@@ -377,7 +379,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=7aba3521-6fb5-ea8e-69bc-03a6892662a0&lang=en",
-          "sha256": "070674688a586f9589b49a8f8d84d8b3f78d67c6ad6bdccfacb45fd339c21f55"
+          "sha256": "00c0a575237f655909d98f1c48613872095d3d5bc4ebc4e05b102b735879c5e3"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -390,14 +392,14 @@
       "name": "IONIQ 5 N",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=d0736584-92f1-dcb1-d61b-6324e290915a&prov=AB&language=en",
-        "sha256": "626dc183965ea2546188e722e847e7f57a2a181c2f588ea1ef820d78e3ca24fe"
+        "sha256": "f98e02554fa65744f0fd73147e0e32cb860181d22b310d0a91333179c6a78471"
       },
       "expectedParentTrimIds": ["7032886d-45c9-0cae-be15-862c3d9c0e01"],
       "expectedTrimIds": ["7032886d-45c9-0cae-be15-862c3d9c0e01"],
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=d0736584-92f1-dcb1-d61b-6324e290915a&lang=en",
-          "sha256": "fe35353d4b03945870395e17f88d7ae306da84f2cf2ee328b798117e89bb117b"
+          "sha256": "964a10a1900dc6918ae47f9a23ad1d17be0b0e2ff2cc680f10738d666de05e75"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -410,7 +412,7 @@
       "name": "IONIQ 9",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=0acba46a-a832-a17a-fda7-7239a1ae1527&prov=AB&language=en",
-        "sha256": "d658720e8dba89bca8ea3e1e05932156351cc1c4692ee780f39e907c7abf6381"
+        "sha256": "2bc7b38af9760dd21707eb4287e2ae29689363e7e51cdc9d45ab358011b242e2"
       },
       "expectedParentTrimIds": [
         "51fb9737-5cbf-c2f3-0b32-9148ff3a1b75",
@@ -426,7 +428,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=0acba46a-a832-a17a-fda7-7239a1ae1527&lang=en",
-          "sha256": "b6780145020ad2b45a62d2ae8d638f09ab8f60c4e6199fb875be852f1e11ac1d"
+          "sha256": "1325a132ccd91a785382efee05ec95e78989aa8b82c3556e521443b6a8b55d74"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -439,7 +441,7 @@
       "name": "KONA",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=db796c8a-ae4f-3b7f-8e3f-b67dec5bbc9d&prov=AB&language=en",
-        "sha256": "d3186403f0f07d2437129da04e1039d1839b1340f5cddc753c3986be336f8230"
+        "sha256": "2870845f886d433148c9ac3fff163ac4ed4653d38de80eb670fe5fb4fdb8c62c"
       },
       "expectedParentTrimIds": [
         "6d39dcbc-4957-65ac-49d8-8f6d7177b0d9",
@@ -459,7 +461,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=db796c8a-ae4f-3b7f-8e3f-b67dec5bbc9d&lang=en",
-          "sha256": "2baa5649662a8913c7917a2170219afcf6bcaff7d05de5934602f17955d2d9b8"
+          "sha256": "59584db1019daecc895204ad811713e7e71643f45c967ce90bfdabe4ea2c60ef"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -472,7 +474,7 @@
       "name": "KONA Electric",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=1834e7a5-c4bd-30ae-6adf-8241e30ed62c&prov=AB&language=en",
-        "sha256": "d9cc0d9dec4e3da0c851b78b239ca5951c7a0f4d852f1f2a6bd7959748cfce59"
+        "sha256": "5732a24b9a5a2a0d03978ecea23a6f296082354639deffa25f94ab47d0652ca1"
       },
       "expectedParentTrimIds": ["35fcb273-4454-472f-87e5-ee4899c74002"],
       "expectedTrimIds": [
@@ -483,7 +485,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=1834e7a5-c4bd-30ae-6adf-8241e30ed62c&lang=en",
-          "sha256": "bc388ec6a10ee8769221926f44d18d3e380437eb3eb7d3bc870a5d01d7f20de5"
+          "sha256": "23b7ad31cb0ea88f62bf2bbe7c38fbb0e6411a4ae43d74dcf98bfe684df0201a"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -496,7 +498,7 @@
       "name": "PALISADE",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=a63a2d3e-626f-b605-f8ea-8eb0ed4beb13&prov=AB&language=en",
-        "sha256": "a3f6ff8cd236b7dcae1b01897480c65973298c49ba24a7f646aac1b29909dee3"
+        "sha256": "754e3466d302fa21b26ef51fcd4a5c23a0c0b60e9781a36c5733a58d333fd48d"
       },
       "expectedParentTrimIds": [
         "01993d76-bbb0-88bf-a72b-bfa51f2d9e99",
@@ -518,7 +520,7 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=a63a2d3e-626f-b605-f8ea-8eb0ed4beb13&lang=en",
-          "sha256": "3949383f47f1edf38cd135d394d32b3eae4146dfdc1de04e63a88714c9059c43"
+          "sha256": "721dcce28a3a05cab185f1f2706d5491105557e9208e6801edc05787c6ee27b1"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -531,7 +533,7 @@
       "name": "SANTA FE",
       "source": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=af69d1ab-83a8-77dd-da02-6b5db93d5346&prov=AB&language=en",
-        "sha256": "c5208833a74e06b3d905ff65c9dc506bff5ffb4668ffacc99601344336714886"
+        "sha256": "148e0fa381eed86797305cae15b5f7982ea7e512c90d23cc2318530cc7e9999e"
       },
       "expectedParentTrimIds": [
         "80524807-6423-41ed-b5dd-8f15af47c28a",
@@ -547,7 +549,63 @@
       "specificationsReview": {
         "source": {
           "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=af69d1ab-83a8-77dd-da02-6b5db93d5346&lang=en",
-          "sha256": "20f011a7f6974ed6f777bbacecaaeb4524d8bc13a4415448d0ae03a3e652f5b4"
+          "sha256": "f3755cf70fa174e9848e744cd40aa7aafcd636cad524fb0c5f1ea3d5482901aa"
+        },
+        "status": 200,
+        "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
+      }
+    },
+    {
+      "id": "567e10fd-afc2-c0ad-83ef-b4a9500a9af4",
+      "year": 2027,
+      "slug": "2027-sonata",
+      "name": "SONATA",
+      "source": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=567e10fd-afc2-c0ad-83ef-b4a9500a9af4&prov=AB&language=en",
+        "sha256": "cff8d155ee9a7d6265791eeb49db570e1937c779a1141fbd6472ccb783c79b00"
+      },
+      "expectedParentTrimIds": [
+        "3d6b3dca-bdad-443b-8172-85d38c9739ad",
+        "8123467e-3867-741b-9d78-0d26de4e3471",
+        "acd4cc05-8a0c-a475-6329-8db460308046"
+      ],
+      "expectedTrimIds": [
+        "3d6b3dca-bdad-443b-8172-85d38c9739ad",
+        "8123467e-3867-741b-9d78-0d26de4e3471",
+        "acd4cc05-8a0c-a475-6329-8db460308046"
+      ],
+      "specificationsReview": {
+        "source": {
+          "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=567e10fd-afc2-c0ad-83ef-b4a9500a9af4&lang=en",
+          "sha256": "b39be9de894285d961f2dea1333b8090ebd3e56c2e78cdb3a16110afcae73bbb"
+        },
+        "status": 200,
+        "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
+      }
+    },
+    {
+      "id": "b7778e9a-4fc9-6cd6-f7c5-83c40bc8f3aa",
+      "year": 2027,
+      "slug": "2027-venue",
+      "name": "VENUE",
+      "source": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getShowroomModelTrimsJson?modelId=b7778e9a-4fc9-6cd6-f7c5-83c40bc8f3aa&prov=AB&language=en",
+        "sha256": "89bdedd79c53c291de67a39dcf579e2656943cf0f55ac0a594265025fb790c94"
+      },
+      "expectedParentTrimIds": [
+        "2e9e25e3-8929-498f-a7f9-d5e1f9dd2867",
+        "b81d01cd-e387-d32d-ca1b-338bb1325e45",
+        "ebef4669-c35e-78b9-cde5-2fba0c7b6d99"
+      ],
+      "expectedTrimIds": [
+        "2e9e25e3-8929-498f-a7f9-d5e1f9dd2867",
+        "b81d01cd-e387-d32d-ca1b-338bb1325e45",
+        "ebef4669-c35e-78b9-cde5-2fba0c7b6d99"
+      ],
+      "specificationsReview": {
+        "source": {
+          "url": "https://www.hyundaicanada.com/api/backendservice/vlp/GetSpecifications?modelId=b7778e9a-4fc9-6cd6-f7c5-83c40bc8f3aa&lang=en",
+          "sha256": "715e5bb08f57ec55711dd3d12e49db1f8551e6d3e9375e944d471b4499578569"
         },
         "status": 200,
         "reason": "Model table uses presentation columns, including shared optional powertrains. Exact trim/column and measurement-mode reconciliation remains required; values are not guessed."
@@ -626,6 +684,12 @@
       "expectedSubtrimIds": ["2d52d22a-0585-4fc2-a8dd-b6a88a9a6fcb"]
     },
     {
+      "modelId": "b7778e9a-4fc9-6cd6-f7c5-83c40bc8f3aa",
+      "id": "2e9e25e3-8929-498f-a7f9-d5e1f9dd2867",
+      "name": "Essential",
+      "expectedSubtrimIds": ["2e9e25e3-8929-498f-a7f9-d5e1f9dd2867"]
+    },
+    {
       "modelId": "1834e7a5-c4bd-30ae-6adf-8241e30ed62c",
       "id": "35fcb273-4454-472f-87e5-ee4899c74002",
       "name": "Preferred",
@@ -634,6 +698,12 @@
         "aa941bfd-92e3-dd2a-8674-b3cec9b2ab11",
         "1c8b8146-4c76-458c-9224-c2fd4d6ab4dc"
       ]
+    },
+    {
+      "modelId": "567e10fd-afc2-c0ad-83ef-b4a9500a9af4",
+      "id": "3d6b3dca-bdad-443b-8172-85d38c9739ad",
+      "name": "Preferred-Trend AWD",
+      "expectedSubtrimIds": ["3d6b3dca-bdad-443b-8172-85d38c9739ad"]
     },
     {
       "modelId": "2175a17c-0ef0-409f-a5a4-ec2f932d5447",
@@ -750,6 +820,12 @@
       ]
     },
     {
+      "modelId": "567e10fd-afc2-c0ad-83ef-b4a9500a9af4",
+      "id": "8123467e-3867-741b-9d78-0d26de4e3471",
+      "name": "Preferred-Trend Hybrid",
+      "expectedSubtrimIds": ["8123467e-3867-741b-9d78-0d26de4e3471"]
+    },
+    {
       "modelId": "8be6af57-45ec-49a2-9e1b-3812d44c98cb",
       "id": "8ace0290-69a1-4bc7-a6b3-5ab179d6dfb2",
       "name": "Luxury Hybrid AWD",
@@ -813,10 +889,22 @@
       "expectedSubtrimIds": ["aace4d22-04a1-4d1d-bff0-bc6798e3e85c"]
     },
     {
+      "modelId": "567e10fd-afc2-c0ad-83ef-b4a9500a9af4",
+      "id": "acd4cc05-8a0c-a475-6329-8db460308046",
+      "name": "Ultimate Hybrid",
+      "expectedSubtrimIds": ["acd4cc05-8a0c-a475-6329-8db460308046"]
+    },
+    {
       "modelId": "db796c8a-ae4f-3b7f-8e3f-b67dec5bbc9d",
       "id": "acd54032-9b1a-3963-927f-ed563d30c6d8",
       "name": "Luxury AWD",
       "expectedSubtrimIds": ["acd54032-9b1a-3963-927f-ed563d30c6d8"]
+    },
+    {
+      "modelId": "b7778e9a-4fc9-6cd6-f7c5-83c40bc8f3aa",
+      "id": "b81d01cd-e387-d32d-ca1b-338bb1325e45",
+      "name": "Preferred",
+      "expectedSubtrimIds": ["b81d01cd-e387-d32d-ca1b-338bb1325e45"]
     },
     {
       "modelId": "db60f289-950f-4326-98d7-6cc173446e18",
@@ -890,6 +978,12 @@
       "id": "e9ae93c1-dced-4ba3-9735-8b3109ca17fb",
       "name": "Ultimate Calligraphy Hybrid AWD",
       "expectedSubtrimIds": ["e9ae93c1-dced-4ba3-9735-8b3109ca17fb"]
+    },
+    {
+      "modelId": "b7778e9a-4fc9-6cd6-f7c5-83c40bc8f3aa",
+      "id": "ebef4669-c35e-78b9-cde5-2fba0c7b6d99",
+      "name": "Ultimate",
+      "expectedSubtrimIds": ["ebef4669-c35e-78b9-cde5-2fba0c7b6d99"]
     },
     {
       "modelId": "2e0e34bb-5195-40e7-80c8-fe605973b1d1",
@@ -971,11 +1065,11 @@
       "featuresTrimName": "DCT",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=f2e53b16-a921-4851-843d-5f01dd033227&prov=AB&lang=en",
-        "sha256": "39569dde449ed9cc0a8553f2b83161057308d4336f49e1156c4dbb198279b8db"
+        "sha256": "a6e6eb94e5cf08f70aa020e11a37b811fb04218ff042141020fb033d8839bacb"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=f2e53b16-a921-4851-843d-5f01dd033227&isParentVehicle=false&language=en",
-        "sha256": "84ab288e28a98424f58b1ee89bfa0f220c3e6edd32fc809896dad953ac7a9391"
+        "sha256": "0aadef0bb711cd4d37ca016453e1a57c1a9d3b9efecbb8f61860ca44fd485384"
       },
       "features": [
         {
@@ -1024,11 +1118,11 @@
       "featuresTrimName": "Manual",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=461ebf3a-c454-40f7-82b7-4cb11d7a86f1&prov=AB&lang=en",
-        "sha256": "a6ece8b7e492e3aaf8c81aafb2645c11bb38e7502393ae35c6fd68496171264c"
+        "sha256": "5896166679e112bc49cc1d3922355703a37dc5110b2860d4a870ad18e0a55bef"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=461ebf3a-c454-40f7-82b7-4cb11d7a86f1&isParentVehicle=false&language=en",
-        "sha256": "1f7e5ca1e32f1edb41e73571d1bacc68d36d3414f386c1cb476689a731817dd7"
+        "sha256": "e4affcf356288583b2fd0fc46470c276b62dc806f4ba1e821537f9bf154b6c48"
       },
       "features": [
         {
@@ -1077,11 +1171,11 @@
       "featuresTrimName": "TCR Edition DCT",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=2d52d22a-0585-4fc2-a8dd-b6a88a9a6fcb&prov=AB&lang=en",
-        "sha256": "be521c3bdf1fe971b4b30ea52be01e58b9c060b88acdc71c2391470201c62e70"
+        "sha256": "32384778000dee759f9ee77ffc3111ad53a0b33ee6e79f88593b97f39d742f42"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=2d52d22a-0585-4fc2-a8dd-b6a88a9a6fcb&isParentVehicle=false&language=en",
-        "sha256": "163761ff9643b19c52e206c64b5e1fcd283f2abf681ee7f2f3e31b60c5f47a35"
+        "sha256": "93a466494dba25258f26d7afd8b82e189e3757b01bfebe27b185aa2a90f4a7cf"
       },
       "features": [
         {
@@ -1130,11 +1224,11 @@
       "featuresTrimName": "TCR Edition Manual",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=79b6c2a6-912d-4997-828b-ceecede20031&prov=AB&lang=en",
-        "sha256": "08bfdabad64f1b410997b941435229ccbd82dcccb1f4a0fa72bd1d88a6f89924"
+        "sha256": "4b16ca3fe78352f0f9389460f3102edee5bc236a019f85ca4f29e3d78e0a1046"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=79b6c2a6-912d-4997-828b-ceecede20031&isParentVehicle=false&language=en",
-        "sha256": "2d6a06384976285d9ee9375af8c7c89611f096dc447bb452db02fedba3309d09"
+        "sha256": "e6207307b34e9638a89757f48a3871fa1858ee25d662ed8af4e28766d7a72b8e"
       },
       "features": [
         {
@@ -1183,11 +1277,11 @@
       "featuresTrimName": "Essential",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=fdfb2547-2d96-47c7-bf9b-d5fa68fc3bb7&prov=AB&lang=en",
-        "sha256": "7aef4abaa75568630d9f711ee54bfc8f8e596c2121fe4e615ab8c6fdf9f0be05"
+        "sha256": "b38d8049645e07512accd10fa6a0b4a5cdcdf96c76da83a193ca09fd83113ebc"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=fdfb2547-2d96-47c7-bf9b-d5fa68fc3bb7&isParentVehicle=false&language=en",
-        "sha256": "34be4782c72d7c0dd3cd8db857b1a9b4c2d151f12b987c8cd746ea7bc8bac801"
+        "sha256": "150a8e61a7867ea7165fb8f2b3998f8c2eb1f3bb655d07494b6ce1500f8a2a57"
       },
       "features": [
         {
@@ -1220,11 +1314,11 @@
       "featuresTrimName": "Luxury",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=506b74d9-78d7-4733-b3cc-ca4a5c40c161&prov=AB&lang=en",
-        "sha256": "7d94ef47114396df4ec11ccb68e7374fe643f5e463a0d25bdc692624d7cb8c5d"
+        "sha256": "48e50b118ccdacd772992b1b46dea7139c0420331bcd9e4aa308d7338ad5d767"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=506b74d9-78d7-4733-b3cc-ca4a5c40c161&isParentVehicle=false&language=en",
-        "sha256": "fa92b39ccd1c72579eb6c84e432d2cd05c0995cc6296b8450f92ce2618e63634"
+        "sha256": "0975e9840afd3b4a7d873eadb9d13d4fd80a372ddb6a62235a467163fc7cd1d9"
       },
       "features": [
         {
@@ -1256,11 +1350,11 @@
       "featuresTrimName": "Luxury Hybrid",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=46414e57-3aec-4f33-aad0-fcc46fa19ad4&prov=AB&lang=en",
-        "sha256": "29e79f744dae90ce4e861651b356401be6c8a203f7240571751d62536c0085e7"
+        "sha256": "c46b075c9be160c5da7356c5d1df192466310a68b6883934624caacc154f419c"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=46414e57-3aec-4f33-aad0-fcc46fa19ad4&isParentVehicle=false&language=en",
-        "sha256": "adcab9222c6a7802f7b547ece2122ca05697ea86bf13425fb5ef55b9effabb51"
+        "sha256": "114d9475f521cdc115fdba9a36f3f01a2ec07a21409219a01daae833f7f19cf0"
       },
       "features": [
         {
@@ -1290,11 +1384,11 @@
       "featuresTrimName": "N Line Ultimate",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=8aeb092a-5933-4223-9690-7b8bff243022&prov=AB&lang=en",
-        "sha256": "b8bb91ae6a4ecfcf0c0713df10a4ac026ad505ef031ab7ff9c2e1495dad89962"
+        "sha256": "0d0a88f74c7ce19f682103e85c123ea1a764f668cab78628f5966653678e5035"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=8aeb092a-5933-4223-9690-7b8bff243022&isParentVehicle=false&language=en",
-        "sha256": "36cea2497975f5e5a517f76a62ff5f221fbcc4376846ea75b582da852e727778"
+        "sha256": "77755dce82126ad50f1f95e7c800d6b0112bfe06139e4a088b28a7234ff77e6b"
       },
       "features": [
         {
@@ -1328,11 +1422,11 @@
       "featuresTrimName": "Preferred",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=cb1a6942-fd6b-461a-9742-5024a0114150&prov=AB&lang=en",
-        "sha256": "ebdad986c51bfcd7755bda11d9b502069df4b7ddf0fe3fcec12e91d28b1c29b7"
+        "sha256": "841dedc38fbc54edf20e2645de0adc442b58c1b53700974cc57564b574e3b9d9"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=cb1a6942-fd6b-461a-9742-5024a0114150&isParentVehicle=false&language=en",
-        "sha256": "c58ede0773ae8db597837744b10438932e243b6acd71b5753349649a99fd787b"
+        "sha256": "eb0511772132c160d72dc9a57525726c3f65637cfa7cb7141ba2ad2ee864f53f"
       },
       "features": [
         {
@@ -1364,11 +1458,11 @@
       "featuresTrimName": "Preferred with Tech Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=f260e233-c401-41cd-b87c-52ea41f46921&prov=AB&lang=en",
-        "sha256": "53c0098fd24a10dddeb3070c443c0fb14722cf1923452a2ad4a072421f853e9a"
+        "sha256": "205cdcdb9d89e5adf39f3d7672944e748dce19a88510d6cb9a693596a0487ffa"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=f260e233-c401-41cd-b87c-52ea41f46921&isParentVehicle=false&language=en",
-        "sha256": "4530d52d0dc213627d9863b73914e24f125b905a269df6f3abc749a70f67fa77"
+        "sha256": "1c41a37fdab04892ab06c9e4b56c2d75010d6437f2c11fbe634eb6d4565fbda2"
       },
       "features": [
         {
@@ -1400,11 +1494,11 @@
       "featuresTrimName": "Preferred Long Range AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=1bc6f420-4f50-4232-ba56-d1e8930f54a9&prov=AB&lang=en",
-        "sha256": "f2b99a9a5069ea6dbbbbf51aeace91ec73ba16e743acf2c528c529bee35c4556"
+        "sha256": "a338db74e1dcd2920915934405864802e4dabdaed9ce27f7086aec1c9efcdbbd"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=1bc6f420-4f50-4232-ba56-d1e8930f54a9&isParentVehicle=false&language=en",
-        "sha256": "be831e4ccffa609ad2cb05f7169036026bd6dd10378f40edc3df495216002efa"
+        "sha256": "42baac18a7921b268aee670f50e8d5fec8c0f9fb7dc65cc846fa8d10cb8d7054"
       },
       "features": [
         { "section": "Performance Features", "name": "84.0kWh Lithium-ion high-voltage battery" },
@@ -1453,11 +1547,11 @@
       "featuresTrimName": "Preferred Long Range AWD with Ultimate package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=6d3fff24-0979-4923-9376-c3f45821ec06&prov=AB&lang=en",
-        "sha256": "ba3607d77c4db7b1e2769f1512e6c7673cfab3aa6fbc20b58a159655d6874091"
+        "sha256": "34a4ffcb9a22d706aa52a4199697911a73ff2647550c1f93d03cb41aafc77476"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=6d3fff24-0979-4923-9376-c3f45821ec06&isParentVehicle=false&language=en",
-        "sha256": "9d56cf647ae8814a75dd6a4f17ebee928e8c1a8c37a88f7a0c8126abf7ec9b8d"
+        "sha256": "0b7d6164439b1eafc0b41d03b36b4d72fe2592837089e3076d421d30dcd8f438"
       },
       "features": [
         { "section": "Performance Features", "name": "84.0kWh Lithium-ion high-voltage battery" },
@@ -1506,11 +1600,11 @@
       "featuresTrimName": "Preferred Long Range",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=1341d283-0eea-4a3e-b3cc-4a319f9736d8&prov=AB&lang=en",
-        "sha256": "3c6872c3e0a071a96abb0617e67074cb0df284f782f13b07de7bebb13dbb5675"
+        "sha256": "6b04478aaf97dbccb6f89c04dc1f208e860dcc7e447e91b0060272fc28211b6b"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=1341d283-0eea-4a3e-b3cc-4a319f9736d8&isParentVehicle=false&language=en",
-        "sha256": "88ce15deae2ee70f6ea6da3bb8ac9ab89055211ca3f8c77fa83727966fc2df2a"
+        "sha256": "3baad011391a91d46ba0e8a3c1773fae31133aa5b9e11bbd6afc6c5af0f9e449"
       },
       "features": [
         { "section": "Performance Features", "name": "84.0kWh Lithium-ion high-voltage battery" },
@@ -1558,11 +1652,11 @@
       "featuresTrimName": "Essential RWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=46f9deb5-db62-41a0-9956-8e2c0cb3bce4&prov=AB&lang=en",
-        "sha256": "8a301551fe45b58fcdd29cd0f57521366b4502770c2040d145d1dbcec30494d6"
+        "sha256": "8173b543d1a95b27cfca79704bd20c03a3f6e84ada46bca3fc8ff47045a4fdd9"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=46f9deb5-db62-41a0-9956-8e2c0cb3bce4&isParentVehicle=false&language=en",
-        "sha256": "7d4e1d92162e19f27965e94190d59eb5dbedc674b0fda8c2a92b04b4b2485e15"
+        "sha256": "4ab89aff9b8b4deb00ac8b64115ae9ad433c7a1783138bb01775618144bc57ce"
       },
       "features": [
         { "section": "Performance Features", "name": "110.3kWh Lithium-ion high-voltage battery" },
@@ -1611,11 +1705,11 @@
       "featuresTrimName": "Preferred AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=9ff157f1-6597-4e7e-9daa-0d5ba56d8cbb&prov=AB&lang=en",
-        "sha256": "2309ad93b8bf3f3d7e4c59bf5e0befd4de3ec136013c61abb23102a060051800"
+        "sha256": "e44f04efc5740de8df362c228b13649db68ca3e807e4441b1494e1719fae7c34"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=9ff157f1-6597-4e7e-9daa-0d5ba56d8cbb&isParentVehicle=false&language=en",
-        "sha256": "4e1b2d7b70c6b166837e37de62eb51a52dfbacbecd835c2338c1db1d18ab0ba0"
+        "sha256": "c74fe79225d2f91c69aa5ae5a2a6a572805b27330dd6847be5216973e1764c6f"
       },
       "features": [
         { "section": "Performance Features", "name": "110.3kWh Lithium-ion high-voltage battery" },
@@ -1664,11 +1758,11 @@
       "featuresTrimName": "Preferred AWD+",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=eff15b8f-cfa6-4d4d-b08f-73cfb0ca621c&prov=AB&lang=en",
-        "sha256": "1353e99cc358c65028a95ccf9769e43559494d8b25386b85d1d241fd7d6b2e2b"
+        "sha256": "3ba106de62ee59e13e6025148429648122c97fafffcde441b1d62d3b97e32605"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=eff15b8f-cfa6-4d4d-b08f-73cfb0ca621c&isParentVehicle=false&language=en",
-        "sha256": "f4eeee681d5c04182302329e6fe8e7314095facbfdceaeafe7f8c579d406cd54"
+        "sha256": "2d0063de9d805244ac01cdb095816e83c957c7941f3ec1c0da2eda513e7dc10d"
       },
       "features": [
         { "section": "Performance Features", "name": "110.3kWh Lithium-ion high-voltage battery" },
@@ -1717,11 +1811,11 @@
       "featuresTrimName": "Preferred AWD+ with Ultimate Calligraphy Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=d6efe6a0-ecac-4d8a-a605-21a682c9d9d5&prov=AB&lang=en",
-        "sha256": "0e83c011d08befea0aad806fa9baa6d38da7c959544bad3b1ba6f37b187e625a"
+        "sha256": "83377fc03e462668a802762a8f9189708aae9e1c2319de7641033271fdeb950f"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=d6efe6a0-ecac-4d8a-a605-21a682c9d9d5&isParentVehicle=false&language=en",
-        "sha256": "8b4fb542e8ccdff984e0a331ec2576765307b2df91158a802f2562f4c26f3a6e"
+        "sha256": "00e272213b3317074c8ffa6d6baf749597dac43b1a649af98c2b0a6a534ddc83"
       },
       "features": [
         { "section": "Performance Features", "name": "110.3kWh Lithium-ion high-voltage battery" },
@@ -1770,11 +1864,11 @@
       "featuresTrimName": "Preferred AWD with Luxury Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=75f18f7e-271c-4bdf-bd7b-9a9058be0b41&prov=AB&lang=en",
-        "sha256": "1b392f0c511a7d27d10a9e47a729f3ed8d9b120692e8bdda88d54a03671738d0"
+        "sha256": "8061693f30a5cf1c5d3211d367f0c070d0f493433c199891162c1db40fddd584"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=75f18f7e-271c-4bdf-bd7b-9a9058be0b41&isParentVehicle=false&language=en",
-        "sha256": "9f142e05e3efccf0ae18040c9c4ec08095786000605fb022f2abffc4d15d8ba0"
+        "sha256": "096bcd0ddae8bfe55f3c69ed44e6d72bd5739366c55422f0d90408ed4938b091"
       },
       "features": [
         { "section": "Performance Features", "name": "110.3kWh Lithium-ion high-voltage battery" },
@@ -1823,11 +1917,11 @@
       "featuresTrimName": "Preferred",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=e50f68af-b3af-4e06-af05-eaeca8e39842&prov=AB&lang=en",
-        "sha256": "964c163f9f1aaa6ef5796a9529eb48757eca72993232139fd7dd96f551fce69e"
+        "sha256": "525f0882cbcd2f5b246a49c685c7695fc87976af10655ad54dbbd0c3f3c07db6"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=e50f68af-b3af-4e06-af05-eaeca8e39842&isParentVehicle=false&language=en",
-        "sha256": "ea69c6ff206f897f782af657367599977e65c42d723a200bc3079810eaa18b15"
+        "sha256": "6362c1be4d83989e9a6aeaff1f8e7b054685f0ed884bcba3d235651de2096adf"
       },
       "features": [
         {
@@ -1874,11 +1968,11 @@
       "featuresTrimName": "Preferred with Trend Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=fca744d7-7948-4d74-b1f4-e2fff5aeed57&prov=AB&lang=en",
-        "sha256": "d9bbec467e6c46bf586c2a834f2fee48cadec9db20cb75f73705cbc65e185305"
+        "sha256": "a929c3cbc0b09ea2a08c29ee86fe3427bc5c64afce746d7ea679753d8ec4b762"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=fca744d7-7948-4d74-b1f4-e2fff5aeed57&isParentVehicle=false&language=en",
-        "sha256": "9ce22f3d26368d8fe2b8ffe96799ccac0c7d6407bbeb973fe427635b9861649d"
+        "sha256": "be9b2ef8942ca17b5e63ec536fff460b7600a81fcd6cc08a6448137ea8d990c4"
       },
       "features": [
         {
@@ -1925,11 +2019,11 @@
       "featuresTrimName": "Preferred with Ultimate Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=9c54bd4d-374e-420f-a4f2-9c5328d12d02&prov=AB&lang=en",
-        "sha256": "42052fe5d891dcfde597cd11da52bd321db219255e8e8d3a5b67e7bd02fdc69e"
+        "sha256": "01b168a687e718c8bc4d47f010da989437df659e49183bb1e4e9954f666d4b47"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=9c54bd4d-374e-420f-a4f2-9c5328d12d02&isParentVehicle=false&language=en",
-        "sha256": "d736e116cf4ac57d94b616f4edf6940fa98c3e758530a0a466ea2519ea4cad79"
+        "sha256": "7cb9690d99a5782e69afe07741930a72519c86c1c6883a8923326d32876e7321"
       },
       "features": [
         {
@@ -1976,11 +2070,11 @@
       "featuresTrimName": "Essential AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=b2b76d8e-c665-4e5b-a796-d1593d4a76c6&prov=AB&lang=en",
-        "sha256": "733b5aa76ed1ef772284a2fcac13c9b5555e62539427352ff344c7d4c3314f49"
+        "sha256": "db142afdae021013bc14275760d5dd675544bdfb1af02231c4c45ea50a38f6ef"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=b2b76d8e-c665-4e5b-a796-d1593d4a76c6&isParentVehicle=false&language=en",
-        "sha256": "02c04f5cdd1a406e477aa778ec69cbd7788fb615b675475184391c4dd78cbfb4"
+        "sha256": "f1bb141a3b1ff0977f508e7f48c6027c81ce0e0b34ddeb53fc28819d0e45219c"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -2013,11 +2107,11 @@
       "featuresTrimName": "Essential FWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=1d0b4fd6-8e06-4559-849f-4d0559a7b13f&prov=AB&lang=en",
-        "sha256": "d93aed3525cbba37c7b6b51300232e79b50c196dcc9f7e85d23455651a2b54e4"
+        "sha256": "6141af1dd3e3ba4d447af7827ea014219f461acd183246c54d32999369d111ec"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=1d0b4fd6-8e06-4559-849f-4d0559a7b13f&isParentVehicle=false&language=en",
-        "sha256": "b287fb15c2497fb8241b979f5f956c772ebf4a6d7aec7507a02373e2bc37e746"
+        "sha256": "7a0071c24c29fc21fd33a91ab4b3187414a5ef5ecaea7de0c9133309de9940b2"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -2048,11 +2142,11 @@
       "featuresTrimName": "N Line AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=50aaa729-d1df-45a4-96fa-0281e2b75007&prov=AB&lang=en",
-        "sha256": "48c49c057a97591acfb724d838a44b4b6f20c20d40de8ee3a4d2654a3bb72684"
+        "sha256": "0f1b1fa5a2044a297a9e38138f6c52f46b66aa91f9af03a01bc3570fd9ec5c4e"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=50aaa729-d1df-45a4-96fa-0281e2b75007&isParentVehicle=false&language=en",
-        "sha256": "1026c4035632eb459a85160fe879d6c6f3cf56c8cf47e9555da10b4391070cca"
+        "sha256": "5b5412b6880c16084645d9359e5103b636134ccb4a898699dbf9ac0402163104"
       },
       "features": [
         {
@@ -2084,11 +2178,11 @@
       "featuresTrimName": "N Line AWD with Ultimate Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=0a675371-eaa0-43f7-ad8b-fa78c1093a9e&prov=AB&lang=en",
-        "sha256": "bfeefef5ec9b7e06337a4ce2e6787ce86e9a8fdd16e847497cf69eb3a788ec20"
+        "sha256": "42606baba68de27abf3f2cd6daf804e00ef97d514e1b13cade7ba9478d460bad"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=0a675371-eaa0-43f7-ad8b-fa78c1093a9e&isParentVehicle=false&language=en",
-        "sha256": "c9c3aeabb6871ee68d6d4f85ca2abb3a0ff9a5a96ac634cce858b2e4e0551042"
+        "sha256": "0d5670c15e7ecbf011a266b2de2b0525f1f66afaaf1cc878794836dab5f2bd86"
       },
       "features": [
         {
@@ -2120,11 +2214,11 @@
       "featuresTrimName": "Preferred AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=4a71d88f-7692-4405-a2f0-d91dc40335a0&prov=AB&lang=en",
-        "sha256": "d9d62c0850c6b5f575f8146904154d5c076eca5410f28980f102932fcb38e69f"
+        "sha256": "36e913f568beb55e727e1862b1496001a11c464451485873b7fe5393a82f4175"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=4a71d88f-7692-4405-a2f0-d91dc40335a0&isParentVehicle=false&language=en",
-        "sha256": "bd1e7ce748fb90851baafb3d7a099b4208575e0511efd64591b4843f146e7e0b"
+        "sha256": "c5c233c791bb4befec369fce97cdc91e9042448ad3ff94a2b3b8151773e7297a"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -2159,11 +2253,11 @@
       "featuresTrimName": "Preferred AWD with Trend Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=4c9ee3ee-3099-4786-8179-0d54684104b9&prov=AB&lang=en",
-        "sha256": "247bbe73e950c0889e52609e02d11768df5cf8ae77655444ce3b5edfd6c3ef6b"
+        "sha256": "c13b99887645554b62e3ff85c60572ceab81ca218d13c6990f01041389cb6d84"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=4c9ee3ee-3099-4786-8179-0d54684104b9&isParentVehicle=false&language=en",
-        "sha256": "71aaf3a45a3193aa7fc8811d834fc308e9ba3dc85282fb6113d06ea53430f159"
+        "sha256": "1b80f1215e0eeb13947aeb9957a1371b0f59804ab51abb187bf7293859eed7d7"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -2195,11 +2289,11 @@
       "featuresTrimName": "Preferred FWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=17f902ee-fca8-4d5b-9a50-4ed7939332cb&prov=AB&lang=en",
-        "sha256": "43ec408d001da353d7e86802be0de4d606f983408ad076fa054760e51c6d1ac9"
+        "sha256": "8cec0361926cf46926c33e452ff526d9d404e048b1fc7c3dcfb7f51833497a8b"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=17f902ee-fca8-4d5b-9a50-4ed7939332cb&isParentVehicle=false&language=en",
-        "sha256": "08dcdc47eb76596ed0ff8e97e8463c024bc26c9fb685408f5dbc917e218bd210"
+        "sha256": "d49c86e02d2fcda8e6bca7bf34be1347b2aa7584d61af28989cfda54304dd645"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -2231,11 +2325,11 @@
       "featuresTrimName": "Luxury HEV 7-Passenger",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=39ccc8f3-9740-4ac6-9821-231cad4f0184&prov=AB&lang=en",
-        "sha256": "5fb7849a5d60f06ec79ee037cbe0c191f81f42ff25f093e46a82440e5275506e"
+        "sha256": "dfaa37218633fa03b498cb3c74ba4432ef7a5377348571c1b24e9432bba969fc"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=39ccc8f3-9740-4ac6-9821-231cad4f0184&isParentVehicle=false&language=en",
-        "sha256": "685cf375f201ce613dd96a56e91f32dbe541966acd2ad587dc9425cf50321a63"
+        "sha256": "3769bf82bffdd25c907584347d600638b03bc9b91e72d13921fab15b48e67622"
       },
       "features": [
         { "section": "Performance Features", "name": "2.5L Turbo Hybrid 4-cylinder" },
@@ -2260,11 +2354,11 @@
       "featuresTrimName": "Luxury HEV 8-Passenger",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=e426fb1f-2c45-4101-8e1e-4966ebfc8868&prov=AB&lang=en",
-        "sha256": "45806e06f09e85c7f9cde2a073cd1f6f824c65937fb3eeed8e38c1cf690dc4a4"
+        "sha256": "053c86c2145bdb39c00bb5558bfaa6cdd860de868d4656eebe47a7c8d3667e77"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=e426fb1f-2c45-4101-8e1e-4966ebfc8868&isParentVehicle=false&language=en",
-        "sha256": "584f59ad787b726ca7b7cf386f54574f51a1094fbf5e402d60d067266d8a84c5"
+        "sha256": "996bf37d478853803a1a2d3cb3020c652853d4274f406bada87f1d05fab2e70a"
       },
       "features": [
         { "section": "Performance Features", "name": "2.5L Turbo Hybrid 4-cylinder" },
@@ -2289,11 +2383,11 @@
       "featuresTrimName": "Preferred Trend",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=98ad5227-e42c-47e1-91ca-80470afb256e&prov=AB&lang=en",
-        "sha256": "a33aaf3a32188017316b837e46615233736dbee88107a73501c0976982b817a4"
+        "sha256": "532bfbc79bb39125d049a712a6f5f4fd781f67079c040cee27a893eb36f8f940"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=98ad5227-e42c-47e1-91ca-80470afb256e&isParentVehicle=false&language=en",
-        "sha256": "8182ab6378c580a1224bada77202ed6fa01ac63c0178890798f775f646cc1dbf"
+        "sha256": "3546a38f82ef6d0846ee371c78e610e2071aaa70f45ed2c2b76862609f60df82"
       },
       "features": [
         {
@@ -2325,11 +2419,11 @@
       "featuresTrimName": "Ultimate Calligraphy",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=efa2c0a8-3b1f-4e5d-ac43-fd1f1bb38bb9&prov=AB&lang=en",
-        "sha256": "409c4a9ba0950fe2a9d59c892a6629e9954b74c3681c41389e1b48d7da7d5d43"
+        "sha256": "bedc0bec51b38fb70e5f1fcc81bff85bcf3f79126af485313050f4c2c5d3a5d5"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=efa2c0a8-3b1f-4e5d-ac43-fd1f1bb38bb9&isParentVehicle=false&language=en",
-        "sha256": "828658ae44c33c907311add93719ae6e61396e631e4aa4f9962a2705f08cf495"
+        "sha256": "4015bbe013758569ef2b734854c51ca9c3d7758e4cbd5ffa40de8526af6873d0"
       },
       "features": [{ "section": "Interior Features", "name": "7 passenger capacity" }]
     },
@@ -2350,11 +2444,11 @@
       "featuresTrimName": "Ultimate Calligraphy HEV",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=57dc5450-3733-4d68-a494-fc358b1a8888&prov=AB&lang=en",
-        "sha256": "3358b1541713aca76f9e70cbcd83cf0f768191f5662e7e417c1ef1c2f34af556"
+        "sha256": "05863d613f082e6daebd744a212ec4d45eca1ebad5ee98d016c632d32a89bb8b"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=57dc5450-3733-4d68-a494-fc358b1a8888&isParentVehicle=false&language=en",
-        "sha256": "033fb2939ae79b5b79becc5e7a38ed8d6aef7b6a8fc2c97ea7f40d88b682f2d9"
+        "sha256": "bf166fea05e8eeb9e855dbbf6740d4a45fd14205756ffcf54feeff3d721f9bc8"
       },
       "features": [{ "section": "Interior Features", "name": "7 passenger capacity" }]
     },
@@ -2375,11 +2469,11 @@
       "featuresTrimName": "XRT Pro",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=63907649-1ec8-4aad-8749-f779b0ab945d&prov=AB&lang=en",
-        "sha256": "16037fc4652ad7a55388f148ecb04f2fc4b1e16199410381851de8e72d56ef64"
+        "sha256": "04119f9f2b24208711bcb441a13e92465189d73a984b5a8e6c0cad2b29cea405"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=63907649-1ec8-4aad-8749-f779b0ab945d&isParentVehicle=false&language=en",
-        "sha256": "6dae7cc6bb10683dae9f7c7b5d53f93d0d6bd8c0c405c675b7fddb607ac829d5"
+        "sha256": "a385633123b87c3b27332785ed76158e318986572a69a516a7588b608e6b1827"
       },
       "features": [
         { "section": "Performance Features", "name": "XRT Offroad Mode" },
@@ -2403,11 +2497,11 @@
       "featuresTrimName": "Luxury Hybrid AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=8ace0290-69a1-4bc7-a6b3-5ab179d6dfb2&prov=AB&lang=en",
-        "sha256": "d6ef3ca784ff186779e01d67758641699fd95a52fd14fbb8d481223a1aaf2a5b"
+        "sha256": "43c10d0d1a5d0ae0503548b18b072803e79846a04a45e6ce7b33bb0e0737f6e6"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=8ace0290-69a1-4bc7-a6b3-5ab179d6dfb2&isParentVehicle=false&language=en",
-        "sha256": "a9a4457ca3695a43ff65a083b87fd70ab4623e2542481f95482d5ea1c858e51d"
+        "sha256": "85eb38161928a6165d5b9f3fdc18f88848466654b90bdf63c975a68ccf512ef2"
       },
       "features": [
         {
@@ -2445,11 +2539,11 @@
       "featuresTrimName": "Preferred Hybrid AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=9523a7d9-5b69-4466-a201-64e4a4ae4d48&prov=AB&lang=en",
-        "sha256": "2645e4d88b4bdd7dd8f3bb1096c6556f762ab07c27302376402256435acffcef"
+        "sha256": "3f5fe1a0776d209dd1565d76fa9189d70b4916fa3d53bdaa3b7be1233cf41f0c"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=9523a7d9-5b69-4466-a201-64e4a4ae4d48&isParentVehicle=false&language=en",
-        "sha256": "b5bcd7cd7d13b2f3eb5c1bbb1936eed9b8e5aba9e541175a70615393b93e8ffa"
+        "sha256": "33746356de1e0242677855330847c8b9e2bb351f58c5aaa4ae1264d4ef4fd4b0"
       },
       "features": [
         {
@@ -2487,11 +2581,11 @@
       "featuresTrimName": "Preferred Hybrid AWD with Trend Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=fd0d4de8-68ff-4ef2-a70d-4f632753f862&prov=AB&lang=en",
-        "sha256": "f955dfe31a6b8df4679c1e59358ff5fbed0692a62fd75eb2cb6b9f6d01e5b950"
+        "sha256": "f633daf7f12abca03c53c3184ccb47a7b7ecb7f7d4330e7c3877706f5ea78e28"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=fd0d4de8-68ff-4ef2-a70d-4f632753f862&isParentVehicle=false&language=en",
-        "sha256": "cb461de246382f12cdc67fc03398f53bea51c8b0bafbcab004014d9c88cf7e2a"
+        "sha256": "c23d14346d0d4b962f01873d8ef685aebfad1dbccd8bebf61b437c07a1041860"
       },
       "features": [
         {
@@ -2529,11 +2623,11 @@
       "featuresTrimName": "Ultimate Calligraphy Hybrid AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=aace4d22-04a1-4d1d-bff0-bc6798e3e85c&prov=AB&lang=en",
-        "sha256": "72a4c0c6b56ec5c753d566c91537d42dacf7ddb78f3a63371628fcf013721f6f"
+        "sha256": "4a58765125d08ab02e2eee82bf281cdb258f6990bd5148ef5de7b0e49957bf6b"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=aace4d22-04a1-4d1d-bff0-bc6798e3e85c&isParentVehicle=false&language=en",
-        "sha256": "25b0c385796fbaf94a36005fc085d5666a96775c200f3375543591922e89acc5"
+        "sha256": "85148950f81ae903caa9be46d8e250824de0b72bf80ceb46359cbfe0c533beed"
       },
       "features": [
         {
@@ -2571,11 +2665,11 @@
       "featuresTrimName": "N Line",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=d5e43fd9-7fce-48b8-94c8-12e0a77a5d25&prov=AB&lang=en",
-        "sha256": "e6a6bb3b38df07eac0dc5008c9a94acf30efadaefb9e98fa7450bfa2c9bdf000"
+        "sha256": "19714039b79274b3e296e2aec993ce4404d3e87df8ba342959f7edcd27329122"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=d5e43fd9-7fce-48b8-94c8-12e0a77a5d25&isParentVehicle=false&language=en",
-        "sha256": "2be96100825a1d9d59b068bb89c4ab02c68d2c5fe810a0a3094130afa0a37cb5"
+        "sha256": "63327f850081297264219f9c7329061a4959698ff9aa0af9829ed6352c1dbc25"
       },
       "features": [
         {
@@ -2615,11 +2709,11 @@
       "featuresTrimName": "Preferred-Trend AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=1b99bbe8-a49c-4ca8-b6e1-5d5766f81bc0&prov=AB&lang=en",
-        "sha256": "ba0a23a42af9d658f693f8bf2dc113d772a96e57d4f5e081acd30dd3206dd359"
+        "sha256": "76bc152468475d2ec9a1ad33702494e7b9b347b136154064f758d7e1e5a178e7"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=1b99bbe8-a49c-4ca8-b6e1-5d5766f81bc0&isParentVehicle=false&language=en",
-        "sha256": "7ced21c9925d6f6f61374e403c5696c7425ec4b9342b4b6eaac838259e17f32a"
+        "sha256": "213971a5df9a7d92ed0ce48890327f36bde60d5c583f36d9af0b8a5057659b30"
       },
       "features": [
         {
@@ -2650,11 +2744,11 @@
       "featuresTrimName": "Preferred-Trend Hybrid",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=e90ba1fc-2cd6-4595-891b-e353d71bcc04&prov=AB&lang=en",
-        "sha256": "9603a849b7fc5aab2b6eefa7de00023c96f979b39aaa0acae366640204f52eb8"
+        "sha256": "b82a371570a2dcb32c4e77970ab74f6d8792f14f63ca2d1fff625d08c146c41d"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=e90ba1fc-2cd6-4595-891b-e353d71bcc04&isParentVehicle=false&language=en",
-        "sha256": "bb5059f72def9f56b26b89d4aa7fdd770c9fd37902b5719807f10c0642e6d486"
+        "sha256": "d4b7132937b4b2d8a45951fe5039fbcca1ec2e52daef3e0b40a72c54620d94d1"
       },
       "features": [
         {
@@ -2685,11 +2779,11 @@
       "featuresTrimName": "N Line Hybrid AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=a2b75a22-d06a-4d0a-82ff-0d467444527b&prov=AB&lang=en",
-        "sha256": "c6624229594b65908a8e1db65eaf91cd6ef1a80ffcbbe2b0b7c2aad79b2e87c5"
+        "sha256": "1e540522e6c67ea326f77a24f1b8317cbec02d79a84182231bd75093d68c2bd0"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=a2b75a22-d06a-4d0a-82ff-0d467444527b&isParentVehicle=false&language=en",
-        "sha256": "2af03e02d9e1951ea01853c8f734e46158d0a6d02bcface92a4909e3406e0481"
+        "sha256": "645a81f9f828761a2072ffe61ed6ff7689564d4747e8592eff02049f93a1eb17"
       },
       "features": [
         {
@@ -2722,11 +2816,11 @@
       "featuresTrimName": "Night Edition Hybrid AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=f7e4c156-1917-4901-b101-6428fb69cb75&prov=AB&lang=en",
-        "sha256": "9f3de2d0d1b53f22b6579cfd3b6fcdf27389959c7ddd4b9b25808673cbc01df7"
+        "sha256": "0b7adb6a59e0abab5f4c6869eb080a987ac04ca37ffde6c4eec694d0b8168c26"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=f7e4c156-1917-4901-b101-6428fb69cb75&isParentVehicle=false&language=en",
-        "sha256": "67d134f102f6f6991be9e58ad1c2496dd030d49b8840b5e58fe740d086ee38bb"
+        "sha256": "29c191eff159c6aed6203322c97aa91ddaf2e169370d858585fbc90838244c91"
       },
       "features": [
         {
@@ -2759,11 +2853,11 @@
       "featuresTrimName": "Preferred AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=caf5bc0d-1b70-4562-997a-c6c4bc99dbf1&prov=AB&lang=en",
-        "sha256": "3af437a86b00eb371ea204a50e5364f8ae164381b7a810b345f9f1cea16e8124"
+        "sha256": "c0100980714fba0d2273f17fedbe3ab02cfd02c9327df78789f8372f441b6d69"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=caf5bc0d-1b70-4562-997a-c6c4bc99dbf1&isParentVehicle=false&language=en",
-        "sha256": "030360e90012171403922da7fa7f065a13c3ac846541e86dc6380f8a915368c1"
+        "sha256": "1cfc9b474eb5dd8aa8ffdeefd8ed54dd99139c64194766c6514aff7978b97968"
       },
       "features": [
         {
@@ -2796,11 +2890,11 @@
       "featuresTrimName": "Preferred AWD with Trend Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=f8066429-5e3f-4326-85f4-c731cd986e28&prov=AB&lang=en",
-        "sha256": "f4ac6989f1b6e77557b2fc04a35c86f801a08a239a5863be060330ef95f67243"
+        "sha256": "567068da43b63502565489999e80c499c9b50150b631d4b33667bd2438bc2045"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=f8066429-5e3f-4326-85f4-c731cd986e28&isParentVehicle=false&language=en",
-        "sha256": "8ecbca93fa317c5e46b25caa630c13990a778683f554e7da777b3573390a7ea2"
+        "sha256": "8773f630a8b4e0bf71b1e2f4410a68a06d750e86bfbf1cd6369b621c76d9cbbe"
       },
       "features": [
         {
@@ -2833,11 +2927,11 @@
       "featuresTrimName": "Ultimate Hybrid AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=c4a261bd-1520-43ea-8d3b-2b46e5fe57f8&prov=AB&lang=en",
-        "sha256": "b20f54e2760f5ecf6ce995e418b03a29204432573506360272065acf9388c780"
+        "sha256": "ae82f2c111107d392958cb172ab1ce915adbff68ca46ae9fd147085afb701dbd"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=c4a261bd-1520-43ea-8d3b-2b46e5fe57f8&isParentVehicle=false&language=en",
-        "sha256": "3475e2b118ed23d7d88d715359df46898301347c7f4d0fa02872253ff3e83fe9"
+        "sha256": "517190d1fa03aea4cbaa8476c9453591740fecc2ca58cd9cb9c8bb96c20c6d38"
       },
       "features": [
         {
@@ -2870,11 +2964,11 @@
       "featuresTrimName": "Ultimate Plug-in Hybrid AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=59f03504-0ce1-4b94-b8d0-2728ce578f73&prov=AB&lang=en",
-        "sha256": "518037b1546e5e980d0ca64ea1419dcb19f64edcf60003f453a8d63e2a917850"
+        "sha256": "374a2d9fbaeaa4d2418a2d9f1c164add021e2e3ce9cfe7af25c807c995464a9b"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=59f03504-0ce1-4b94-b8d0-2728ce578f73&isParentVehicle=false&language=en",
-        "sha256": "e40991f9d9db9397c454f968d4f9ebf600e48ccac72001bcc52b86cde0f05520"
+        "sha256": "89e583406aa2b5b8ad82ec4c5aea3612f4a50d2f5711da0ab5b1635a1cbc5b60"
       },
       "features": [
         {
@@ -2907,11 +3001,11 @@
       "featuresTrimName": "Essential",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=fa92b82a-b641-4ade-a08e-f0bf4fb4cfdc&prov=AB&lang=en",
-        "sha256": "026bc9800b1c09aa788e0c62b15c03e9cb9db4906d565524c6f02b949247f87a"
+        "sha256": "e9142d92e12dffc800bb031d53b4e59eac5fe7d9412043a2c06044adcf13b6fc"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=fa92b82a-b641-4ade-a08e-f0bf4fb4cfdc&isParentVehicle=false&language=en",
-        "sha256": "c3243ce2d49afade2595bdf55708fe1a5ac49bbd1a2359d217976e5490859ad1"
+        "sha256": "9113f03f7ffdc456fee4c84660fde9329db5910287ebe1a244b78b541abff717"
       },
       "features": [
         {
@@ -2947,11 +3041,11 @@
       "featuresTrimName": "Preferred",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=7926ed6d-f0e5-4d08-8b62-f08a8926535c&prov=AB&lang=en",
-        "sha256": "19b2b9e6f2b1946800a1a4519e5a0937fd3d2e051082d81bf0dd4b62de88a3d0"
+        "sha256": "85561b47733011c2c49af0dfaf9a3e44bc6de59c5aad24e306d2ac29fb123c49"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=7926ed6d-f0e5-4d08-8b62-f08a8926535c&isParentVehicle=false&language=en",
-        "sha256": "35e97f60aa624f3a8e377fd16eee86e765118a65d5c8bab1a8fccc6d6514d962"
+        "sha256": "04d9880a6832bf1208b5d717c85a5ef9ee46468c6ee9d4a386f9e03d6850fe36"
       },
       "features": [
         {
@@ -2988,11 +3082,11 @@
       "featuresTrimName": "Ultimate",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=1ca3249b-d2bc-437f-8137-7f572a4f7f2f&prov=AB&lang=en",
-        "sha256": "355d79546f053c56b60e0ac5a565402c2c72ed55915ab7f6da4be5b8154bc333"
+        "sha256": "ae1068f2f9504a4e360c51cb76e8f8e7dbde456735930b8be022d4b36d8126f6"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=1ca3249b-d2bc-437f-8137-7f572a4f7f2f&isParentVehicle=false&language=en",
-        "sha256": "72680039675f94dbfbd678ca4b366cd4c2733a4178bc077217dfbe0a126149c1"
+        "sha256": "76ba3d89509fd83ca1738875bd2c1238ddd70d37a4b3ac953e93251ecfbdd5a4"
       },
       "features": [
         {
@@ -3030,11 +3124,11 @@
       "featuresTrimName": "N",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=7032886d-45c9-0cae-be15-862c3d9c0e01&prov=AB&lang=en",
-        "sha256": "d2fac07d88535011d0af697856a83ca574fa995cb685eddbfb40c9bb587bc57f"
+        "sha256": "7609ddcfb6bae06d442100228ce30e752a304d4c566dcb980788c73f232b9760"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=7032886d-45c9-0cae-be15-862c3d9c0e01&isParentVehicle=false&language=en",
-        "sha256": "49ed4ab7997725db1feedcca86cd2ace780ce9136ba7c05350159b3c2d658efd"
+        "sha256": "642ae816a1698869ad2bf2e60ab521ee9435a42b71ae0f9fdc3ab9685f0144d5"
       },
       "features": [
         {
@@ -3099,11 +3193,11 @@
       "featuresTrimName": "Preferred AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=a90e1c4b-800f-1818-c437-80e4c98db688&prov=AB&lang=en",
-        "sha256": "bcc843974918cb9d79048599e1c76d62fb9719397a642c8d5c2ccbd224f25e5e"
+        "sha256": "deaa539e2f80aaec980412d311d7c6992a541f03c2663e274f4fad60223ff2d6"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=a90e1c4b-800f-1818-c437-80e4c98db688&isParentVehicle=false&language=en",
-        "sha256": "c40b5d1ebf3726222393b8da6b43346bd05ad17497e8284ce2b75f2179cc8a10"
+        "sha256": "728ed9c58261535f2e046dba7f227b94dcea2098fb85bb09036f818e32e79f7a"
       },
       "features": [
         { "section": "Performance Features", "name": "84.0kWh Lithium-ion high-voltage battery" },
@@ -3152,11 +3246,11 @@
       "featuresTrimName": "Trend AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=f69909e1-1ad3-cfbe-4d99-c3872ea302ff&prov=AB&lang=en",
-        "sha256": "0b86afe80bcf0cf108cea85613c7db0d393fa8c674eb18545cb6efcdaccade21"
+        "sha256": "0bcd1ef1230e272f81ebef4954b6ee428a48fa2f4984fccdfa972346d6f32f51"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=f69909e1-1ad3-cfbe-4d99-c3872ea302ff&isParentVehicle=false&language=en",
-        "sha256": "a39c9a51dd003bab39f00f2dd03844782ad99eaff395b7708ade35797567f0b5"
+        "sha256": "4dc05094f2e1d3590d7ce55c45dd87eb071d4784fb0f17c28e866da41f3e1ee6"
       },
       "features": [
         { "section": "Performance Features", "name": "84.0kWh Lithium-ion high-voltage battery" },
@@ -3205,11 +3299,11 @@
       "featuresTrimName": "Ultimate AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=6a79a63d-caea-4a77-171b-e047dbec918c&prov=AB&lang=en",
-        "sha256": "b0ed81fc9d107f75e2a9c59d8019ff2f2b0e73c17d7b3fc0ead63a893e4a52b5"
+        "sha256": "8d09fc00fb0f0e885e6c792a91fb1ea0a41453a49ec081549b7b30576d748f1d"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=6a79a63d-caea-4a77-171b-e047dbec918c&isParentVehicle=false&language=en",
-        "sha256": "3564838bc008f87a4f49bc8a0710f26735bf578d966d2422b57f6ee7180eb3d4"
+        "sha256": "628def46cf986d1fe9c463050a0ee83d5d5ba6828a1cd2e902c0fa4cf28c6e7e"
       },
       "features": [
         { "section": "Performance Features", "name": "84.0kWh Lithium-ion high-voltage battery" },
@@ -3258,11 +3352,11 @@
       "featuresTrimName": "Ultimate Calligraphy AWD+ with Night Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=67dae6c9-e7e2-99c3-86ad-c5786a3534c0&prov=AB&lang=en",
-        "sha256": "bac753c08feb4f0892fb81bd3d8381a2c4095ffa3caaecd1e2aa9863060b6913"
+        "sha256": "c25233f10bb062e2d3cc74ac5833221f336874f23500ac4120e2e05c9c84b90d"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=67dae6c9-e7e2-99c3-86ad-c5786a3534c0&isParentVehicle=false&language=en",
-        "sha256": "92ef748b6a76146e165a437ae4c6dc8f61ff1d011f88140374627b40303ded60"
+        "sha256": "226fac9936d00d977a495fa15cabb44b506ed3f52dc7989d996607504b2dc3b5"
       },
       "features": [
         { "section": "Performance Features", "name": "110.3kWh Lithium-ion high-voltage battery" },
@@ -3311,11 +3405,11 @@
       "featuresTrimName": "Preferred AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=51fb9737-5cbf-c2f3-0b32-9148ff3a1b75&prov=AB&lang=en",
-        "sha256": "d87e9d8ce399a2751425b7b11ac2224011db75409ce4f7c1cd18e332e58c2177"
+        "sha256": "e04fcedc53f6f9b95e6ba2b10b506aaf0f9469a371ba43b780ab731fe988b0fa"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=51fb9737-5cbf-c2f3-0b32-9148ff3a1b75&isParentVehicle=false&language=en",
-        "sha256": "2271cc27ae53bbae838e4ceca8478f9516a36e3c4642112df60069c358387c81"
+        "sha256": "64e8872a5be93a1b605de5a82450ba88e411ddca593399460a5f2a4982fda6fa"
       },
       "features": [
         { "section": "Performance Features", "name": "110.3kWh Lithium-ion high-voltage battery" },
@@ -3364,11 +3458,11 @@
       "featuresTrimName": "Ultimate Calligraphy AWD+",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=de335ee5-bae5-389b-cb70-2c5a3f47ae48&prov=AB&lang=en",
-        "sha256": "d4fcb4f43f3181b924dad5fa6c247facb18f2b419b025e0631e89e08e4c57c6c"
+        "sha256": "3c75dd7ad1ec9b213d4116c9e132e57020f8ea8efd59e38f33513a92544053ec"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=de335ee5-bae5-389b-cb70-2c5a3f47ae48&isParentVehicle=false&language=en",
-        "sha256": "a8f0268d18d2c0f2c7daa0bb2bcc7a66989fc9fa8f28db0f6d8f69a980a1757f"
+        "sha256": "c4235a4612c8cb0bc4676aec0797a57f043c1982f26599d320e7d4d954bce097"
       },
       "features": [
         { "section": "Performance Features", "name": "110.3kWh Lithium-ion high-voltage battery" },
@@ -3417,11 +3511,11 @@
       "featuresTrimName": "Luxury AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=efe077ed-1d53-803a-7636-5f21e62d5089&prov=AB&lang=en",
-        "sha256": "5f1da24df3b1c3405913d6aee1dc90abdc9ca1dafff8ca5ebc662f2696e7cbd3"
+        "sha256": "e32ce973c39fc502db37cfb8208a4032c3aae3c619c458c191b0b078a099b80a"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=efe077ed-1d53-803a-7636-5f21e62d5089&isParentVehicle=false&language=en",
-        "sha256": "e19321ac1e284ceec596d7c935fa6a0f740abfa84461cc9cddec39f287df3ee4"
+        "sha256": "ee857abd49a9d40811991798d7ce63d30a70a7152f73bd879af2b15a9caad70c"
       },
       "features": [
         { "section": "Performance Features", "name": "110.3kWh Lithium-ion high-voltage battery" },
@@ -3470,11 +3564,11 @@
       "featuresTrimName": "Preferred",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=35fcb273-4454-472f-87e5-ee4899c74002&prov=AB&lang=en",
-        "sha256": "6044e2a0d43883559037721efb27850abaecb7f03d41aea2aef7f9a2e6b5894b"
+        "sha256": "b0f4a77285c0a9de80aa072637926eaa3364f6cbb7d77d29310dd7b93e45b12c"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=35fcb273-4454-472f-87e5-ee4899c74002&isParentVehicle=false&language=en",
-        "sha256": "f07e86cda2ef4a1461744e2c262299a8e268aad39a1f6efbb4b5e519c7ab061c"
+        "sha256": "19f756696105c5d4ce06a08453da575e0dd3565a3ed6e1cbb96dbf8c3fa6a91d"
       },
       "features": [
         {
@@ -3521,11 +3615,11 @@
       "featuresTrimName": "Preferred with Trend Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=1c8b8146-4c76-458c-9224-c2fd4d6ab4dc&prov=AB&lang=en",
-        "sha256": "ee7b3a17ea44bd41e574e6158b79f9d1610b0aea15a7a20915df8c317c01f177"
+        "sha256": "19d34fd10ad71b121879fe251901f11074a879f0b2b144b85856b9be1de169e6"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=1c8b8146-4c76-458c-9224-c2fd4d6ab4dc&isParentVehicle=false&language=en",
-        "sha256": "af54579f49d7403c11e196412178a04b894733564f0ac2dd87465b0c68c99120"
+        "sha256": "1359c74170890e2c978f89e85e26c45c23c727a89045be23fb67c5e6c5710e71"
       },
       "features": [
         {
@@ -3572,11 +3666,11 @@
       "featuresTrimName": "Preferred with Ultimate Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=aa941bfd-92e3-dd2a-8674-b3cec9b2ab11&prov=AB&lang=en",
-        "sha256": "b62cf3a725b353479f3a179f83a4bef4502d37a01d354b1341de5a6cd889e928"
+        "sha256": "109692cea6e10e402838cdc42128dfd4300de64d96aae8b1ef44176afc2a5c08"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=aa941bfd-92e3-dd2a-8674-b3cec9b2ab11&isParentVehicle=false&language=en",
-        "sha256": "8e8a793284ccee7cc22df454edf22f97b45a5b73711c0da2a2c1fbc6d6315cb3"
+        "sha256": "e68b0d746d963a3ab45acf708c63d58b6424a30e15e137653a5580828f897333"
       },
       "features": [
         {
@@ -3623,11 +3717,11 @@
       "featuresTrimName": "Essential AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=8f65262f-6e8e-34ea-94e9-978aebd8093c&prov=AB&lang=en",
-        "sha256": "c032d16f1383b59ac82845c2fd16f8f02d8fdff9bc832cc7cd1ebf7532122c30"
+        "sha256": "5c211f3aad7e37ac8258f6ea9979f95d8b885bb545f61286e902a57f30a1f40a"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=8f65262f-6e8e-34ea-94e9-978aebd8093c&isParentVehicle=false&language=en",
-        "sha256": "32ad71abfb2b1841c93491d0d7ae5655b0bc70130fb3ae2c56d7e206aefb0b6b"
+        "sha256": "89424c03c27f5651fc76481ed1c5626f9ed7304f8a98e7a4490ee4ce110ea521"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -3660,11 +3754,11 @@
       "featuresTrimName": "Essential FWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=6d39dcbc-4957-65ac-49d8-8f6d7177b0d9&prov=AB&lang=en",
-        "sha256": "4d3eae97d32ad158afab981b3c9c6dc9be925661c61dc859f17cd71ef2ba6dea"
+        "sha256": "4eb57258c788141e60258aac04650ec7be4b1197f1cbd2d459ed22c89f8e899b"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=6d39dcbc-4957-65ac-49d8-8f6d7177b0d9&isParentVehicle=false&language=en",
-        "sha256": "370975c609d7abf4705891ba8b8674a22a5740aa47c790a8105d69071f0ac2f3"
+        "sha256": "4984906fde7b0245a448187ebcf0dc3e539fe5ddd580ddd305e02e56829ce37f"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -3695,11 +3789,11 @@
       "featuresTrimName": "Luxury AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=acd54032-9b1a-3963-927f-ed563d30c6d8&prov=AB&lang=en",
-        "sha256": "ca53252999e98b910feb8fcbd24b55833518a154f10d5f0497f113418693e9b4"
+        "sha256": "05cb16d601ffd73bdf1b9e4840798ae0f4b905cc821a0221862b6021c0fe73d6"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=acd54032-9b1a-3963-927f-ed563d30c6d8&isParentVehicle=false&language=en",
-        "sha256": "44b4439a87b08efe5f936ae2842714462bfc7d896ca9caad838847d767455aed"
+        "sha256": "e71af6fd2bdc1bc9dbae1a55beb16615db88ddd0abd1e2b806746bccab5d53d1"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -3731,11 +3825,11 @@
       "featuresTrimName": "N Line Ultimate AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=2bd5135c-bf03-8769-8fbe-e80f2dddda66&prov=AB&lang=en",
-        "sha256": "8ba477848fc6262a0355c2780a4c6a258cafc8523ea08fd258259c18bd0f6200"
+        "sha256": "788dd1084e90508777a17635073c064d0cbc8b5c32ef3fd553d5d8a5a8777906"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=2bd5135c-bf03-8769-8fbe-e80f2dddda66&isParentVehicle=false&language=en",
-        "sha256": "deb93958ac22dfd56be9eca5eb8192d413a983ea988e9371eb9fc448bd7ce1f1"
+        "sha256": "a695deff7697b6e3bfcd1c667f7b950d6681be6cd9d4c941ba1dd1e280451267"
       },
       "features": [
         {
@@ -3767,11 +3861,11 @@
       "featuresTrimName": "Preferred AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=d5b1dd80-0739-bf2d-3018-e49fd8aa83b7&prov=AB&lang=en",
-        "sha256": "3495dd2d46e3b30bd2037bcc77980db6bd76678fb93499bc7e547e5a59772836"
+        "sha256": "431dce06b58420a7d803208f90febb61b2b092099acbee2120238f4a98ab46b5"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=d5b1dd80-0739-bf2d-3018-e49fd8aa83b7&isParentVehicle=false&language=en",
-        "sha256": "be889afb12edf350fa53e74fd7a000c71a74f9e5d7c0ac628658cd96357d8f8b"
+        "sha256": "1b3558a62bcda355fef3e28732a0c838ad8702761209d5c14c4efc69e13dcb73"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -3806,11 +3900,11 @@
       "featuresTrimName": "Preferred AWD with Trend Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=977b55f8-c965-b89a-0998-86ece73f5dd1&prov=AB&lang=en",
-        "sha256": "01589ed3a60204af60552c52329b93eb0bede0c4ab78c7305d021fbb051cdad8"
+        "sha256": "4225e138d95f25e52f123535685184dabfaeee42bb5e1d1822e5b0270108ab92"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=977b55f8-c965-b89a-0998-86ece73f5dd1&isParentVehicle=false&language=en",
-        "sha256": "24f09e205d428677e2e12f990224a53434ccda75b9fab054cca830c47be47bb4"
+        "sha256": "afa071f3446a0899fef81c4d91e9c99f723f45ee933dde9bebda58d52e95bf74"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -3842,11 +3936,11 @@
       "featuresTrimName": "Preferred FWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=f594ec4c-f4ad-af67-d24f-890ad7ff0305&prov=AB&lang=en",
-        "sha256": "6d9fdeeefe3a99bc12da99e6d9c9e388cc9697a4956c8dd2f7986e410d39d2c3"
+        "sha256": "755dca8fa8e8b18c004d86c6e39060978a6cbc64ae05370af2881d7735c43f1b"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=f594ec4c-f4ad-af67-d24f-890ad7ff0305&isParentVehicle=false&language=en",
-        "sha256": "216d7ebf4fd8e91df4a76aa5754bf59d0d2b534a9f9f7e0ac5b43a8f58a252b5"
+        "sha256": "5fb99c5518d19dcf05c5925471ad436f9933dcf077a8cda9df400086318c7948"
       },
       "features": [
         { "section": "Performance Features", "name": "2.0L MPI DOHC 4-cylinder engine" },
@@ -3878,11 +3972,11 @@
       "featuresTrimName": "Luxury HEV 7-Passenger",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=22a44f61-309b-7a9f-65a8-346911fc433c&prov=AB&lang=en",
-        "sha256": "d71b10101548c0889dc18f61f8246bf4c74603f0e1125f747b619f6657a9b8c9"
+        "sha256": "481019648b08f0b557fe01f9a3d006556e199707a9efb484cd1f5b8292ba4025"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=22a44f61-309b-7a9f-65a8-346911fc433c&isParentVehicle=false&language=en",
-        "sha256": "5e4d1951640edad0797d18771ef8e8b3961c162f7358531719d827b632e7ae5a"
+        "sha256": "e94f999f6e6d339a65761e72d10a41eed7ab384e8ae5c601d944e401d9728cec"
       },
       "features": [
         { "section": "Performance Features", "name": "2.5L Turbo Hybrid 4-cylinder" },
@@ -3910,11 +4004,11 @@
       "featuresTrimName": "Luxury HEV 8-Passenger",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=6ec707a9-ad48-de59-23dc-0ad6e2b8b3e0&prov=AB&lang=en",
-        "sha256": "faa321259186036e8b76c80c860e00b0ad3592406df97f4647397c6c17f7286a"
+        "sha256": "821fb7a2f734ae0737033f48cf93ec213c294454bc5cfe4af881d8936584a964"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=6ec707a9-ad48-de59-23dc-0ad6e2b8b3e0&isParentVehicle=false&language=en",
-        "sha256": "127333021422c59d72f55df24e6e68e5341cbbccba517e00b06e1f75355117fa"
+        "sha256": "f9386c0725f084c2352a3da2f6e8a401f5e486ccf2142a9807bf1585f3a73377"
       },
       "features": [
         { "section": "Performance Features", "name": "2.5L Turbo Hybrid 4-cylinder" },
@@ -3942,11 +4036,11 @@
       "featuresTrimName": "Preferred Trend",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=01993d76-bbb0-88bf-a72b-bfa51f2d9e99&prov=AB&lang=en",
-        "sha256": "45c5e443067620d0be68bf633d7fc68e3b50a87b719ef03e9c741d01637c2eb6"
+        "sha256": "e277530f27b3df2439336ede7fd83604ee72406e0c600a9f4047970a11c848d9"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=01993d76-bbb0-88bf-a72b-bfa51f2d9e99&isParentVehicle=false&language=en",
-        "sha256": "c21545ce3c2a8a6645c1e86dde66b914d853ede7a80d289653fa76e8fead0656"
+        "sha256": "60dff760f3e410a482f91c39fa6450c6b24ca4e8b8c1e5a77fae9f20f6743db5"
       },
       "features": [
         {
@@ -3977,11 +4071,11 @@
       "featuresTrimName": "Ultimate Calligraphy",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=60cbeb0b-7e1b-68e0-8026-cbf79e355b23&prov=AB&lang=en",
-        "sha256": "f71731c40bfd72083bbff5d502c1949da1cd33c07ab3726b542463a58447f05c"
+        "sha256": "b9a84ebab1b4a42acef84e5c98c8ea3c12912068d405fee71ad222def5ef7f66"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=60cbeb0b-7e1b-68e0-8026-cbf79e355b23&isParentVehicle=false&language=en",
-        "sha256": "9e0c394879cbfa4d451d92d5e9b780e0f69a90926c66b1a6412965fd91fa6c25"
+        "sha256": "39e0d8c509e69dea9e893f5febd6bcb1f7a110402f1beb26998ba02b741df54c"
       },
       "features": [
         {
@@ -4013,11 +4107,11 @@
       "featuresTrimName": "Ultimate Calligraphy HEV",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=a6bac832-5bfd-997d-1c1e-8e9296272a4f&prov=AB&lang=en",
-        "sha256": "db91bf71968630bdcace23356563437a5e5872642571ecd33856997e4c8c248b"
+        "sha256": "ba1ae623600f98847d50cdbda29eb63c5b81b54c1e090b82eb89910ca3357995"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=a6bac832-5bfd-997d-1c1e-8e9296272a4f&isParentVehicle=false&language=en",
-        "sha256": "d67c7633dad1fa979a20a6129a6bc40517a52be58271ff61b73a2f97bae481c6"
+        "sha256": "57991b134701d94bdcf944b2266eebce11338260218dd963b243ceb6c63aba94"
       },
       "features": [
         { "section": "Performance Features", "name": "2.5L Turbo Hybrid 4-cylinder" },
@@ -4046,11 +4140,11 @@
       "featuresTrimName": "Ultimate Calligraphy HEV Night",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=418adc0a-b5af-392f-5d01-5bbc6544bc36&prov=AB&lang=en",
-        "sha256": "1c88fd92d24b4d5627295e5f3174e4bc546f91634d6ee3700397c43af46e4ae8"
+        "sha256": "f3c7cd3bf0932862518579fe43e3e7d66862ec04abaead7f694535ad5e7062c2"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=418adc0a-b5af-392f-5d01-5bbc6544bc36&isParentVehicle=false&language=en",
-        "sha256": "5f81a767b353798e8a1a8cb8e0e41e0829ff7e60512d86609ce444e6b8703bc2"
+        "sha256": "7b601e8047229254095117f56b33b15f68d09de84c9a024682ff957680695552"
       },
       "features": [
         { "section": "Performance Features", "name": "2.5L Turbo Hybrid 4-cylinder" },
@@ -4079,11 +4173,11 @@
       "featuresTrimName": "Ultimate Calligraphy Night",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=10d1fece-2a54-50c4-90ea-ac7bde41b0a8&prov=AB&lang=en",
-        "sha256": "021e1f9709ab1116e4682e0f88b83f8f797449d330397cbd38a416a784bff786"
+        "sha256": "a3ce6dd31c3ab307f6f14dfd7ea415003d811bc7d55b9092706672a06714bfe2"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=10d1fece-2a54-50c4-90ea-ac7bde41b0a8&isParentVehicle=false&language=en",
-        "sha256": "9b52ad037cebda8776024d0377e3e72dacf97f8421cd3f76db433a736adb14da"
+        "sha256": "e80b6d42287246b9e5e787fa806ae255829471aaba69980da8ccb55037394c35"
       },
       "features": [
         {
@@ -4115,11 +4209,11 @@
       "featuresTrimName": "XRT PRO",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=0f909e16-6ff7-df56-0eeb-0c6f39245639&prov=AB&lang=en",
-        "sha256": "e7d89ef37c518641d1ac4a0ee88849d591659df36df5c5f1be688ef4654cc0ee"
+        "sha256": "1a80ae29506d2cb4a60afb740299b8d3b9c999b029b681f49ba1fa91e2e926c9"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=0f909e16-6ff7-df56-0eeb-0c6f39245639&isParentVehicle=false&language=en",
-        "sha256": "efd6eeb7d816cb39311a5454811cc09555bb5b70df08ee85053defb4efab5e33"
+        "sha256": "c9a67c801b4178a5707cb6d726a96d644efb17021a33772492954d1acd085f78"
       },
       "features": [
         {
@@ -4152,11 +4246,11 @@
       "featuresTrimName": "Luxury Hybrid AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=7bf828eb-3071-4f03-b493-c927e6d2d38f&prov=AB&lang=en",
-        "sha256": "af43bf98ac7b818b15693d70712e51fbf428511a5f925340026844deae8e4ea8"
+        "sha256": "a4e05d4c7493c9cb01d4e2962394b6aa923030fb8e5cc2e2e53ee8f31e107ec8"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=7bf828eb-3071-4f03-b493-c927e6d2d38f&isParentVehicle=false&language=en",
-        "sha256": "894e48e29e08844bb2ab47ca26448f6a91be5186e855d5d94d04785df777f575"
+        "sha256": "6d3c272e69ee0ea2904c477b5723290b0661adf18e99ca55bfbeee5791c52c66"
       },
       "features": [
         {
@@ -4194,11 +4288,11 @@
       "featuresTrimName": "Preferred Hybrid AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=80524807-6423-41ed-b5dd-8f15af47c28a&prov=AB&lang=en",
-        "sha256": "5ec968af47a2af5f0509760b5633c9a8c0246f41aae941c7f5b37b121424e808"
+        "sha256": "337e7d94c4b3db4dbfdcc282b7c2255e1abf2aa41010c90da46f04314a5f2f4c"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=80524807-6423-41ed-b5dd-8f15af47c28a&isParentVehicle=false&language=en",
-        "sha256": "a4df32ecd467504afd49de91ac09a83c443205248ddf40a15a3ea262ead7bee0"
+        "sha256": "12922dc20cf583c3267670964fca4c431981fa86da1478c075838aed8c888476"
       },
       "features": [
         {
@@ -4236,11 +4330,11 @@
       "featuresTrimName": "Preferred Hybrid AWD with Trend Package",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=54a1a01c-108a-4e83-9ee4-e46d9e36756f&prov=AB&lang=en",
-        "sha256": "cf2dfef624cd9caa3693d9c41f3cfff436e7c3d5a96a9b1becd677c4a8412ee7"
+        "sha256": "fb8cd33662f76cda3b5920b05769eb69c80ab7b5b05445a7599bdb3d2cb766b1"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=54a1a01c-108a-4e83-9ee4-e46d9e36756f&isParentVehicle=false&language=en",
-        "sha256": "335ec5aacff1f29ada8014bcbbb72f07bda6a32bfff4bb002941d5c887891227"
+        "sha256": "c33673e84bb4e78bb89752ed703a9f9c3d8cc35f67598b5740e6ca086ba87be0"
       },
       "features": [
         {
@@ -4278,11 +4372,11 @@
       "featuresTrimName": "Ultimate Calligraphy Hybrid AWD",
       "priceSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=e9ae93c1-dced-4ba3-9735-8b3109ca17fb&prov=AB&lang=en",
-        "sha256": "e78113db1e01a2e183930737412f8c582557a4b07a1cfc104ea800e101c0c41a"
+        "sha256": "778224dd4df6bc15d46e9647884f4f382b7c0cc40a308d1823c608c94b929671"
       },
       "featuresSource": {
         "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=e9ae93c1-dced-4ba3-9735-8b3109ca17fb&isParentVehicle=false&language=en",
-        "sha256": "1e84c237e87efccaae73229c7c4fb3093b6c04d992cd3954f4fd358b157b6663"
+        "sha256": "bf37aaa94af6103abde4a63bc929f0127a1521037665fbefe344933d4791fe4d"
       },
       "features": [
         {
@@ -4301,6 +4395,234 @@
         { "section": "Performance Features", "name": "HTRAC™ All-Wheel Drive (AWD)" },
         { "section": "Performance Features", "name": "Multi-terrain Control Modes" },
         { "section": "Interior Features", "name": "6 passenger capacity" }
+      ]
+    },
+    {
+      "modelId": "567e10fd-afc2-c0ad-83ef-b4a9500a9af4",
+      "year": 2027,
+      "modelSlug": "2027-sonata",
+      "modelName": "SONATA",
+      "parentTrimId": "3d6b3dca-bdad-443b-8172-85d38c9739ad",
+      "trimId": "3d6b3dca-bdad-443b-8172-85d38c9739ad",
+      "trimName": "Preferred-Trend AWD",
+      "trimSlug": "preferred-trend-awd",
+      "selectedOptions": [],
+      "soldOut": false,
+      "msrpCad": 36899,
+      "optionEstimateCad": 36899,
+      "priceTrimName": "Preferred Trend AWD",
+      "featuresTrimName": "Preferred-Trend AWD",
+      "priceSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=3d6b3dca-bdad-443b-8172-85d38c9739ad&prov=AB&lang=en",
+        "sha256": "abcde67f1c0d6cdebc598789daca2070361a05f479d37541f50cb3d86ed4b3fa"
+      },
+      "featuresSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=3d6b3dca-bdad-443b-8172-85d38c9739ad&isParentVehicle=false&language=en",
+        "sha256": "2f26e94a9383fa576536571dfe9503d26348913dc5378a0938d2f338756a7ae7"
+      },
+      "features": [
+        {
+          "section": "Performance Features",
+          "name": "Smartstream 2.5L GDI + MPI DOHC 16-valve Inline 4-cylinder engine"
+        },
+        { "section": "Performance Features", "name": "8-speed automatic transmission" },
+        { "section": "Performance Features", "name": "Paddle shifters" },
+        { "section": "Performance Features", "name": "Shift-by-Wire (SBW) gear selector" },
+        { "section": "Performance Features", "name": "HTRAC™ All-Wheel Drive (AWD)" },
+        { "section": "Performance Features", "name": "Drive Mode Select" }
+      ]
+    },
+    {
+      "modelId": "567e10fd-afc2-c0ad-83ef-b4a9500a9af4",
+      "year": 2027,
+      "modelSlug": "2027-sonata",
+      "modelName": "SONATA",
+      "parentTrimId": "8123467e-3867-741b-9d78-0d26de4e3471",
+      "trimId": "8123467e-3867-741b-9d78-0d26de4e3471",
+      "trimName": "Preferred-Trend Hybrid",
+      "trimSlug": "preferred-trend-hybrid",
+      "selectedOptions": [],
+      "soldOut": false,
+      "msrpCad": 36999,
+      "optionEstimateCad": 36999,
+      "priceTrimName": "Preferred Trend Hybrid",
+      "featuresTrimName": "Preferred-Trend Hybrid",
+      "priceSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=8123467e-3867-741b-9d78-0d26de4e3471&prov=AB&lang=en",
+        "sha256": "f7ee4958b9777f00c0f12a430f2292bccb196e53b4a11c87a8153724a1a7d292"
+      },
+      "featuresSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=8123467e-3867-741b-9d78-0d26de4e3471&isParentVehicle=false&language=en",
+        "sha256": "4c0de99bc156780306100379c62bb2db58d96b74633d2cf6cf207b70b19835da"
+      },
+      "features": [
+        {
+          "section": "Performance Features",
+          "name": "Smartstream 2.0L Hybrid GDI DOHC 16-valve inline 4-cylinder engine"
+        },
+        { "section": "Performance Features", "name": "6-speed automatic transmission" },
+        { "section": "Performance Features", "name": "Front Wheel Drive (FWD)" },
+        { "section": "Performance Features", "name": "Paddle shifters" },
+        { "section": "Performance Features", "name": "Shift-by-Wire (SBW) gear selector" },
+        { "section": "Performance Features", "name": "Drive Mode Select" }
+      ]
+    },
+    {
+      "modelId": "567e10fd-afc2-c0ad-83ef-b4a9500a9af4",
+      "year": 2027,
+      "modelSlug": "2027-sonata",
+      "modelName": "SONATA",
+      "parentTrimId": "acd4cc05-8a0c-a475-6329-8db460308046",
+      "trimId": "acd4cc05-8a0c-a475-6329-8db460308046",
+      "trimName": "Ultimate Hybrid",
+      "trimSlug": "ultimate-hybrid",
+      "selectedOptions": [],
+      "soldOut": false,
+      "msrpCad": 41099,
+      "optionEstimateCad": 41099,
+      "priceTrimName": "Ultimate Hybrid",
+      "featuresTrimName": "Ultimate Hybrid",
+      "priceSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=acd4cc05-8a0c-a475-6329-8db460308046&prov=AB&lang=en",
+        "sha256": "97163a72adef6c9d6d0c36851baa6ce1458e1880b7fd23361c5f0e1530c9dd12"
+      },
+      "featuresSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=acd4cc05-8a0c-a475-6329-8db460308046&isParentVehicle=false&language=en",
+        "sha256": "700530aa6a5f2cf0ae42ac8509eb7a0d724c0c174804aed270c815210beff5ea"
+      },
+      "features": [
+        {
+          "section": "Performance Features",
+          "name": "Smartstream 2.0L Hybrid GDI DOHC 16-valve inline 4-cylinder engine"
+        },
+        { "section": "Performance Features", "name": "6-speed automatic transmission" },
+        { "section": "Performance Features", "name": "Front Wheel Drive (FWD)" },
+        { "section": "Performance Features", "name": "Paddle shifters" },
+        { "section": "Performance Features", "name": "Shift-by-Wire (SBW) gear selector" },
+        { "section": "Performance Features", "name": "Drive Mode Select" }
+      ]
+    },
+    {
+      "modelId": "b7778e9a-4fc9-6cd6-f7c5-83c40bc8f3aa",
+      "year": 2027,
+      "modelSlug": "2027-venue",
+      "modelName": "VENUE",
+      "parentTrimId": "2e9e25e3-8929-498f-a7f9-d5e1f9dd2867",
+      "trimId": "2e9e25e3-8929-498f-a7f9-d5e1f9dd2867",
+      "trimName": "Essential",
+      "trimSlug": "essential-auto-ivt",
+      "selectedOptions": [],
+      "soldOut": false,
+      "msrpCad": 22999,
+      "optionEstimateCad": 22999,
+      "priceTrimName": "Essential",
+      "featuresTrimName": "Essential",
+      "priceSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=2e9e25e3-8929-498f-a7f9-d5e1f9dd2867&prov=AB&lang=en",
+        "sha256": "ff3e993d6cc57ada848a81a2c15d908d7016ae0fea43fedeb74cf5ec0798c645"
+      },
+      "featuresSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=2e9e25e3-8929-498f-a7f9-d5e1f9dd2867&isParentVehicle=false&language=en",
+        "sha256": "05289d61c690e2c1a413a79895aa27bfa518d210df5bd6aebdf2bb302c2d8f4a"
+      },
+      "features": [
+        {
+          "section": "Performance Features",
+          "name": "Smartstream G1.6 (1,598cc) in-line 4 cylinder engine"
+        },
+        { "section": "Performance Features", "name": "Cruise Control" },
+        { "section": "Performance Features", "name": "Front-Wheel Drive (FWD)" },
+        {
+          "section": "Performance Features",
+          "name": "Smartstream Intelligent Variable Transmission"
+        },
+        {
+          "section": "Performance Features",
+          "name": "15\" steel wheels with 185/65R15 all-season tires"
+        }
+      ]
+    },
+    {
+      "modelId": "b7778e9a-4fc9-6cd6-f7c5-83c40bc8f3aa",
+      "year": 2027,
+      "modelSlug": "2027-venue",
+      "modelName": "VENUE",
+      "parentTrimId": "b81d01cd-e387-d32d-ca1b-338bb1325e45",
+      "trimId": "b81d01cd-e387-d32d-ca1b-338bb1325e45",
+      "trimName": "Preferred",
+      "trimSlug": "preferred",
+      "selectedOptions": [],
+      "soldOut": false,
+      "msrpCad": 24899,
+      "optionEstimateCad": 24899,
+      "priceTrimName": "Preferred",
+      "featuresTrimName": "Preferred",
+      "priceSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=b81d01cd-e387-d32d-ca1b-338bb1325e45&prov=AB&lang=en",
+        "sha256": "98df5949ad89c6a480df193b394c922d2733b8cf752b887475a4e5bbee9438ea"
+      },
+      "featuresSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=b81d01cd-e387-d32d-ca1b-338bb1325e45&isParentVehicle=false&language=en",
+        "sha256": "c7b6663af3e27ddfa1cd1ecf5c2a1802c88a6dc0eefeb4dad87e9713466e9977"
+      },
+      "features": [
+        {
+          "section": "Performance Features",
+          "name": "Smartstream G1.6 (1,598cc) in-line 4 cylinder engine"
+        },
+        { "section": "Performance Features", "name": "Cruise Control" },
+        { "section": "Performance Features", "name": "Front-Wheel Drive (FWD)" },
+        {
+          "section": "Performance Features",
+          "name": "Smartstream Intelligent Variable Transmission"
+        },
+        {
+          "section": "Performance Features",
+          "name": "15\" aluminum alloy wheels with 185/65R15 all-season tires"
+        },
+        { "section": "Performance Features", "name": "Drive Mode Select with snow/mud/sand mode" }
+      ]
+    },
+    {
+      "modelId": "b7778e9a-4fc9-6cd6-f7c5-83c40bc8f3aa",
+      "year": 2027,
+      "modelSlug": "2027-venue",
+      "modelName": "VENUE",
+      "parentTrimId": "ebef4669-c35e-78b9-cde5-2fba0c7b6d99",
+      "trimId": "ebef4669-c35e-78b9-cde5-2fba0c7b6d99",
+      "trimName": "Ultimate",
+      "trimSlug": "ultimate",
+      "selectedOptions": [],
+      "soldOut": false,
+      "msrpCad": 27199,
+      "optionEstimateCad": 27199,
+      "priceTrimName": "Ultimate",
+      "featuresTrimName": "Ultimate",
+      "priceSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/trimallpurchaseOptions?trimId=ebef4669-c35e-78b9-cde5-2fba0c7b6d99&prov=AB&lang=en",
+        "sha256": "e15c8de40d5e9c3f302c9b054eb4911e6009378ab2db71fe83e3fff8a435765d"
+      },
+      "featuresSource": {
+        "url": "https://www.hyundaicanada.com/api/backendservice/buildandprice/getAllTrimFeatures?trimId=ebef4669-c35e-78b9-cde5-2fba0c7b6d99&isParentVehicle=false&language=en",
+        "sha256": "abbb20d785271be452a8e0324cf44cc98cfffae3a60c38a169882baa6814e673"
+      },
+      "features": [
+        {
+          "section": "Performance Features",
+          "name": "Smartstream G1.6 (1,598cc) in-line 4 cylinder engine"
+        },
+        { "section": "Performance Features", "name": "Cruise Control" },
+        { "section": "Performance Features", "name": "Front-Wheel Drive (FWD)" },
+        {
+          "section": "Performance Features",
+          "name": "Smartstream Intelligent Variable Transmission"
+        },
+        {
+          "section": "Performance Features",
+          "name": "17\" aluminum alloy wheels with 205/55R17 all-season tires"
+        },
+        { "section": "Performance Features", "name": "4-wheel disc brakes (280 mm / 262 mm)" },
+        { "section": "Performance Features", "name": "Drive Mode Select with snow/mud/sand mode" }
       ]
     }
   ]

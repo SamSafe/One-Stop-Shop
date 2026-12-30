@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-10-22T23:50:46.393527Z",
+  "retrievedAt": "2026-12-30T16:15:03.928Z",
   "context": { "country": "CA", "currency": "CAD", "province": "AB", "language": "en" },
   "homeSource": {
     "url": "https://www.genesis.com/ca/en/main.html",
-    "sha256": "92e66038365f0868006cc3606315fd7288819588d05259ee8978bf5cdd7d108d",
+    "sha256": "f752b8366dee0fb9a8858e7007fe17b4e424fea7a24b2c6bf5f35c0e6ec342ed",
     "status": 200
   },
   "builderSource": {
     "url": "https://acquisition.genesis.ca/en/build-and-order",
-    "sha256": "5b1b0f3a0d11aecd731f04f66af49c098009ad90498653a4dbf238ab832e1bc6",
+    "sha256": "f4a8d48f474e3c843d84e4badb2b6031fbcd42f4ba5dd4c9960f632dd9757363",
     "status": 200
   },
   "clientSource": {
     "url": "https://acquisition.genesis.ca/blocks/genesis-build-and-order/genesis-build-and-order.bundle.js",
-    "sha256": "7ce80a0f8d6dcc27b59a3ce46c4f021a13f4b53e2fa8a51702d43e55d33c9610",
+    "sha256": "70d0e06922ce3f862af36a14c1e0604a682868d887ebf809c8861930318c4c93",
     "status": 200
   },
   "modelsSource": {
     "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetLatestYearModelsJson?language=en&province=AB",
-    "sha256": "03bdd01d5916a11e57d4c138dc2e0782f5d681c6317bc8d9a788916ee0cad554",
+    "sha256": "e26a11e2c3e143268b46e04e4ae9262b888db0217f6b6d835c4cf49a0ee470ce",
     "status": 200
   },
   "specsPageSource": {
     "url": "https://www.genesis.com/ca/en/models/luxury-sedan-genesis/g70/specs.html",
-    "sha256": "1afb53a420e21bbda378ae18055852024f7acefbb731d9c8c955a89e02923603",
+    "sha256": "a8cbf9e246a77f049af8d267aecb9b5bf35beb74b9a6ee7d251e14fcf63db1b0",
     "status": 200
   },
   "overviewReferences": [
@@ -33,62 +33,37 @@
     { "modelName": "GV80 Prestige Black", "year": 2027 },
     { "modelName": "GV80 Coupe", "year": 2027 },
     { "modelName": "GV80 Coupe Prestige Black", "year": 2027 },
-    { "modelName": "GV60", "year": 2026 },
+    { "modelName": "GV60", "year": 2027 },
+    { "modelName": "GV60 Magma", "year": 2027 },
     { "modelName": "Electrified GV70", "year": 2027 },
     { "modelName": "G70", "year": 2027 },
     { "modelName": "G70 Graphite", "year": 2027 },
-    { "modelName": "G80", "year": 2026 },
-    { "modelName": "G80 Prestige Black", "year": 2026 },
+    { "modelName": "G80", "year": 2027 },
+    { "modelName": "G80 Prestige Black", "year": 2027 },
     { "modelName": "G90", "year": 2026 },
     { "modelName": "G90 Prestige Black", "year": 2026 },
-    { "modelName": "GV60 Magma", "year": 2027 },
-    { "modelName": "G80", "year": 2027 },
+    { "modelName": "GV60", "year": 2026 },
+    { "modelName": "G80 Prestige Black", "year": 2026 },
     { "modelName": "Electrified GV70", "year": 2026 },
-    { "modelName": "G80 Prestige Black", "year": 2027 },
     { "modelName": "GV70", "year": 2026 }
   ],
   "selectorModelGuids": [
-    "6ca33af5-669e-402b-94e5-3c7de09cdd3a",
     "0DA8F06F-95A8-4219-BFEE-E488D025D963",
+    "6ca33af5-669e-402b-94e5-3c7de09cdd3a",
     "b13d6903-c41c-4453-aae4-3c337083599b",
     "3f688d78-3114-42f9-8cfa-5e4b72efbf30",
+    "efbb41e6-09f6-4be6-9abb-b1525d343e38",
     "1636D143-47C0-4449-BA7C-42D7C75E4AB3",
     "d06fed80-0328-4a87-80ba-c980da67b9c0",
     "0CA28BF3-5127-4058-8BC8-6A9003E04E04",
     "79bc6fdd-0f8c-4823-9d20-cfa8a7b3f4f3",
     "471b80f6-9725-4cd4-9de7-7ea3154958fd",
-    "27890B41-A878-409D-AA79-B7D8F0C69759",
     "4AF7A734-70C1-4D83-95D5-AC116A623055",
+    "27890B41-A878-409D-AA79-B7D8F0C69759",
     "EFEEC08A-D1E2-4F4E-834E-C69454C4C145",
-    "D62FD4D8-E967-472A-A40C-CFF8C563B081",
     "D25D972D-FBC6-458F-93B0-467DBDA245F0"
   ],
   "families": [
-    {
-      "model": {
-        "modelGuid": "6ca33af5-669e-402b-94e5-3c7de09cdd3a",
-        "extModelId": 218,
-        "modelYear": 2027,
-        "modelNameEn": "G70",
-        "bodyTypeEn": "Sedan",
-        "msrp": 57000,
-        "isEv": false,
-        "isPreorder": false
-      },
-      "source": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=G70&year=2027",
-        "sha256": "ce732d3300bca7debf13a07a09f47eca62dff8f47eb48ab62122b55931b5c0f2",
-        "status": 200
-      },
-      "years": [2027, 2026],
-      "expectedTrimGuids": [
-        "85857E2E-8CAD-45D8-B4DF-F7B6F9E8F4BA",
-        "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-        "ABFACE12-4E8E-4402-9ADC-D6111012C957",
-        "22a05a4b-19dd-4718-bcb1-f37f2f6a230f",
-        "2e7e3314-0f52-43e9-8e36-0c47b0e4060e"
-      ]
-    },
     {
       "model": {
         "modelGuid": "0DA8F06F-95A8-4219-BFEE-E488D025D963",
@@ -102,13 +77,34 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=Electrified+GV70&year=2027",
-        "sha256": "2ebd5d9041ef03e4958c2e815a4ebf6b17eef8958ce59f80f985636b9998d49a",
+        "sha256": "8f4f31288caa0efe18d7c0d00cdb91fcd5d6b2d068a35f79706477a44878d670",
+        "status": 200
+      },
+      "years": [2027],
+      "expectedTrimGuids": ["2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0"]
+    },
+    {
+      "model": {
+        "modelGuid": "6ca33af5-669e-402b-94e5-3c7de09cdd3a",
+        "extModelId": 218,
+        "modelYear": 2027,
+        "modelNameEn": "G70",
+        "bodyTypeEn": "Sedan",
+        "msrp": 57000,
+        "isEv": false,
+        "isPreorder": false
+      },
+      "source": {
+        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=G70&year=2027",
+        "sha256": "fa37a4fa4464d408bec7c840c9879c43e9419e9241dff27f51b5c2428de36049",
         "status": 200
       },
       "years": [2027, 2026],
       "expectedTrimGuids": [
-        "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-        "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0"
+        "85857E2E-8CAD-45D8-B4DF-F7B6F9E8F4BA",
+        "ABFACE12-4E8E-4402-9ADC-D6111012C957",
+        "22a05a4b-19dd-4718-bcb1-f37f2f6a230f",
+        "2e7e3314-0f52-43e9-8e36-0c47b0e4060e"
       ]
     },
     {
@@ -124,12 +120,11 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=GV80&year=2027",
-        "sha256": "f3d765018cb0b39df558ab90cb9f1291e96610351f739cebb753a3dfaa570776",
+        "sha256": "07f6a66cf29dab5bdad6843d8b7aede75e4fa4fa8848289174de47104e2dfd0c",
         "status": 200
       },
       "years": [2027, 2026],
       "expectedTrimGuids": [
-        "B6B29003-2352-47B6-B040-E7BE326BE2F6",
         "E2887845-CCB9-4871-A6EC-3AFCD5E1839A",
         "43d37f5b-a265-4304-bb36-c0f2f053618f",
         "faa9bead-562a-43d5-a76b-fcb470229367",
@@ -149,13 +144,35 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=GV80+Coupe+Prestige+Black&year=2027",
-        "sha256": "0c4d8faa3764b7d5a07757cd2a67907aab61fc9893150eacc32604d97380e5f9",
+        "sha256": "65d88aa5a052dec54859b848a1debcc23a19b1a9cf1d530542625b28700da37c",
         "status": 200
       },
       "years": [2027, 2026],
       "expectedTrimGuids": [
         "42714277-9EB6-4828-B8C9-89D629DACB98",
         "bc21867f-d57b-4464-acc1-4c889607f397"
+      ]
+    },
+    {
+      "model": {
+        "modelGuid": "efbb41e6-09f6-4be6-9abb-b1525d343e38",
+        "extModelId": 234,
+        "modelYear": 2027,
+        "modelNameEn": "GV60",
+        "bodyTypeEn": "SUV",
+        "msrp": 84500,
+        "isEv": true,
+        "isPreorder": false
+      },
+      "source": {
+        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=GV60&year=2027",
+        "sha256": "6b70b057ca154d5e7c11212f84d387312e9be3ea4c7b56e184285aaea9d61a24",
+        "status": 200
+      },
+      "years": [2027, 2026],
+      "expectedTrimGuids": [
+        "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+        "a537d9ae-c3f8-4420-b04c-fae41da919e6"
       ]
     },
     {
@@ -171,12 +188,11 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=GV70&year=2027",
-        "sha256": "a44e863738984e099898acc45184cef0bd78cdebb2697173b2c8d2679037c8a0",
+        "sha256": "7074e138e9c2621cc03fd48c60026939b79b4496a328d9855634661a688627d2",
         "status": 200
       },
       "years": [2027, 2026],
       "expectedTrimGuids": [
-        "39CA9743-08AA-4309-9125-97B6F34F1835",
         "99F17D0C-50B7-49CF-9719-FDFFA1D019CD",
         "03132975-443E-477C-B0F4-E4ED23032F2F",
         "6436DF14-D9C5-4B61-B59F-8340F620D395",
@@ -201,7 +217,7 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=GV80+Coupe&year=2027",
-        "sha256": "73bb8f3a62d47e41296159c4f2af641c9c1b6cca93400b25d10608126d633d8f",
+        "sha256": "572ec54b344a783e07c1f353d7a6ffd6f2a74e1b8c759f7505bd15cbd3e8a1d6",
         "status": 200
       },
       "years": [2027, 2026],
@@ -223,14 +239,11 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=G80+Prestige+Black&year=2027",
-        "sha256": "8edb32ca9261b08a04caec2af316a4dc962df4687bec55825e4ae94384759e07",
+        "sha256": "6fbaf36ec7e7bafee4c18f4f6bb4f57cbb0a7e578698a996eadc97b7dc38dc15",
         "status": 200
       },
-      "years": [2027, 2026],
-      "expectedTrimGuids": [
-        "99EBEC91-C735-4753-BD46-735CB9987D7D",
-        "5CC0D291-9C5C-4B38-93B5-CEB996CB9ACC"
-      ]
+      "years": [2027],
+      "expectedTrimGuids": ["5CC0D291-9C5C-4B38-93B5-CEB996CB9ACC"]
     },
     {
       "model": {
@@ -245,7 +258,7 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=GV80+Prestige+Black&year=2027",
-        "sha256": "656a24443358271983db1950ccddcaeefe4d4fb72cc16a0f2c0fbd98fafe5817",
+        "sha256": "ef1cd1530be67508b0d0a1d0a362db32e2b94c72db3967db162513475c8a9e9b",
         "status": 200
       },
       "years": [2027, 2026],
@@ -267,14 +280,30 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=G70+Graphite&year=2027",
-        "sha256": "6e52258d44b2be184a21db696443e5eaa262937a83a22d36bf61564ec42721db",
+        "sha256": "21fe3513fc01a65dde86bc87df45cbae5868a3ff578a06470144352067b06a40",
         "status": 200
       },
-      "years": [2027, 2026],
-      "expectedTrimGuids": [
-        "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-        "aa62f52f-284d-406a-8f10-d365eeb077e5"
-      ]
+      "years": [2027],
+      "expectedTrimGuids": ["aa62f52f-284d-406a-8f10-d365eeb077e5"]
+    },
+    {
+      "model": {
+        "modelGuid": "4AF7A734-70C1-4D83-95D5-AC116A623055",
+        "extModelId": 209,
+        "modelYear": 2027,
+        "modelNameEn": "GV60 Magma",
+        "bodyTypeEn": "SUV",
+        "msrp": 99500,
+        "isEv": true,
+        "isPreorder": false
+      },
+      "source": {
+        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=GV60+Magma&year=2027",
+        "sha256": "1b0c56b20270bfacaaf4e62ae1be5831e8a9724006a12697ee42e90f453a722a",
+        "status": 200
+      },
+      "years": [2027],
+      "expectedTrimGuids": ["B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6"]
     },
     {
       "model": {
@@ -289,35 +318,15 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=G80&year=2027",
-        "sha256": "8f2e95beca8071c9e89a956b0d432c49f8b823a1ea706e1b09646910126465e7",
+        "sha256": "227ffb1c359a037d2b808957e6cee3c79d5e5815e730b35aefd34cc47b1f577c",
         "status": 200
       },
       "years": [2027, 2026],
       "expectedTrimGuids": [
-        "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
         "BFEE1C1B-5239-4E92-8578-1FAAFBCD28E9",
         "0471C0CC-AE44-41DD-A12B-4929CB31110C",
         "F21911A0-3D50-4EF5-9693-7D2E6836E951"
       ]
-    },
-    {
-      "model": {
-        "modelGuid": "4AF7A734-70C1-4D83-95D5-AC116A623055",
-        "extModelId": 209,
-        "modelYear": 2027,
-        "modelNameEn": "GV60 Magma",
-        "bodyTypeEn": "SUV",
-        "msrp": 0,
-        "isEv": true,
-        "isPreorder": true
-      },
-      "source": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=GV60+Magma&year=2027",
-        "sha256": "eb11a64a518e61bcdb9b77aa8ff15daf87bc6f75a26deed5d7c1b35b27affc5a",
-        "status": 200
-      },
-      "years": [2027],
-      "expectedTrimGuids": ["B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6"]
     },
     {
       "model": {
@@ -332,30 +341,11 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=G90+Prestige+Black&year=2026",
-        "sha256": "16deb192b8ef4ede912542261f04e47d32848a6a171f81502845f34fe9f603a0",
+        "sha256": "95f656fd652321e3a79cd0643539abcaf53038643dbdd273acdacff67de3fed2",
         "status": 200
       },
       "years": [2026],
       "expectedTrimGuids": ["AFF813AF-7EBA-4693-AD9A-4BE93FE6444F"]
-    },
-    {
-      "model": {
-        "modelGuid": "D62FD4D8-E967-472A-A40C-CFF8C563B081",
-        "extModelId": 208,
-        "modelYear": 2026,
-        "modelNameEn": "GV60",
-        "bodyTypeEn": "SUV",
-        "msrp": 84000,
-        "isEv": true,
-        "isPreorder": false
-      },
-      "source": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=GV60&year=2026",
-        "sha256": "db68d7b2d8ec5f43d2a009205c5b4286253ba81370bbddcff53a5bbdaef4fa89",
-        "status": 200
-      },
-      "years": [2026],
-      "expectedTrimGuids": ["FB74E8B0-EADB-4D57-86C3-733BB2151264"]
     },
     {
       "model": {
@@ -370,7 +360,7 @@
       },
       "source": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimsJson?language=en&province=AB&modelName=G90&year=2026",
-        "sha256": "ba51e9176e994a8c7145433dfc0ab3b1d431ecebdabf06a84761cb40384f1003",
+        "sha256": "d7725dc860f5900be1a39805a1bc4cbb4b1fff59134ae4e0f9b082726fa60f40",
         "status": 200
       },
       "years": [2026],
@@ -447,13 +437,24 @@
     {
       "source": {
         "url": "https://www.genesis.com/wsvc/ca/api/v2/specVehicle/data",
-        "sha256": "ed84af561ee25a37f0824cf083260b972315c92c3776ac514271f7f151f7d0ac",
+        "sha256": "c23391f917f27778537c7f3bfd096cd8ae02eadc7849f3a4afd3199c0d8b79f0",
         "status": 200,
         "requestSha256": "e446aeef4b344840393fbc88ecc7c982aedd31caaef1466161e0f0f6fecb7b2f"
       },
       "modelCode": "JW",
       "modelName": "GV60",
-      "labels": ["2026 GV60 Sport AWD "]
+      "labels": ["2027 GV60 Sport AWD"]
+    },
+    {
+      "source": {
+        "url": "https://www.genesis.com/wsvc/ca/api/v2/specVehicle/data",
+        "sha256": "25aafaf66e91789eea68c290b68df795a22ddc93d4b9e0545146cd479c7dc45f",
+        "status": 200,
+        "requestSha256": "33f52e7d5da9768abb3f2e504d8dd0305ac5aecd75d7bcb1c1688cd287699bea"
+      },
+      "modelCode": "JW1",
+      "modelName": "GV60 Magma",
+      "labels": ["2027 GV60 Magma AWD"]
     },
     {
       "source": {
@@ -549,19 +550,6 @@
       "label": "2026 G90 3.5T E-Supercharger AWD",
       "requestedYear": 2026,
       "publishedYears": [2023],
-      "reason": "The public selector label and returned production-year metadata do not agree. The table is quarantined rather than copied into this model year."
-    },
-    {
-      "source": {
-        "url": "https://www.genesis.com/wsvc/ca/api/v2/spec/data",
-        "sha256": "ba1cf621aaad18124bbf6231536ffa632901a0fb101b877bcc2a2ec1f576d176",
-        "status": 200,
-        "requestSha256": "1de5413f8a5cdcce5bd4b05aee7dcfad47f4c54638e4c10d5bbb1ec08743d9ab"
-      },
-      "modelCode": "JW",
-      "label": "2026 GV60 Sport AWD ",
-      "requestedYear": 2026,
-      "publishedYears": [2025],
       "reason": "The public selector label and returned production-year metadata do not agree. The table is quarantined rather than copied into this model year."
     },
     {
@@ -683,6 +671,180 @@
     }
   ],
   "records": [
+    {
+      "familyKey": "0DA8F06F-95A8-4219-BFEE-E488D025D963",
+      "trim": {
+        "guid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+        "extModelId": 213,
+        "extTrimId": 1056,
+        "bodyTypeEn": "SUV",
+        "modelYear": 2027,
+        "modelNameEn": "Electrified GV70",
+        "trimNameEn": "Prestige",
+        "msrp": 89500,
+        "isEv": true,
+        "isPreOrder": false,
+        "defaultHSC": "V7EW5ZE1GP00",
+        "defaultSapCodeExterior": "ASA",
+        "defaultSapCodeInterior": "E4B",
+        "defaultExteriorPrice": 900,
+        "defaultInteriorPrice": 0,
+        "trimTaxes": [
+          {
+            "trimId": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "provinceCode": "AB",
+            "amount": null,
+            "name": "ACExiseTax",
+            "type": "AIRCONTAX",
+            "extTrimId": "1056"
+          },
+          {
+            "trimId": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "provinceCode": "AB",
+            "amount": 10,
+            "name": "AMVICFee",
+            "type": "FEE",
+            "extTrimId": "1056"
+          },
+          {
+            "trimId": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "provinceCode": "AB",
+            "amount": 0,
+            "name": "DealerAdminFee",
+            "type": "FEE",
+            "extTrimId": "1056"
+          },
+          {
+            "trimId": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "provinceCode": "AB",
+            "amount": 0,
+            "name": "OMVICFee",
+            "type": "FEE",
+            "extTrimId": "1056"
+          },
+          {
+            "trimId": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "provinceCode": "AB",
+            "amount": null,
+            "name": "TireLevy",
+            "type": "TIRELEVY",
+            "extTrimId": "1056"
+          }
+        ],
+        "trimKeyFeatures": [
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "320kW drive motor(Front wheel 160kW / Rear wheel 160kW dual motor AWD system"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "84kWh Lithium-Ion Battery\n"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "400V/800V Multi charging system"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "20-inch Alloy Michelin Tires & Wheels"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Remote Smart Parking Assist II (RSPA2)"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Parking Collision-Avoidance Assist (Front, side  &  Rear)"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Head-Up Display (HUD)\n"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Surround View Monitor\n"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Blind-Spot View Monitor (BVM)\r\n"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Nappa leather seating with quilting\n"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Ventilated & Heated front seat"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Driver Seat Power Cushion Extension and Power bolster\n"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "“Ergo Seat” with 14-way driver’s power-adjustment and bolsters"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Heated 2nd row seat"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Microfibre suede headliner\n"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Bang & Olufsen Premium Audio"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Road Active Noise Control (ANC-R)"
+          },
+          {
+            "extTrimId": 1056,
+            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
+            "enDescription": "Fully automatic rear climate control"
+          }
+        ],
+        "vehiclePricingLegal": {
+          "legalDescription": "<p>Vehicle price is all-inclusive, premium paint charges may apply and will be disclosed in the colour step of build and order process. Applicable license fees, insurance, registration, and taxes extra</p>"
+        }
+      },
+      "colourSource": {
+        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1056&province=AB",
+        "sha256": "7f0fda9faeb0cc430dfdc5e0995cc6188b0aa1f2ea662d36a29bff04a036226c",
+        "status": 200
+      },
+      "expectedHscs": ["V7EW5ZE1GP00"],
+      "colour": {
+        "hsc": "V7EW5ZE1GP00",
+        "exteriorCode": "ASA",
+        "exteriorName": "Ceres Blue",
+        "exteriorPrice": 900,
+        "interiorCode": "E4B",
+        "interiorName": "Icy Blue with Glacier White",
+        "interiorPrice": 0
+      },
+      "specification": null,
+      "specificationGap": "No exact Canadian specification table for this model year/trim was joined. The latest year and its older brochure attachment are not substituted; exact-year factory features are retained where explicit."
+    },
     {
       "familyKey": "6ca33af5-669e-402b-94e5-3c7de09cdd3a",
       "trim": {
@@ -910,133 +1072,6 @@
         "exteriorPrice": 0,
         "interiorCode": "NNB",
         "interiorName": "Obsidian Black with Obsidian Black Leather",
-        "interiorPrice": 0
-      },
-      "specification": null,
-      "specificationGap": "No exact Canadian specification table for this model year/trim was joined. The latest year and its older brochure attachment are not substituted; exact-year factory features are retained where explicit."
-    },
-    {
-      "familyKey": "6ca33af5-669e-402b-94e5-3c7de09cdd3a",
-      "trim": {
-        "guid": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-        "extModelId": 197,
-        "extTrimId": 1022,
-        "bodyTypeEn": "Sedan",
-        "modelYear": 2026,
-        "modelNameEn": "G70",
-        "trimNameEn": "Prestige 2.5T",
-        "msrp": 61000,
-        "isEv": false,
-        "isPreOrder": false,
-        "defaultHSC": "G7CS4K2DGP00",
-        "defaultSapCodeExterior": "NCM",
-        "defaultSapCodeInterior": "UGD",
-        "defaultExteriorPrice": 500,
-        "defaultInteriorPrice": 0,
-        "trimTaxes": [
-          {
-            "trimId": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "provinceCode": "AB",
-            "amount": 100,
-            "name": "ACExiseTax",
-            "type": "AIRCONTAX",
-            "extTrimId": "1022"
-          },
-          {
-            "trimId": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "provinceCode": "AB",
-            "amount": 10,
-            "name": "AMVICFee",
-            "type": "FEE",
-            "extTrimId": "1022"
-          },
-          {
-            "trimId": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "DealerAdminFee",
-            "type": "FEE",
-            "extTrimId": "1022"
-          },
-          {
-            "trimId": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "provinceCode": "AB",
-            "amount": 1.88,
-            "name": "OilFilterFee",
-            "type": "EHF",
-            "extTrimId": "1022"
-          },
-          {
-            "trimId": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "OMVICFee",
-            "type": "FEE",
-            "extTrimId": "1022"
-          },
-          {
-            "trimId": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "provinceCode": "AB",
-            "amount": 20,
-            "name": "TireLevy",
-            "type": "TIRELEVY",
-            "extTrimId": "1022"
-          }
-        ],
-        "trimKeyFeatures": [
-          {
-            "extTrimId": 1022,
-            "trimGuid": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "enDescription": "Nappa Leather Seating Surface with Luxury Quilting"
-          },
-          {
-            "extTrimId": 1022,
-            "trimGuid": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "enDescription": "Microfibre suede headliner\n"
-          },
-          {
-            "extTrimId": 1022,
-            "trimGuid": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "enDescription": "Power trunk lid"
-          },
-          {
-            "extTrimId": 1022,
-            "trimGuid": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "enDescription": "Heated Rear Seats\n"
-          },
-          {
-            "extTrimId": 1022,
-            "trimGuid": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "enDescription": "15-speaker Lexicon surround sound audio system"
-          },
-          {
-            "extTrimId": 1022,
-            "trimGuid": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "enDescription": "Surround View Monitor with Blind-Spot View Monitor"
-          },
-          {
-            "extTrimId": 1022,
-            "trimGuid": "7700A92C-DF52-4C3D-9B33-EABE020AAECE",
-            "enDescription": "Acoustic Laminated Glass (Front)"
-          }
-        ],
-        "vehiclePricingLegal": {
-          "legalDescription": "<p>Vehicle price is all-inclusive, premium paint charges may apply and will be disclosed in the colour step of build and order process. Applicable license fees, insurance, registration, and taxes extra</p>"
-        }
-      },
-      "colourSource": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1022&province=AB",
-        "sha256": "1a692310d87dd4b9bb9a273ddd6932fd8ce031743cbbca5600b6d53ef48b16f3",
-        "status": 200
-      },
-      "expectedHscs": ["G7CS4K2DGP00"],
-      "colour": {
-        "hsc": "G7CS4K2DGP00",
-        "exteriorCode": "UYH",
-        "exteriorName": "Uyuni White",
-        "exteriorPrice": 0,
-        "interiorCode": "DUE",
-        "interiorName": "Obsidian Black with Dune Beige Nappa Leather",
         "interiorPrice": 0
       },
       "specification": null,
@@ -1421,7 +1456,7 @@
       "specification": {
         "source": {
           "url": "https://www.genesis.com/wsvc/ca/api/v2/spec/data",
-          "sha256": "67605a6850501489d458ef381b33448f8c40b74afdb12a0e0bde3ab92067f4fe",
+          "sha256": "0745dccbd94296952bf8b5337f416f16220464044cb2b8de1e643c1ea4eb28bf",
           "status": 200,
           "requestSha256": "e2937c0add133427231dcaadc1eab9f612507e4e8d8ab449653e68118d879ac4"
         },
@@ -1809,7 +1844,7 @@
       "specification": {
         "source": {
           "url": "https://www.genesis.com/wsvc/ca/api/v2/spec/data",
-          "sha256": "282029397baf31995e1365628d450149468ebce6fa41fe3d32f695b0cc58ccea",
+          "sha256": "4f54743956ebabf74bfa5d98fc8dfe2cb671ef2db8f82984f929fc36e707de2d",
           "status": 200,
           "requestSha256": "a3a8d94a8736159e723020484036385cfd87d44e8679f3d989ac65be0867fa6a"
         },
@@ -2071,484 +2106,6 @@
       "specificationGap": null
     },
     {
-      "familyKey": "0DA8F06F-95A8-4219-BFEE-E488D025D963",
-      "trim": {
-        "guid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-        "extModelId": 198,
-        "extTrimId": 1025,
-        "bodyTypeEn": "SUV",
-        "modelYear": 2026,
-        "modelNameEn": "Electrified GV70",
-        "trimNameEn": "Prestige",
-        "msrp": 88500,
-        "isEv": true,
-        "isPreOrder": false,
-        "defaultHSC": "V7EW5ZE1GP00",
-        "defaultSapCodeExterior": "NRB",
-        "defaultSapCodeInterior": "NNB",
-        "defaultExteriorPrice": 500,
-        "defaultInteriorPrice": 0,
-        "trimTaxes": [
-          {
-            "trimId": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "provinceCode": "AB",
-            "amount": 100,
-            "name": "ACExiseTax",
-            "type": "AIRCONTAX",
-            "extTrimId": "1025"
-          },
-          {
-            "trimId": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "provinceCode": "AB",
-            "amount": 10,
-            "name": "AMVICFee",
-            "type": "FEE",
-            "extTrimId": "1025"
-          },
-          {
-            "trimId": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "DealerAdminFee",
-            "type": "FEE",
-            "extTrimId": "1025"
-          },
-          {
-            "trimId": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "provinceCode": "AB",
-            "amount": 2.18,
-            "name": "OilFilterFee",
-            "type": "EHF",
-            "extTrimId": "1025"
-          },
-          {
-            "trimId": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "OMVICFee",
-            "type": "FEE",
-            "extTrimId": "1025"
-          },
-          {
-            "trimId": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "provinceCode": "AB",
-            "amount": 20,
-            "name": "TireLevy",
-            "type": "TIRELEVY",
-            "extTrimId": "1025"
-          }
-        ],
-        "trimKeyFeatures": [
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "20-inch Alloy Michelin Tires & Wheels"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Remote Smart Parking Assist II (RSPA2)"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Parking Collision-Avoidance Assist (Front, side  &  Rear)"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Head-Up Display (HUD)\n"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Surround View Monitor\n"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Blind-Spot View Monitor (BVM)\r\n"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Nappa leather seating with quilting\n"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Ventilated & Heated front seat"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Driver Seat Power Cushion Extension and Power bolster\n"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "“Ergo Seat” with 14-way driver’s power-adjustment and bolsters"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Heated 2nd row seat"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Microfibre suede headliner\n"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Bang & Olufsen Premium Audio"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Road Active Noise Control (ANC-R)"
-          },
-          {
-            "extTrimId": 1025,
-            "trimGuid": "2963EAF1-E35F-4BCB-8B03-24175B5EC35B",
-            "enDescription": "Fully automatic rear climate control"
-          }
-        ],
-        "vehiclePricingLegal": {
-          "legalDescription": "<p>Vehicle price is all-inclusive, premium paint charges may apply and will be disclosed in the colour step of build and order process. Applicable license fees, insurance, registration, and taxes extra</p>"
-        }
-      },
-      "colourSource": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1025&province=AB",
-        "sha256": "e8f89363c2579b111ab3f816aaa6c145374c7a9588d8847be74b32f694a43270",
-        "status": 200
-      },
-      "expectedHscs": ["V7EW5ZE1GP00"],
-      "colour": {
-        "hsc": "V7EW5ZE1GP00",
-        "exteriorCode": "UYH",
-        "exteriorName": "Uyuni White",
-        "exteriorPrice": 0,
-        "interiorCode": "E4B",
-        "interiorName": "Icy Blue with Glacier White",
-        "interiorPrice": 0
-      },
-      "specification": null,
-      "specificationGap": "No exact Canadian specification table for this model year/trim was joined. The latest year and its older brochure attachment are not substituted; exact-year factory features are retained where explicit."
-    },
-    {
-      "familyKey": "0DA8F06F-95A8-4219-BFEE-E488D025D963",
-      "trim": {
-        "guid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-        "extModelId": 213,
-        "extTrimId": 1056,
-        "bodyTypeEn": "SUV",
-        "modelYear": 2027,
-        "modelNameEn": "Electrified GV70",
-        "trimNameEn": "Prestige",
-        "msrp": 89500,
-        "isEv": true,
-        "isPreOrder": false,
-        "defaultHSC": "V7EW5ZE1GP00",
-        "defaultSapCodeExterior": "ASA",
-        "defaultSapCodeInterior": "E4B",
-        "defaultExteriorPrice": 900,
-        "defaultInteriorPrice": 0,
-        "trimTaxes": [
-          {
-            "trimId": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "provinceCode": "AB",
-            "amount": null,
-            "name": "ACExiseTax",
-            "type": "AIRCONTAX",
-            "extTrimId": "1056"
-          },
-          {
-            "trimId": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "provinceCode": "AB",
-            "amount": 10,
-            "name": "AMVICFee",
-            "type": "FEE",
-            "extTrimId": "1056"
-          },
-          {
-            "trimId": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "DealerAdminFee",
-            "type": "FEE",
-            "extTrimId": "1056"
-          },
-          {
-            "trimId": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "OMVICFee",
-            "type": "FEE",
-            "extTrimId": "1056"
-          },
-          {
-            "trimId": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "provinceCode": "AB",
-            "amount": null,
-            "name": "TireLevy",
-            "type": "TIRELEVY",
-            "extTrimId": "1056"
-          }
-        ],
-        "trimKeyFeatures": [
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "320kW drive motor(Front wheel 160kW / Rear wheel 160kW dual motor AWD system"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "84kWh Lithium-Ion Battery\n"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "400V/800V Multi charging system"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "20-inch Alloy Michelin Tires & Wheels"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Remote Smart Parking Assist II (RSPA2)"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Parking Collision-Avoidance Assist (Front, side  &  Rear)"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Head-Up Display (HUD)\n"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Surround View Monitor\n"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Blind-Spot View Monitor (BVM)\r\n"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Nappa leather seating with quilting\n"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Ventilated & Heated front seat"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Driver Seat Power Cushion Extension and Power bolster\n"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "“Ergo Seat” with 14-way driver’s power-adjustment and bolsters"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Heated 2nd row seat"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Microfibre suede headliner\n"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Bang & Olufsen Premium Audio"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Road Active Noise Control (ANC-R)"
-          },
-          {
-            "extTrimId": 1056,
-            "trimGuid": "2A3815D5-A0C8-4B67-A2FC-9302DD3FFEB0",
-            "enDescription": "Fully automatic rear climate control"
-          }
-        ],
-        "vehiclePricingLegal": {
-          "legalDescription": "<p>Vehicle price is all-inclusive, premium paint charges may apply and will be disclosed in the colour step of build and order process. Applicable license fees, insurance, registration, and taxes extra</p>"
-        }
-      },
-      "colourSource": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1056&province=AB",
-        "sha256": "7f0fda9faeb0cc430dfdc5e0995cc6188b0aa1f2ea662d36a29bff04a036226c",
-        "status": 200
-      },
-      "expectedHscs": ["V7EW5ZE1GP00"],
-      "colour": {
-        "hsc": "V7EW5ZE1GP00",
-        "exteriorCode": "ASA",
-        "exteriorName": "Ceres Blue",
-        "exteriorPrice": 900,
-        "interiorCode": "E4B",
-        "interiorName": "Icy Blue with Glacier White",
-        "interiorPrice": 0
-      },
-      "specification": null,
-      "specificationGap": "No exact Canadian specification table for this model year/trim was joined. The latest year and its older brochure attachment are not substituted; exact-year factory features are retained where explicit."
-    },
-    {
-      "familyKey": "b13d6903-c41c-4453-aae4-3c337083599b",
-      "trim": {
-        "guid": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-        "extModelId": 206,
-        "extTrimId": 1036,
-        "bodyTypeEn": "SUV",
-        "modelYear": 2026,
-        "modelNameEn": "GV80",
-        "trimNameEn": "2.5T Adv Tech Package AWD",
-        "msrp": 82000,
-        "isEv": false,
-        "isPreOrder": false,
-        "defaultHSC": "V8CW5K2DGA55",
-        "defaultSapCodeExterior": "NRB",
-        "defaultSapCodeInterior": "NNB",
-        "defaultExteriorPrice": 500,
-        "defaultInteriorPrice": 0,
-        "trimTaxes": [
-          {
-            "trimId": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "provinceCode": "AB",
-            "amount": 100,
-            "name": "ACExiseTax",
-            "type": "AIRCONTAX",
-            "extTrimId": "1036"
-          },
-          {
-            "trimId": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "provinceCode": "AB",
-            "amount": 10,
-            "name": "AMVICFee",
-            "type": "FEE",
-            "extTrimId": "1036"
-          },
-          {
-            "trimId": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "DealerAdminFee",
-            "type": "FEE",
-            "extTrimId": "1036"
-          },
-          {
-            "trimId": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "provinceCode": "AB",
-            "amount": 2.18,
-            "name": "OilFilterFee",
-            "type": "EHF",
-            "extTrimId": "1036"
-          },
-          {
-            "trimId": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "OMVICFee",
-            "type": "FEE",
-            "extTrimId": "1036"
-          },
-          {
-            "trimId": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "provinceCode": "AB",
-            "amount": 20,
-            "name": "TireLevy",
-            "type": "TIRELEVY",
-            "extTrimId": "1036"
-          }
-        ],
-        "trimKeyFeatures": [
-          {
-            "extTrimId": 1036,
-            "trimGuid": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "enDescription": "Genuine leather seating"
-          },
-          {
-            "extTrimId": 1036,
-            "trimGuid": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "enDescription": "Manual side rear sunshades"
-          },
-          {
-            "extTrimId": 1036,
-            "trimGuid": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "enDescription": "18-speaker B&O® premium audio system"
-          },
-          {
-            "extTrimId": 1036,
-            "trimGuid": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "enDescription": "Road Active Noise Cancellation "
-          },
-          {
-            "extTrimId": 1036,
-            "trimGuid": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "enDescription": "Head-Up Display (HUD)\n"
-          },
-          {
-            "extTrimId": 1036,
-            "trimGuid": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "enDescription": "Surround View Monitor\n"
-          },
-          {
-            "extTrimId": 1036,
-            "trimGuid": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "enDescription": "Blind-Spot View Monitor (BVM)\r\n"
-          },
-          {
-            "extTrimId": 1036,
-            "trimGuid": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "enDescription": "Remote Smart Parking Assist (RSPA) 2"
-          },
-          {
-            "extTrimId": 1036,
-            "trimGuid": "B6B29003-2352-47B6-B040-E7BE326BE2F6",
-            "enDescription": "Parking Collision Avoidance-Assist Reverse Forward Side (PCA)"
-          }
-        ],
-        "vehiclePricingLegal": {
-          "legalDescription": "<p>Vehicle price is all-inclusive, premium paint charges may apply and will be disclosed in the colour step of build and order process. Applicable license fees, insurance, registration, and taxes extra</p>"
-        }
-      },
-      "colourSource": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1036&province=AB",
-        "sha256": "5322e4758e9a1fe33eb7f7391da1d858f8e3c8cb28c1d25414e3562a7bf0d13f",
-        "status": 200
-      },
-      "expectedHscs": ["V8CW5K2DGA55"],
-      "colour": {
-        "hsc": "V8CW5K2DGA55",
-        "exteriorCode": "UYH",
-        "exteriorName": "Uyuni White",
-        "exteriorPrice": 0,
-        "interiorCode": "NNB",
-        "interiorName": "Obsidian Black with Obsidian Black Leather",
-        "interiorPrice": 0
-      },
-      "specification": null,
-      "specificationGap": "No exact Canadian specification table for this model year/trim was joined. The latest year and its older brochure attachment are not substituted; exact-year factory features are retained where explicit."
-    },
-    {
       "familyKey": "b13d6903-c41c-4453-aae4-3c337083599b",
       "trim": {
         "guid": "E2887845-CCB9-4871-A6EC-3AFCD5E1839A",
@@ -2684,7 +2241,7 @@
       },
       "colourSource": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1038&province=AB",
-        "sha256": "13165e4c8097397374081ea9370f4078a8f3cdce1bb4872e3d813b66218eb898",
+        "sha256": "41c4a9948e2f8ec83bc74323f8bd9a177b1a306e53e0720649164687de2bfac3",
         "status": 200
       },
       "expectedHscs": ["V8CW7K3BGP00"],
@@ -3471,208 +3028,120 @@
       "specificationGap": "No exact Canadian specification table for this model year/trim was joined. The latest year and its older brochure attachment are not substituted; exact-year factory features are retained where explicit."
     },
     {
-      "familyKey": "1636D143-47C0-4449-BA7C-42D7C75E4AB3",
+      "familyKey": "efbb41e6-09f6-4be6-9abb-b1525d343e38",
       "trim": {
-        "guid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-        "extModelId": 196,
-        "extTrimId": 1017,
+        "guid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+        "extModelId": 208,
+        "extTrimId": 1040,
         "bodyTypeEn": "SUV",
         "modelYear": 2026,
-        "modelNameEn": "GV70",
-        "trimNameEn": "Advanced 2.5T AWD",
-        "msrp": 60000,
-        "isEv": false,
+        "modelNameEn": "GV60",
+        "trimNameEn": "Sport",
+        "msrp": 84000,
+        "isEv": true,
         "isPreOrder": false,
-        "defaultHSC": "V7CW5K2DGA00",
+        "defaultHSC": "V6EW5ZE1GZSP",
         "defaultSapCodeExterior": "UYH",
-        "defaultSapCodeInterior": "NNB",
+        "defaultSapCodeInterior": "S7M",
         "defaultExteriorPrice": 0,
         "defaultInteriorPrice": 0,
         "trimTaxes": [
           {
-            "trimId": "39CA9743-08AA-4309-9125-97B6F34F1835",
+            "trimId": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
             "provinceCode": "AB",
             "amount": 100,
             "name": "ACExiseTax",
             "type": "AIRCONTAX",
-            "extTrimId": "1017"
+            "extTrimId": "1040"
           },
           {
-            "trimId": "39CA9743-08AA-4309-9125-97B6F34F1835",
+            "trimId": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
             "provinceCode": "AB",
             "amount": 10,
             "name": "AMVICFee",
             "type": "FEE",
-            "extTrimId": "1017"
+            "extTrimId": "1040"
           },
           {
-            "trimId": "39CA9743-08AA-4309-9125-97B6F34F1835",
+            "trimId": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
             "provinceCode": "AB",
             "amount": 0,
             "name": "DealerAdminFee",
             "type": "FEE",
-            "extTrimId": "1017"
+            "extTrimId": "1040"
           },
           {
-            "trimId": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "provinceCode": "AB",
-            "amount": 2.18,
-            "name": "OilFilterFee",
-            "type": "EHF",
-            "extTrimId": "1017"
-          },
-          {
-            "trimId": "39CA9743-08AA-4309-9125-97B6F34F1835",
+            "trimId": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
             "provinceCode": "AB",
             "amount": 0,
             "name": "OMVICFee",
             "type": "FEE",
-            "extTrimId": "1017"
+            "extTrimId": "1040"
           },
           {
-            "trimId": "39CA9743-08AA-4309-9125-97B6F34F1835",
+            "trimId": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
             "provinceCode": "AB",
-            "amount": 25,
+            "amount": 20,
             "name": "TireLevy",
             "type": "TIRELEVY",
-            "extTrimId": "1017"
+            "extTrimId": "1040"
           }
         ],
         "trimKeyFeatures": [
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "2.5L turbocharged inline 4-cylinder engine (300 hp, 311 lb-ft)\r\n"
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "320kW drive motor(Front wheel 160kW / Rear wheel 160kW dual motor AWD system"
           },
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "8-speed automatic transmission with steering wheel paddle shifters"
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "Nappa Leather Seating Surfaces"
           },
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "19” aluminum alloy wheels "
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "18-way Power Driver Seat with 4-Way Power Lumbar, Cushion Extension, Power Bolsters, and Relaxation Mode"
           },
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "All-Wheel Drive (AWD) with Terrain Mode Select"
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "12-way Power Front Passenger Seat (w/ 4-Way Lumbar)"
           },
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Rear door lock sensor"
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "B&O Premium Audio w/17-Speakers w/ Active Noise Cancelling"
           },
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Digital Key (NFC & UWB)\n"
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "Sport-Tuned Electronically Controlled Suspension w/ Road Preview"
           },
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "MLA (Micro Lens Array) Headlamps\n"
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "Remote Smart Parking Assist (RSPA) 2"
           },
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Parking Distance Warning (Front & Rear)\n"
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "2.0 Forward Collision Avoidance - Assist with Junction Turning (JT), Lane-Change Oncoming (LO), Lane-Change Side (LS), and Evasive Steering Assist (ESA)"
           },
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Proximity-activated hands-free tailgate opening\n"
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "Surround View Monitor with Blind-Spot View Monitor"
           },
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Highway Driving Assist II, High Beam Assist, Lane Follow Assist II , Rear Cross-Traffic Collision-Avoidance Assist, Forward Collision-Avoidance Assist II\n"
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "Highway Driving Assist II (HDA 2)"
           },
           {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Hands-On Detection\n\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Power Folding Outside Mirrors + 'Genesis' Puddle Lamp\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Leatherette Seating Surface\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "12-way power adjustable driver’s seat with power lumbar , 8-way Power Front Passenger Seat"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "5-passenger seating\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "ccIC Multimedia w/ 27\" OLED screen (Connect Car Integrated Cockpit)\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Wireless charging\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Apple CarPlay & Android Auto\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Heated steering wheel"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "USB A type -> C type 4x\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Passenger Walk-In Device\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Dual Zone Climate Control (HVAC) + After Blow\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Rear occupant alert\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Fingerprint Authentication\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Genesis Connected Services\r\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Rear Cargo 110-volt AC Power Outlet\n\n"
-          },
-          {
-            "extTrimId": 1017,
-            "trimGuid": "39CA9743-08AA-4309-9125-97B6F34F1835",
-            "enDescription": "Laminated / Acoustic Rear Door Glass\n"
+            "extTrimId": 1040,
+            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
+            "enDescription": "Monoblock Front Brakes 19\" (Black caliper) and Ventilated Rear Brakes 19\" (Black Caliper)"
           }
         ],
         "vehiclePricingLegal": {
@@ -3680,22 +3149,422 @@
         }
       },
       "colourSource": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1017&province=AB",
-        "sha256": "1ec7f0902d52777061fee3092ef5df6487c940528ed1d6e0a276d56c0b1c28f8",
+        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1040&province=AB",
+        "sha256": "7b32ece7d24c657710bc915b991ea77fecbf33c275e88da56d70687970af702b",
         "status": 200
       },
-      "expectedHscs": ["V7CW5K2DGA00"],
+      "expectedHscs": ["V6EW5ZE1GZSP"],
       "colour": {
-        "hsc": "V7CW5K2DGA00",
+        "hsc": "V6EW5ZE1GZSP",
         "exteriorCode": "UYH",
         "exteriorName": "Uyuni White",
         "exteriorPrice": 0,
-        "interiorCode": "NNB",
-        "interiorName": "Obsidian Black",
+        "interiorCode": "S7M",
+        "interiorName": "Prussian Blue & Sky Blue",
         "interiorPrice": 0
       },
       "specification": null,
       "specificationGap": "No exact Canadian specification table for this model year/trim was joined. The latest year and its older brochure attachment are not substituted; exact-year factory features are retained where explicit."
+    },
+    {
+      "familyKey": "efbb41e6-09f6-4be6-9abb-b1525d343e38",
+      "trim": {
+        "guid": "a537d9ae-c3f8-4420-b04c-fae41da919e6",
+        "extModelId": 234,
+        "extTrimId": 1082,
+        "bodyTypeEn": "SUV",
+        "modelYear": 2027,
+        "modelNameEn": "GV60",
+        "trimNameEn": "Sport",
+        "msrp": 84500,
+        "isEv": true,
+        "isPreOrder": false,
+        "defaultHSC": "V6EW5ZE1GS00",
+        "defaultSapCodeExterior": "ASA",
+        "defaultSapCodeInterior": "N7W",
+        "defaultExteriorPrice": 900,
+        "defaultInteriorPrice": 0,
+        "trimTaxes": [
+          {
+            "trimId": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "provinceCode": "AB",
+            "amount": null,
+            "name": "ACExiseTax",
+            "type": "AIRCONTAX",
+            "extTrimId": "1082"
+          },
+          {
+            "trimId": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "provinceCode": "AB",
+            "amount": 10,
+            "name": "AMVICFee",
+            "type": "FEE",
+            "extTrimId": "1082"
+          },
+          {
+            "trimId": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "provinceCode": "AB",
+            "amount": 0,
+            "name": "DealerAdminFee",
+            "type": "FEE",
+            "extTrimId": "1082"
+          },
+          {
+            "trimId": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "provinceCode": "AB",
+            "amount": 0,
+            "name": "OMVICFee",
+            "type": "FEE",
+            "extTrimId": "1082"
+          },
+          {
+            "trimId": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "provinceCode": "AB",
+            "amount": null,
+            "name": "TireLevy",
+            "type": "TIRELEVY",
+            "extTrimId": "1082"
+          }
+        ],
+        "trimKeyFeatures": [
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "320kW drive motor(Front wheel 160kW / Rear wheel 160kW dual motor AWD system"
+          },
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "Nappa Leather Seating Surfaces"
+          },
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "18-way Power Driver Seat with 4-Way Power Lumbar, Cushion Extension, Power Bolsters, and Relaxation Mode"
+          },
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "12-way Power Front Passenger Seat (w/ 4-Way Lumbar)"
+          },
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "B&O Premium Audio w/17-Speakers w/ Active Noise Cancelling"
+          },
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "Sport-Tuned Electronically Controlled Suspension w/ Road Preview"
+          },
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "Remote Smart Parking Assist (RSPA) 2"
+          },
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "2.0 Forward Collision Avoidance - Assist with Junction Turning (JT), Lane-Change Oncoming (LO), Lane-Change Side (LS), and Evasive Steering Assist (ESA)"
+          },
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "Surround View Monitor with Blind-Spot View Monitor"
+          },
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "Highway Driving Assist II (HDA 2)"
+          },
+          {
+            "extTrimId": 1082,
+            "trimGuid": "A537D9AE-C3F8-4420-B04C-FAE41DA919E6",
+            "enDescription": "Monoblock Front Brakes 19\" (Black caliper) and Ventilated Rear Brakes 19\" (Black Caliper)"
+          }
+        ],
+        "vehiclePricingLegal": {
+          "legalDescription": "<p>Vehicle price is all-inclusive, premium paint charges may apply and will be disclosed in the colour step of build and order process. Applicable license fees, insurance, registration, and taxes extra</p>"
+        }
+      },
+      "colourSource": {
+        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1082&province=AB",
+        "sha256": "52bf23c00ce29631e45c4e868f84e5f75ce01bd2a414afecba9dc2881bcda69d",
+        "status": 200
+      },
+      "expectedHscs": ["V6EW5ZE1GS00"],
+      "colour": {
+        "hsc": "V6EW5ZE1GS00",
+        "exteriorCode": "UYH",
+        "exteriorName": "Uyuni White",
+        "exteriorPrice": 0,
+        "interiorCode": "G7W",
+        "interiorName": "Ash Grey & Glacier White",
+        "interiorPrice": 0
+      },
+      "specification": {
+        "source": {
+          "url": "https://www.genesis.com/wsvc/ca/api/v2/spec/data",
+          "sha256": "02a1f555e516e415e70068d5443f2177fedceb54ee931d189482cfc985615b44",
+          "status": 200,
+          "requestSha256": "2ad55823808b4523f7aa70cc2ca1c8301763d5b9bdbee8dad6968c46384648a1"
+        },
+        "modelCode": "JW",
+        "modelTrim": "JW2027 GV60 Sport AWD",
+        "label": "2027 GV60 Sport AWD",
+        "year": 2027,
+        "rows": [
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Overall Length (mm)",
+            "itemTxt": "4,545 mm"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Overall Width (mm)",
+            "itemTxt": "1,890 mm"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Overall Height (mm)",
+            "itemTxt": "1,580 mm"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Front Overhang (mm)",
+            "itemTxt": "860 mm"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Rear Overhang (mm)",
+            "itemTxt": "785 mm"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Wheel Base (mm)",
+            "itemTxt": "2,900 mm"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Minimum Ground Clearance (mm)",
+            "itemTxt": "160 mm"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Cargo volume (L) ",
+            "itemTxt": "1,550 L (Behind 1st Row) / 680 L (Behind 2nd Row)"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Engine / Battery Type",
+            "itemTxt": "Lithium-ion"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Driving System",
+            "itemTxt": "AWD"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Motor Type",
+            "itemTxt": "-"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Displacement (cc) / Battery Capacity (kWh)",
+            "itemTxt": "84.0 kWh"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Max. Power Output (hp/rpm) / (kW)",
+            "itemTxt": "320 kW (429 hp) (483 hp in Boost mode)"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Max. Motor Torque (lb-ft/rpm) / (lb-ft)",
+            "itemTxt": "516 lb-ft "
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Electric Driving Range",
+            "itemTxt": " 406 km"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Battery Power Output (kW)",
+            "itemTxt": "360 kW"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Max. Voltage (V)",
+            "itemTxt": "697 V"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Fuel System",
+            "itemTxt": "-"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Recommended Fuel",
+            "itemTxt": "-"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "Max. Towing Capacity (lbs)",
+            "itemTxt": "1,550 L (Behind 1st Row) / 680 L (Behind 2nd Row)"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "KEY SPECS",
+            "itemNm": "City / Highway / Combined (EPA/AWD)",
+            "itemTxt": "2.4/2.8/2.6"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "ELECTRIC CHARGING",
+            "itemNm": " Charging Time (Level 2)",
+            "itemTxt": "Approximately 7 hours, 5 mins¹<br>¹Based on a Level 2 AC charger. Charge times are estimates only and can vary significantly based on numerous factors including external and internal air temperature, charger type/condition, accessory use, and battery level and condition."
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "ELECTRIC CHARGING",
+            "itemNm": "Rapid Charge (Level 3: 50kW) - 10%-80%",
+            "itemTxt": "Approximately 73 minutes²<br>²Based on a Level 3 (50 kW) DC fast charger. Charge times are estimates only and can vary significantly based on numerous factors including external and internal air temperature, charger type/condition, accessory use, and battery level and condition."
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "ELECTRIC CHARGING",
+            "itemNm": "Rapid Charge (Level 3: 350kW (800V)) - 10%-80%",
+            "itemTxt": "Approximately 18 minutes³<br>³Based on a Level 3 (350 kW, 800V) DC fast charger with the DC ultra-rapid charging function. Charge times are estimates only and can vary significantly based on numerous factors including external and internal air temperature, charger type/condition, accessory use, and battery level and condition."
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "TRIM DETAILS",
+            "itemNm": "Powertrain",
+            "itemTxt": "• Heat Pump System<br>• Battery Heating System<br>• Electronically Controlled Suspension with Road Preview<br>• Electronically Controlled Limited Slip Differential <br>• Drive Mode Select (Steering Wheel Button)<br>• Rack-and-Pinion Steering with Rack-Mounted Motor-Driven Power Steering (R-MDPS)"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "TRIM DETAILS",
+            "itemNm": "Exterior",
+            "itemTxt": "• 21\" Dark Metallic Glossy Grey Wheels (S: 255/40R21 – 8.5J)<br>• MLA LED Headlights<br>• Automatic Headlights<br>• High Beam Assist (HBA)<br>• LED Centre High Mount Stop Lamp (CHMSL) <br>• LED Daytime Running Lights<br>• LED Taillights<br>• LED Outside Mirror Turn Signal Indicators<br>• Power-Folding Outside Mirrors (power-adjustable, heated, auto-dimming)<br>• Outside Mirror Approach Lights \"With Genesis\" Logo<br>• Vision Roof (Fixed Glass Roof with Power Shade)<br>• Tinted Glass (Privacy on Rear Side & Rear Glass)<br>• Acoustic Laminated Glass (Noise Reducing) (Front Windshield & Front Side Windows)<br>• Acoustic Laminated Glass (Noise Reducing) (Rear Side Windows)<br>• Rain-Sensing Wipers<br>• Auto-Defogging Windshield<br>• Monobloc Front Calliper Brake (Colour: Black)"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "TRIM DETAILS",
+            "itemNm": "Interior",
+            "itemTxt": "• Leather Wrapped Steering Wheel with Paddle Shifters – Regen Control<br>• Telescopic Steering Wheel Adjustment<br>• Heated Steering Wheel<br>• Steering Wheel Controls (Audio, Phone, Cluster, ADAS, Drive Modes)<br>• ccIC Multimedia with 27\" OLED Screen<br>• Roof Trim - Cloth<br>• Stainless Steel Door Sill Plates (Front & Rear)<br>• Leatherette Wrapped Crash Pad<br>• Aluminum Trim<br>• Door Pocket Storage Compartments<br>• Driver & Front Passenger Sunvisors (Sliding)<br>• Illuminated Driver & Front Passenger Vanity Mirror<br>• Shift Lever (Crystal Sphere - Rotary Dial Type)<br>• Alloy Pedals <br>• Premium Cut-pile Carpeting <br>• Touch Type Dual Zone Climate Control (HVAC) <br>• Outside Temperature Display <br>• Rear Window Defroster, Electronic with Timer "
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "TRIM DETAILS",
+            "itemNm": "Safety",
+            "itemTxt": "• Airbags (10 Standard) - Driver (1), Front Passenger (1), Driver Knee (1), Centre Side (1), Driver and Front Passenger Seat-mounted Side-impact (2), Rear outboard Passengers Seat-mounted Side-impact (2), Roof-mounted Side Curtain (2)<br>• Outboard Seatbelts (3-point)<br>• Adjustable Front-Seat Shoulder Belt Anchors<br>• LATCH Lower Anchors and Upper Tether Anchors<br>• Energy Absorbing Front Seats with Anti-Whiplash Front Head Restraints<br>• Vehicle Stability Management (VSM)<br>• Electronic Stability Control (ESC) with Traction Control System (TCS)<br>• Anti-lock Braking System (ABS) <br>• Brake Assist<br>• Hill-Start Assist Control (HAC)<br>• Parking Distance Warning – Front/Side/Rear (PDW-F/S/R)<br>• Parking Collision-Avoidance Assist – Front/Side/Rear (PCA-F/S/R)<br>• Blind-Spot Collision-Avoidance Assist (BCA) and Rear Cross-Traffic Collision-Avoidance Assist (RCCA)<br>• Lane Keeping Assist (LKA) and Lane Following Assist (LFA)<br>• Forward Collision-Avoidance Assist Advanced (FCA 2)<br>• Advanced Rear Occupant Alert <br>• Safe Exit Assist (SEA)<br>• Driver Attention Warning (DAW)"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "TRIM DETAILS",
+            "itemNm": "Convenience",
+            "itemTxt": "• Smart Cruise Control II with Stop & Go<br>• Navigation-Based Smart Cruise Control<br>• Highway Driving Assist II (HDA II)<br>• Genesis Connected Services® Telematics System<br>• Power Windows with Auto Down/Up with Pinch Protection<br>• Power Door Locks (Auto-locking Availability)<br>• Proximity Key with Push-Button Start<br>• Face Connect<br>• Fingerprint Recognition<br>• Electronic Parking Brake with Auto Hold<br>• Remote Releases (Power Liftgate, Hood/Frunk)<br>• Front Center Console - Fixed Armrest Storage<br>• Front Cupholders - Dual Center Console Mounted<br>• 12-volt Outlet<br>• Locking Glove Compartment<br>• Auto-dimming Inside Rearview Mirror<br>• HomeLink® Integrated Transceiver<br>• Rearview Camera with Parking Guidelines<br>• Surround View Monitor (SVM)<br>• Blind-Spot View Monitor (BVM)<br>• Remote Smart Parking Assist II (RSPAII)<br>• Power Hands-free Smart Liftgate with Auto Open<br>• Head-Up Display"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "TRIM DETAILS",
+            "itemNm": "Seating",
+            "itemTxt": "• Nappa Leather Seating Surfaces<br>• 14-way Power Driver Seat with 4-way Power Lumbar & Cushion Extension<br>• 12-way Power Passenger Seat with 4-way Power Lumbar<br>• Integrated Memory System with Smart Posture Care<br>• Heated Front Seats<br>• Ventilated Front Seats<br>• Relaxation Mode Driver and Passenger <br>• Ergo Motion Driver Seat<br>• 60/40 Split Folding Rear Seats<br>• Center Folding Armrest with Dual Cup Holders"
+          },
+          {
+            "modelTrim": "JW2027 GV60 Sport AWD",
+            "prdnMyer": "2027",
+            "mdelCd": "JW",
+            "tmplTitlName": "TRIM DETAILS",
+            "itemNm": "Multimedia",
+            "itemTxt": "• Connected Car Integrated Cockpit<br>• AM/FM/XM Radio®/HD Radio®<br>• 27\" Integrated OLED Screen<br>• Android Auto™ & Apple CarPlay™ (Wireless)<br>• Bang & Olufsen® Sound System (17 Speakers in 16 locations, 14-Channel Amplifier with 1,400 Watts max output)<br>• 8 Speaker Audio System<br>• USB (C-Type) (2 Front: Data + Charge, 2 Rear: Charge Only)<br>• Wireless Charging Pad"
+          }
+        ]
+      },
+      "specificationGap": null
     },
     {
       "familyKey": "1636D143-47C0-4449-BA7C-42D7C75E4AB3",
@@ -3843,15 +3712,15 @@
       },
       "colourSource": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1018&province=AB",
-        "sha256": "f6d788c468b0e58734dab8405038875badb910d24b075f34e06cf6e104f78746",
+        "sha256": "6e815721f527dc8197f92fd95040d990a88f9f30b11e58b983117ffd800aa662",
         "status": 200
       },
       "expectedHscs": ["V7CW5K2DGA55"],
       "colour": {
         "hsc": "V7CW5K2DGA55",
-        "exteriorCode": "UYH",
-        "exteriorName": "Uyuni White",
-        "exteriorPrice": 0,
+        "exteriorCode": "NRB",
+        "exteriorName": "Capri Blue",
+        "exteriorPrice": 500,
         "interiorCode": "NNB",
         "interiorName": "Obsidian Black",
         "interiorPrice": 0
@@ -3995,7 +3864,7 @@
       },
       "colourSource": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1019&province=AB",
-        "sha256": "528f2782d6e9dd2e03c5e3d7d65d3a09c3115dc370ee240f86b11b117dc414ce",
+        "sha256": "a124228cd03b1ff111132fbcef1ee4ab3b61e06a0c0333c5fd890991d0812506",
         "status": 200
       },
       "expectedHscs": ["V7CW5K2DGP00"],
@@ -4157,7 +4026,7 @@
       },
       "colourSource": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1020&province=AB",
-        "sha256": "e1fe79714f2b9f3ed8871631866b63a403d14c4da497fe6503a669dcbc640d3e",
+        "sha256": "dbf0c73c968c00778eb702cb2800d46641733e17c785c81f46e917b21d0f4d7f",
         "status": 200
       },
       "expectedHscs": ["V7CW5K3BGS00", "V7CW5K3BGSAU"],
@@ -4319,7 +4188,7 @@
       },
       "colourSource": {
         "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1020&province=AB",
-        "sha256": "e1fe79714f2b9f3ed8871631866b63a403d14c4da497fe6503a669dcbc640d3e",
+        "sha256": "dbf0c73c968c00778eb702cb2800d46641733e17c785c81f46e917b21d0f4d7f",
         "status": 200
       },
       "expectedHscs": ["V7CW5K3BGS00", "V7CW5K3BGSAU"],
@@ -7125,163 +6994,6 @@
     {
       "familyKey": "0CA28BF3-5127-4058-8BC8-6A9003E04E04",
       "trim": {
-        "guid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-        "extModelId": 201,
-        "extTrimId": 1030,
-        "bodyTypeEn": "Sedan",
-        "modelYear": 2026,
-        "modelNameEn": "G80 Prestige Black",
-        "trimNameEn": "3.5T Prestige Black",
-        "msrp": 90000,
-        "isEv": false,
-        "isPreOrder": false,
-        "defaultHSC": "G8CS4K3BGPBL",
-        "defaultSapCodeExterior": "NXX",
-        "defaultSapCodeInterior": "NX4",
-        "defaultExteriorPrice": 500,
-        "defaultInteriorPrice": 0,
-        "trimTaxes": [
-          {
-            "trimId": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "provinceCode": "AB",
-            "amount": 100,
-            "name": "ACExiseTax",
-            "type": "AIRCONTAX",
-            "extTrimId": "1030"
-          },
-          {
-            "trimId": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "provinceCode": "AB",
-            "amount": 10,
-            "name": "AMVICFee",
-            "type": "FEE",
-            "extTrimId": "1030"
-          },
-          {
-            "trimId": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "DealerAdminFee",
-            "type": "FEE",
-            "extTrimId": "1030"
-          },
-          {
-            "trimId": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "provinceCode": "AB",
-            "amount": 1.88,
-            "name": "OilFilterFee",
-            "type": "EHF",
-            "extTrimId": "1030"
-          },
-          {
-            "trimId": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "OMVICFee",
-            "type": "FEE",
-            "extTrimId": "1030"
-          },
-          {
-            "trimId": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "provinceCode": "AB",
-            "amount": 25,
-            "name": "TireLevy",
-            "type": "TIRELEVY",
-            "extTrimId": "1030"
-          }
-        ],
-        "trimKeyFeatures": [
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "3.5L twin-turbocharged V6 engine (375 hp, 391 lb-ft torque)"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "Electronically Controlled Suspension with Road Preview"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "20\" aluminum alloy Black (C-Type) exclusive Pirelli tires"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "Nappa Leather Sea(Quilting/Material) Black Only"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "Exclusive Black trim real wood"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "Hood emblem and rear GENESIS lettering blackened"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "Radiator Grill /molding/exterior chrome blackened"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "Remote Smart Parking Assist (RSPA) 2"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "Surround View Monitor\n"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "\"Ergo Seat\" with driver's power-adjustment, bolster and cushion extension"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "Road Active Noise Control (ANC-R)"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "Parking Collision-Avoidance Assist (Front + Side + Rear)\n"
-          },
-          {
-            "extTrimId": 1030,
-            "trimGuid": "99EBEC91-C735-4753-BD46-735CB9987D7D",
-            "enDescription": "Blind-Spot View Monitor (BVM)\r\n"
-          }
-        ],
-        "vehiclePricingLegal": {
-          "legalDescription": "<p>Vehicle price is all-inclusive, premium paint charges may apply and will be disclosed in the colour step of build and order process. Applicable license fees, insurance, registration, and taxes extra</p>"
-        }
-      },
-      "colourSource": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1030&province=AB",
-        "sha256": "c9fdd232ca427b462e7462e7cfdcc6ad88f9a19a4ead9e528f0ca7ea9fb8d4de",
-        "status": 200
-      },
-      "expectedHscs": ["G8CS4K3BGPBL"],
-      "colour": {
-        "hsc": "G8CS4K3BGPBL",
-        "exteriorCode": "UXX",
-        "exteriorName": "Uyuni White",
-        "exteriorPrice": 0,
-        "interiorCode": "NX4",
-        "interiorName": "Obsidian Black Mono-tone with Brass Metallic Ashwood trim",
-        "interiorPrice": 0
-      },
-      "specification": null,
-      "specificationGap": "No exact Canadian specification table for this model year/trim was joined. The latest year and its older brochure attachment are not substituted; exact-year factory features are retained where explicit."
-    },
-    {
-      "familyKey": "0CA28BF3-5127-4058-8BC8-6A9003E04E04",
-      "trim": {
         "guid": "5CC0D291-9C5C-4B38-93B5-CEB996CB9ACC",
         "extModelId": 211,
         "extTrimId": 1048,
@@ -8064,193 +7776,6 @@
     {
       "familyKey": "471b80f6-9725-4cd4-9de7-7ea3154958fd",
       "trim": {
-        "guid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-        "extModelId": 207,
-        "extTrimId": 1045,
-        "bodyTypeEn": "Sedan",
-        "modelYear": 2026,
-        "modelNameEn": "G70 Graphite",
-        "trimNameEn": "Graphite 3.3T AWD",
-        "msrp": 69500,
-        "isEv": false,
-        "isPreOrder": false,
-        "defaultHSC": "G7CS4K3AGSGR",
-        "defaultSapCodeExterior": "MPE",
-        "defaultSapCodeInterior": "UBL",
-        "defaultExteriorPrice": 0,
-        "defaultInteriorPrice": 0,
-        "trimTaxes": [
-          {
-            "trimId": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "provinceCode": "AB",
-            "amount": 100,
-            "name": "ACExiseTax",
-            "type": "AIRCONTAX",
-            "extTrimId": "1045"
-          },
-          {
-            "trimId": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "provinceCode": "AB",
-            "amount": 10,
-            "name": "AMVICFee",
-            "type": "FEE",
-            "extTrimId": "1045"
-          },
-          {
-            "trimId": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "DealerAdminFee",
-            "type": "FEE",
-            "extTrimId": "1045"
-          },
-          {
-            "trimId": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "provinceCode": "AB",
-            "amount": 1.88,
-            "name": "OilFilterFee",
-            "type": "EHF",
-            "extTrimId": "1045"
-          },
-          {
-            "trimId": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "OMVICFee",
-            "type": "FEE",
-            "extTrimId": "1045"
-          },
-          {
-            "trimId": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "provinceCode": "AB",
-            "amount": 20,
-            "name": "TireLevy",
-            "type": "TIRELEVY",
-            "extTrimId": "1045"
-          }
-        ],
-        "trimKeyFeatures": [
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "3.3L twin-turbocharged V6 engine with 365hp and 376 lb. ft. of torque\n"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "All-Wheel Drive (AWD)"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Sport-tuned Electronically Control Suspension "
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Unique 19-inch Alloy Wheels"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Nappa Leather Seating Surfaces with unique design"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Microfiber Suede Headliner"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Unique Startup Graphics"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Electronically Controlled Suspension with 10mm Height Reduction"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Black Side Mirror Caps"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Black Brake Calipers with Red Text"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "12.3” high-resolution TFT LCD cluster"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Limited Slip Differential (LSD)"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Driver’s Integrated Memory System + Power Driver and Passenger seat adjustment"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Power Folding  Outside Mirrors + 'Genesis' Puddle Lamp\n"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "15-speaker Lexicon surround sound audio system"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Heated and ventilated front seats"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Variable Exhaust Valve"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Surround View Monitor with Blind-Spot View Monitor"
-          },
-          {
-            "extTrimId": 1045,
-            "trimGuid": "DD940D11-1A71-4099-8ADB-97DB42D52F60",
-            "enDescription": "Head Up Display (HUD)\r\n"
-          }
-        ],
-        "vehiclePricingLegal": {
-          "legalDescription": "<p>Vehicle price is all-inclusive, premium paint charges may apply and will be disclosed in the colour step of build and order process. Applicable license fees, insurance, registration, and taxes extra</p>"
-        }
-      },
-      "colourSource": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1045&province=AB",
-        "sha256": "070f05ba0c0b4d13f28d1610b87bd8b86827ab7bc74c9c5f777191f4514b3ecc",
-        "status": 200
-      },
-      "expectedHscs": ["G7CS4K3AGSGR"],
-      "colour": {
-        "hsc": "G7CS4K3AGSGR",
-        "exteriorCode": "MPE",
-        "exteriorName": "Makalu Grey - Matte Paint",
-        "exteriorPrice": 0,
-        "interiorCode": "UBL",
-        "interiorName": "Ultramarine Blue with Orange Contrast",
-        "interiorPrice": 0
-      },
-      "specification": null,
-      "specificationGap": "No exact Canadian specification table for this model year/trim was joined. The latest year and its older brochure attachment are not substituted; exact-year factory features are retained where explicit."
-    },
-    {
-      "familyKey": "471b80f6-9725-4cd4-9de7-7ea3154958fd",
-      "trim": {
         "guid": "aa62f52f-284d-406a-8f10-d365eeb077e5",
         "extModelId": 219,
         "extTrimId": 1067,
@@ -8515,7 +8040,7 @@
       "specification": {
         "source": {
           "url": "https://www.genesis.com/wsvc/ca/api/v2/spec/data",
-          "sha256": "896d29ac942ca91fae1b867753f08b9cbdd449219b0a39974379b6138ac87137",
+          "sha256": "8462dbe975726b9d5b62438368a29365899f340c2af2d42361d7dd8ec43495f7",
           "status": 200,
           "requestSha256": "88c916e98f95e25b32982794ad138b46165a1a9bce06c4eaadebf3e9f84c27a8"
         },
@@ -8777,163 +8302,120 @@
       "specificationGap": null
     },
     {
-      "familyKey": "27890B41-A878-409D-AA79-B7D8F0C69759",
+      "familyKey": "4AF7A734-70C1-4D83-95D5-AC116A623055",
       "trim": {
-        "guid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-        "extModelId": 199,
-        "extTrimId": 1026,
-        "bodyTypeEn": "Sedan",
-        "modelYear": 2026,
-        "modelNameEn": "G80",
-        "trimNameEn": "2.5T Advanced AWD",
-        "msrp": 74500,
-        "isEv": false,
+        "guid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+        "extModelId": 209,
+        "extTrimId": 1044,
+        "bodyTypeEn": "SUV",
+        "modelYear": 2027,
+        "modelNameEn": "GV60 Magma",
+        "trimNameEn": "Magma",
+        "msrp": 99500,
+        "isEv": true,
         "isPreOrder": false,
-        "defaultHSC": "G8CS4K2DGA00",
-        "defaultSapCodeExterior": "NRB",
-        "defaultSapCodeInterior": "NNB",
-        "defaultExteriorPrice": 500,
+        "defaultHSC": "V6EW5ZE3GM00",
+        "defaultSapCodeExterior": "8MB",
+        "defaultSapCodeInterior": "N5G",
+        "defaultExteriorPrice": 900,
         "defaultInteriorPrice": 0,
         "trimTaxes": [
           {
-            "trimId": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
+            "trimId": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
             "provinceCode": "AB",
             "amount": 100,
             "name": "ACExiseTax",
             "type": "AIRCONTAX",
-            "extTrimId": "1026"
+            "extTrimId": "1044"
           },
           {
-            "trimId": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
+            "trimId": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
             "provinceCode": "AB",
             "amount": 10,
             "name": "AMVICFee",
             "type": "FEE",
-            "extTrimId": "1026"
+            "extTrimId": "1044"
           },
           {
-            "trimId": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
+            "trimId": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
             "provinceCode": "AB",
             "amount": 0,
             "name": "DealerAdminFee",
             "type": "FEE",
-            "extTrimId": "1026"
+            "extTrimId": "1044"
           },
           {
-            "trimId": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "provinceCode": "AB",
-            "amount": 1.88,
-            "name": "OilFilterFee",
-            "type": "EHF",
-            "extTrimId": "1026"
-          },
-          {
-            "trimId": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
+            "trimId": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
             "provinceCode": "AB",
             "amount": 0,
             "name": "OMVICFee",
             "type": "FEE",
-            "extTrimId": "1026"
+            "extTrimId": "1044"
           },
           {
-            "trimId": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
+            "trimId": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
             "provinceCode": "AB",
-            "amount": 25,
+            "amount": 20,
             "name": "TireLevy",
             "type": "TIRELEVY",
-            "extTrimId": "1026"
+            "extTrimId": "1044"
           }
         ],
         "trimKeyFeatures": [
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "2.5L turbocharged inline 4-cylinder engine (300 hp, 311 lb-ft)\r\n"
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "454 kW drive motor (Front 166 kW / Rear 282 kW) dual motor AWD system"
           },
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "All-Wheel Drive (AWD)"
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "Nappa leather seating with suede"
           },
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "19” aluminum alloy wheels "
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "10-Way Power Driver Seat"
           },
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "27\" OLED Infotainment System"
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "8-Way Power Front Passenger Seat"
           },
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "21-speaker Bang&Olufsen® (B&O) premium audio system"
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "21\" aluminum alloy wheels with high-performance summer tires"
           },
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Smart Cruise Control\r\n"
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "Sport-tuned Electronic Control Suspension with Road Preview\r\n"
           },
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Lane Following Assist and Lane Keeping Assist\r\n"
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "B&O Premium Audio w/17-Speakers w/ Active Noise Cancelling"
           },
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Forward Collision-Avoidance Assist w/Pedestrian & Cyclist detection\r\n"
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "Remote Smart Parking Assist (RSPA) 2"
           },
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Highway Driving Assist II\r\n"
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "2.0 Forward Collision Avoidance - Assist with Junction Turning (JT), Lane-Change Oncoming (LO), Lane-Change Side (LS), and Evasive Steering Assist (ESA)"
           },
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Parking Distance Warning (Front & Rear)\r\n"
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "Highway Driving Assist II (HDA 2)"
           },
           {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "MLA LED Headlights with Daytime Running Lights and High Beam Assist"
-          },
-          {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Leather seating w/ quilting with aluminium trim\r\n"
-          },
-          {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Heated steering wheel, front and rear seats, ventilated front seats\r\n"
-          },
-          {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Head Up Display (HUD)\r\n"
-          },
-          {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Wireless phone charging, Apple CarPlay® and Android Auto®\r\n"
-          },
-          {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Power trunk lid with proximity-activated opening\r\n"
-          },
-          {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Genesis Connected Services\r\n"
-          },
-          {
-            "extTrimId": 1026,
-            "trimGuid": "B31ED1EC-D999-4B92-986D-DBC2126E9C65",
-            "enDescription": "Digital Key"
+            "extTrimId": 1044,
+            "trimGuid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
+            "enDescription": "Surround View Monitor with Blind-Spot View Monitor"
           }
         ],
         "vehiclePricingLegal": {
@@ -8941,18 +8423,18 @@
         }
       },
       "colourSource": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1026&province=AB",
-        "sha256": "2f6f7bc676e3c656c5608a89de63359486233d639df6f446c6cc1ac5495c736a",
+        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1044&province=AB",
+        "sha256": "ea9b1f3d1b76552b4702442fc84827220b1a4bd389989d978c661ac85af060eb",
         "status": 200
       },
-      "expectedHscs": ["G8CS4K2DGA00"],
+      "expectedHscs": ["V6EW5ZE3GM00"],
       "colour": {
-        "hsc": "G8CS4K2DGA00",
+        "hsc": "V6EW5ZE3GM00",
         "exteriorCode": "UYH",
         "exteriorName": "Uyuni White",
         "exteriorPrice": 0,
-        "interiorCode": "ECL",
-        "interiorName": "Ecru Camel",
+        "interiorCode": "N5G",
+        "interiorName": "Obsidian Black Monotone with Magma Orange Stitching",
         "interiorPrice": 0
       },
       "specification": null,
@@ -10037,89 +9519,6 @@
       "specificationGap": null
     },
     {
-      "familyKey": "4AF7A734-70C1-4D83-95D5-AC116A623055",
-      "trim": {
-        "guid": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
-        "extModelId": 209,
-        "extTrimId": 1044,
-        "bodyTypeEn": "SUV",
-        "modelYear": 2027,
-        "modelNameEn": "GV60 Magma",
-        "trimNameEn": "Magma",
-        "msrp": 0,
-        "isEv": true,
-        "isPreOrder": true,
-        "defaultHSC": "V6EW5ZE3GM00",
-        "defaultSapCodeExterior": "8MB",
-        "defaultSapCodeInterior": "N5G",
-        "defaultExteriorPrice": 900,
-        "defaultInteriorPrice": 0,
-        "trimTaxes": [
-          {
-            "trimId": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
-            "provinceCode": "AB",
-            "amount": 100,
-            "name": "ACExiseTax",
-            "type": "AIRCONTAX",
-            "extTrimId": "1044"
-          },
-          {
-            "trimId": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
-            "provinceCode": "AB",
-            "amount": 10,
-            "name": "AMVICFee",
-            "type": "FEE",
-            "extTrimId": "1044"
-          },
-          {
-            "trimId": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "DealerAdminFee",
-            "type": "FEE",
-            "extTrimId": "1044"
-          },
-          {
-            "trimId": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "OMVICFee",
-            "type": "FEE",
-            "extTrimId": "1044"
-          },
-          {
-            "trimId": "B6ADBAEB-6DC2-425E-B21B-D66EF9C2FFF6",
-            "provinceCode": "AB",
-            "amount": 20,
-            "name": "TireLevy",
-            "type": "TIRELEVY",
-            "extTrimId": "1044"
-          }
-        ],
-        "trimKeyFeatures": [],
-        "vehiclePricingLegal": {
-          "legalDescription": "<p>Vehicle price is all-inclusive, premium paint charges may apply and will be disclosed in the colour step of build and order process. Applicable license fees, insurance, registration, and taxes extra</p>"
-        }
-      },
-      "colourSource": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1044&province=AB",
-        "sha256": "ea9b1f3d1b76552b4702442fc84827220b1a4bd389989d978c661ac85af060eb",
-        "status": 200
-      },
-      "expectedHscs": ["V6EW5ZE3GM00"],
-      "colour": {
-        "hsc": "V6EW5ZE3GM00",
-        "exteriorCode": "UYH",
-        "exteriorName": "Uyuni White",
-        "exteriorPrice": 0,
-        "interiorCode": "N5G",
-        "interiorName": "Obsidian Black Monotone with Magma Orange Stitching",
-        "interiorPrice": 0
-      },
-      "specification": null,
-      "specificationGap": "This preorder has no exact Canadian specification-selector identity. No base model, boost headline or zero-price placeholder is substituted."
-    },
-    {
       "familyKey": "EFEEC08A-D1E2-4F4E-834E-C69454C4C145",
       "trim": {
         "guid": "AFF813AF-7EBA-4693-AD9A-4BE93FE6444F",
@@ -10586,145 +9985,6 @@
         ]
       },
       "specificationGap": null
-    },
-    {
-      "familyKey": "D62FD4D8-E967-472A-A40C-CFF8C563B081",
-      "trim": {
-        "guid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-        "extModelId": 208,
-        "extTrimId": 1040,
-        "bodyTypeEn": "SUV",
-        "modelYear": 2026,
-        "modelNameEn": "GV60",
-        "trimNameEn": "Sport",
-        "msrp": 84000,
-        "isEv": true,
-        "isPreOrder": false,
-        "defaultHSC": "V6EW5ZE1GZSP",
-        "defaultSapCodeExterior": "UYH",
-        "defaultSapCodeInterior": "S7M",
-        "defaultExteriorPrice": 0,
-        "defaultInteriorPrice": 0,
-        "trimTaxes": [
-          {
-            "trimId": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "provinceCode": "AB",
-            "amount": 100,
-            "name": "ACExiseTax",
-            "type": "AIRCONTAX",
-            "extTrimId": "1040"
-          },
-          {
-            "trimId": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "provinceCode": "AB",
-            "amount": 10,
-            "name": "AMVICFee",
-            "type": "FEE",
-            "extTrimId": "1040"
-          },
-          {
-            "trimId": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "DealerAdminFee",
-            "type": "FEE",
-            "extTrimId": "1040"
-          },
-          {
-            "trimId": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "provinceCode": "AB",
-            "amount": 0,
-            "name": "OMVICFee",
-            "type": "FEE",
-            "extTrimId": "1040"
-          },
-          {
-            "trimId": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "provinceCode": "AB",
-            "amount": 20,
-            "name": "TireLevy",
-            "type": "TIRELEVY",
-            "extTrimId": "1040"
-          }
-        ],
-        "trimKeyFeatures": [
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "320kW drive motor(Front wheel 160kW / Rear wheel 160kW dual motor AWD system"
-          },
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "Nappa Leather Seating Surfaces"
-          },
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "18-way Power Driver Seat with 4-Way Power Lumbar, Cushion Extension, Power Bolsters, and Relaxation Mode"
-          },
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "12-way Power Front Passenger Seat (w/ 4-Way Lumbar)"
-          },
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "B&O Premium Audio w/17-Speakers w/ Active Noise Cancelling"
-          },
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "Sport-Tuned Electronically Controlled Suspension w/ Road Preview"
-          },
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "Remote Smart Parking Assist (RSPA) 2"
-          },
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "2.0 Forward Collision Avoidance - Assist with Junction Turning (JT), Lane-Change Oncoming (LO), Lane-Change Side (LS), and Evasive Steering Assist (ESA)"
-          },
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "Surround View Monitor with Blind-Spot View Monitor"
-          },
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "Highway Driving Assist II (HDA 2)"
-          },
-          {
-            "extTrimId": 1040,
-            "trimGuid": "FB74E8B0-EADB-4D57-86C3-733BB2151264",
-            "enDescription": "Monoblock Front Brakes 19\" (Black caliper) and Ventilated Rear Brakes 19\" (Black Caliper)"
-          }
-        ],
-        "vehiclePricingLegal": {
-          "legalDescription": "<p>Vehicle price is all-inclusive, premium paint charges may apply and will be disclosed in the colour step of build and order process. Applicable license fees, insurance, registration, and taxes extra</p>"
-        }
-      },
-      "colourSource": {
-        "url": "https://acquisition.genesis.ca/api/genesisbackend/GenesisShowroom/GetTrimColorsJson?language=en&trimExtId=1040&province=AB",
-        "sha256": "7b32ece7d24c657710bc915b991ea77fecbf33c275e88da56d70687970af702b",
-        "status": 200
-      },
-      "expectedHscs": ["V6EW5ZE1GZSP"],
-      "colour": {
-        "hsc": "V6EW5ZE1GZSP",
-        "exteriorCode": "UYH",
-        "exteriorName": "Uyuni White",
-        "exteriorPrice": 0,
-        "interiorCode": "S7M",
-        "interiorName": "Prussian Blue & Sky Blue",
-        "interiorPrice": 0
-      },
-      "specification": null,
-      "specificationGap": "No exact Canadian specification table for this model year/trim was joined. The latest year and its older brochure attachment are not substituted; exact-year factory features are retained where explicit."
     },
     {
       "familyKey": "D25D972D-FBC6-458F-93B0-467DBDA245F0",

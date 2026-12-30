@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-10-22T16:47:06.770Z",
+  "retrievedAt": "2026-12-30T09:02:07.705Z",
   "lineupSources": [
     {
       "url": "https://www.vw.ca/en/configurator.html",
-      "sha256": "5819ab5b6665d7b5e320b2c2edca24c37206d679819b0aa0b66e57d3e89f1c9f"
+      "sha256": "cd898d4e2660ff2d45452b4a2fdbf428a4ce3466289874c375afe3e910fb9f56"
     },
     {
       "url": "https://www.vw.ca/en/models/new-vehicles.html",
-      "sha256": "ee0c52c4e5c9647e2ce0e914b583a337356f7c9ab7902a94543c82b7cd482964"
+      "sha256": "ebb3439a609e2c3bd8f85a69516eeef26a3b90739714e64d1b094b24416a8fb5"
     }
   ],
   "globalSource": {
     "url": "https://www.vw.ca/en.global-config.json",
-    "sha256": "54198ede7a100639117130701d43d4aa014754e0975863efe1ae8d074478e3ff"
+    "sha256": "88f27bbbe7a270d87f0cb421ca3c91fe470121b0ae24d9f6bf0da5bbfc882f64"
   },
   "msrpDefinitionVerified": true,
   "models": [
@@ -36,62 +36,12 @@
       "configureEnabled": true
     },
     {
-      "nodeId": "/2026-golfgti",
-      "name": "Golf GTI",
-      "year": 2026,
-      "expectedKeys": ["30320/34235/2026/2/DA19UZ", "30320/34238/2026/2/DA19UZ$GWOAWOA"],
-      "configureEnabled": true
-    },
-    {
       "nodeId": "/2026-golfr",
       "name": "Golf R",
       "year": 2026,
       "expectedKeys": [
         "30310/34230/2026/2/DA1RPT",
         "30310/34231/2026/2/DA1RPT$MAAUE40$GPS1PS1$GWO1WO1"
-      ],
-      "configureEnabled": true
-    },
-    {
-      "nodeId": "/2026-jetta",
-      "name": "Jetta",
-      "year": 2026,
-      "expectedKeys": [
-        "30908/34300/2026/1/BU52RS",
-        "30908/34300/2026/0/BU53RS",
-        "30908/34300/2026/0/BU54RS"
-      ],
-      "configureEnabled": false
-    },
-    {
-      "nodeId": "/2026-jetta-gli",
-      "name": "Jetta GLI",
-      "year": 2026,
-      "expectedKeys": ["30909/34305/2026/0/BU59V2", "30909/34305/2026/0/BU59VZ"],
-      "configureEnabled": false
-    },
-    {
-      "nodeId": "/2026-taos",
-      "name": "Taos",
-      "year": 2026,
-      "expectedKeys": [
-        "30385/34260/2026/3/CL22SZ",
-        "30385/34260/2026/3/CL22SR",
-        "30385/34260/2026/2/CL23SR",
-        "30385/34260/2026/2/CL26SR",
-        "30385/34260/2026/2/CL24SR"
-      ],
-      "configureEnabled": false
-    },
-    {
-      "nodeId": "/2026-tiguan",
-      "name": "Tiguan",
-      "year": 2026,
-      "expectedKeys": [
-        "31150/34320/2026/2/RM12PJ",
-        "31150/34320/2026/2/RM13PJ",
-        "31150/34320/2026/2/RM1VPJ",
-        "31150/34320/2026/3/RM14QJ"
       ],
       "configureEnabled": true
     },
@@ -103,6 +53,16 @@
         "31691/35340/2027/3/DJ13WJ",
         "31691/35340/2027/3/DJ14WJ",
         "31691/35340/2027/3/DJ15WJ"
+      ],
+      "configureEnabled": true
+    },
+    {
+      "nodeId": "/2027-golfgti",
+      "name": "Golf GTI",
+      "year": 2027,
+      "expectedKeys": [
+        "30320/35235/2027/0/DA1GUZ$MBTSBZ2$GZ35Z35",
+        "30320/35238/2027/0/DA1GUZ$MBTSBZ2$MSIBN6D$GPOGPOG$GZ35Z35"
       ],
       "configureEnabled": true
     },
@@ -132,6 +92,18 @@
         "30385/35260/2027/0/CL24SR"
       ],
       "configureEnabled": true
+    },
+    {
+      "nodeId": "/2027-tiguan",
+      "name": "Tiguan",
+      "year": 2027,
+      "expectedKeys": [
+        "31150/35320/2027/2/RM12PJ",
+        "31150/35320/2027/2/RM13PJ",
+        "31150/35320/2027/2/RM1VPJ",
+        "31150/35320/2027/2/RM14QJ"
+      ],
+      "configureEnabled": true
     }
   ],
   "records": [
@@ -149,14 +121,14 @@
       },
       "trimName": "R 4MOTION",
       "modelName": "Golf R",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": ["Performance"],
       "gearTypes": ["Automatic"],
       "driveType": "All Wheel Drive",
       "allWheelDrive": true,
       "source": {
         "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30310&salesgroupKey=34230&modelFilters=EquipmentLine%3AR+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "40f0ad68a1b8442a6e1d1ec9f67d751aa6ca4c26dd41950f96cce388fb0a12f7"
+        "sha256": "f0ca28dd8f48fb1d04fa9ba95294a209b3f92de081f066929653bad15e8542a5"
       },
       "factory": {
         "carlineName": "Golf R",
@@ -398,6 +370,7 @@
           { "type": "EnginePower2", "text": "328" },
           { "type": "Gear", "text": "7" },
           { "type": "Transmission", "text": "Automatic" },
+          { "type": "FuelType", "text": "Gas" },
           { "type": "EquipmentLine", "text": "R 4MOTION" }
         ]
       }
@@ -416,14 +389,14 @@
       },
       "trimName": "R Black Edition 4MOTION",
       "modelName": "Golf R",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": [],
       "gearTypes": ["Automatic"],
       "driveType": "All Wheel Drive",
       "allWheelDrive": true,
       "source": {
         "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30310&salesgroupKey=34231&modelFilters=EquipmentLine%3AR+Black+Edition+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "71aa66b28e7368b10d436ae3a7955802b6fa2d17e4fa41dc7abd0508afc2e1ed"
+        "sha256": "4849ce0a9a69a96582af692abf9f341ceaffe34484c0b4f7a40137ae75265606"
       },
       "factory": {
         "carlineName": "Golf R",
@@ -665,44 +638,44 @@
           { "type": "EnginePower2", "text": "328" },
           { "type": "Gear", "text": "7" },
           { "type": "Transmission", "text": "Automatic" },
+          { "type": "FuelType", "text": "Gas" },
           { "type": "EquipmentLine", "text": "R Black Edition 4MOTION" }
         ]
       }
     },
     {
-      "modelNode": "/2026-golfgti",
-      "trimNode": "/2026-golfgti/standard-trims/gti",
+      "modelNode": "/2027-golfgti",
+      "trimNode": "/2027-golfgti/2027-standard-trim/2027-golf-gti",
       "category": "private",
       "key": {
         "carlineId": "30320",
-        "salesgroupId": "34235",
+        "salesgroupId": "35235",
         "trimId": "GTI",
-        "modelId": "DA19UZ",
-        "modelYear": "2026",
-        "modelVersion": "2"
+        "modelId": "DA1GUZ$MBTSBZ2$GZ35Z35",
+        "modelYear": "2027",
+        "modelVersion": "0"
       },
       "trimName": "GTI",
       "modelName": "Golf GTI",
-      "engineTypes": [],
-      "bodyTypes": ["Performance"],
+      "engineTypes": ["Gas"],
+      "bodyTypes": [],
       "gearTypes": ["Automatic"],
       "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
       "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30320&salesgroupKey=34235&modelFilters=EquipmentLine%3AGTI&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "1296f88976cae7af46a793ee16d5fae5272a3360216dd7e6a0c6e139efd604dc"
+        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30320&salesgroupKey=35235&modelFilters=EquipmentLine%3AGTI&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
+        "sha256": "6b535bdaeeec8fad4817561589377d37b5a0987831c3d7bf38ee9f63eecc3f1d"
       },
       "factory": {
         "carlineName": "Golf GTI",
         "carlineRef": "30320",
-        "salesgroupRef": "34235",
+        "salesgroupRef": "35235",
         "equipmentLine": "GTI",
-        "code": "DA19UZ",
-        "year": "2026",
-        "version": "2",
+        "code": "DA1GUZ$MBTSBZ2$GZ35Z35",
+        "year": "2027",
+        "version": "0",
         "name": "GTI 2.0 TSI 241 hp 7-Speed Automatic ",
         "longName": "GTI 2.0 TSI 241 hp 7-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 37295, "type": "price", "vatIncluded": false }],
+        "prices": [{ "currency": "CAD", "price": 37795, "type": "price", "vatIncluded": false }],
         "technicalData": [
           {
             "name": "ENGINE",
@@ -932,44 +905,44 @@
           { "type": "EnginePower2", "text": "241" },
           { "type": "Gear", "text": "7" },
           { "type": "Transmission", "text": "Automatic" },
+          { "type": "FuelType", "text": "Gas" },
           { "type": "EquipmentLine", "text": "GTI" }
         ]
       }
     },
     {
-      "modelNode": "/2026-golfgti",
-      "trimNode": "/2026-golfgti/premium-trims/autobahn",
+      "modelNode": "/2027-golfgti",
+      "trimNode": "/2027-golfgti/2027-premium-trim/2027-golf-gti-autobahn",
       "category": "private",
       "key": {
         "carlineId": "30320",
-        "salesgroupId": "34238",
+        "salesgroupId": "35238",
         "trimId": "GTI Autobahn",
-        "modelId": "DA19UZ$GWOAWOA",
-        "modelYear": "2026",
-        "modelVersion": "2"
+        "modelId": "DA1GUZ$MBTSBZ2$MSIBN6D$GPOGPOG$GZ35Z35",
+        "modelYear": "2027",
+        "modelVersion": "0"
       },
       "trimName": "GTI Autobahn",
       "modelName": "Golf GTI",
-      "engineTypes": [],
-      "bodyTypes": ["Performance"],
+      "engineTypes": ["Gas"],
+      "bodyTypes": [],
       "gearTypes": ["Automatic"],
       "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
       "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30320&salesgroupKey=34238&modelFilters=EquipmentLine%3AGTI+Autobahn&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "2ce801a53402375c5f5c682d03036366c2a7cd9aff738b4db36d8ab78eb2c0f4"
+        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30320&salesgroupKey=35238&modelFilters=EquipmentLine%3AGTI+Autobahn&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
+        "sha256": "6f187d5d9d450ffa738878a74b255fb4e6598a723db779cae1891ed1e67f5a2c"
       },
       "factory": {
         "carlineName": "Golf GTI",
         "carlineRef": "30320",
-        "salesgroupRef": "34238",
+        "salesgroupRef": "35238",
         "equipmentLine": "GTI Autobahn",
-        "code": "DA19UZ$GWOAWOA",
-        "year": "2026",
-        "version": "2",
+        "code": "DA1GUZ$MBTSBZ2$MSIBN6D$GPOGPOG$GZ35Z35",
+        "year": "2027",
+        "version": "0",
         "name": "GTI Autobahn 2.0 TSI 241 hp 7-Speed Automatic ",
         "longName": "GTI Autobahn 2.0 TSI 241 hp 7-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 41295, "type": "price", "vatIncluded": false }],
+        "prices": [{ "currency": "CAD", "price": 41795, "type": "price", "vatIncluded": false }],
         "technicalData": [
           {
             "name": "ENGINE",
@@ -1199,1342 +1172,8 @@
           { "type": "EnginePower2", "text": "241" },
           { "type": "Gear", "text": "7" },
           { "type": "Transmission", "text": "Automatic" },
+          { "type": "FuelType", "text": "Gas" },
           { "type": "EquipmentLine", "text": "GTI Autobahn" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-taos",
-      "trimNode": "/2026-taos/standard-trims/comfortline",
-      "category": "private",
-      "key": {
-        "carlineId": "30385",
-        "salesgroupId": "34260",
-        "trimId": "Comfortline 4MOTION",
-        "modelId": "CL23SR",
-        "modelYear": "2026",
-        "modelVersion": "2"
-      },
-      "trimName": "Comfortline 4MOTION",
-      "modelName": "Taos",
-      "engineTypes": [],
-      "bodyTypes": ["SUV"],
-      "gearTypes": ["Automatic"],
-      "driveType": "All Wheel Drive",
-      "allWheelDrive": true,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30385&salesgroupKey=34260&modelFilters=EquipmentLine%3AComfortline+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "528aa5be80efb176478a45c84cf65c882be42661f95cd3122abc35bf341020c5"
-      },
-      "factory": {
-        "carlineName": "Taos",
-        "carlineRef": "30385",
-        "salesgroupRef": "34260",
-        "equipmentLine": "Comfortline 4MOTION",
-        "code": "CL23SR",
-        "year": "2026",
-        "version": "2",
-        "name": "Comfortline 4MOTION 1.5 TSI 174 hp 8-Speed Automatic ",
-        "longName": "Comfortline 4MOTION 1.5 TSI 174 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 36195, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "174 hp @ 5500 - 6000 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "174 hp @ 5500 - 6000 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "9.4 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "9.4" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "7.2 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "7.2"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "8.4 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "8.4"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 1st row",
-                "value": "1705 l",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA CARGO VOLUME 1ST ROW",
-                    "name": "TE3.CA CARGO VOLUME 1ST ROW",
-                    "string_value": "1705"
-                  }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 2nd row",
-                "value": "705 l",
-                "raw_values": [
-                  {
-                    "id": "0110_00011",
-                    "name": "Cargo Volume behind 2nd row",
-                    "number_value": 705.0883,
-                    "unit": "l"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "1,033 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 1033,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "1,003 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 1003,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,019 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1019,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "1,011 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 1011,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "986 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 986,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "963 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 963,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,467 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4467,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,841 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1841,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,097 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2097,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,654 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1654,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "all-wheel drive", "gearType": "automatic gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "1.5 TSI" },
-          { "type": "EnginePower2", "text": "174" },
-          { "type": "Gear", "text": "8" },
-          { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Comfortline 4MOTION" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-taos",
-      "trimNode": "/2026-taos/premium-trim/highline",
-      "category": "private",
-      "key": {
-        "carlineId": "30385",
-        "salesgroupId": "34260",
-        "trimId": "Highline 4MOTION",
-        "modelId": "CL24SR",
-        "modelYear": "2026",
-        "modelVersion": "2"
-      },
-      "trimName": "Highline 4MOTION",
-      "modelName": "Taos",
-      "engineTypes": [],
-      "bodyTypes": ["SUV"],
-      "gearTypes": ["Automatic"],
-      "driveType": "All Wheel Drive",
-      "allWheelDrive": true,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30385&salesgroupKey=34260&modelFilters=EquipmentLine%3AHighline+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "cd9a202f702c8cc8310a9cf0b172c0204a40239707e1b34ff2eeaaa719d28396"
-      },
-      "factory": {
-        "carlineName": "Taos",
-        "carlineRef": "30385",
-        "salesgroupRef": "34260",
-        "equipmentLine": "Highline 4MOTION",
-        "code": "CL24SR",
-        "year": "2026",
-        "version": "2",
-        "name": "Highline 4MOTION 1.5 TSI 174 hp 8-Speed Automatic ",
-        "longName": "Highline 4MOTION 1.5 TSI 174 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 39895, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "174 hp @ 5500 - 6000 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "174 hp @ 5500 - 6000 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "9.4 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "9.4" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "7.2 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "7.2"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "8.4 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "8.4"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 1st row",
-                "value": "1705 l",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA CARGO VOLUME 1ST ROW",
-                    "name": "TE3.CA CARGO VOLUME 1ST ROW",
-                    "string_value": "1705"
-                  }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 2nd row",
-                "value": "705 l",
-                "raw_values": [
-                  {
-                    "id": "0110_00011",
-                    "name": "Cargo Volume behind 2nd row",
-                    "number_value": 705.0883,
-                    "unit": "l"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "1,033 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 1033,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "1,003 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 1003,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,019 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1019,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "1,011 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 1011,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "986 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 986,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "963 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 963,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,467 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4467,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,841 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1841,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,097 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2097,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,654 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1654,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "all-wheel drive", "gearType": "automatic gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "1.5 TSI" },
-          { "type": "EnginePower2", "text": "174" },
-          { "type": "Gear", "text": "8" },
-          { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Highline 4MOTION" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-taos",
-      "trimNode": "/2026-taos/special-edition/black-edition",
-      "category": "private",
-      "key": {
-        "carlineId": "30385",
-        "salesgroupId": "34260",
-        "trimId": "Comfortline Black Edition 4MOTION",
-        "modelId": "CL26SR",
-        "modelYear": "2026",
-        "modelVersion": "2"
-      },
-      "trimName": "Comfortline Black Edition 4MOTION",
-      "modelName": "Taos",
-      "engineTypes": [],
-      "bodyTypes": ["SUV"],
-      "gearTypes": ["Automatic"],
-      "driveType": "All Wheel Drive",
-      "allWheelDrive": true,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30385&salesgroupKey=34260&modelFilters=EquipmentLine%3AComfortline+Black+Edition+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "1386c9358b1cd6b8e508a7290552259d6ef5e759b81a1c58a75672fee07c3af1"
-      },
-      "factory": {
-        "carlineName": "Taos",
-        "carlineRef": "30385",
-        "salesgroupRef": "34260",
-        "equipmentLine": "Comfortline Black Edition 4MOTION",
-        "code": "CL26SR",
-        "year": "2026",
-        "version": "2",
-        "name": "Comfortline Black Edition 4MOTION 1.5 TSI 174 hp 8-Speed Automatic ",
-        "longName": "Comfortline Black Edition 4MOTION 1.5 TSI 174 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 37895, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "174 hp @ 5500 - 6000 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "174 hp @ 5500 - 6000 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "9.4 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "9.4" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "7.2 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "7.2"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "8.4 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "8.4"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 1st row",
-                "value": "1705 l",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA CARGO VOLUME 1ST ROW",
-                    "name": "TE3.CA CARGO VOLUME 1ST ROW",
-                    "string_value": "1705"
-                  }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 2nd row",
-                "value": "705 l",
-                "raw_values": [
-                  {
-                    "id": "0110_00011",
-                    "name": "Cargo Volume behind 2nd row",
-                    "number_value": 705.0883,
-                    "unit": "l"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "1,033 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 1033,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "1,003 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 1003,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,019 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1019,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "1,011 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 1011,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "986 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 986,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "963 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 963,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,467 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4467,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,841 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1841,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,097 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2097,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,654 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1654,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "all-wheel drive", "gearType": "automatic gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "1.5 TSI" },
-          { "type": "EnginePower2", "text": "174" },
-          { "type": "Gear", "text": "8" },
-          { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Comfortline Black Edition 4MOTION" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-taos",
-      "trimNode": "/2026-taos/standard-trims/trendline-4motion",
-      "category": "private",
-      "key": {
-        "carlineId": "30385",
-        "salesgroupId": "34260",
-        "trimId": "Trendline 4MOTION",
-        "modelId": "CL22SR",
-        "modelYear": "2026",
-        "modelVersion": "3"
-      },
-      "trimName": "Trendline 4MOTION",
-      "modelName": "Taos",
-      "engineTypes": [],
-      "bodyTypes": ["SUV"],
-      "gearTypes": ["Automatic"],
-      "driveType": "All Wheel Drive",
-      "allWheelDrive": true,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30385&salesgroupKey=34260&modelFilters=EquipmentLine%3ATrendline+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "977d2c5de4f469c0889ef83b7fb42b63a3b65d3666941258a0f82467e612308d"
-      },
-      "factory": {
-        "carlineName": "Taos",
-        "carlineRef": "30385",
-        "salesgroupRef": "34260",
-        "equipmentLine": "Trendline 4MOTION",
-        "code": "CL22SR",
-        "year": "2026",
-        "version": "3",
-        "name": "Trendline 4MOTION 1.5 TSI 174 hp 8-Speed Automatic ",
-        "longName": "Trendline 4MOTION 1.5 TSI 174 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 32595, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "174 hp @ 5500 - 6000 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "174 hp @ 5500 - 6000 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "9.4 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "9.4" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "7.2 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "7.2"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "8.4 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "8.4"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 1st row",
-                "value": "1705 l",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA CARGO VOLUME 1ST ROW",
-                    "name": "TE3.CA CARGO VOLUME 1ST ROW",
-                    "string_value": "1705"
-                  }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 2nd row",
-                "value": "705 l",
-                "raw_values": [
-                  {
-                    "id": "0110_00011",
-                    "name": "Cargo Volume behind 2nd row",
-                    "number_value": 705.0883,
-                    "unit": "l"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "1,033 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 1033,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "1,003 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 1003,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,019 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1019,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "1,011 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 1011,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "986 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 986,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "963 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 963,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,467 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4467,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,841 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1841,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,097 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2097,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,654 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1654,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "all-wheel drive", "gearType": "automatic gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "1.5 TSI" },
-          { "type": "EnginePower2", "text": "174" },
-          { "type": "Gear", "text": "8" },
-          { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Trendline 4MOTION" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-taos",
-      "trimNode": "/2026-taos/standard-trims/trendline",
-      "category": "private",
-      "key": {
-        "carlineId": "30385",
-        "salesgroupId": "34260",
-        "trimId": "Trendline",
-        "modelId": "CL22SZ",
-        "modelYear": "2026",
-        "modelVersion": "3"
-      },
-      "trimName": "Trendline",
-      "modelName": "Taos",
-      "engineTypes": [],
-      "bodyTypes": ["SUV"],
-      "gearTypes": ["Automatic"],
-      "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30385&salesgroupKey=34260&modelFilters=EquipmentLine%3ATrendline&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "a873ac1d343f05f3215227a78bfed6b291c289b78f5a2d996ec2615fd16b3a24"
-      },
-      "factory": {
-        "carlineName": "Taos",
-        "carlineRef": "30385",
-        "salesgroupRef": "34260",
-        "equipmentLine": "Trendline",
-        "code": "CL22SZ",
-        "year": "2026",
-        "version": "3",
-        "name": "Trendline 1.5 TSI 174 hp 8-Speed Automatic ",
-        "longName": "Trendline 1.5 TSI 174 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 30595, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "174 hp @ 5500 - 6000 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "174 hp @ 5500 - 6000 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "8.3 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "8.3" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "6.5 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "6.5"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "7.4 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "7.4"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 1st row",
-                "value": "1866 l",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA CARGO VOLUME 1ST ROW",
-                    "name": "TE3.CA CARGO VOLUME 1ST ROW",
-                    "string_value": "1866"
-                  }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 2nd row",
-                "value": "790 l",
-                "raw_values": [
-                  {
-                    "id": "0110_00011",
-                    "name": "Cargo Volume behind 2nd row",
-                    "number_value": 790.0387,
-                    "unit": "l"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "1,033 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 1033,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "1,003 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 1003,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,019 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1019,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "1,011 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 1011,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "986 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 986,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "963 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 963,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,467 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4467,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,841 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1841,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,097 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2097,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,638 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1638,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "front-wheel drive", "gearType": "automatic gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "1.5 TSI" },
-          { "type": "EnginePower2", "text": "174" },
-          { "type": "Gear", "text": "8" },
-          { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Trendline" }
         ]
       }
     },
@@ -2552,14 +1191,14 @@
       },
       "trimName": "Highline 4MOTION",
       "modelName": "Taos",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": ["SUV"],
       "gearTypes": ["Automatic"],
       "driveType": "All Wheel Drive",
       "allWheelDrive": true,
       "source": {
         "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30385&salesgroupKey=35260&modelFilters=EquipmentLine%3AHighline+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "6969f8781713d44801297edfe9236ddf6f74c7d157bdc75a0ddfe2f9016478db"
+        "sha256": "61eee84fa6a05c3b28b59e3e35b90b2144cb463ef9a1cfda7f3073689348650a"
       },
       "factory": {
         "carlineName": "Taos",
@@ -2801,6 +1440,7 @@
           { "type": "EnginePower2", "text": "174" },
           { "type": "Gear", "text": "8" },
           { "type": "Transmission", "text": "Automatic" },
+          { "type": "FuelType", "text": "Gas" },
           { "type": "EquipmentLine", "text": "Highline 4MOTION" }
         ]
       }
@@ -2819,14 +1459,14 @@
       },
       "trimName": "Comfortline Black Edition 4MOTION",
       "modelName": "Taos",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": ["SUV"],
       "gearTypes": ["Automatic"],
       "driveType": "All Wheel Drive",
       "allWheelDrive": true,
       "source": {
         "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30385&salesgroupKey=35260&modelFilters=EquipmentLine%3AComfortline+Black+Edition+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "a219c41b4c212d32eed1eab8753145d4530a8dddacc9549d278a8098cbc2afd5"
+        "sha256": "baa9eadf21ef8604b08aa578f367293699218ef456c5c883fcb6e0791c631038"
       },
       "factory": {
         "carlineName": "Taos",
@@ -3068,7 +1708,8 @@
           { "type": "EnginePower2", "text": "174" },
           { "type": "Gear", "text": "8" },
           { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Comfortline Black Edition 4MOTION" }
+          { "type": "EquipmentLine", "text": "Comfortline Black Edition 4MOTION" },
+          { "type": "FuelType", "text": "Gas" }
         ]
       }
     },
@@ -3086,14 +1727,14 @@
       },
       "trimName": "Trendline 4MOTION",
       "modelName": "Taos",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": ["SUV"],
       "gearTypes": ["Automatic"],
       "driveType": "All Wheel Drive",
       "allWheelDrive": true,
       "source": {
         "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30385&salesgroupKey=35260&modelFilters=EquipmentLine%3ATrendline+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "669ae439aa3d6b3839710d1f30425ae6c2365e4c264b579e40b009c2bda0967c"
+        "sha256": "f1e430d66bc5749ab109dddfa03d8505451a333994aa929abc18a689522e4e98"
       },
       "factory": {
         "carlineName": "Taos",
@@ -3335,6 +1976,7 @@
           { "type": "EnginePower2", "text": "174" },
           { "type": "Gear", "text": "8" },
           { "type": "Transmission", "text": "Automatic" },
+          { "type": "FuelType", "text": "Gas" },
           { "type": "EquipmentLine", "text": "Trendline 4MOTION" }
         ]
       }
@@ -3353,14 +1995,13 @@
       },
       "trimName": "Trendline",
       "modelName": "Taos",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": ["SUV"],
       "gearTypes": ["Automatic"],
       "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
       "source": {
         "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30385&salesgroupKey=35260&modelFilters=EquipmentLine%3ATrendline&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "6a2121b87a26421b73b634221889fe58bc9a10d685cf1e6c671ac2bb7eec11e2"
+        "sha256": "3d29b566cebc642031953aed3f137abf0f7eb6d0e18d81667fc7dd47b361bb6c"
       },
       "factory": {
         "carlineName": "Taos",
@@ -3602,6 +2243,7 @@
           { "type": "EnginePower2", "text": "174" },
           { "type": "Gear", "text": "8" },
           { "type": "Transmission", "text": "Automatic" },
+          { "type": "FuelType", "text": "Gas" },
           { "type": "EquipmentLine", "text": "Trendline" }
         ]
       }
@@ -3620,14 +2262,14 @@
       },
       "trimName": "Comfortline 4MOTION",
       "modelName": "Taos",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": ["SUV"],
       "gearTypes": ["Automatic"],
       "driveType": "All Wheel Drive",
       "allWheelDrive": true,
       "source": {
         "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30385&salesgroupKey=35260&modelFilters=EquipmentLine%3AComfortline+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "79eaa1c210f67eeba63dc1c1e4ec7e8937f6be7082e6a9757d2e9fadc69aa825"
+        "sha256": "199c128e85a5848e3df307ec961a9630c51775966ebf655699e9ec4fd769a7d4"
       },
       "factory": {
         "carlineName": "Taos",
@@ -3869,796 +2511,8 @@
           { "type": "EnginePower2", "text": "174" },
           { "type": "Gear", "text": "8" },
           { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Comfortline 4MOTION" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-jetta",
-      "trimNode": "/2026-jetta/standard-trims/comfortline",
-      "category": "private",
-      "key": {
-        "carlineId": "30908",
-        "salesgroupId": "34300",
-        "trimId": "Comfortline",
-        "modelId": "BU53RS",
-        "modelYear": "2026",
-        "modelVersion": "0"
-      },
-      "trimName": "Comfortline",
-      "modelName": "Jetta",
-      "engineTypes": [],
-      "bodyTypes": ["Sedans"],
-      "gearTypes": ["Automatic"],
-      "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30908&salesgroupKey=34300&modelFilters=EquipmentLine%3AComfortline&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "8b818c86f277894095b0c10fe5ec786af491bb9d9871c30a348a47139645cb36"
-      },
-      "factory": {
-        "carlineName": "Jetta",
-        "carlineRef": "30908",
-        "salesgroupRef": "34300",
-        "equipmentLine": "Comfortline",
-        "code": "BU53RS",
-        "year": "2026",
-        "version": "0",
-        "name": "Comfortline 1.5 TSI 158 hp 8-Speed Automatic ",
-        "longName": "Comfortline 1.5 TSI 158 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 29495, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "158 hp @ 5500 - 5500 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "158 hp @ 5500 - 5500 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "8.2 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "8.2" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "5.9 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "5.9"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "7.2 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "7.2"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 1st row",
-                "value": " l",
-                "raw_values": [
-                  { "id": "TE3.CA CARGO VOLUME 1ST ROW", "name": "TE3.CA CARGO VOLUME 1ST ROW" }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 2nd row",
-                "value": "399 l",
-                "raw_values": [
-                  {
-                    "id": "0110_00011",
-                    "name": "Cargo Volume behind 2nd row",
-                    "number_value": 399.26688,
-                    "unit": "l"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "979 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 979,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "962 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 962,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,045 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1045,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "945 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 945,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "945 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 945,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "949 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 949,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,738 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4738,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,799 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1799,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,037 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2037,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,465 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1465,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "front-wheel drive", "gearType": "automatic gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "1.5 TSI" },
-          { "type": "EnginePower2", "text": "158" },
-          { "type": "Gear", "text": "8" },
-          { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Comfortline" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-jetta",
-      "trimNode": "/2026-jetta/premium-trim/highline",
-      "category": "private",
-      "key": {
-        "carlineId": "30908",
-        "salesgroupId": "34300",
-        "trimId": "Highline",
-        "modelId": "BU54RS",
-        "modelYear": "2026",
-        "modelVersion": "0"
-      },
-      "trimName": "Highline",
-      "modelName": "Jetta",
-      "engineTypes": [],
-      "bodyTypes": ["Sedans"],
-      "gearTypes": ["Automatic"],
-      "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30908&salesgroupKey=34300&modelFilters=EquipmentLine%3AHighline&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "e2fa60cce0b77713aea784261d8e1126c5f90a2c0a1812ee608312a06ccfee69"
-      },
-      "factory": {
-        "carlineName": "Jetta",
-        "carlineRef": "30908",
-        "salesgroupRef": "34300",
-        "equipmentLine": "Highline",
-        "code": "BU54RS",
-        "year": "2026",
-        "version": "0",
-        "name": "Highline 1.5 TSI 158 hp 8-Speed Automatic ",
-        "longName": "Highline 1.5 TSI 158 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 33595, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "158 hp @ 5500 - 5500 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "158 hp @ 5500 - 5500 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "8.2 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "8.2" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "5.9 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "5.9"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "7.2 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "7.2"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 1st row",
-                "value": " l",
-                "raw_values": [
-                  { "id": "TE3.CA CARGO VOLUME 1ST ROW", "name": "TE3.CA CARGO VOLUME 1ST ROW" }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 2nd row",
-                "value": "399 l",
-                "raw_values": [
-                  {
-                    "id": "0110_00011",
-                    "name": "Cargo Volume behind 2nd row",
-                    "number_value": 399.26688,
-                    "unit": "l"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "979 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 979,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "962 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 962,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,045 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1045,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "945 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 945,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "945 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 945,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "949 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 949,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,738 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4738,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,799 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1799,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,037 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2037,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,465 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1465,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "front-wheel drive", "gearType": "automatic gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "1.5 TSI" },
-          { "type": "EnginePower2", "text": "158" },
-          { "type": "Gear", "text": "8" },
-          { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Highline" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-jetta",
-      "trimNode": "/2026-jetta/standard-trims/trendline",
-      "category": "private",
-      "key": {
-        "carlineId": "30908",
-        "salesgroupId": "34300",
-        "trimId": "Trendline",
-        "modelId": "BU52RS",
-        "modelYear": "2026",
-        "modelVersion": "1"
-      },
-      "trimName": "Trendline",
-      "modelName": "Jetta",
-      "engineTypes": [],
-      "bodyTypes": ["Sedans"],
-      "gearTypes": ["Automatic"],
-      "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30908&salesgroupKey=34300&modelFilters=EquipmentLine%3ATrendline&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "53acccb452a47d0e8574d09ed2066e3cb35d7cdb421410d0b4a047f0775e2471"
-      },
-      "factory": {
-        "carlineName": "Jetta",
-        "carlineRef": "30908",
-        "salesgroupRef": "34300",
-        "equipmentLine": "Trendline",
-        "code": "BU52RS",
-        "year": "2026",
-        "version": "1",
-        "name": "Trendline 1.5 TSI 158 hp 8-Speed Automatic ",
-        "longName": "Trendline 1.5 TSI 158 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 27495, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "158 hp @ 5500 - 5500 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "158 hp @ 5500 - 5500 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "8.2 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "8.2" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "5.9 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "5.9"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "7.2 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "7.2"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 1st row",
-                "value": " l",
-                "raw_values": [
-                  { "id": "TE3.CA CARGO VOLUME 1ST ROW", "name": "TE3.CA CARGO VOLUME 1ST ROW" }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 2nd row",
-                "value": "399 l",
-                "raw_values": [
-                  {
-                    "id": "0110_00011",
-                    "name": "Cargo Volume behind 2nd row",
-                    "number_value": 399.26688,
-                    "unit": "l"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "979 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 979,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "962 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 962,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,045 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1045,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "945 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 945,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "945 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 945,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "949 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 949,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,738 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4738,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,799 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1799,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,037 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2037,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,465 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1465,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "front-wheel drive", "gearType": "automatic gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "1.5 TSI" },
-          { "type": "EnginePower2", "text": "158" },
-          { "type": "Gear", "text": "8" },
-          { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Trendline" }
+          { "type": "EquipmentLine", "text": "Comfortline 4MOTION" },
+          { "type": "FuelType", "text": "Gas" }
         ]
       }
     },
@@ -4676,14 +2530,13 @@
       },
       "trimName": "Comfortline",
       "modelName": "Jetta",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": [],
       "gearTypes": ["Automatic"],
       "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
       "source": {
         "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30908&salesgroupKey=35300&modelFilters=EquipmentLine%3AComfortline&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "3f5240943221a85824dc8cb42a40256f518a49373143c28ddc4e8642e68fd005"
+        "sha256": "ae7a6a3da2fcdba97c0a0191b36af645b36aeb89d7d0bcf19890ac0e80553762"
       },
       "factory": {
         "carlineName": "Jetta",
@@ -4921,533 +2774,8 @@
           { "type": "EnginePower2", "text": "158" },
           { "type": "Gear", "text": "8" },
           { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Comfortline" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-jetta-gli",
-      "trimNode": "/2026-jetta-gli/standard-trim/gli",
-      "category": "private",
-      "key": {
-        "carlineId": "30909",
-        "salesgroupId": "34305",
-        "trimId": "GLI",
-        "modelId": "BU59V2",
-        "modelYear": "2026",
-        "modelVersion": "0"
-      },
-      "trimName": "GLI",
-      "modelName": "Jetta GLI",
-      "engineTypes": [],
-      "bodyTypes": ["Performance"],
-      "gearTypes": ["Manual"],
-      "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30909&salesgroupKey=34305&modelFilters=EquipmentLine%3AGLI&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "35a510cdab34e01e9d627eb8a074b9ba070bb71485273d74d99d425e1fac214b"
-      },
-      "factory": {
-        "carlineName": "Jetta GLI",
-        "carlineRef": "30909",
-        "salesgroupRef": "34305",
-        "equipmentLine": "GLI",
-        "code": "BU59V2",
-        "year": "2026",
-        "version": "0",
-        "name": "GLI 2.0 TSI 228 hp 6-Speed Manual ",
-        "longName": "GLI 2.0 TSI 228 hp 6-Speed Manual ",
-        "prices": [{ "currency": "CAD", "price": 35395, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "228 hp @ 5000 - 6700 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "228 hp @ 5000 - 6700 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "9.1 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "9.1" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "6.5 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "6.5"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "8.1 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "8.1"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 1st row",
-                "value": " l",
-                "raw_values": [
-                  { "id": "TE3.CA CARGO VOLUME 1ST ROW", "name": "TE3.CA CARGO VOLUME 1ST ROW" }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 2nd row",
-                "value": "399 l",
-                "raw_values": [
-                  {
-                    "id": "0110_00011",
-                    "name": "Cargo Volume behind 2nd row",
-                    "number_value": 399.26688,
-                    "unit": "l"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "979 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 979,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "962 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 962,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,045 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1045,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "945 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 945,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "945 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 945,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "949 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 949,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,747 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4747,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,799 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1799,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,037 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2037,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,455 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1455,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "front-wheel drive", "gearType": "manual gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "2.0 TSI" },
-          { "type": "EnginePower2", "text": "228" },
-          { "type": "Gear", "text": "6" },
-          { "type": "EquipmentLine", "text": "GLI" },
-          { "type": "Transmission", "text": "Manual" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-jetta-gli",
-      "trimNode": "/2026-jetta-gli/standard-trim/gli",
-      "category": "private",
-      "key": {
-        "carlineId": "30909",
-        "salesgroupId": "34305",
-        "trimId": "GLI",
-        "modelId": "BU59VZ",
-        "modelYear": "2026",
-        "modelVersion": "0"
-      },
-      "trimName": "GLI",
-      "modelName": "Jetta GLI",
-      "engineTypes": [],
-      "bodyTypes": ["Performance"],
-      "gearTypes": ["Automatic"],
-      "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30909&salesgroupKey=34305&modelFilters=EquipmentLine%3AGLI&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "35a510cdab34e01e9d627eb8a074b9ba070bb71485273d74d99d425e1fac214b"
-      },
-      "factory": {
-        "carlineName": "Jetta GLI",
-        "carlineRef": "30909",
-        "salesgroupRef": "34305",
-        "equipmentLine": "GLI",
-        "code": "BU59VZ",
-        "year": "2026",
-        "version": "0",
-        "name": "GLI 2.0 TSI 228 hp 7-Speed Automatic ",
-        "longName": "GLI 2.0 TSI 228 hp 7-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 35395, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "228 hp @ 5000 - 6700 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "228 hp @ 5000 - 6700 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "9.5 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "9.5" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "6.7 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "6.7"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "8.2 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "8.2"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 1st row",
-                "value": " l",
-                "raw_values": [
-                  { "id": "TE3.CA CARGO VOLUME 1ST ROW", "name": "TE3.CA CARGO VOLUME 1ST ROW" }
-                ]
-              },
-              {
-                "description": "Cargo Volume behind 2nd row",
-                "value": "399 l",
-                "raw_values": [
-                  {
-                    "id": "0110_00011",
-                    "name": "Cargo Volume behind 2nd row",
-                    "number_value": 399.26688,
-                    "unit": "l"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "979 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 979,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "962 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 962,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,045 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1045,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "945 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 945,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "945 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 945,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "949 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 949,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,747 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4747,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,799 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1799,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,037 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2037,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,455 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1455,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "front-wheel drive", "gearType": "automatic gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "2.0 TSI" },
-          { "type": "EnginePower2", "text": "228" },
-          { "type": "Gear", "text": "7" },
-          { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "GLI" }
+          { "type": "EquipmentLine", "text": "Comfortline" },
+          { "type": "FuelType", "text": "Gas" }
         ]
       }
     },
@@ -5465,14 +2793,13 @@
       },
       "trimName": "GLI",
       "modelName": "Jetta GLI",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": ["Performance"],
       "gearTypes": ["Automatic"],
       "driveType": "Font Wheel Drive",
-      "allWheelDrive": false,
       "source": {
         "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=30909&salesgroupKey=35305&modelFilters=EquipmentLine%3AGLI&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "29b3079e5eb47cbb12e329bc4c3017f4ee3326f5de9f98b570ca21d52dae8919"
+        "sha256": "37adebcb7713e00a9fbd22adebbd34d91d4a6c0fe3e3736e1cb3240449b6e8b1"
       },
       "factory": {
         "carlineName": "Jetta GLI",
@@ -5710,44 +3037,45 @@
           { "type": "EnginePower2", "text": "228" },
           { "type": "Gear", "text": "7" },
           { "type": "Transmission", "text": "Automatic" },
+          { "type": "FuelType", "text": "Gas" },
           { "type": "EquipmentLine", "text": "GLI" }
         ]
       }
     },
     {
-      "modelNode": "/2026-tiguan",
-      "trimNode": "/2026-tiguan/standard-trims/trendline-4motion",
+      "modelNode": "/2027-tiguan",
+      "trimNode": "/2027-tiguan/2027-standard-trims/trendline-4motion",
       "category": "private",
       "key": {
         "carlineId": "31150",
-        "salesgroupId": "34320",
+        "salesgroupId": "35320",
         "trimId": "Trendline 4MOTION",
         "modelId": "RM12PJ",
-        "modelYear": "2026",
+        "modelYear": "2027",
         "modelVersion": "2"
       },
       "trimName": "Trendline 4MOTION",
       "modelName": "Tiguan",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": ["SUV"],
       "gearTypes": ["Automatic"],
       "driveType": "All Wheel Drive",
       "allWheelDrive": true,
       "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=31150&salesgroupKey=34320&modelFilters=EquipmentLine%3ATrendline+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "8945de800d6a7d171a7b88a2ae0bc0253154742030c1242bb977afcc9deb9954"
+        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=31150&salesgroupKey=35320&modelFilters=EquipmentLine%3ATrendline+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
+        "sha256": "a228c02c5f036144ab06d0680b07f3b4db6f7932af3e04089785054bbcddad12"
       },
       "factory": {
         "carlineName": "Tiguan",
         "carlineRef": "31150",
-        "salesgroupRef": "34320",
+        "salesgroupRef": "35320",
         "equipmentLine": "Trendline 4MOTION",
         "code": "RM12PJ",
-        "year": "2026",
+        "year": "2027",
         "version": "2",
         "name": "Trendline 4MOTION 2.0 TSI 201 hp 8-Speed Automatic ",
         "longName": "Trendline 4MOTION 2.0 TSI 201 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 37495, "type": "price", "vatIncluded": false }],
+        "prices": [{ "currency": "CAD", "price": 37795, "type": "price", "vatIncluded": false }],
         "technicalData": [
           {
             "name": "ENGINE",
@@ -5954,44 +3282,45 @@
           { "type": "EnginePower2", "text": "201" },
           { "type": "Gear", "text": "8" },
           { "type": "Transmission", "text": "Automatic" },
+          { "type": "FuelType", "text": "Gas" },
           { "type": "EquipmentLine", "text": "Trendline 4MOTION" }
         ]
       }
     },
     {
-      "modelNode": "/2026-tiguan",
-      "trimNode": "/2026-tiguan/standard-trims/comfortline-4motion",
+      "modelNode": "/2027-tiguan",
+      "trimNode": "/2027-tiguan/2027-standard-trims/comfortline-4motion",
       "category": "private",
       "key": {
         "carlineId": "31150",
-        "salesgroupId": "34320",
+        "salesgroupId": "35320",
         "trimId": "Comfortline 4MOTION",
         "modelId": "RM13PJ",
-        "modelYear": "2026",
+        "modelYear": "2027",
         "modelVersion": "2"
       },
       "trimName": "Comfortline 4MOTION",
       "modelName": "Tiguan",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": ["SUV"],
       "gearTypes": ["Automatic"],
       "driveType": "All Wheel Drive",
       "allWheelDrive": true,
       "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=31150&salesgroupKey=34320&modelFilters=EquipmentLine%3AComfortline+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "e83b482f1413e11a3592524c941ae3468c75aec9d1ffdbcf2d63e340f0c995bc"
+        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=31150&salesgroupKey=35320&modelFilters=EquipmentLine%3AComfortline+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
+        "sha256": "34ebe1fd009141a0e8d9ec388aaf57b9bd57d3cda3c073bdc1cfa254703b69d0"
       },
       "factory": {
         "carlineName": "Tiguan",
         "carlineRef": "31150",
-        "salesgroupRef": "34320",
+        "salesgroupRef": "35320",
         "equipmentLine": "Comfortline 4MOTION",
         "code": "RM13PJ",
-        "year": "2026",
+        "year": "2027",
         "version": "2",
         "name": "Comfortline 4MOTION 2.0 TSI 201 hp 8-Speed Automatic ",
         "longName": "Comfortline 4MOTION 2.0 TSI 201 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 40995, "type": "price", "vatIncluded": false }],
+        "prices": [{ "currency": "CAD", "price": 41295, "type": "price", "vatIncluded": false }],
         "technicalData": [
           {
             "name": "ENGINE",
@@ -6198,288 +3527,45 @@
           { "type": "EnginePower2", "text": "201" },
           { "type": "Gear", "text": "8" },
           { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Comfortline 4MOTION" }
+          { "type": "EquipmentLine", "text": "Comfortline 4MOTION" },
+          { "type": "FuelType", "text": "Gas" }
         ]
       }
     },
     {
-      "modelNode": "/2026-tiguan",
-      "trimNode": "/2026-tiguan/r-line-trims/comfortline-r-line-4motion",
+      "modelNode": "/2027-tiguan",
+      "trimNode": "/2027-tiguan/2027-r-line-trims/highline-r-line-turbo-4motion",
       "category": "private",
       "key": {
         "carlineId": "31150",
-        "salesgroupId": "34320",
-        "trimId": "Comfortline R-Line Black Edition 4MOTION",
-        "modelId": "RM1VPJ",
-        "modelYear": "2026",
+        "salesgroupId": "35320",
+        "trimId": "Highline R-Line Turbo 4MOTION",
+        "modelId": "RM14QJ",
+        "modelYear": "2027",
         "modelVersion": "2"
       },
-      "trimName": "Comfortline R-Line Black Edition 4MOTION",
+      "trimName": "Highline R-Line Turbo 4MOTION",
       "modelName": "Tiguan",
-      "engineTypes": [],
+      "engineTypes": ["Gas"],
       "bodyTypes": ["SUV"],
       "gearTypes": ["Automatic"],
       "driveType": "All Wheel Drive",
       "allWheelDrive": true,
       "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=31150&salesgroupKey=34320&modelFilters=EquipmentLine%3AComfortline+R-Line+Black+Edition+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "a57504b3e07a1a98d3f6fade88ca3c86e491611d572799b430bc040c5d1eaef2"
+        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=31150&salesgroupKey=35320&modelFilters=EquipmentLine%3AHighline+R-Line+Turbo+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
+        "sha256": "fdcb3cce495eeeb86531a2aa1741653cfe47732d69eebcd78f7c47ca1326742f"
       },
       "factory": {
         "carlineName": "Tiguan",
         "carlineRef": "31150",
-        "salesgroupRef": "34320",
-        "equipmentLine": "Comfortline R-Line Black Edition 4MOTION",
-        "code": "RM1VPJ",
-        "year": "2026",
-        "version": "2",
-        "name": "Comfortline R-Line Black Edition 4MOTION 2.0 TSI 201 hp 8-Speed Automatic ",
-        "longName": "Comfortline R-Line Black Edition 4MOTION 2.0 TSI 201 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 44495, "type": "price", "vatIncluded": false }],
-        "technicalData": [
-          {
-            "name": "ENGINE",
-            "values": [
-              {
-                "description": "Net Horsepower",
-                "value": "201 hp @ 5000 - 6000 rpm",
-                "raw_values": [
-                  {
-                    "id": "0070_00020",
-                    "name": "SAE Net Horsepower @ rpm",
-                    "string_value": "201 hp @ 5000 - 6000 rpm"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Requirement",
-                "value": "regular-unleaded gas 87 AKI / 91 RON",
-                "raw_values": [
-                  {
-                    "id": "0070_00049",
-                    "name": "Fuel Requirement",
-                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "FUEL CONSUMPTION",
-            "values": [
-              {
-                "description": "Fuel City",
-                "value": "10.4 l/100km",
-                "raw_values": [
-                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "10.4" }
-                ]
-              },
-              {
-                "description": "Fuel Highway",
-                "value": "7,6 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL HIGHWAY",
-                    "name": "TE3.CA FUEL HIGHWAY",
-                    "string_value": "7,6"
-                  }
-                ]
-              },
-              {
-                "description": "Fuel Combined",
-                "value": "9.2 l/100km",
-                "raw_values": [
-                  {
-                    "id": "TE3.CA FUEL COMBINED",
-                    "name": "TE3.CA FUEL COMBINED",
-                    "string_value": "9.2"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "INTERIOR VOLUME",
-            "values": [
-              {
-                "description": "Seating Capacity",
-                "value": "5",
-                "raw_values": [
-                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 1st Row",
-                "value": "1,003 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00001",
-                    "name": "max. headspace 1st row of seats",
-                    "number_value": 1003,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 1st Row",
-                "value": "971 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00002",
-                    "name": "max. headspace 1st row of seats (SAD)",
-                    "number_value": 971,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 1st Row",
-                "value": "1,022 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00022",
-                    "name": "Legroom 1st Row",
-                    "number_value": 1022,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/o Sunroof 2nd Row",
-                "value": "1,008 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00003",
-                    "name": "Effective headspace 2nd row of seats",
-                    "number_value": 1008,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Headroom w/ Sunroof 2nd Row",
-                "value": "975 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00004",
-                    "name": "Effective headspace 2nd row of seats (SAD)",
-                    "number_value": 975,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Legroom 2nd Row",
-                "value": "1,021 mm",
-                "raw_values": [
-                  {
-                    "id": "0020_00023",
-                    "name": "Legroom 2st Row",
-                    "number_value": 1021,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "DIMENSIONS",
-            "values": [
-              {
-                "description": "Length",
-                "value": "4,684 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.1.1",
-                    "name": "Length L103 (min)",
-                    "number_value": 4684,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width excluding mirrors",
-                "value": "1,853 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.2.1",
-                    "name": "Width W103.1 (min)",
-                    "number_value": 1853,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Width with mirrors fully extended",
-                "value": "2,151 mm",
-                "raw_values": [
-                  {
-                    "id": "0010_00005",
-                    "name": "Max. width incl. exterior mirrors",
-                    "number_value": 2151,
-                    "unit": "mm"
-                  }
-                ]
-              },
-              {
-                "description": "Height",
-                "value": "1,688 mm",
-                "raw_values": [
-                  {
-                    "id": "2.4.2.3.2",
-                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
-                    "number_value": 1688,
-                    "unit": "mm"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "modelMetaData": { "driveType": "all-wheel drive", "gearType": "automatic gearbox" },
-        "modelFilters": [
-          { "type": "EngineTypeAttribute1", "text": "2.0 TSI" },
-          { "type": "EnginePower2", "text": "201" },
-          { "type": "Gear", "text": "8" },
-          { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Comfortline R-Line Black Edition 4MOTION" }
-        ]
-      }
-    },
-    {
-      "modelNode": "/2026-tiguan",
-      "trimNode": "/2026-tiguan/r-line-trims/highline-r-line-4motion",
-      "category": "private",
-      "key": {
-        "carlineId": "31150",
-        "salesgroupId": "34320",
-        "trimId": "Highline Turbo R-Line 4MOTION",
-        "modelId": "RM14QJ",
-        "modelYear": "2026",
-        "modelVersion": "3"
-      },
-      "trimName": "Highline Turbo R-Line 4MOTION",
-      "modelName": "Tiguan",
-      "engineTypes": [],
-      "bodyTypes": [],
-      "gearTypes": ["Automatic"],
-      "driveType": "All Wheel Drive",
-      "allWheelDrive": true,
-      "source": {
-        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=31150&salesgroupKey=34320&modelFilters=EquipmentLine%3AHighline+Turbo+R-Line+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
-        "sha256": "c16bbdcf543438b997ad3e5dbcbce87b8eb00de9817068a2b30dea586138e0e8"
-      },
-      "factory": {
-        "carlineName": "Tiguan",
-        "carlineRef": "31150",
-        "salesgroupRef": "34320",
-        "equipmentLine": "Highline Turbo R-Line 4MOTION",
+        "salesgroupRef": "35320",
+        "equipmentLine": "Highline R-Line Turbo 4MOTION",
         "code": "RM14QJ",
-        "year": "2026",
-        "version": "3",
-        "name": "Highline Turbo R-Line 4MOTION 2.0 TSI 268 hp 8-Speed Automatic ",
-        "longName": "Highline Turbo R-Line 4MOTION 2.0 TSI 268 hp 8-Speed Automatic ",
-        "prices": [{ "currency": "CAD", "price": 49995, "type": "price", "vatIncluded": false }],
+        "year": "2027",
+        "version": "2",
+        "name": "Highline R-Line Turbo 4MOTION 2.0 TSI 268 hp 8-Speed Automatic ",
+        "longName": "Highline R-Line Turbo 4MOTION 2.0 TSI 268 hp 8-Speed Automatic ",
+        "prices": [{ "currency": "CAD", "price": 50295, "type": "price", "vatIncluded": false }],
         "technicalData": [
           {
             "name": "ENGINE",
@@ -6686,7 +3772,253 @@
           { "type": "EnginePower2", "text": "268" },
           { "type": "Gear", "text": "8" },
           { "type": "Transmission", "text": "Automatic" },
-          { "type": "EquipmentLine", "text": "Highline Turbo R-Line 4MOTION" }
+          { "type": "FuelType", "text": "Gas" },
+          { "type": "EquipmentLine", "text": "Highline R-Line Turbo 4MOTION" }
+        ]
+      }
+    },
+    {
+      "modelNode": "/2027-tiguan",
+      "trimNode": "/2027-tiguan/2027-r-line-trims/comfortline-r-line-black-4motion",
+      "category": "private",
+      "key": {
+        "carlineId": "31150",
+        "salesgroupId": "35320",
+        "trimId": "Comfortline R-Line Black 4MOTION",
+        "modelId": "RM1VPJ",
+        "modelYear": "2027",
+        "modelVersion": "2"
+      },
+      "trimName": "Comfortline R-Line Black 4MOTION",
+      "modelName": "Tiguan",
+      "engineTypes": ["Gas"],
+      "bodyTypes": ["SUV"],
+      "gearTypes": ["Automatic"],
+      "driveType": "All Wheel Drive",
+      "allWheelDrive": true,
+      "source": {
+        "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vw-ca-en&carlineKey=31150&salesgroupKey=35320&modelFilters=EquipmentLine%3AComfortline+R-Line+Black+4MOTION&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
+        "sha256": "2f947864738ec609f7492566beedc89f6c6a19a53d97f82388f958653b6ceeb1"
+      },
+      "factory": {
+        "carlineName": "Tiguan",
+        "carlineRef": "31150",
+        "salesgroupRef": "35320",
+        "equipmentLine": "Comfortline R-Line Black 4MOTION",
+        "code": "RM1VPJ",
+        "year": "2027",
+        "version": "2",
+        "name": "Comfortline R-Line Black 4MOTION 2.0 TSI 201 hp 8-Speed Automatic ",
+        "longName": "Comfortline R-Line Black 4MOTION 2.0 TSI 201 hp 8-Speed Automatic ",
+        "prices": [{ "currency": "CAD", "price": 44795, "type": "price", "vatIncluded": false }],
+        "technicalData": [
+          {
+            "name": "ENGINE",
+            "values": [
+              {
+                "description": "Net Horsepower",
+                "value": "201 hp @ 5000 - 6000 rpm",
+                "raw_values": [
+                  {
+                    "id": "0070_00020",
+                    "name": "SAE Net Horsepower @ rpm",
+                    "string_value": "201 hp @ 5000 - 6000 rpm"
+                  }
+                ]
+              },
+              {
+                "description": "Fuel Requirement",
+                "value": "regular-unleaded gas 87 AKI / 91 RON",
+                "raw_values": [
+                  {
+                    "id": "0070_00049",
+                    "name": "Fuel Requirement",
+                    "string_value": "regular-unleaded gas 87 AKI / 91 RON"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "FUEL CONSUMPTION",
+            "values": [
+              {
+                "description": "Fuel City",
+                "value": "10.4 l/100km",
+                "raw_values": [
+                  { "id": "TE3.CA FUEL CITY", "name": "TE3.CA FUEL CITY", "string_value": "10.4" }
+                ]
+              },
+              {
+                "description": "Fuel Highway",
+                "value": "7,6 l/100km",
+                "raw_values": [
+                  {
+                    "id": "TE3.CA FUEL HIGHWAY",
+                    "name": "TE3.CA FUEL HIGHWAY",
+                    "string_value": "7,6"
+                  }
+                ]
+              },
+              {
+                "description": "Fuel Combined",
+                "value": "9.2 l/100km",
+                "raw_values": [
+                  {
+                    "id": "TE3.CA FUEL COMBINED",
+                    "name": "TE3.CA FUEL COMBINED",
+                    "string_value": "9.2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "INTERIOR VOLUME",
+            "values": [
+              {
+                "description": "Seating Capacity",
+                "value": "5",
+                "raw_values": [
+                  { "id": "0020_00010", "name": "Seating Capacity", "number_value": 5 }
+                ]
+              },
+              {
+                "description": "Headroom w/o Sunroof 1st Row",
+                "value": "1,003 mm",
+                "raw_values": [
+                  {
+                    "id": "0020_00001",
+                    "name": "max. headspace 1st row of seats",
+                    "number_value": 1003,
+                    "unit": "mm"
+                  }
+                ]
+              },
+              {
+                "description": "Headroom w/ Sunroof 1st Row",
+                "value": "971 mm",
+                "raw_values": [
+                  {
+                    "id": "0020_00002",
+                    "name": "max. headspace 1st row of seats (SAD)",
+                    "number_value": 971,
+                    "unit": "mm"
+                  }
+                ]
+              },
+              {
+                "description": "Legroom 1st Row",
+                "value": "1,022 mm",
+                "raw_values": [
+                  {
+                    "id": "0020_00022",
+                    "name": "Legroom 1st Row",
+                    "number_value": 1022,
+                    "unit": "mm"
+                  }
+                ]
+              },
+              {
+                "description": "Headroom w/o Sunroof 2nd Row",
+                "value": "1,008 mm",
+                "raw_values": [
+                  {
+                    "id": "0020_00003",
+                    "name": "Effective headspace 2nd row of seats",
+                    "number_value": 1008,
+                    "unit": "mm"
+                  }
+                ]
+              },
+              {
+                "description": "Headroom w/ Sunroof 2nd Row",
+                "value": "975 mm",
+                "raw_values": [
+                  {
+                    "id": "0020_00004",
+                    "name": "Effective headspace 2nd row of seats (SAD)",
+                    "number_value": 975,
+                    "unit": "mm"
+                  }
+                ]
+              },
+              {
+                "description": "Legroom 2nd Row",
+                "value": "1,021 mm",
+                "raw_values": [
+                  {
+                    "id": "0020_00023",
+                    "name": "Legroom 2st Row",
+                    "number_value": 1021,
+                    "unit": "mm"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "DIMENSIONS",
+            "values": [
+              {
+                "description": "Length",
+                "value": "4,684 mm",
+                "raw_values": [
+                  {
+                    "id": "2.4.2.1.1",
+                    "name": "Length L103 (min)",
+                    "number_value": 4684,
+                    "unit": "mm"
+                  }
+                ]
+              },
+              {
+                "description": "Width excluding mirrors",
+                "value": "1,853 mm",
+                "raw_values": [
+                  {
+                    "id": "2.4.2.2.1",
+                    "name": "Width W103.1 (min)",
+                    "number_value": 1853,
+                    "unit": "mm"
+                  }
+                ]
+              },
+              {
+                "description": "Width with mirrors fully extended",
+                "value": "2,151 mm",
+                "raw_values": [
+                  {
+                    "id": "0010_00005",
+                    "name": "Max. width incl. exterior mirrors",
+                    "number_value": 2151,
+                    "unit": "mm"
+                  }
+                ]
+              },
+              {
+                "description": "Height",
+                "value": "1,688 mm",
+                "raw_values": [
+                  {
+                    "id": "2.4.2.3.2",
+                    "name": "Height (in running order) (for chassis with level control in normal driving position) max from H100.1 - H100. X (max)",
+                    "number_value": 1688,
+                    "unit": "mm"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modelMetaData": { "driveType": "all-wheel drive", "gearType": "automatic gearbox" },
+        "modelFilters": [
+          { "type": "EngineTypeAttribute1", "text": "2.0 TSI" },
+          { "type": "EnginePower2", "text": "201" },
+          { "type": "Gear", "text": "8" },
+          { "type": "Transmission", "text": "Automatic" },
+          { "type": "EquipmentLine", "text": "Comfortline R-Line Black 4MOTION" },
+          { "type": "FuelType", "text": "Gas" }
         ]
       }
     },
@@ -8820,7 +6152,6 @@
       "bodyTypes": ["EV"],
       "gearTypes": ["Electric 1-Gear"],
       "driveType": "Rear Wheel Drive",
-      "allWheelDrive": false,
       "source": {
         "url": "https://oneapi.volkswagen.com/viso/catalogue/models?tenant=ihdcc-vwn-ca-en&carlineKey=72006&salesgroupKey=74435&modelFilters=EquipmentLine%3AID.+Buzz+1st+Edition&fetchPrices=true&fetchTechnical=true&fetchWltp=true&fetchMandatory=true",
         "sha256": "da994cb1f31a0421160657f74b2f93f85a660c2e386b7d960d9b1402dbf3e695"
@@ -9165,8 +6496,8 @@
   ],
   "virtualVehicleReferences": [
     {
-      "nodeId": "/2026-atlas",
-      "name": "Atlas",
+      "nodeId": "/2026-golfgti",
+      "name": "Golf GTI",
       "year": 2026,
       "reason": "Listed model-year card has no exact factory trim/engine references and is excluded from online configuration. Retail trims, current new inventory and pricing require reconciliation; no default virtual model is invented."
     }

@@ -88,7 +88,8 @@ const navModelSchema = z.object({
   }),
 });
 // The menu can list an unfinished model card with year 0 and no model identity.
-// It is kept as a placeholder for review, never imported as a model.
+// It is kept as a placeholder for review unless its own model page supplies the
+// identity (see mercedesUnmappedCard).
 const navStubSchema = z.object({ modelPath: text, modelPage: text, year: z.literal(0) });
 const isStub = (row: { year?: unknown; modelName?: unknown }) =>
   row.year === 0 && row.modelName === undefined;
@@ -112,6 +113,8 @@ export type MercedesReference = {
   // this one. A builder still showing the menu year is kept only for review.
   menuYear?: number;
   staleBuilder?: string;
+  // Set when the menu card names no model and its model page supplied the identity.
+  unmappedCard?: true;
 };
 export function mercedesLineup(html: string): MercedesReference[] {
   mercedesContext(html, false);
@@ -180,6 +183,91 @@ export function mercedesLineup(html: string): MercedesReference[] {
       }
   if (!models.size) throw new Error('Mercedes Canadian model menu is empty.');
   return [...models.values()].sort((a, b) => a.key.localeCompare(b.key));
+}
+/** Menu cards without a model identity, with the published path that names one. */
+export function mercedesUnmappedCards(html: string) {
+  const groups = z
+    .array(
+      z.object({
+        bodyGroup: text,
+        jellyBeanList: z
+          .array(
+            z.object({
+              displayName: text.optional(),
+              activeVehicleModelList: z
+                .array(
+                  z.object({
+                    year: z.unknown().optional(),
+                    modelName: z.unknown().optional(),
+                    modelPath: text,
+                    modelPage: text,
+                    modelBuildPage: text.optional(),
+                    isInactive: z.boolean(),
+                    isComingSoon: z.boolean(),
+                  }),
+                )
+                .optional(),
+            }),
+          )
+          .optional(),
+      }),
+    )
+    .parse(
+      mercedesJson(html, /mbNafta\.ns\('pageData', 'globalVehicleNavHierarchy'\)\.content\s*=\s*/),
+    );
+  const link = (value: string) => new URL(value, mercedesCarOrigin).href;
+  const cards = groups.flatMap((g) =>
+    (g.jellyBeanList ?? []).flatMap((family) =>
+      (family.activeVehicleModelList ?? []).filter(isStub).map((row) => ({
+        family: family.displayName ?? null,
+        group: g.bodyGroup,
+        modelPath: row.modelPath,
+        page: link(row.modelPage),
+        builder: row.modelBuildPage ? link(row.modelBuildPage) : null,
+        inactive: row.isInactive,
+        comingSoon: row.isComingSoon,
+      })),
+    ),
+  );
+  return [...new Map(cards.map((card) => [card.page, card])).values()];
+}
+/** Identifies an unmapped card only when its path and model page agree; null otherwise. */
+export function mercedesUnmappedCard(
+  card: ReturnType<typeof mercedesUnmappedCards>[number],
+  pageHtml: string,
+): MercedesReference | null {
+  const path = /\/en_ca\/models\/(\d{4})\/[^/]+\/([^/]+)$/.exec(card.modelPath);
+  if (!path) return null;
+  let page: ReturnType<typeof mercedesModelPage>;
+  try {
+    page = mercedesModelPage(pageHtml, path[2]!.toUpperCase(), Number(path[1]));
+  } catch {
+    return null;
+  }
+  // The card also lost its electric flag, so only a stated gasoline requirement is accepted.
+  if (
+    !page.specifications.some((s) => /^fuel requirement/i.test(s.name) && /gasoline/i.test(s.value))
+  )
+    return null;
+  const { model, year, name, class: classCode, bodyStyle } = page.vehicle;
+  return {
+    key: `${year}/${model}`,
+    model,
+    year,
+    name,
+    family: card.family ?? `${classCode} ${bodyStyle}`,
+    group: card.group,
+    classCode,
+    bodyCode: bodyStyle,
+    modelPath: card.modelPath,
+    fuelType: null,
+    electric: false,
+    page: card.page,
+    builder: card.builder,
+    inactive: card.inactive,
+    comingSoon: card.comingSoon,
+    unmappedCard: true,
+  };
 }
 export function mercedesMenuPlaceholders(html: string) {
   mercedesContext(html, false);
@@ -611,6 +699,7 @@ const referenceSchema: z.ZodType<MercedesReference> = z.strictObject({
   year,
   menuYear: year.optional(),
   staleBuilder: z.url().optional(),
+  unmappedCard: z.literal(true).optional(),
   name: text,
   family: text,
   group: text,
@@ -799,6 +888,13 @@ export function validateMercedesSnapshot(input: unknown): MercedesSnapshot {
     throw new Error('Mercedes van coverage is missing or duplicated.');
   return s;
 }
+// Renamed for 2027: the menu lists the successor code instead of a newer year of the old one.
+const renamedModels: Record<string, string> = {
+  GLE450E4: 'GLE500E4',
+  GLE53C4: 'GLE53EC4',
+  GLE53W4: 'GLE53EW4',
+  GLS600Z4: 'GLS680Z4',
+};
 export function mercedesRequireNoRegression(previous: MercedesSnapshot, next: MercedesSnapshot) {
   const keys = new Set([
     ...[...next.cars, ...next.vans].map((r) => r.key),
@@ -807,7 +903,16 @@ export function mercedesRequireNoRegression(previous: MercedesSnapshot, next: Me
     // A model whose menu card lost its identity stays listed as a placeholder for review.
     ...previous.menu.filter((m) => next.placeholders.includes(m.page)).map((m) => m.key),
   ]);
-  const removed = [...previous.cars, ...previous.vans].filter((r) => !keys.has(r.key));
+  const superseded = (key: string) => {
+    const [year, model] = key.split('/') as [string, string];
+    return [...next.cars, ...next.vans].some((r) => {
+      const [nextYear, nextModel] = r.key.split('/') as [string, string];
+      return nextYear > year && (nextModel === model || nextModel === renamedModels[model]);
+    });
+  };
+  const removed = [...previous.cars, ...previous.vans].filter(
+    (r) => !keys.has(r.key) && !superseded(r.key),
+  );
   if (removed.length)
     throw new Error(
       `Mercedes refresh would remove a previously represented model year (${removed.map((r) => r.key).join(', ')}). Reconcile new stock or record a reviewed removal before replacing the snapshot.`,

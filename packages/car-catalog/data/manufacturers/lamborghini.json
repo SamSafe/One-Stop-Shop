@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "market": "CA",
-  "retrievedAt": "2026-12-03T00:50:21.250Z",
+  "retrievedAt": "2026-12-30T09:07:07.864Z",
   "buildContext": {
     "url": "https://configurator.lamborghini.com/rest/1/LIVE/lcc/default/ca/buildcountrycontext?languageKey=eng",
     "method": "GET",
     "status": 200,
-    "sha256": "e4e7cfe5ec54a05a2e3a37d48734f2170d1d59dd45232c0794204e52de896f40",
-    "capturedAt": "2026-12-03T00:50:21.250Z"
+    "sha256": "a472f8a6e80c0ffa713d181b6ec34ca3cb29cb4b6a5079ce889fa32b1a44f240",
+    "capturedAt": "2026-12-30T09:07:07.864Z"
   },
-  "dataModifiedAt": "02.12.2026 15:28:16 UTC",
+  "dataModifiedAt": "21.12.2026 08:34:15 UTC",
   "priceList": "Canada-CAD-retail",
   "carlines": [
     {
@@ -104,5 +104,5 @@
       "notYetOffered": false
     }
   ],
-  "consumptionOnlyCarlines": ["MBV-21706-2026"]
+  "consumptionOnlyCarlines": []
 }

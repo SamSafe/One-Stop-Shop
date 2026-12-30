@@ -49,7 +49,7 @@ export function decodeOwnerDirectory(input: unknown): OwnerDirectory {
     !d.models.length ||
     d.models.length > 50000 ||
     !Array.isArray(d.sources) ||
-    d.sources.length !== 6
+    d.sources.length !== 7
   )
     throw new Error('Vehicle lookup data is incomplete.');
   for (const m of d.models) {

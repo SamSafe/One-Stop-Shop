@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-10-27T22:03:48.130Z",
+  "retrievedAt": "2026-12-30T09:00:47.097Z",
   "lineup": {
     "url": "https://www.subaru.ca/WebPage.aspx?WebPageID=16564",
-    "sha256": "116aadab1fc91a0fd8ca3b3ef0bb88466e7a343b8259d2e55ea4c283d24bf644"
+    "sha256": "8132fda6dee5ad5167574cc71f6f8dc0411d873e5181565d47164609042976dd"
   },
   "models": [
     {
@@ -11,39 +11,39 @@
       "year": 2026,
       "rangeId": 1,
       "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26171&ModelYear=2026",
-      "pricingSha256": "24899aec64de61215dd2b91949ef8f985af68e6bbae1a682a95debe271674724",
+      "pricingSha256": "9d997b7f60ae935dddf29991c1e293579522e95219267e6f0fde5005f5098fb0",
       "trimIds": [1562, 1563, 1564, 1567, 1568, 1569]
-    },
-    {
-      "name": "Impreza",
-      "year": 2026,
-      "rangeId": 2,
-      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26284&ModelYear=2026",
-      "pricingSha256": "f05ee9f9eedb438c25e93b58055c87e558c826226fd0f2269f476c2906af1ab8",
-      "trimIds": [1579, 1580, 1581]
-    },
-    {
-      "name": "Outback",
-      "year": 2026,
-      "rangeId": 4,
-      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25924&ModelYear=2026",
-      "pricingSha256": "fdd89727389e063b2e6cbca7749cf30b4b5fa349f1e8a5491cadef7f256ad889",
-      "trimIds": [1582, 1583, 1584, 1585]
     },
     {
       "name": "WRX",
       "year": 2026,
       "rangeId": 7,
       "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26435&ModelYear=2026",
-      "pricingSha256": "ed1428bae1f106868baa5e1be4e0996585d25072a099665ed9b436ebbd83a0db",
+      "pricingSha256": "4b608e2ba8ad3c17332c35bee2a1f61b3d6c7463f70a03568386c978b12e20bc",
       "trimIds": [1592, 1594, 1595, 1596, 1597]
+    },
+    {
+      "name": "Impreza",
+      "year": 2027,
+      "rangeId": 2,
+      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26914&ModelYear=2027",
+      "pricingSha256": "0ff370a7c173f46684a81a56ca00f7b6c50957f7c85da60d56fd75714a696a26",
+      "trimIds": [1641]
+    },
+    {
+      "name": "Outback",
+      "year": 2027,
+      "rangeId": 4,
+      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26793&ModelYear=2027",
+      "pricingSha256": "85c9133af860a10a5bc44835b206ef196aaf6d4be4207e0e64c62ae1706e892d",
+      "trimIds": [1627, 1628, 1629, 1630, 1631, 1632]
     },
     {
       "name": "BRZ",
       "year": 2027,
       "rangeId": 9,
       "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26732&ModelYear=2027",
-      "pricingSha256": "a43ec742cb93e3afb0565d5449f07129e333e7d4eee273ee698a6f61c0743c3d",
+      "pricingSha256": "c89386c10a3fa322dbfa3a88c48559e2a01a7bc1c26cb803bbf37ba88ca29d4f",
       "trimIds": [1622, 1623, 1624, 1625]
     },
     {
@@ -51,7 +51,7 @@
       "year": 2027,
       "rangeId": 10,
       "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26862&ModelYear=2027",
-      "pricingSha256": "5af8cbddee2e530e5d88da6a2fd4432354f0805ee30325e9e1fba86ff9c9f248",
+      "pricingSha256": "53833b11184623906277a49856eec40dbc97820bf7e2f1edaecd6f9099f7fe7c",
       "trimIds": [1634, 1635, 1636, 1637, 1638, 1639]
     },
     {
@@ -59,7 +59,7 @@
       "year": 2027,
       "rangeId": 12,
       "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26628&ModelYear=2027",
-      "pricingSha256": "55ad5380584b584eafeac8c226508539feb6d9a99be3d058d1c1d2ff73f1fffc",
+      "pricingSha256": "69f23e5b4f6b57765389a71e32e2418b6d407295eee212baf222fd3c4f92b9a3",
       "trimIds": [1612, 1613, 1614, 1615, 1616, 1617]
     },
     {
@@ -67,7 +67,7 @@
       "year": 2027,
       "rangeId": 13,
       "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26680&ModelYear=2027",
-      "pricingSha256": "f57bd406582de54002e59170a4dd52b8010462d9d93a23562e15f93b10124f49",
+      "pricingSha256": "62077846cd0f6b3465ac61acfffab2214d563d4204b25677164af9b655a2ef04",
       "trimIds": [1618, 1619, 1620]
     },
     {
@@ -75,7 +75,7 @@
       "year": 2027,
       "rangeId": 14,
       "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26576&ModelYear=2027",
-      "pricingSha256": "9540b6a836d6a42d4d5431d987f0c20a3c43a57d5b4b33d450f6606bdd36f91f",
+      "pricingSha256": "31521f0b07c67cc178f63c7bc8b4c6898dbb4f59f828e4408df441f2de09f8d8",
       "trimIds": [1606, 1607, 1608, 1609]
     }
   ],
@@ -159,97 +159,6 @@
       "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26168&ModelYear=2026"
     },
     {
-      "manufacturerId": 1579,
-      "model": "Impreza",
-      "year": 2026,
-      "trim": "Convenience 5-door",
-      "modelCode": "TGACP",
-      "transmission": "Automatic",
-      "msrpCad": 28295,
-      "seats": 5,
-      "powertrain": "Gasoline",
-      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26284&ModelYear=2026",
-      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26281&ModelYear=2026"
-    },
-    {
-      "manufacturerId": 1580,
-      "model": "Impreza",
-      "year": 2026,
-      "trim": "Touring 5-door",
-      "modelCode": "TGATP",
-      "transmission": "Automatic",
-      "msrpCad": 31625,
-      "seats": 5,
-      "powertrain": "Gasoline",
-      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26284&ModelYear=2026",
-      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26281&ModelYear=2026"
-    },
-    {
-      "manufacturerId": 1581,
-      "model": "Impreza",
-      "year": 2026,
-      "trim": "RS 5-door",
-      "modelCode": "TGARS",
-      "transmission": "Automatic",
-      "msrpCad": 33755,
-      "seats": 5,
-      "powertrain": "Gasoline",
-      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26284&ModelYear=2026",
-      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26281&ModelYear=2026"
-    },
-    {
-      "manufacturerId": 1582,
-      "model": "Outback",
-      "year": 2026,
-      "trim": "Touring",
-      "modelCode": "TDATP",
-      "transmission": "Automatic",
-      "msrpCad": 40895,
-      "seats": 5,
-      "powertrain": "Gasoline",
-      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25924&ModelYear=2026",
-      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25921&ModelYear=2026"
-    },
-    {
-      "manufacturerId": 1583,
-      "model": "Outback",
-      "year": 2026,
-      "trim": "Limited XT",
-      "modelCode": "TDALX",
-      "transmission": "Automatic",
-      "msrpCad": 48195,
-      "seats": 5,
-      "powertrain": "Gasoline",
-      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25924&ModelYear=2026",
-      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25921&ModelYear=2026"
-    },
-    {
-      "manufacturerId": 1584,
-      "model": "Outback",
-      "year": 2026,
-      "trim": "Wilderness",
-      "modelCode": "TDAWX",
-      "transmission": "Automatic",
-      "msrpCad": 49195,
-      "seats": 5,
-      "powertrain": "Gasoline",
-      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25924&ModelYear=2026",
-      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25921&ModelYear=2026"
-    },
-    {
-      "manufacturerId": 1585,
-      "model": "Outback",
-      "year": 2026,
-      "trim": "Premier XT",
-      "modelCode": "TDAPX",
-      "transmission": "Automatic",
-      "msrpCad": 51195,
-      "seats": 5,
-      "powertrain": "Gasoline",
-      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25924&ModelYear=2026",
-      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=25921&ModelYear=2026"
-    },
-    {
       "manufacturerId": 1592,
       "model": "WRX",
       "year": 2026,
@@ -313,6 +222,97 @@
       "powertrain": "Gasoline",
       "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26435&ModelYear=2026",
       "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26432&ModelYear=2026"
+    },
+    {
+      "manufacturerId": 1641,
+      "model": "Impreza",
+      "year": 2027,
+      "trim": "RS 5-door",
+      "modelCode": "VGARS",
+      "transmission": "Automatic",
+      "msrpCad": 34155,
+      "seats": 5,
+      "powertrain": "Gasoline",
+      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26914&ModelYear=2027",
+      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26911&ModelYear=2027"
+    },
+    {
+      "manufacturerId": 1627,
+      "model": "Outback",
+      "year": 2027,
+      "trim": "Convenience",
+      "modelCode": "VDACP",
+      "transmission": "Automatic",
+      "msrpCad": 37995,
+      "seats": 5,
+      "powertrain": "Gasoline",
+      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26793&ModelYear=2027",
+      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26790&ModelYear=2027"
+    },
+    {
+      "manufacturerId": 1628,
+      "model": "Outback",
+      "year": 2027,
+      "trim": "Touring",
+      "modelCode": "VDATP",
+      "transmission": "Automatic",
+      "msrpCad": 41195,
+      "seats": 5,
+      "powertrain": "Gasoline",
+      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26793&ModelYear=2027",
+      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26790&ModelYear=2027"
+    },
+    {
+      "manufacturerId": 1629,
+      "model": "Outback",
+      "year": 2027,
+      "trim": "Limited",
+      "modelCode": "VDALP",
+      "transmission": "Automatic",
+      "msrpCad": 45195,
+      "seats": 5,
+      "powertrain": "Gasoline",
+      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26793&ModelYear=2027",
+      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26790&ModelYear=2027"
+    },
+    {
+      "manufacturerId": 1630,
+      "model": "Outback",
+      "year": 2027,
+      "trim": "Limited XT",
+      "modelCode": "VDALX",
+      "transmission": "Automatic",
+      "msrpCad": 48695,
+      "seats": 5,
+      "powertrain": "Gasoline",
+      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26793&ModelYear=2027",
+      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26790&ModelYear=2027"
+    },
+    {
+      "manufacturerId": 1631,
+      "model": "Outback",
+      "year": 2027,
+      "trim": "Wilderness",
+      "modelCode": "VDAWX",
+      "transmission": "Automatic",
+      "msrpCad": 49995,
+      "seats": 5,
+      "powertrain": "Gasoline",
+      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26793&ModelYear=2027",
+      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26790&ModelYear=2027"
+    },
+    {
+      "manufacturerId": 1632,
+      "model": "Outback",
+      "year": 2027,
+      "trim": "Premier XT",
+      "modelCode": "VDAPX",
+      "transmission": "Automatic",
+      "msrpCad": 52595,
+      "seats": 5,
+      "powertrain": "Gasoline",
+      "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26793&ModelYear=2027",
+      "specificationsUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26790&ModelYear=2027"
     },
     {
       "manufacturerId": 1622,
@@ -412,7 +412,7 @@
       "trim": "Hybrid Onyx",
       "modelCode": "VXAHOP",
       "transmission": "Automatic",
-      "msrpCad": 36995,
+      "msrpCad": 36795,
       "seats": 5,
       "powertrain": "Hybrid",
       "pricingUrl": "https://m.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=26862&ModelYear=2027",

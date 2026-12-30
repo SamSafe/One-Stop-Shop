@@ -46,12 +46,12 @@ const parent = {
 
 describe('Hyundai Canadian factory import', () => {
   it('reconciles all captured current years, parent trims and factory subtrims without counting cards as trims', () => {
-    expect(hyundaiSnapshot.models).toHaveLength(18);
-    expect(hyundaiSnapshot.trims).toHaveLength(55);
-    expect(hyundaiSnapshot.records).toHaveLength(80);
+    expect(hyundaiSnapshot.models).toHaveLength(20);
+    expect(hyundaiSnapshot.trims).toHaveLength(61);
+    expect(hyundaiSnapshot.records).toHaveLength(86);
     expect(
       catalog.cars.filter((car) => car.make === 'Hyundai' && car.recordKind === 'retail-trim'),
-    ).toHaveLength(80);
+    ).toHaveLength(86);
     const cards = { data: { models: [[model, { ...model, vehicleName: 'TUCSON Hybrid' }]] } };
     expect(hyundaiModels(cards)).toHaveLength(1);
     cards.data.models[0]![1]!.vehicleYear = '2027';

@@ -16,6 +16,7 @@ import {
   rivianRulesBody,
   rivianStockResponseSchema,
   rivianBuilderLoader,
+  rivianOrderModels,
   rivianBuilderSchema,
   rivianFactoryProfiles,
   rivianRulesKey,
@@ -91,43 +92,7 @@ async function capture(url: string, body?: string) {
   };
 }
 const home = await capture(rivianHomeUrl);
-const next = /<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/.exec(
-  home.text,
-);
-if (!next) throw new Error('Rivian Canadian overview contract changed.');
-const overview = z
-  .object({
-    locale: z.literal('en-CA'),
-    props: z.object({
-      pageProps: z.object({
-        data: z.object({
-          consumerNavbarConfig: z.object({
-            primaryItems: z.array(
-              z.object({
-                cards: z
-                  .array(
-                    z.object({
-                      type: z.string(),
-                      sku: z.string().optional(),
-                      actions: z
-                        .array(z.object({ label: z.string(), href: z.string() }))
-                        .optional(),
-                    }),
-                  )
-                  .optional(),
-              }),
-            ),
-          }),
-        }),
-      }),
-    }),
-  })
-  .parse(JSON.parse(next[1]!));
-const orderModels = overview.props.pageProps.data.consumerNavbarConfig.primaryItems
-  .flatMap((i) => i.cards ?? [])
-  .filter((c) => c.type === 'vehicle' && c.actions?.some((a) => a.label === 'Design yours'))
-  .map((c) => z.enum(['R1S', 'R1T']).parse(c.sku?.toUpperCase()))
-  .sort();
+const orderModels = rivianOrderModels(home.text);
 const current: RivianSnapshot['current'] = [];
 const wheelSelector = await capture(rivianWheelClientUrl);
 if (wheelSelector.source.sha256 !== rivianWheelClientSha256)

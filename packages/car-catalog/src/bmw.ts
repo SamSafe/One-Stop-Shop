@@ -38,7 +38,8 @@ export function bmwMsrp(row: BmwRecord, reference: BmwStockReference): number | 
 }
 export function bmwFuel(row: BmwRecord, reference: BmwStockReference): Car['fuel'] {
   if (row.model?.hybrid === 'BEVE' || reference.fuel === 'E') return 'Electric';
-  if (row.model?.hybrid === 'PHEV') return 'Plug-in hybrid';
+  // Stock code X: every X model still in the configurator carries the native PHEV code.
+  if (row.model?.hybrid === 'PHEV' || reference.fuel === 'X') return 'Plug-in hybrid';
   if (row.configuration?.classifiedConfiguration.volt48.isVolt48Variant) return 'Hybrid';
   if (reference.fuel === 'H') return 'Hybrid';
   if (reference.fuel === 'D') return 'Diesel';

@@ -4,6 +4,10 @@ export const porscheLineupUrl = 'https://www.porsche.com/canada/en/models/';
 export const porscheBuilderOrigin = 'https://configurator.porsche.com';
 export const porscheBuilderUrl = (code: string) =>
   `${porscheBuilderOrigin}/en-CA/mode/model/${code}`;
+export const porscheOptionModelUrl = (code: string) =>
+  `${porscheBuilderUrl(code)}.data?_routes=customer-configurator-model`;
+export const porscheRearSeatUrl = (code: string) =>
+  `${porscheBuilderUrl(code)}/option/3UG.data?_routes=customer-option`;
 const text = z.string().min(1);
 const code = z.string().regex(/^[A-Z0-9]{6}$/);
 const year = z.number().int().min(1990).max(2100);
@@ -148,7 +152,14 @@ export function porscheBuilderLoader(html: string): unknown {
   if (html.length > 10000000) throw new Error('Porsche builder exceeds reviewed size bound.');
   const chunks = [...html.matchAll(/streamController\.enqueue\(("(?:\\.|[^"\\])*")\)/g)];
   if (chunks.length !== 1) throw new Error('Porsche builder stream contract changed.');
-  const table: unknown = JSON.parse(JSON.parse(chunks[0]![1]!));
+  const { field, decode } = porscheTable(JSON.parse(chunks[0]![1]!) as string),
+    loaders = field(0, 'loaderData');
+  if (decode(field(field(loaders, 'root'), 'locale')) !== 'en-CA')
+    throw new Error('Porsche builder is not Canadian.');
+  return decode(field(loaders, 'customer-configurator'));
+}
+function porscheTable(json: string) {
+  const table: unknown = JSON.parse(json);
   if (!Array.isArray(table) || !table.length || table.length > 100000)
     throw new Error('Invalid Porsche builder reference table.');
   const flat: unknown[] = table;
@@ -163,11 +174,7 @@ export function porscheBuilderLoader(html: string): unknown {
       throw new Error(`Porsche loader field ${key} is missing or duplicated.`);
     return matches[0]![1] as number;
   }
-  const loaders = field(0, 'loaderData'),
-    root = field(loaders, 'root');
-  if (flat[field(root, 'locale')] !== 'en-CA') throw new Error('Porsche builder is not Canadian.');
-  const target = field(loaders, 'customer-configurator'),
-    visiting = new Set<number>(),
+  const visiting = new Set<number>(),
     cache = new Map<number, unknown>();
   let budget = 250000;
   function decode(id: number, depth = 0): unknown {
@@ -208,7 +215,13 @@ export function porscheBuilderLoader(html: string): unknown {
     cache.set(id, result);
     return result;
   }
-  return decode(target);
+  return { field, decode };
+}
+// The builder page loads these route responses itself; each is one reference table.
+function porscheRouteData(text: string, route: string): unknown {
+  if (text.length > 10000000) throw new Error('Porsche route data exceeds reviewed size bound.');
+  const { field, decode } = porscheTable(text);
+  return decode(field(field(0, route), 'data'));
 }
 
 const amountSchema = z.object({ raw: money, gross: text }).superRefine((v, ctx) => {
@@ -227,13 +240,6 @@ const mainPricesSchema = z.strictObject({
   airConditionTax: amountSchema,
   luxuryTax: amountSchema,
   greenLevyTax: amountSchema.optional(),
-});
-const itemSchema = z.object({
-  id: text,
-  title: text,
-  priceNumeric: money,
-  isSelected: z.boolean(),
-  description: text.optional(),
 });
 export const porscheFactorySchema = z
   .strictObject({
@@ -279,7 +285,59 @@ export const porscheFactorySchema = z
       });
   });
 export type PorscheFactory = z.infer<typeof porscheFactorySchema>;
-export function porscheFactory(html: string, model: PorscheModel): PorscheFactory {
+const optionCatalogue = (response: string) =>
+  z.object({ model: z.unknown() }).parse(porscheRouteData(response, 'customer-configurator-model'))
+    .model;
+/** Joins the page's option catalogue with its rear-seat description, when 3UG is offered. */
+export function porscheEquipment(optionModel: string, rearSeat: string | null) {
+  const { key, model } = z
+    .object({
+      key: text,
+      model: z.object({
+        options: z.array(z.object({ item: z.object({ id: text, title: text }) })),
+        groups: z.array(z.object({ title: text.optional(), optionIds: z.array(text) })),
+      }),
+    })
+    .parse(optionCatalogue(optionModel));
+  const items = new Map(model.options.map(({ item }) => [item.id, item])),
+    groups = model.groups.filter((g) => g.title === 'Transmission');
+  if (items.size !== model.options.length || groups.length !== 1)
+    throw new Error('Porsche transmission/seating option coverage changed.');
+  const transmissions = groups[0]!.optionIds.map((id) => {
+    const item = items.get(id);
+    if (!item) throw new Error('Porsche transmission option is missing from its catalogue.');
+    return item;
+  });
+  if (!transmissions.length || new Set(groups[0]!.optionIds).size !== transmissions.length)
+    throw new Error('Porsche transmission/seating option coverage changed.');
+  if (items.has('3UG') !== (rearSeat !== null))
+    throw new Error('Porsche rear-seat description is missing or unexpected.');
+  let rear: { title: string; description: string } | null = null;
+  if (rearSeat !== null) {
+    const option = z
+      .object({ optionId: z.literal('3UG'), title: text, description: text })
+      .parse(porscheRouteData(rearSeat, 'customer-option'));
+    rear = { title: option.title, description: porscheText(option.description) };
+    if (
+      rear.title !== 'Rear Seats' ||
+      rear.title !== items.get('3UG')!.title ||
+      !/2-seater rear seat arrangement/.test(rear.description)
+    )
+      throw new Error('Porsche exact rear-seat arrangement changed.');
+  }
+  return { key, transmissions, rear };
+}
+export type PorscheEquipment = ReturnType<typeof porscheEquipment>;
+export const porscheOffersRearSeats = (optionModel: string) =>
+  z
+    .object({ model: z.object({ options: z.array(z.object({ item: z.object({ id: text }) })) }) })
+    .parse(optionCatalogue(optionModel))
+    .model.options.some((o) => o.item.id === '3UG');
+export function porscheFactory(
+  html: string,
+  model: PorscheModel,
+  equipment: PorscheEquipment,
+): PorscheFactory {
   const d = z
     .object({
       market: z.object({ locale: z.literal('en-CA'), currency: z.literal('CAD') }),
@@ -299,21 +357,11 @@ export function porscheFactory(html: string, model: PorscheModel): PorscheFactor
         transmissionOption: z.object({ id: text, title: text }).optional(),
       }),
       views: z.object({
-        optionsList: z.array(
-          z.object({
-            categories: z.array(
-              z.object({
-                groups: z.array(
-                  z.object({
-                    title: text.optional(),
-                    selectedOptions: z.array(text),
-                    items: z.array(z.object({ id: text }).passthrough()),
-                  }),
-                ),
-              }),
-            ),
-          }),
-        ),
+        selection: z.object({
+          modelKey: text,
+          selectedIds: z.array(text),
+          prices: z.object({ options: z.record(text, z.object({ raw: money.optional() })) }),
+        }),
       }),
     })
     .parse(porscheBuilderLoader(html));
@@ -332,44 +380,36 @@ export function porscheFactory(html: string, model: PorscheModel): PorscheFactor
     (d.catalog.engineType === 'hybrid') !== (model.fuel === 'HYBRID')
   )
     throw new Error('Porsche powertrain context conflicts.');
-  const groups = d.views.optionsList.flatMap((s) => s.categories).flatMap((c) => c.groups),
-    transmissions = groups.filter((g) => g.title === 'Transmission'),
-    rearSeats = groups.flatMap((g) => g.items).filter((i) => i.id === '3UG');
-  if (transmissions.length !== 1 || rearSeats.length > 1)
-    throw new Error('Porsche transmission/seating option coverage changed.');
-  const transmission = d.configuration.transmissionOption,
-    group = z
-      .object({ selectedOptions: z.array(text), items: z.array(itemSchema) })
-      .parse(transmissions[0]),
-    selected = group.items.filter((i) => i.isSelected),
-    options = d.configuration.options;
+  const { modelKey, selectedIds, prices } = d.views.selection,
+    options = d.configuration.options,
+    transmission = d.configuration.transmissionOption;
+  if (modelKey !== equipment.key)
+    throw new Error('Porsche option catalogue belongs to a different builder model.');
   if (
     new Set(options).size !== options.length ||
-    (transmission
+    [...options].sort().join('.') !== [...selectedIds].sort().join('.')
+  )
+    throw new Error('Porsche selected equipment does not reconcile.');
+  const choose = <T extends { id: string }>(item: T) => ({
+      ...item,
+      priceCad: money.parse(prices.options[item.id]?.raw),
+      selected: options.includes(item.id),
+    }),
+    choices = equipment.transmissions.map(choose),
+    selected = choices.filter((c) => c.selected);
+  if (
+    transmission
       ? selected.length !== 1 ||
-        group.selectedOptions.length !== 1 ||
         selected[0]!.id !== transmission.id ||
-        selected[0]!.title !== transmission.title ||
-        group.selectedOptions[0] !== transmission.id ||
-        !options.includes(transmission.id)
-      : selected.length !== 0 ||
-        group.selectedOptions.length !== 0 ||
-        group.items.some((i) => options.includes(i.id))) ||
-    new Set(group.items.map((i) => i.id)).size !== group.items.length
+        selected[0]!.title !== transmission.title
+      : selected.length !== 0
   )
     throw new Error('Porsche selected transmission does not reconcile.');
-  const rear = rearSeats[0] ? itemSchema.parse(rearSeats[0]) : undefined;
+  const rear = equipment.rear ? choose({ id: '3UG' as const, ...equipment.rear }) : null;
   if (
-    rear &&
-    (rear.title !== 'Rear Seats' ||
-      !rear.description ||
-      !/2-seater rear seat arrangement/.test(porscheText(rear.description)) ||
-      rear.isSelected !== options.includes('3UG'))
+    d.configuration.prices.main.options.raw !==
+    (selected[0]?.priceCad ?? 0) + (rear?.selected ? rear.priceCad : 0)
   )
-    throw new Error('Porsche exact rear-seat arrangement changed.');
-  const expectedOptionPrice =
-    (selected[0]?.priceNumeric ?? 0) + (rear?.isSelected ? rear.priceNumeric : 0);
-  if (d.configuration.prices.main.options.raw !== expectedOptionPrice)
     throw new Error(
       'Porsche configuration acquired unreviewed priced equipment; reconcile price components.',
     );
@@ -382,20 +422,8 @@ export function porscheFactory(html: string, model: PorscheModel): PorscheFactor
     prices: d.configuration.prices.main,
     transmission: transmission ?? null,
     selectedOptions: options,
-    transmissionChoices: group.items.map((i) => ({
-      id: i.id,
-      title: i.title,
-      priceCad: i.priceNumeric,
-    })),
-    rearSeatOption: rear
-      ? {
-          id: '3UG',
-          title: rear.title,
-          description: porscheText(rear.description!),
-          priceCad: rear.priceNumeric,
-          selected: rear.isSelected,
-        }
-      : null,
+    transmissionChoices: choices.map(({ id, title, priceCad }) => ({ id, title, priceCad })),
+    rearSeatOption: rear,
     disclaimer: d.catalog.disclaimer ? porscheText(d.catalog.disclaimer) : null,
   });
 }
@@ -553,20 +581,20 @@ export function porscheDetail(html: string, model: PorscheModel): PorscheDetail 
 
 export const porscheClients = [
   {
-    file: 'customer-configurator.route-D3iQhWhF.js',
-    sha256: 'cf69d464ad24326d0d410e33137f62823db9796f4ba70964e7a56c311a44031f',
+    file: 'customer-configurator.route-C849AbRD.js',
+    sha256: '5912d84b783c8dc9740a10438e3f98fcf333a778b7e8fde3bb547b0159553a3c',
   },
   {
-    file: 'app-search-params-BI-yMevm.js',
-    sha256: '8e96b4b543de76a086aa58cfd9b355eee2b61b980cce896a85972d8afc37d891',
+    file: 'app-search-params-SM3znbQ9.js',
+    sha256: '8d16f6c6927746ae371f77643f45e020e77a2c3ea44a2bbda77bbef39ec7077b',
   },
   {
-    file: 'params-NiOXCcbD.js',
-    sha256: '4228d0016aa0cb6d3d5132575ea3ee8f1bed0cf38538f4988877cc04ae2e1718',
+    file: 'params-CKlFJVqb.js',
+    sha256: 'a3772e1bf47a93bd1b765271ff9eed6203766d95024b2431851e21f39ed6b6ce',
   },
   {
-    file: 'financial-services-B6NOqd3R.js',
-    sha256: '78ae0cdbec42a1b5e83f8cdfd12c1c01092ec890b174ac44a7e0e24e80697da6',
+    file: 'update-configurator-tracking-data-B-TT7Nyc.js',
+    sha256: '033df6204aafeca852d1edec60429b4f3331028ab1a201c3f050d316cb8f9fa2',
   },
 ].map((c) => ({ ...c, url: `${porscheBuilderOrigin}/public/${c.file}` }));
 const profileSchema = z.strictObject({
@@ -590,7 +618,12 @@ export const porscheSnapshotSchema = z.strictObject({
         reference: porscheModelSchema,
         detail: z.strictObject({ source: porscheReceiptSchema, data: porscheDetailSchema }),
         initial: z
-          .strictObject({ source: porscheReceiptSchema, data: porscheFactorySchema })
+          .strictObject({
+            source: porscheReceiptSchema,
+            // Baselines reviewed before 30 December 2026 read options from the page itself.
+            equipmentSources: z.array(porscheReceiptSchema).default([]),
+            data: porscheFactorySchema,
+          })
           .nullable(),
         profiles: z.array(profileSchema),
       }),
@@ -633,6 +666,13 @@ export function validatePorscheSnapshot(input: unknown): PorscheSnapshot {
     if (m.builderUrl !== porscheBuilderUrl(m.code) || !row.initial)
       throw new Error('Porsche linked factory initializer missing.');
     source(row.initial.source, m.builderUrl);
+    const equipmentUrls = [
+      porscheOptionModelUrl(m.code),
+      ...(row.initial.data.rearSeatOption ? [porscheRearSeatUrl(m.code)] : []),
+    ];
+    if (row.initial.equipmentSources.length !== equipmentUrls.length)
+      throw new Error('Porsche equipment sources are incomplete.');
+    row.initial.equipmentSources.forEach((r, i) => source(r, equipmentUrls[i]!));
     const initial = row.initial.data,
       byKey = new Map(row.profiles.map((p) => [p.key, p]));
     if (

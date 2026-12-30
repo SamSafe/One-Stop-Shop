@@ -6,16 +6,16 @@ export const astonUrls = {
   countries: `${astonOrigin}/data/api/country-list`,
   menu: `${astonOrigin}/models/products/CA`,
   translations: `${astonOrigin}/static/assets/translations/en.json`,
-  client: `${astonOrigin}/chunk-2CDO63CM.js`,
-  entryClient: `${astonOrigin}/main-7MUIX7YT.js`,
+  client: `${astonOrigin}/chunk-BliGpc-2.js`,
+  entryClient: `${astonOrigin}/main-WNI6OUD3.js`,
   valen:
     'https://www.astonmartin.com/en/our-world/news/2026/8/14/aston-martin-valen-the-most-powerful-front-engined-supercar',
   valhalla: 'https://www.astonmartin.com/en/models/valhalla',
   valhallaSpider: 'https://www.astonmartin.com/en/models/valhalla-spider',
 } as const;
 export const astonClientHashes = {
-  client: 'bf2f53c7882fdd40fd58e611039361d2d759366e575ad886fe828a608c1d2bb6',
-  entryClient: '42d8513879174ad26d082eb3caebd154ea8dc447a8aad859c5cc7471318adb82',
+  client: '50d12d7a97655be3c62790fa81c1d6d331172e66910f11c280068cc245bc0776',
+  entryClient: 'c9a0ded5c2da88a244bfeb01f34e74d1490701c275145db69887893670738b75',
 } as const;
 export const astonStockOnly = ['AM617', 'AM647', 'AM546A', 'AM576A', 'AM890'];
 const reviewedProducts: Record<string, { family: string; name: string }> = {
@@ -256,6 +256,8 @@ export function validateAstonSnapshot(input: unknown): AstonSnapshot {
     throw new Error('Aston Martin capture dates do not reconcile.');
   return s;
 }
+// The December 2026 DBX GT text no longer states a seat count, so its earlier five is dropped.
+const seatingWithdrawn = ['AM810'];
 export function astonNoRegression(before: AstonSnapshot, after: AstonSnapshot) {
   if (Date.parse(after.retrievedAt) < Date.parse(before.retrievedAt))
     throw new Error('Aston Martin refresh cannot move the review date backwards.');
@@ -263,7 +265,7 @@ export function astonNoRegression(before: AstonSnapshot, after: AstonSnapshot) {
     const next = after.products.find((x) => x.id === p.id);
     if (
       !next ||
-      (p.seats !== null && next.seats === null) ||
+      (p.seats !== null && next.seats === null && !seatingWithdrawn.includes(p.id)) ||
       (p.configuration && !next.configuration) ||
       (p.transmission !== 'Not verified' && next.transmission === 'Not verified')
     )

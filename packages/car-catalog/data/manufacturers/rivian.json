@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-10-30T20:24:22.984Z",
+  "retrievedAt": "2026-12-30T09:23:11.002Z",
   "homeSource": {
     "url": "https://rivian.com/en-CA",
     "status": 200,
-    "sha256": "de349492e221eaeac6f9a261e3fe3b143f9500fda0c699334eccf8b02226260b"
+    "sha256": "a5e9ac138139f561821004f1e05c93b4d24729b94610d3462f7ee69ccd2c954b"
   },
   "wheelSelectorSource": {
-    "url": "https://rivian.com/configurations/assets/BhH2asrd.js",
+    "url": "https://rivian.com/configurations/assets/CknE3ibi.js",
     "status": 200,
-    "sha256": "abeb11bfb182f7668f25f448bd0e88061e29533e2295dbba8fba0116586de638"
+    "sha256": "4ea0351a7d6c5bd62bedf37a268297589f0b65fcb0919a70b794f15b63dc5407"
   },
   "listedOrderModels": ["R1S", "R1T"],
   "deferredModels": [
@@ -18,7 +18,7 @@
       "source": {
         "url": "https://rivian.com/en-CA/r2",
         "status": 200,
-        "sha256": "0d0d45fc2a318b76690541dec6972e612f440e45c06ce3d98f0464e9f67f4353"
+        "sha256": "eb5301725366e0c6458cb56571306f6887510c810e0354ba153a543420402627"
       },
       "reason": "The Canadian page advertises Coming 2027 and reservations. An exact Canadian model-year/retail-trim ordering identity is not yet reconciled; a launch calendar year is not assumed to be a model year."
     },
@@ -27,7 +27,7 @@
       "source": {
         "url": "https://rivian.com/en-CA/r3",
         "status": 200,
-        "sha256": "426336bde4a29c96675d17e0a77c1014133df521181fe91cf6bb77ca674a5ed0"
+        "sha256": "f0f9c712a477c64169f49896b958666d002d492527df50702eec9a48ec6900c0"
       },
       "reason": "The Canadian R3 page and gallery are captured, but no exact Canadian retail-trim/model-year ordering identity is reconciled. Availability remains a research gap."
     }
@@ -36,12 +36,12 @@
     "standardSource": {
       "url": "https://rivian.com/en-CA/r2",
       "status": 200,
-      "sha256": "0d0d45fc2a318b76690541dec6972e612f440e45c06ce3d98f0464e9f67f4353"
+      "sha256": "eb5301725366e0c6458cb56571306f6887510c810e0354ba153a543420402627"
     },
     "captainsSource": {
       "url": "https://rivian.com/configurations/locales/en-CA/common.json",
       "status": 200,
-      "sha256": "b9a5a6eba6698e45b7ef1b0caefab3ea743bfcec084866a0d73f4c7ca4ea7405"
+      "sha256": "73f5c6cc26d755824624b1b34121c3f18600f4f76b63d89ab5028ad98f34bc52"
     },
     "standard": { "R1S": 7, "R1T": 5 },
     "captains": 6
@@ -49,22 +49,22 @@
   "current": [
     {
       "source": {
-        "url": "https://rivian.com/en-CA/configurations/builder?MODEL=R1S",
+        "url": "https://rivian.com/configurations/builder/r1s",
         "status": 200,
-        "sha256": "f52d3d2ec88fe7b4e5d01733c016a7d40538b14de2be3e1baf73d57826bd537e"
+        "sha256": "7c42db7df99c1b38565bfffc7b4cf3bcd00ec5a228cdf839e4e8d4d27c5def62"
       },
       "builder": {
         "sku": "R1S",
         "locale": "en-CA",
         "ruleset": {
           "meta": {
-            "rulesetId": "da738d28-d3d6-4d48-805f-88826ea017e3",
+            "rulesetId": "2d63e59b-e4aa-4b26-8885-73e17372f1e6",
             "country": "CA",
             "currency": "CAD",
             "locale": "en-CA",
             "vehicle": "R1S",
-            "version": "R2C_26.0",
-            "effectiveDate": "2026-10-21T22:27:07.182000"
+            "version": "R2C_26.1",
+            "effectiveDate": "2026-11-17T17:17:17.511899"
           },
           "defaults": {
             "basePrice": 151990,
@@ -175,17 +175,17 @@
               "required": true,
               "options": ["ROOF-FGP", "ROOF-DGP"]
             },
-            "MOT": {
-              "fullName": { "en-CA": "Motor" },
-              "multiselect": false,
-              "required": true,
-              "options": ["MOT-201", "MOT-301", "MOT-401"]
-            },
             "CONN": {
               "fullName": { "en-CA": "Connectivity" },
               "multiselect": false,
               "required": false,
               "options": ["CONN-A01"]
+            },
+            "MOT": {
+              "fullName": { "en-CA": "Motor" },
+              "multiselect": false,
+              "required": true,
+              "options": ["MOT-201", "MOT-301", "MOT-401"]
             },
             "BAT": {
               "fullName": { "en-CA": "Battery" },
@@ -198,12 +198,6 @@
               "multiselect": false,
               "required": true,
               "options": ["RGN-CAN"]
-            },
-            "BLD": {
-              "fullName": { "en-CA": "Build" },
-              "multiselect": false,
-              "required": true,
-              "options": ["BLD-DR1S", "BLD-TR1S", "BLD-QR1S"]
             },
             "ACCESSORIES": {
               "fullName": { "en-CA": "Accessories" },
@@ -229,8 +223,17 @@
                 "PROCV9QMGB",
                 "PROCMUH5EP",
                 "PROC7AVMF3",
-                "PROCKRCVHG"
+                "PROCKRCVHG",
+                "PROCZ6FP9X",
+                "PROCLD2BSW",
+                "PROCU7SP1T"
               ]
+            },
+            "BLD": {
+              "fullName": { "en-CA": "Build" },
+              "multiselect": false,
+              "required": true,
+              "options": ["BLD-DR1S", "BLD-TR1S", "BLD-QR1S"]
             },
             "EXP": {
               "fullName": { "en-CA": "Exterior" },
@@ -310,8 +313,8 @@
               "orderItem": true
             },
             "MOT-401": { "fullName": { "en-CA": "Quad" }, "price": 0, "hidden": true },
-            "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
             "PKG-ADV": { "fullName": { "en-CA": "Adventure trim" }, "price": 0, "hidden": true },
+            "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
             "MOT-201": { "fullName": { "en-CA": "Dual" }, "price": 0, "hidden": true },
             "ACERRTT001": {
               "fullName": { "en-CA": "R1S Tent + Crossbars (Pewter)" },
@@ -319,12 +322,17 @@
               "orderItem": true
             },
             "AUTO-RAP01": { "fullName": { "en-CA": "Autonomy+" }, "price": 3500 },
+            "ACTBDG-BRT": { "fullName": { "en-CA": "Bright Package" }, "price": 0 },
             "WHLPKG-2SD": {
               "fullName": { "en-CA": "22\" Sport Dark Wheel Package" },
               "price": 3000
             },
-            "ACTBDG-BRT": { "fullName": { "en-CA": "Bright Package" }, "price": 0 },
             "EXP-GWT": { "fullName": { "en-CA": "Glacier White paint" }, "price": 2900 },
+            "PROCLD2BSW": {
+              "fullName": { "en-CA": "R1S Glass Roof Sunshades" },
+              "price": 215,
+              "orderItem": true
+            },
             "WHL-0DD": {
               "fullName": { "en-CA": "20\" Dune Satin Graphite All-Terrain wheels" },
               "price": 0
@@ -335,14 +343,19 @@
               "orderItem": true
             },
             "EXP-HMG": { "fullName": { "en-CA": "Half Moon Grey" }, "price": 3700 },
-            "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5400 },
             "ACERRPC001": {
               "fullName": { "en-CA": "Rivian Portable Charger - NACS" },
               "price": 550,
               "orderItem": true
             },
+            "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5400 },
             "INT-SSWW": { "fullName": { "en-CA": "Slate Sky Signature interior" }, "price": 6600 },
             "EXP-ESV": { "fullName": { "en-CA": "Esker Silver paint" }, "price": 0 },
+            "PROCZ6FP9X": {
+              "fullName": { "en-CA": "R1S All-Weather Cargo Mat" },
+              "price": 225,
+              "orderItem": true
+            },
             "ACERCSB003": {
               "fullName": { "en-CA": "Cargo Crossbars (Bright)" },
               "price": 1000,
@@ -413,13 +426,13 @@
               "price": 350,
               "orderItem": true
             },
+            "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
             "RGN-CAN": {
               "fullName": { "en-CA": "Canada" },
               "price": 0,
               "hidden": true,
               "required": true
             },
-            "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
             "GEN-2": {
               "fullName": { "en-CA": "Generation Two" },
               "price": 0,
@@ -440,6 +453,11 @@
             "BLD-TR1S": { "fullName": { "en-CA": "R1S Performance" }, "price": 30000 },
             "SEAT-CAPT": { "fullName": { "en-CA": "Captain's Chairs" }, "price": 2200 },
             "WHL-2AR": { "fullName": { "en-CA": "22\" Range wheels" }, "price": 0 },
+            "PROCU7SP1T": {
+              "fullName": { "en-CA": "R1S Rear Sunshades" },
+              "price": 290,
+              "orderItem": true
+            },
             "EXP-MDN": { "fullName": { "en-CA": "Midnight paint" }, "price": 4400 },
             "PROCGR9EN2": {
               "fullName": { "en-CA": "Rivian Wall Charger - NACS" },
@@ -455,8 +473,8 @@
               "price": 75,
               "orderItem": true
             },
-            "EXP-RBL": { "fullName": { "en-CA": "Rivian Blue paint" }, "price": 3700 },
             "DTN-401": { "fullName": { "en-CA": "Quad-motor AWD" }, "price": 0 },
+            "EXP-RBL": { "fullName": { "en-CA": "Rivian Blue paint" }, "price": 3700 },
             "DTN-202": { "fullName": { "en-CA": "Dual-motor AWD Long Range" }, "price": 9000 },
             "ACEREGC001": { "fullName": { "en-CA": "Gear Guard Cable" }, "price": 100 },
             "DTN-201": { "fullName": { "en-CA": "Dual-motor AWD" }, "price": 0 },
@@ -1136,22 +1154,22 @@
     },
     {
       "source": {
-        "url": "https://rivian.com/en-CA/configurations/builder?MODEL=R1T",
+        "url": "https://rivian.com/configurations/builder/r1t",
         "status": 200,
-        "sha256": "7b751dcee50c1fe7b0836d6dc5af2031e1b881ca509fcf46ecadde2fb232fc15"
+        "sha256": "6aa429a419bd3108df73add45c847cabbcf6692880e768fde13cb325765f6e38"
       },
       "builder": {
         "sku": "R1T",
         "locale": "en-CA",
         "ruleset": {
           "meta": {
-            "rulesetId": "f045ade1-48e7-40a5-8d57-fb29260a0a3a",
+            "rulesetId": "f78ce7a4-b675-4dfe-a7e2-fe4025ae8546",
             "country": "CA",
             "currency": "CAD",
             "locale": "en-CA",
             "vehicle": "R1T",
-            "version": "R2C_26.0",
-            "effectiveDate": "2026-10-21T22:27:08.212780"
+            "version": "R2C_26.2",
+            "effectiveDate": "2026-12-15T21:21:00.697732"
           },
           "defaults": {
             "basePrice": 144990,
@@ -1262,17 +1280,17 @@
               "required": false,
               "options": ["TON-P02"]
             },
-            "MOT": {
-              "fullName": { "en-CA": "Motor" },
-              "multiselect": false,
-              "required": true,
-              "options": ["MOT-201", "MOT-301", "MOT-401"]
-            },
             "CONN": {
               "fullName": { "en-CA": "Connectivity" },
               "multiselect": false,
               "required": false,
               "options": ["CONN-A01"]
+            },
+            "MOT": {
+              "fullName": { "en-CA": "Motor" },
+              "multiselect": false,
+              "required": true,
+              "options": ["MOT-201", "MOT-301", "MOT-401"]
             },
             "BAT": {
               "fullName": { "en-CA": "Battery" },
@@ -1285,12 +1303,6 @@
               "multiselect": false,
               "required": true,
               "options": ["RGN-CAN"]
-            },
-            "BLD": {
-              "fullName": { "en-CA": "Build" },
-              "multiselect": false,
-              "required": true,
-              "options": ["BLD-DR1T", "BLD-TR1T", "BLD-QR1T"]
             },
             "ACCESSORIES": {
               "fullName": { "en-CA": "Accessories" },
@@ -1315,8 +1327,16 @@
                 "PROCDERMLE",
                 "PROCKPHW41",
                 "PROCMUH5EP",
-                "PROC7AVMF3"
+                "PROC7AVMF3",
+                "PROC2PCY5T",
+                "PROCFTIBS9"
               ]
+            },
+            "BLD": {
+              "fullName": { "en-CA": "Build" },
+              "multiselect": false,
+              "required": true,
+              "options": ["BLD-DR1T", "BLD-TR1T", "BLD-QR1T"]
             },
             "EXP": {
               "fullName": { "en-CA": "Exterior" },
@@ -1384,6 +1404,11 @@
               "price": 0
             },
             "INT-BMP": { "fullName": { "en-CA": "Black Mountain interior" }, "price": 0 },
+            "PROCFTIBS9": {
+              "fullName": { "en-CA": "R1T Glass Roof Sunshade" },
+              "price": 145,
+              "orderItem": true
+            },
             "PROCVPNA7O": {
               "fullName": { "en-CA": "R1 Front Sunshade" },
               "price": 180,
@@ -1391,22 +1416,27 @@
             },
             "CONN-A01": { "fullName": { "en-CA": "Connect+ Lifetime Upgrade" }, "price": 0 },
             "ACTBDG-DRK": { "fullName": { "en-CA": "Darkout Package" }, "price": 0 },
-            "UTL-T01": { "fullName": { "en-CA": "Utility Panel" }, "price": 0 },
             "PROC7DQTIG": {
               "fullName": { "en-CA": "Combo CCS1 Adapter" },
               "price": 325,
               "orderItem": true
             },
+            "UTL-T01": { "fullName": { "en-CA": "Utility Panel" }, "price": 0 },
             "MOT-401": { "fullName": { "en-CA": "Quad" }, "price": 0, "hidden": true },
-            "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
             "PKG-ADV": { "fullName": { "en-CA": "Adventure trim" }, "price": 0, "hidden": true },
+            "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
             "MOT-201": { "fullName": { "en-CA": "Dual" }, "price": 0, "hidden": true },
             "AUTO-RAP01": { "fullName": { "en-CA": "Autonomy+" }, "price": 3500 },
+            "ACTBDG-BRT": { "fullName": { "en-CA": "Bright Package" }, "price": 0 },
             "WHLPKG-2SD": {
               "fullName": { "en-CA": "22\" Sport Dark Wheel Package" },
               "price": 3000
             },
-            "ACTBDG-BRT": { "fullName": { "en-CA": "Bright Package" }, "price": 0 },
+            "PROC2PCY5T": {
+              "fullName": { "en-CA": "R1T Rear Sunshade" },
+              "price": 215,
+              "orderItem": true
+            },
             "EXP-GWT": { "fullName": { "en-CA": "Glacier White paint" }, "price": 2900 },
             "WHL-0DD": {
               "fullName": { "en-CA": "20\" Dune Satin Graphite All-Terrain wheels" },
@@ -1423,12 +1453,12 @@
               "orderItem": true
             },
             "EXP-HMG": { "fullName": { "en-CA": "Half Moon Grey" }, "price": 3700 },
-            "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5800 },
             "ACERRPC001": {
               "fullName": { "en-CA": "Rivian Portable Charger - NACS" },
               "price": 550,
               "orderItem": true
             },
+            "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5800 },
             "INT-SSWW": { "fullName": { "en-CA": "Slate Sky Signature interior" }, "price": 4400 },
             "EXP-ESV": { "fullName": { "en-CA": "Esker Silver paint" }, "price": 0 },
             "ACERCSB003": {
@@ -1476,18 +1506,18 @@
               "orderItem": true
             },
             "MOT-301": { "fullName": { "en-CA": "Tri" }, "price": 0, "hidden": true },
+            "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
+            "PROCUG0ARL": {
+              "fullName": { "en-CA": "R1T Cargo Bed Net" },
+              "price": 305,
+              "orderItem": true
+            },
             "RGN-CAN": {
               "fullName": { "en-CA": "Canada" },
               "price": 0,
               "hidden": true,
               "required": true
             },
-            "PROCUG0ARL": {
-              "fullName": { "en-CA": "R1T Cargo Bed Net" },
-              "price": 305,
-              "orderItem": true
-            },
-            "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
             "GEN-2": {
               "fullName": { "en-CA": "Generation Two" },
               "price": 0,
@@ -1527,8 +1557,8 @@
               "price": 75,
               "orderItem": true
             },
-            "EXP-RBL": { "fullName": { "en-CA": "Rivian Blue paint" }, "price": 3700 },
             "DTN-401": { "fullName": { "en-CA": "Quad-motor AWD" }, "price": 0 },
+            "EXP-RBL": { "fullName": { "en-CA": "Rivian Blue paint" }, "price": 3700 },
             "DTN-202": { "fullName": { "en-CA": "Dual-motor AWD Long Range" }, "price": 9000 },
             "ACEREGC001": { "fullName": { "en-CA": "Gear Guard Cable" }, "price": 100 },
             "DTN-201": { "fullName": { "en-CA": "Dual-motor AWD" }, "price": 0 },
@@ -2037,22 +2067,22 @@
   ],
   "stockRules": [
     {
-      "key": "R1S/VEHICLE_SHOP_33.0",
+      "key": "R1S/VEHICLE_SHOP_33.1",
       "source": {
         "url": "https://rivian.com/configurations/api/v1/vehicle-ruleset",
         "status": 200,
-        "sha256": "25746f0cc261c98d635ef89f6e55323bf58eaacb04df0eb96f8d9981484ca303",
-        "requestSha256": "de167ca62126d82bf23ee0498a97ac8a2207e6f9dffb571a98ce97bb59030c4b"
+        "sha256": "f46e2fe7e062a3e36ffc7ddb1f33a14070c153e437203db3e71675ae9f58a3bd",
+        "requestSha256": "2268e63c78e4e28dd6eb6bfe25ea726fe8dcc3845e9e8ff257d38199cf5f25ae"
       },
       "rules": {
         "meta": {
-          "rulesetId": "f9a1a4e9-345b-4a69-ab4e-0a287874c38a",
+          "rulesetId": "c1a88d0e-947d-4f5e-918b-cc96593f299b",
           "country": "CA",
           "currency": "CAD",
           "locale": "en-CA",
           "vehicle": "R1S",
-          "version": "VEHICLE_SHOP_33.0",
-          "effectiveDate": "2026-08-27T23:32:20.326169"
+          "version": "VEHICLE_SHOP_33.1",
+          "effectiveDate": "2026-11-17T17:17:06.803802"
         },
         "defaults": {
           "basePrice": 139990,
@@ -2166,17 +2196,17 @@
             "required": true,
             "options": ["ROOF-FGP", "ROOF-DGP"]
           },
-          "MOT": {
-            "fullName": { "en-CA": "Motor" },
-            "multiselect": false,
-            "required": true,
-            "options": ["MOT-201", "MOT-301", "MOT-401"]
-          },
           "CONN": {
             "fullName": { "en-CA": "Connectivity" },
             "multiselect": false,
             "required": false,
             "options": ["CONN-A01"]
+          },
+          "MOT": {
+            "fullName": { "en-CA": "Motor" },
+            "multiselect": false,
+            "required": true,
+            "options": ["MOT-201", "MOT-301", "MOT-401"]
           },
           "BAT": {
             "fullName": { "en-CA": "Battery" },
@@ -2189,12 +2219,6 @@
             "multiselect": false,
             "required": true,
             "options": ["RGN-CAN"]
-          },
-          "BLD": {
-            "fullName": { "en-CA": "Build" },
-            "multiselect": false,
-            "required": true,
-            "options": ["BLD-DSR1S", "BLD-DR1S", "BLD-TR1S", "BLD-QLR1S", "BLD-QR1S"]
           },
           "ACCESSORIES": {
             "fullName": { "en-CA": "Accessories" },
@@ -2220,8 +2244,17 @@
               "PROCDERMLE",
               "PROCV9QMGB",
               "PROCMUH5EP",
-              "PROC7AVMF3"
+              "PROC7AVMF3",
+              "PROCZ6FP9X",
+              "PROCLD2BSW",
+              "PROCU7SP1T"
             ]
+          },
+          "BLD": {
+            "fullName": { "en-CA": "Build" },
+            "multiselect": false,
+            "required": true,
+            "options": ["BLD-DSR1S", "BLD-DR1S", "BLD-TR1S", "BLD-QLR1S", "BLD-QR1S"]
           },
           "EXP": {
             "fullName": { "en-CA": "Exterior" },
@@ -2291,24 +2324,29 @@
             "orderItem": true
           },
           "MOT-401": { "fullName": { "en-CA": "Quad-motor AWD" }, "price": 0, "hidden": true },
-          "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
           "PKG-ADV": { "fullName": { "en-CA": "Adventure trim" }, "price": 0, "hidden": true },
-          "MOT-201": { "fullName": { "en-CA": "Dual-motor AWD" }, "price": 0, "hidden": true },
+          "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
           "INT-BMV": { "fullName": { "en-CA": "Black Mountain interior" }, "price": 0 },
+          "MOT-201": { "fullName": { "en-CA": "Dual-motor AWD" }, "price": 0, "hidden": true },
           "ACERRTT001": {
             "fullName": { "en-CA": "R1S Tent + Crossbars (Pewter)" },
             "price": 4300,
             "orderItem": true
           },
           "AUTO-RAP01": { "fullName": { "en-CA": "Autonomy+" }, "price": 3500 },
-          "WHLPKG-2SD": { "fullName": { "en-CA": "22\" Sport Dark Wheel Package" }, "price": 3000 },
           "ACTBDG-BRT": { "fullName": { "en-CA": "Bright Package" }, "price": 0 },
+          "WHLPKG-2SD": { "fullName": { "en-CA": "22\" Sport Dark Wheel Package" }, "price": 3000 },
           "PROCP2AQVN": {
             "fullName": { "en-CA": "Camp Speaker" },
             "price": 600,
             "orderItem": true
           },
           "EXP-GWT": { "fullName": { "en-CA": "Glacier White paint" }, "price": 2900 },
+          "PROCLD2BSW": {
+            "fullName": { "en-CA": "R1S Glass Roof Sunshades" },
+            "price": 215,
+            "orderItem": true
+          },
           "WHL-0DD": {
             "fullName": { "en-CA": "20\" Dune Satin Graphite All-Terrain wheels" },
             "price": 0
@@ -2320,13 +2358,18 @@
             "orderItem": true
           },
           "EXP-HMG": { "fullName": { "en-CA": "Half Moon Grey" }, "price": 3700 },
-          "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5400 },
           "ACERRPC001": {
             "fullName": { "en-CA": "Rivian Portable Charger - NACS" },
             "price": 550,
             "orderItem": true
           },
+          "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5400 },
           "INT-SSWW": { "fullName": { "en-CA": "Slate Sky Signature interior" }, "price": 4400 },
+          "PROCZ6FP9X": {
+            "fullName": { "en-CA": "R1S All-Weather Cargo Mat" },
+            "price": 225,
+            "orderItem": true
+          },
           "ACERCSB003": {
             "fullName": { "en-CA": "Cargo Crossbars (Bright)" },
             "price": 1000,
@@ -2339,11 +2382,11 @@
             "orderItem": true
           },
           "WHL-2SS": { "fullName": { "en-CA": "22\" Sport Bright wheels" }, "price": 0 },
+          "AUD-P01": { "fullName": { "en-CA": "Rivian Premium Audio" }, "price": 0 },
           "PPW-STL": {
             "fullName": { "en-CA": "XPEL Stealth Paint Protection Film" },
             "price": 4800
           },
-          "AUD-P01": { "fullName": { "en-CA": "Rivian Premium Audio" }, "price": 0 },
           "EXP-BPR": { "fullName": { "en-CA": "Borealis Purple paint" }, "price": 4400 },
           "BLD-QR1S": { "fullName": { "en-CA": "R1S Quad" }, "price": 60000 },
           "BUND-AR01": { "fullName": { "en-CA": "Sound + Vision Package" }, "price": 0 },
@@ -2355,12 +2398,12 @@
             "price": 6900
           },
           "PPW-FG1": { "fullName": { "en-CA": "Front Paint Protection" }, "price": 2100 },
-          "EXP-CRD": { "fullName": { "en-CA": "Red Canyon paint" }, "price": 3700 },
           "CHRG-NACS01": {
             "fullName": { "en-CA": "NACS Charging Port" },
             "price": 0,
             "required": true
           },
+          "EXP-CRD": { "fullName": { "en-CA": "Red Canyon paint" }, "price": 3700 },
           "PROC7AVMF3": {
             "fullName": { "en-CA": "Travel Kitchen" },
             "price": 1925,
@@ -2394,13 +2437,13 @@
             "price": 350,
             "orderItem": true
           },
+          "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
           "RGN-CAN": {
             "fullName": { "en-CA": "Canada" },
             "price": 0,
             "hidden": true,
             "required": true
           },
-          "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
           "GEN-2": {
             "fullName": { "en-CA": "Generation Two" },
             "price": 0,
@@ -2408,20 +2451,25 @@
             "required": true
           },
           "ROOF-FGP": { "fullName": { "en-CA": "Panoramic Glass Roof" }, "price": 0 },
-          "WHLPKG-0A1": {
-            "fullName": { "en-CA": "20\" All-Terrain Wheel Package" },
-            "price": 5400
-          },
+          "SWH-CST": { "fullName": { "en-CA": "Compact spare tire" }, "price": 0 },
           "WHL-QAD": {
             "fullName": { "en-CA": "20\" All-Terrain Burnished Bronze wheels" },
             "price": 0
           },
-          "SWH-CST": { "fullName": { "en-CA": "Compact spare tire" }, "price": 0 },
+          "WHLPKG-0A1": {
+            "fullName": { "en-CA": "20\" All-Terrain Wheel Package" },
+            "price": 5400
+          },
           "ROOF-DGP": { "fullName": { "en-CA": "Dynamic Glass Roof" }, "price": 0, "hidden": true },
           "BLD-TR1S": { "fullName": { "en-CA": "R1S Tri" }, "price": 39000 },
           "EXP-LST": { "fullName": { "en-CA": "Limestone paint" }, "price": 3700 },
           "EXP-LSV": { "fullName": { "en-CA": "LA Silver paint" }, "price": 0 },
           "WHL-2AR": { "fullName": { "en-CA": "22\" Range wheels" }, "price": 1500 },
+          "PROCU7SP1T": {
+            "fullName": { "en-CA": "R1S Rear Sunshades" },
+            "price": 290,
+            "orderItem": true
+          },
           "EXP-MDN": { "fullName": { "en-CA": "Midnight paint" }, "price": 4400 },
           "PROCGR9EN2": {
             "fullName": { "en-CA": "Rivian Wall Charger - NACS" },
@@ -3173,22 +3221,22 @@
       }
     },
     {
-      "key": "R1S/VEHICLE_SHOP_34.0",
+      "key": "R1S/VEHICLE_SHOP_34.1",
       "source": {
         "url": "https://rivian.com/configurations/api/v1/vehicle-ruleset",
         "status": 200,
-        "sha256": "66abea3a198d2d522aff50a8ef9e80cf92916f63d621b726ba1a1922aaed4980",
-        "requestSha256": "cbbe8f96317c6ef530a4c354e0a4041809c7cc565711e4bb440c64d9d9a56a66"
+        "sha256": "7d4028e51f8e5b0e980a7736cd29facf7449013fdaebae87568fe90ee41487b2",
+        "requestSha256": "e5a0c327230e16688f80e9454c41ea6c1760825c64d96728b17e1221cbf0cbb6"
       },
       "rules": {
         "meta": {
-          "rulesetId": "f63639d7-d771-4bdb-83fe-fccc410b427f",
+          "rulesetId": "f4e7484e-81f3-428e-84d7-7eb39b69db03",
           "country": "CA",
           "currency": "CAD",
           "locale": "en-CA",
           "vehicle": "R1S",
-          "version": "VEHICLE_SHOP_34.0",
-          "effectiveDate": "2026-08-27T23:32:18.827674"
+          "version": "VEHICLE_SHOP_34.1",
+          "effectiveDate": "2026-11-17T17:17:20.734334"
         },
         "defaults": {
           "basePrice": 151990,
@@ -3297,17 +3345,17 @@
             "required": true,
             "options": ["ROOF-FGP", "ROOF-DGP"]
           },
-          "MOT": {
-            "fullName": { "en-CA": "Motor" },
-            "multiselect": false,
-            "required": true,
-            "options": ["MOT-201", "MOT-301", "MOT-401"]
-          },
           "CONN": {
             "fullName": { "en-CA": "Connectivity" },
             "multiselect": false,
             "required": false,
             "options": ["CONN-A01"]
+          },
+          "MOT": {
+            "fullName": { "en-CA": "Motor" },
+            "multiselect": false,
+            "required": true,
+            "options": ["MOT-201", "MOT-301", "MOT-401"]
           },
           "BAT": {
             "fullName": { "en-CA": "Battery" },
@@ -3320,12 +3368,6 @@
             "multiselect": false,
             "required": true,
             "options": ["RGN-CAN"]
-          },
-          "BLD": {
-            "fullName": { "en-CA": "Build" },
-            "multiselect": false,
-            "required": true,
-            "options": ["BLD-DR1S", "BLD-TR1S", "BLD-QR1S"]
           },
           "ACCESSORIES": {
             "fullName": { "en-CA": "Accessories" },
@@ -3351,8 +3393,17 @@
               "PROCV9QMGB",
               "PROCMUH5EP",
               "PROC7AVMF3",
-              "PROCKRCVHG"
+              "PROCKRCVHG",
+              "PROCZ6FP9X",
+              "PROCLD2BSW",
+              "PROCU7SP1T"
             ]
+          },
+          "BLD": {
+            "fullName": { "en-CA": "Build" },
+            "multiselect": false,
+            "required": true,
+            "options": ["BLD-DR1S", "BLD-TR1S", "BLD-QR1S"]
           },
           "EXP": {
             "fullName": { "en-CA": "Exterior" },
@@ -3421,8 +3472,8 @@
             "orderItem": true
           },
           "MOT-401": { "fullName": { "en-CA": "Quad" }, "price": 0, "hidden": true },
-          "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
           "PKG-ADV": { "fullName": { "en-CA": "Adventure trim" }, "price": 0, "hidden": true },
+          "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
           "MOT-201": { "fullName": { "en-CA": "Dual" }, "price": 0, "hidden": true },
           "ACERRTT001": {
             "fullName": { "en-CA": "R1S Tent + Crossbars (Pewter)" },
@@ -3430,9 +3481,14 @@
             "orderItem": true
           },
           "AUTO-RAP01": { "fullName": { "en-CA": "Autonomy+" }, "price": 3500 },
-          "WHLPKG-2SD": { "fullName": { "en-CA": "22\" Sport Dark Wheel Package" }, "price": 3000 },
           "ACTBDG-BRT": { "fullName": { "en-CA": "Bright Package" }, "price": 0 },
+          "WHLPKG-2SD": { "fullName": { "en-CA": "22\" Sport Dark Wheel Package" }, "price": 3000 },
           "EXP-GWT": { "fullName": { "en-CA": "Glacier White paint" }, "price": 2900 },
+          "PROCLD2BSW": {
+            "fullName": { "en-CA": "R1S Glass Roof Sunshades" },
+            "price": 215,
+            "orderItem": true
+          },
           "WHL-0DD": {
             "fullName": { "en-CA": "20\" Dune Satin Graphite All-Terrain wheels" },
             "price": 0
@@ -3444,14 +3500,19 @@
             "orderItem": true
           },
           "EXP-HMG": { "fullName": { "en-CA": "Half Moon Grey" }, "price": 3700 },
-          "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5400 },
           "ACERRPC001": {
             "fullName": { "en-CA": "Rivian Portable Charger - NACS" },
             "price": 550,
             "orderItem": true
           },
+          "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5400 },
           "INT-SSWW": { "fullName": { "en-CA": "Slate Sky Signature interior" }, "price": 6600 },
           "EXP-ESV": { "fullName": { "en-CA": "Esker Silver paint" }, "price": 0 },
+          "PROCZ6FP9X": {
+            "fullName": { "en-CA": "R1S All-Weather Cargo Mat" },
+            "price": 225,
+            "orderItem": true
+          },
           "ACERCSB003": {
             "fullName": { "en-CA": "Cargo Crossbars (Bright)" },
             "price": 1000,
@@ -3465,14 +3526,14 @@
             "orderItem": true
           },
           "WHL-2SS": { "fullName": { "en-CA": "22\" Sport Bright wheels" }, "price": 1500 },
-          "PPW-STL": {
-            "fullName": { "en-CA": "XPEL Stealth Paint Protection Film" },
-            "price": 4800
-          },
           "AUD-P01": {
             "fullName": { "en-CA": "Rivian Premium Audio" },
             "price": 0,
             "hidden": true
+          },
+          "PPW-STL": {
+            "fullName": { "en-CA": "XPEL Stealth Paint Protection Film" },
+            "price": 4800
           },
           "BLD-QR1S": { "fullName": { "en-CA": "R1S Quad" }, "price": 51000 },
           "BUND-AR02": {
@@ -3486,12 +3547,12 @@
             "fullName": { "en-CA": "20\" All-Terrain Dark Wheel Package" },
             "price": 6900
           },
-          "EXP-CRD": { "fullName": { "en-CA": "Red Canyon paint" }, "price": 3700 },
           "CHRG-NACS01": {
             "fullName": { "en-CA": "NACS Charging Port" },
             "price": 0,
             "required": true
           },
+          "EXP-CRD": { "fullName": { "en-CA": "Red Canyon paint" }, "price": 3700 },
           "PROC7AVMF3": {
             "fullName": { "en-CA": "Travel Kitchen" },
             "price": 1925,
@@ -3527,13 +3588,13 @@
             "price": 350,
             "orderItem": true
           },
+          "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
           "RGN-CAN": {
             "fullName": { "en-CA": "Canada" },
             "price": 0,
             "hidden": true,
             "required": true
           },
-          "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
           "GEN-2": {
             "fullName": { "en-CA": "Generation Two" },
             "price": 0,
@@ -3550,6 +3611,11 @@
           "BLD-TR1S": { "fullName": { "en-CA": "R1S Performance" }, "price": 30000 },
           "SEAT-CAPT": { "fullName": { "en-CA": "Captain's Chairs" }, "price": 2200 },
           "WHL-2AR": { "fullName": { "en-CA": "22\" Range wheels" }, "price": 0 },
+          "PROCU7SP1T": {
+            "fullName": { "en-CA": "R1S Rear Sunshades" },
+            "price": 290,
+            "orderItem": true
+          },
           "EXP-MDN": { "fullName": { "en-CA": "Midnight paint" }, "price": 4400 },
           "PROCGR9EN2": {
             "fullName": { "en-CA": "Rivian Wall Charger - NACS" },
@@ -3562,8 +3628,8 @@
             "price": 75,
             "orderItem": true
           },
-          "EXP-RBL": { "fullName": { "en-CA": "Rivian Blue paint" }, "price": 3700 },
           "DTN-401": { "fullName": { "en-CA": "Quad-motor AWD" }, "price": 0 },
+          "EXP-RBL": { "fullName": { "en-CA": "Rivian Blue paint" }, "price": 3700 },
           "DTN-202": { "fullName": { "en-CA": "Dual-motor AWD Long Range" }, "price": 9000 },
           "ACEREGC001": { "fullName": { "en-CA": "Gear Guard Cable" }, "price": 100 },
           "DTN-201": { "fullName": { "en-CA": "Dual-motor AWD" }, "price": 0 },
@@ -4167,22 +4233,22 @@
       }
     },
     {
-      "key": "R1T/VEHICLE_SHOP_33.0",
+      "key": "R1T/VEHICLE_SHOP_33.1",
       "source": {
         "url": "https://rivian.com/configurations/api/v1/vehicle-ruleset",
         "status": 200,
-        "sha256": "250f24f6872b0d70f49ec6e1b3043b72fcfc8abfd5c02de6a200b73e0708acd3",
-        "requestSha256": "acd9899d161baf1ea72cd6f28b03147c33899e90d6595a6c44990afbd8cec943"
+        "sha256": "e4302a6d100d01491a2cc6c4295a57bea564fa69a4fd2f504c6a9e62c68c3ab8",
+        "requestSha256": "e36a292c4d5aa93a24bd880bad49b23fbc06cb1f31677ae4bd28ce610181fb36"
       },
       "rules": {
         "meta": {
-          "rulesetId": "c049b068-94da-42b9-a887-5382e62eb4bf",
+          "rulesetId": "db4cefbe-1343-4211-adc3-24983e78be49",
           "country": "CA",
           "currency": "CAD",
           "locale": "en-CA",
           "vehicle": "R1T",
-          "version": "VEHICLE_SHOP_33.0",
-          "effectiveDate": "2026-08-27T23:32:21.082510"
+          "version": "VEHICLE_SHOP_33.1",
+          "effectiveDate": "2026-12-15T21:20:59.228797"
         },
         "defaults": {
           "basePrice": 132990,
@@ -4302,17 +4368,17 @@
             "required": false,
             "options": ["TON-P02"]
           },
-          "MOT": {
-            "fullName": { "en-CA": "Motor" },
-            "multiselect": false,
-            "required": true,
-            "options": ["MOT-201", "MOT-301", "MOT-401"]
-          },
           "CONN": {
             "fullName": { "en-CA": "Connectivity" },
             "multiselect": false,
             "required": false,
             "options": ["CONN-A01"]
+          },
+          "MOT": {
+            "fullName": { "en-CA": "Motor" },
+            "multiselect": false,
+            "required": true,
+            "options": ["MOT-201", "MOT-301", "MOT-401"]
           },
           "BAT": {
             "fullName": { "en-CA": "Battery" },
@@ -4325,12 +4391,6 @@
             "multiselect": false,
             "required": true,
             "options": ["RGN-CAN"]
-          },
-          "BLD": {
-            "fullName": { "en-CA": "Build" },
-            "multiselect": false,
-            "required": true,
-            "options": ["BLD-DSR1T", "BLD-DR1T", "BLD-TR1T", "BLD-QLR1T", "BLD-QR1T"]
           },
           "ACCESSORIES": {
             "fullName": { "en-CA": "Accessories" },
@@ -4356,8 +4416,16 @@
               "PROCDERMLE",
               "PROCKPHW41",
               "PROCMUH5EP",
-              "PROC7AVMF3"
+              "PROC7AVMF3",
+              "PROC2PCY5T",
+              "PROCFTIBS9"
             ]
+          },
+          "BLD": {
+            "fullName": { "en-CA": "Build" },
+            "multiselect": false,
+            "required": true,
+            "options": ["BLD-DSR1T", "BLD-DR1T", "BLD-TR1T", "BLD-QLR1T", "BLD-QR1T"]
           },
           "EXP": {
             "fullName": { "en-CA": "Exterior" },
@@ -4415,6 +4483,11 @@
           "WHL-0BS": { "fullName": { "en-CA": "20\" All Season wheels" }, "price": 0 },
           "WHL-2SB": { "fullName": { "en-CA": "22\" Sport Burnished Bronze wheels" }, "price": 0 },
           "INT-BMP": { "fullName": { "en-CA": "Black Mountain interior" }, "price": 0 },
+          "PROCFTIBS9": {
+            "fullName": { "en-CA": "R1T Glass Roof Sunshade" },
+            "price": 145,
+            "orderItem": true
+          },
           "PROCVPNA7O": {
             "fullName": { "en-CA": "R1 Front Sunshade" },
             "price": 180,
@@ -4422,20 +4495,25 @@
           },
           "CONN-A01": { "fullName": { "en-CA": "Connect+ Lifetime Upgrade" }, "price": 0 },
           "ACTBDG-DRK": { "fullName": { "en-CA": "Darkout Package" }, "price": 0 },
-          "UTL-T01": { "fullName": { "en-CA": "Utility Panel" }, "price": 0 },
           "PROC7DQTIG": {
             "fullName": { "en-CA": "Combo CCS1 Adapter" },
             "price": 325,
             "orderItem": true
           },
+          "UTL-T01": { "fullName": { "en-CA": "Utility Panel" }, "price": 0 },
           "MOT-401": { "fullName": { "en-CA": "Quad-motor AWD" }, "price": 0, "hidden": true },
-          "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
           "PKG-ADV": { "fullName": { "en-CA": "Adventure trim" }, "price": 0, "hidden": true },
-          "MOT-201": { "fullName": { "en-CA": "Dual-motor AWD" }, "price": 0, "hidden": true },
+          "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
           "INT-BMV": { "fullName": { "en-CA": "Black Mountain interior" }, "price": 0 },
+          "MOT-201": { "fullName": { "en-CA": "Dual-motor AWD" }, "price": 0, "hidden": true },
           "AUTO-RAP01": { "fullName": { "en-CA": "Autonomy+" }, "price": 3500 },
-          "WHLPKG-2SD": { "fullName": { "en-CA": "22\" Sport Dark Wheel Package" }, "price": 3000 },
           "ACTBDG-BRT": { "fullName": { "en-CA": "Bright Package" }, "price": 0 },
+          "WHLPKG-2SD": { "fullName": { "en-CA": "22\" Sport Dark Wheel Package" }, "price": 3000 },
+          "PROC2PCY5T": {
+            "fullName": { "en-CA": "R1T Rear Sunshade" },
+            "price": 215,
+            "orderItem": true
+          },
           "PROCP2AQVN": {
             "fullName": { "en-CA": "Camp Speaker" },
             "price": 600,
@@ -4458,12 +4536,12 @@
             "orderItem": true
           },
           "EXP-HMG": { "fullName": { "en-CA": "Half Moon Grey" }, "price": 3700 },
-          "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5800 },
           "ACERRPC001": {
             "fullName": { "en-CA": "Rivian Portable Charger - NACS" },
             "price": 550,
             "orderItem": true
           },
+          "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5800 },
           "INT-SSWW": { "fullName": { "en-CA": "Slate Sky Signature interior" }, "price": 4400 },
           "ACERCSB003": {
             "fullName": { "en-CA": "Cargo Crossbars (Bright)" },
@@ -4473,11 +4551,11 @@
           "EXP-SBL": { "fullName": { "en-CA": "Storm Blue paint" }, "price": 4400 },
           "ACERKFT001": { "fullName": { "en-CA": "Key Fob" }, "price": 0, "orderItem": true },
           "WHL-2SS": { "fullName": { "en-CA": "22\" Sport Bright wheels" }, "price": 0 },
+          "AUD-P01": { "fullName": { "en-CA": "Rivian Premium Audio" }, "price": 0 },
           "PPW-STL": {
             "fullName": { "en-CA": "XPEL Stealth Paint Protection Film" },
             "price": 4800
           },
-          "AUD-P01": { "fullName": { "en-CA": "Rivian Premium Audio" }, "price": 0 },
           "EXP-BPR": { "fullName": { "en-CA": "Borealis Purple paint" }, "price": 4400 },
           "BLD-QR1T": { "fullName": { "en-CA": "R1T Quad" }, "price": 58000 },
           "BUND-AR01": { "fullName": { "en-CA": "Sound + Vision Package" }, "price": 0 },
@@ -4488,20 +4566,20 @@
           },
           "BLD-QLR1T": { "fullName": { "en-CA": "R1T Quad Launch Edition" }, "price": 67000 },
           "PPW-FG1": { "fullName": { "en-CA": "Front Paint Protection" }, "price": 2100 },
-          "EXP-CRD": { "fullName": { "en-CA": "Red Canyon paint" }, "price": 3700 },
           "CHRG-NACS01": {
             "fullName": { "en-CA": "NACS Charging Port" },
             "price": 0,
             "required": true
           },
+          "EXP-CRD": { "fullName": { "en-CA": "Red Canyon paint" }, "price": 3700 },
           "PROC7AVMF3": {
             "fullName": { "en-CA": "Travel Kitchen" },
             "price": 1925,
             "orderItem": true
           },
           "BAT-A01": { "fullName": { "en-CA": "Max battery" }, "price": 0 },
-          "WHL-0A1": { "fullName": { "en-CA": "20\" All-Terrain wheels" }, "price": 0 },
           "PROCDPFBCD": { "fullName": { "en-CA": "Key Fob" }, "price": 350, "orderItem": true },
+          "WHL-0A1": { "fullName": { "en-CA": "20\" All-Terrain wheels" }, "price": 0 },
           "EXP-LGR": { "fullName": { "en-CA": "Launch Green paint" }, "price": 0 },
           "PROCDERMLE": {
             "fullName": { "en-CA": "Seatback Device Holder" },
@@ -4517,18 +4595,18 @@
           },
           "BAT-C01": { "fullName": { "en-CA": "Standard battery" }, "price": 0 },
           "MOT-301": { "fullName": { "en-CA": "Tri-motor AWD" }, "price": 0, "hidden": true },
+          "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
+          "PROCUG0ARL": {
+            "fullName": { "en-CA": "R1T Cargo Bed Net" },
+            "price": 305,
+            "orderItem": true
+          },
           "RGN-CAN": {
             "fullName": { "en-CA": "Canada" },
             "price": 0,
             "hidden": true,
             "required": true
           },
-          "PROCUG0ARL": {
-            "fullName": { "en-CA": "R1T Cargo Bed Net" },
-            "price": 305,
-            "orderItem": true
-          },
-          "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
           "GEN-2": {
             "fullName": { "en-CA": "Generation Two" },
             "price": 0,
@@ -4536,13 +4614,13 @@
             "required": true
           },
           "ROOF-FGP": { "fullName": { "en-CA": "Panoramic Glass Roof" }, "price": 0 },
-          "WHLPKG-0A1": {
-            "fullName": { "en-CA": "20\" All-Terrain Wheel Package" },
-            "price": 5800
-          },
           "WHL-QAD": {
             "fullName": { "en-CA": "20\" All-Terrain Burnished Bronze wheels" },
             "price": 0
+          },
+          "WHLPKG-0A1": {
+            "fullName": { "en-CA": "20\" All-Terrain Wheel Package" },
+            "price": 5800
           },
           "ROOF-DGP": { "fullName": { "en-CA": "Dynamic Glass Roof" }, "price": 0, "hidden": true },
           "PROCHZ5Z81": {
@@ -5296,22 +5374,22 @@
       }
     },
     {
-      "key": "R1T/VEHICLE_SHOP_34.0",
+      "key": "R1T/VEHICLE_SHOP_34.1",
       "source": {
         "url": "https://rivian.com/configurations/api/v1/vehicle-ruleset",
         "status": 200,
-        "sha256": "af9de5295a572ceda5b3ce983e8d3a12c008aad667e0fa4a1aead322707f33d4",
-        "requestSha256": "6cebb7ae47b806d7bd9b20c60d1b1fa9b6841ea5ae298a50a5c5619158d9b395"
+        "sha256": "060f7d39273ec733e11e5d241d3bd25d8491231872f0cf0950cafaaeb920d525",
+        "requestSha256": "6f456c27ccea76a15b644ed0293b66fc41fb0cfe1422e04b7a60a3f98c9fdd78"
       },
       "rules": {
         "meta": {
-          "rulesetId": "35b54d31-15ee-41b4-b0e2-b04b98ba778d",
+          "rulesetId": "7e2c0573-d6ef-4a59-a28e-90ef10c06664",
           "country": "CA",
           "currency": "CAD",
           "locale": "en-CA",
           "vehicle": "R1T",
-          "version": "VEHICLE_SHOP_34.0",
-          "effectiveDate": "2026-08-27T23:32:19.567871"
+          "version": "VEHICLE_SHOP_34.1",
+          "effectiveDate": "2026-12-15T21:20:59.972174"
         },
         "defaults": {
           "basePrice": 144990,
@@ -5428,17 +5506,17 @@
             "required": false,
             "options": ["TON-P02"]
           },
-          "MOT": {
-            "fullName": { "en-CA": "Motor" },
-            "multiselect": false,
-            "required": true,
-            "options": ["MOT-201", "MOT-301", "MOT-401"]
-          },
           "CONN": {
             "fullName": { "en-CA": "Connectivity" },
             "multiselect": false,
             "required": false,
             "options": ["CONN-A01"]
+          },
+          "MOT": {
+            "fullName": { "en-CA": "Motor" },
+            "multiselect": false,
+            "required": true,
+            "options": ["MOT-201", "MOT-301", "MOT-401"]
           },
           "BAT": {
             "fullName": { "en-CA": "Battery" },
@@ -5451,12 +5529,6 @@
             "multiselect": false,
             "required": true,
             "options": ["RGN-CAN"]
-          },
-          "BLD": {
-            "fullName": { "en-CA": "Build" },
-            "multiselect": false,
-            "required": true,
-            "options": ["BLD-DR1T", "BLD-TR1T", "BLD-QR1T"]
           },
           "ACCESSORIES": {
             "fullName": { "en-CA": "Accessories" },
@@ -5481,8 +5553,16 @@
               "PROCDERMLE",
               "PROCKPHW41",
               "PROCMUH5EP",
-              "PROC7AVMF3"
+              "PROC7AVMF3",
+              "PROC2PCY5T",
+              "PROCFTIBS9"
             ]
+          },
+          "BLD": {
+            "fullName": { "en-CA": "Build" },
+            "multiselect": false,
+            "required": true,
+            "options": ["BLD-DR1T", "BLD-TR1T", "BLD-QR1T"]
           },
           "EXP": {
             "fullName": { "en-CA": "Exterior" },
@@ -5539,6 +5619,11 @@
           "BAT-B01": { "fullName": { "en-CA": "Large battery" }, "price": 0, "hidden": true },
           "WHL-2SB": { "fullName": { "en-CA": "22\" Sport Burnished Bronze wheels" }, "price": 0 },
           "INT-BMP": { "fullName": { "en-CA": "Black Mountain interior" }, "price": 0 },
+          "PROCFTIBS9": {
+            "fullName": { "en-CA": "R1T Glass Roof Sunshade" },
+            "price": 145,
+            "orderItem": true
+          },
           "PROCVPNA7O": {
             "fullName": { "en-CA": "R1 Front Sunshade" },
             "price": 180,
@@ -5546,19 +5631,24 @@
           },
           "CONN-A01": { "fullName": { "en-CA": "Connect+ Lifetime Upgrade" }, "price": 0 },
           "ACTBDG-DRK": { "fullName": { "en-CA": "Darkout Package" }, "price": 0 },
-          "UTL-T01": { "fullName": { "en-CA": "Utility Panel" }, "price": 0 },
           "PROC7DQTIG": {
             "fullName": { "en-CA": "Combo CCS1 Adapter" },
             "price": 325,
             "orderItem": true
           },
+          "UTL-T01": { "fullName": { "en-CA": "Utility Panel" }, "price": 0 },
           "MOT-401": { "fullName": { "en-CA": "Quad" }, "price": 0, "hidden": true },
-          "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
           "PKG-ADV": { "fullName": { "en-CA": "Adventure trim" }, "price": 0, "hidden": true },
+          "SWUP-PERF01": { "fullName": { "en-CA": "Power Upgrade" }, "price": 7400 },
           "MOT-201": { "fullName": { "en-CA": "Dual" }, "price": 0, "hidden": true },
           "AUTO-RAP01": { "fullName": { "en-CA": "Autonomy+" }, "price": 3500 },
-          "WHLPKG-2SD": { "fullName": { "en-CA": "22\" Sport Dark Wheel Package" }, "price": 3000 },
           "ACTBDG-BRT": { "fullName": { "en-CA": "Bright Package" }, "price": 0 },
+          "WHLPKG-2SD": { "fullName": { "en-CA": "22\" Sport Dark Wheel Package" }, "price": 3000 },
+          "PROC2PCY5T": {
+            "fullName": { "en-CA": "R1T Rear Sunshade" },
+            "price": 215,
+            "orderItem": true
+          },
           "EXP-GWT": { "fullName": { "en-CA": "Glacier White paint" }, "price": 2900 },
           "WHL-0DD": {
             "fullName": { "en-CA": "20\" Dune Satin Graphite All-Terrain wheels" },
@@ -5576,12 +5666,12 @@
             "orderItem": true
           },
           "EXP-HMG": { "fullName": { "en-CA": "Half Moon Grey" }, "price": 3700 },
-          "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5800 },
           "ACERRPC001": {
             "fullName": { "en-CA": "Rivian Portable Charger - NACS" },
             "price": 550,
             "orderItem": true
           },
+          "ATP-001": { "fullName": { "en-CA": "All-Terrain Package" }, "price": 5800 },
           "INT-SSWW": { "fullName": { "en-CA": "Slate Sky Signature interior" }, "price": 4400 },
           "EXP-ESV": { "fullName": { "en-CA": "Esker Silver paint" }, "price": 0 },
           "ACERCSB003": {
@@ -5592,14 +5682,14 @@
           "EXP-SBL": { "fullName": { "en-CA": "Storm Blue paint" }, "price": 4400 },
           "DTN-301": { "fullName": { "en-CA": "Tri-motor AWD" }, "price": 0 },
           "ACERKFT001": { "fullName": { "en-CA": "Key Fob" }, "price": 0, "orderItem": true },
-          "PPW-STL": {
-            "fullName": { "en-CA": "XPEL Stealth Paint Protection Film" },
-            "price": 4800
-          },
           "AUD-P01": {
             "fullName": { "en-CA": "Rivian Premium Audio" },
             "price": 0,
             "hidden": true
+          },
+          "PPW-STL": {
+            "fullName": { "en-CA": "XPEL Stealth Paint Protection Film" },
+            "price": 4800
           },
           "BLD-QR1T": { "fullName": { "en-CA": "R1T Quad" }, "price": 49000 },
           "BUND-AR01": { "fullName": { "en-CA": "Sound + Vision Package" }, "price": 0 },
@@ -5608,12 +5698,12 @@
             "fullName": { "en-CA": "20\" All-Terrain Dark Wheel Package" },
             "price": 7300
           },
-          "EXP-CRD": { "fullName": { "en-CA": "Red Canyon paint" }, "price": 3700 },
           "CHRG-NACS01": {
             "fullName": { "en-CA": "NACS Charging Port" },
             "price": 0,
             "required": true
           },
+          "EXP-CRD": { "fullName": { "en-CA": "Red Canyon paint" }, "price": 3700 },
           "PROC7AVMF3": {
             "fullName": { "en-CA": "Travel Kitchen" },
             "price": 1925,
@@ -5634,18 +5724,18 @@
             "orderItem": true
           },
           "MOT-301": { "fullName": { "en-CA": "Tri" }, "price": 0, "hidden": true },
+          "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
+          "PROCUG0ARL": {
+            "fullName": { "en-CA": "R1T Cargo Bed Net" },
+            "price": 305,
+            "orderItem": true
+          },
           "RGN-CAN": {
             "fullName": { "en-CA": "Canada" },
             "price": 0,
             "hidden": true,
             "required": true
           },
-          "PROCUG0ARL": {
-            "fullName": { "en-CA": "R1T Cargo Bed Net" },
-            "price": 305,
-            "orderItem": true
-          },
-          "PKG-ASC": { "fullName": { "en-CA": "Ascend trim" }, "price": 0, "hidden": true },
           "GEN-2": {
             "fullName": { "en-CA": "Generation Two" },
             "price": 0,
@@ -5681,8 +5771,8 @@
             "price": 75,
             "orderItem": true
           },
-          "EXP-RBL": { "fullName": { "en-CA": "Rivian Blue paint" }, "price": 3700 },
           "DTN-401": { "fullName": { "en-CA": "Quad-motor AWD" }, "price": 0 },
+          "EXP-RBL": { "fullName": { "en-CA": "Rivian Blue paint" }, "price": 3700 },
           "DTN-202": { "fullName": { "en-CA": "Dual-motor AWD Long Range" }, "price": 9000 },
           "ACEREGC001": { "fullName": { "en-CA": "Gear Guard Cable" }, "price": 100 },
           "DTN-201": { "fullName": { "en-CA": "Dual-motor AWD" }, "price": 0 },
@@ -6151,35 +6241,33 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "24be51c02716303f93328f695ce57c27cb812f556bb01626d87616c3c151ba6a",
+        "sha256": "42c2fd201353a3928e54f8c2521cddbfee69f87af7516a049b5b0a7a574b5032",
         "requestSha256": "524ea2262c9b21e3f7ce2b12544857ebb57f2704cdf5df71e14d2f52e0b384a1"
       },
       "error": null,
       "identities": [
         "1852e823d5c542e57a9f227d528b4fa7c0811e2729a2bb087f0e7d336361ff88",
         "1a83499c76b74aa3d56eb4d71f904cbe57cfc0fa986293a100e8b1052b271da7",
-        "22434c93aa7f5cb442583870b03562b1688d3ca3b5dea7e6f82abedd0ed62d39",
+        "1e7b592b934dbc7b9b48057aede6517644ac1cb799886933580369ab0ab8edf3",
         "2a88b7d1ee4fcc48a61ecd60d356faec769fd5eb416a945ccc954e5bf32de5d4",
+        "315836dfc22d82e71e1dab496b13f6b9731c2dba93b892854ceebd2aa9b4642d",
         "3df5058a901bfacc878063636c9e74f60f441a06baab31662909efa28cb6c116",
-        "50b09a707fc9c68c526ae5932391bc937a4fdb8eacb14a000c6fe97ec63596e6",
+        "4ca4962d63dcd758c06a0a6cfb649f5214eb64adde070a6004ec3bdb9e16286c",
         "583b6c8c8b38a4166e04bc5c4d4def7b84aa86c2031b4e45a762389ef0a2d643",
         "70c59a04da4ece5419fdc663ff8a8ef25b1e5004136542cbee210ef04e40d7f3",
-        "756041f51f48589280d739680fefea21a242e4b06a0710f25a6edeb5ba86da1d",
-        "77c38ae9b8e706e60a4262f510f3fb4ae2e10a335097cc72e9f7322bfeadce32",
         "898f161ff3d346131f3c4aa99782a8f51a245f93323925667ce7439257282906",
         "910f5c312abadaaa07bf65096718cc28e419f6538ac64992a30bdc942ba092ab",
         "972e24e97a56b51204fffd831cfa056c39610e4b54896d6ba43aa4739016e4ab",
-        "a2111518cd2653ed8b907e1c3e7af902f754d3477cbbd1dc2acc95368644d699",
         "b2ea5698e510603d2a956877b0ea85e8089eadf5fbc02526f86d80db5d90c2e3",
         "b8fa9142a877a55d779064168bcb6303baf46ecb081857d947181703f5b5d5d4",
         "b9c9d05e38aeecfbc23f1d04f0c3049ad2b06817bafeea480af705ff56efc920",
         "dbaf650f1e6f38bde123b6c1f5259a1426f6804fcf41e015a3a65b6c3bbd8137",
         "dc1eb52a5b0cb1068c121e024801203d026e75cedc7704ae983aa4a36aafcc89",
+        "e9d33e4be310b4e4206cd15045268fae920f41d86dbd0ff6e8148b8323c7a3a6",
         "eb7573e35abeb467fc34dc234648d7f294b06c66911410d286dcc844dec22e51",
-        "f7e6b02934cf349301d8f34a710ad93707210cea737b76639515ec9165419177",
         "feb2be49c517c1be2f8fd82070d889acee3e7a5864f592fc41f204438284989d"
       ],
-      "reportedRows": 22
+      "reportedRows": 20
     },
     {
       "key": "AB/R1T",
@@ -6189,21 +6277,24 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "d6610fc680a0ae8c914342600cf3a5c9a906e0da4b273746d08231182aa090db",
+        "sha256": "973b652b8fdd2e009b4193e6f4e20d54ac7f482317d130ff64a4624388ab371f",
         "requestSha256": "de210f5a484c9f6d234c28fc467bd32d4c7be84940c107b6336221ac02ba985d"
       },
       "error": null,
       "identities": [
-        "49056f19679dfc5e839cc20d7faf10e5d54865afc2eabc89dc13ee23610dd8cb",
+        "18a1d65706b51b7f210a2f56167306dd5870ae97a8d37848009e8ba72f71ffc1",
+        "2f53b31bdb7c1db1f4443ad2228bf28a84c65a0aeba48a4ffd7a6c2e15475ba7",
+        "65f8a1472afd4d6ebbf3886523cd8ec3897b5caeba51261633e216d855a03a5c",
         "75dd13b2868be757145f86b3f160c352d32528de3d9dc9f5b77699e73868d93d",
         "7d0b2a5cb827f269456d57caeb0e268b880e01625bf057d6039bf289c967a895",
-        "7dbbe62cacfb9bbf1da5107c9d1fbad6a40e1735726263b0daad5b499e5cbfb8",
-        "ac4aec8575760922b5a8a8de228c196c1f45aac417695437508af7b81ac6b382",
-        "c3a5888e3ced67862301b23f1cb79bed3c4da162c7075cd380490dfb9345995c",
+        "a66292a8be333e568862c2e7dcd5c1b4863fd30ca2daaf47d4d29a5a30faa801",
+        "c194692de1eb89f7522a951316755aa5340408f922cb6e593b70487ed2ded36f",
         "ce602559459264c83aea08f4d26e57c860f8f83aff5e3c9f5dddd964df71225c",
-        "e260f5cb0655369835b57ba382eb136adbf7a446cf842d0b6eb847b8e81c21d6"
+        "e9df9198633be256292a04c54fa8f53234351e97d4df51397801418136da045a",
+        "eb7a977b0504644b39048b2d2304046e40c86db31e514b787e87867b8e018546",
+        "f0be287bcdbb9720c126d48311cb56f9043a19bb10b6f5147c677c94c0a6d4de"
       ],
-      "reportedRows": 8
+      "reportedRows": 11
     },
     {
       "key": "BC/R1S",
@@ -6213,35 +6304,33 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "a38124e960e9a35bc137b1769ec93f92a2d5e24f3282715af7d0931a11ed27a0",
+        "sha256": "a6129febd00cba424ac1c343822a9e4cd25c104747b9e81940868cd7901dccc5",
         "requestSha256": "247dd916d148d1efb5309d6d7b2358f1f25a6e3bc585d55e790ea35e7aec53ad"
       },
       "error": null,
       "identities": [
         "1852e823d5c542e57a9f227d528b4fa7c0811e2729a2bb087f0e7d336361ff88",
         "1a83499c76b74aa3d56eb4d71f904cbe57cfc0fa986293a100e8b1052b271da7",
-        "22434c93aa7f5cb442583870b03562b1688d3ca3b5dea7e6f82abedd0ed62d39",
+        "1e7b592b934dbc7b9b48057aede6517644ac1cb799886933580369ab0ab8edf3",
         "2a88b7d1ee4fcc48a61ecd60d356faec769fd5eb416a945ccc954e5bf32de5d4",
+        "315836dfc22d82e71e1dab496b13f6b9731c2dba93b892854ceebd2aa9b4642d",
         "3df5058a901bfacc878063636c9e74f60f441a06baab31662909efa28cb6c116",
-        "50b09a707fc9c68c526ae5932391bc937a4fdb8eacb14a000c6fe97ec63596e6",
+        "4ca4962d63dcd758c06a0a6cfb649f5214eb64adde070a6004ec3bdb9e16286c",
         "583b6c8c8b38a4166e04bc5c4d4def7b84aa86c2031b4e45a762389ef0a2d643",
         "70c59a04da4ece5419fdc663ff8a8ef25b1e5004136542cbee210ef04e40d7f3",
-        "756041f51f48589280d739680fefea21a242e4b06a0710f25a6edeb5ba86da1d",
-        "77c38ae9b8e706e60a4262f510f3fb4ae2e10a335097cc72e9f7322bfeadce32",
         "898f161ff3d346131f3c4aa99782a8f51a245f93323925667ce7439257282906",
         "910f5c312abadaaa07bf65096718cc28e419f6538ac64992a30bdc942ba092ab",
         "972e24e97a56b51204fffd831cfa056c39610e4b54896d6ba43aa4739016e4ab",
-        "a2111518cd2653ed8b907e1c3e7af902f754d3477cbbd1dc2acc95368644d699",
         "b2ea5698e510603d2a956877b0ea85e8089eadf5fbc02526f86d80db5d90c2e3",
         "b8fa9142a877a55d779064168bcb6303baf46ecb081857d947181703f5b5d5d4",
         "b9c9d05e38aeecfbc23f1d04f0c3049ad2b06817bafeea480af705ff56efc920",
         "dbaf650f1e6f38bde123b6c1f5259a1426f6804fcf41e015a3a65b6c3bbd8137",
         "dc1eb52a5b0cb1068c121e024801203d026e75cedc7704ae983aa4a36aafcc89",
+        "e9d33e4be310b4e4206cd15045268fae920f41d86dbd0ff6e8148b8323c7a3a6",
         "eb7573e35abeb467fc34dc234648d7f294b06c66911410d286dcc844dec22e51",
-        "f7e6b02934cf349301d8f34a710ad93707210cea737b76639515ec9165419177",
         "feb2be49c517c1be2f8fd82070d889acee3e7a5864f592fc41f204438284989d"
       ],
-      "reportedRows": 22
+      "reportedRows": 20
     },
     {
       "key": "BC/R1T",
@@ -6251,21 +6340,24 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "d91cac7f405d1e8f48e3e5c7017eedf5d9ca09bd3cc1e5bd776e019f38a7feb0",
+        "sha256": "4a871cdd3e3bd2e1432b55e9f987c3d9ff516a2545e8bb184e1fc2663c02d5ed",
         "requestSha256": "229f3569dbc222cce6d9dd04cc800ce4a1435e31698a7c8c7771921bfd8b6670"
       },
       "error": null,
       "identities": [
-        "49056f19679dfc5e839cc20d7faf10e5d54865afc2eabc89dc13ee23610dd8cb",
+        "18a1d65706b51b7f210a2f56167306dd5870ae97a8d37848009e8ba72f71ffc1",
+        "2f53b31bdb7c1db1f4443ad2228bf28a84c65a0aeba48a4ffd7a6c2e15475ba7",
+        "65f8a1472afd4d6ebbf3886523cd8ec3897b5caeba51261633e216d855a03a5c",
         "75dd13b2868be757145f86b3f160c352d32528de3d9dc9f5b77699e73868d93d",
         "7d0b2a5cb827f269456d57caeb0e268b880e01625bf057d6039bf289c967a895",
-        "7dbbe62cacfb9bbf1da5107c9d1fbad6a40e1735726263b0daad5b499e5cbfb8",
-        "ac4aec8575760922b5a8a8de228c196c1f45aac417695437508af7b81ac6b382",
-        "c3a5888e3ced67862301b23f1cb79bed3c4da162c7075cd380490dfb9345995c",
+        "a66292a8be333e568862c2e7dcd5c1b4863fd30ca2daaf47d4d29a5a30faa801",
+        "c194692de1eb89f7522a951316755aa5340408f922cb6e593b70487ed2ded36f",
         "ce602559459264c83aea08f4d26e57c860f8f83aff5e3c9f5dddd964df71225c",
-        "e260f5cb0655369835b57ba382eb136adbf7a446cf842d0b6eb847b8e81c21d6"
+        "e9df9198633be256292a04c54fa8f53234351e97d4df51397801418136da045a",
+        "eb7a977b0504644b39048b2d2304046e40c86db31e514b787e87867b8e018546",
+        "f0be287bcdbb9720c126d48311cb56f9043a19bb10b6f5147c677c94c0a6d4de"
       ],
-      "reportedRows": 8
+      "reportedRows": 11
     },
     {
       "key": "SK/R1S",
@@ -6335,33 +6427,29 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "0a58e09655cc5ac53937a89e868319496b3987564b6fc0caacf6c394be7937b9",
+        "sha256": "6dfc4421bda0e46c2c0085737febd96f428d36f32875f6e43af5527b6ac3364e",
         "requestSha256": "855ee7d1a79a93490fc4cacaa6430f1bc1b02e8617b7c1bed6f973bcd45c6cc4"
       },
       "error": null,
       "identities": [
         "00aed21b99bf5ad425aa956a06c5c7459cf54cc60b4299b261aeb84d9db91bcb",
-        "1a83499c76b74aa3d56eb4d71f904cbe57cfc0fa986293a100e8b1052b271da7",
-        "22434c93aa7f5cb442583870b03562b1688d3ca3b5dea7e6f82abedd0ed62d39",
+        "1e7b592b934dbc7b9b48057aede6517644ac1cb799886933580369ab0ab8edf3",
+        "2bbba63243b0964f564ea375e6c0348a3921d85e74fcbddcebfb631f64e7a805",
+        "315836dfc22d82e71e1dab496b13f6b9731c2dba93b892854ceebd2aa9b4642d",
         "37c0004dfa796f906c62c8d62b9eb8690f1ec1a18c80454f900f052e9639d046",
+        "3a9d9f7faaa13de6ab93da388b4899c8dac92e60ac4ab66e1a0607c388a56c0c",
         "3df5058a901bfacc878063636c9e74f60f441a06baab31662909efa28cb6c116",
-        "50b09a707fc9c68c526ae5932391bc937a4fdb8eacb14a000c6fe97ec63596e6",
-        "7301dd739b6ce6dade4389b1fd3c14d631c7134ddc5a30a8d98e33ed32acc2bf",
-        "756041f51f48589280d739680fefea21a242e4b06a0710f25a6edeb5ba86da1d",
-        "77c38ae9b8e706e60a4262f510f3fb4ae2e10a335097cc72e9f7322bfeadce32",
-        "898f161ff3d346131f3c4aa99782a8f51a245f93323925667ce7439257282906",
+        "4ca4962d63dcd758c06a0a6cfb649f5214eb64adde070a6004ec3bdb9e16286c",
+        "67807940ab38c5f00f7b4fbfe58b49b184ad856bc3b4d9346e6ad5a17dea4816",
         "972e24e97a56b51204fffd831cfa056c39610e4b54896d6ba43aa4739016e4ab",
-        "a39857d4689a89e3b1c48932bc6c235523122d6d762e7fc27ea95905922df6f5",
+        "a1237d0f0521adfaaa1a84f3f0b9b7091664ddf409d8c520c200388e8b4f8bc5",
         "b2ea5698e510603d2a956877b0ea85e8089eadf5fbc02526f86d80db5d90c2e3",
         "b9c9d05e38aeecfbc23f1d04f0c3049ad2b06817bafeea480af705ff56efc920",
-        "d2378d3873a593916743c516aa93e216df21d8ae0a29cdd120b7c380519f9f12",
-        "dbaf650f1e6f38bde123b6c1f5259a1426f6804fcf41e015a3a65b6c3bbd8137",
-        "dc1eb52a5b0cb1068c121e024801203d026e75cedc7704ae983aa4a36aafcc89",
+        "d3b8669ceea2a9caaf5ff83e2f1632f03211df107dc17c0db92a09f27c7bc8cb",
         "eb7573e35abeb467fc34dc234648d7f294b06c66911410d286dcc844dec22e51",
-        "f7e6b02934cf349301d8f34a710ad93707210cea737b76639515ec9165419177",
         "feb2be49c517c1be2f8fd82070d889acee3e7a5864f592fc41f204438284989d"
       ],
-      "reportedRows": 20
+      "reportedRows": 16
     },
     {
       "key": "ON/R1T",
@@ -6371,26 +6459,24 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "493bc78561d3b395665965870bc6f81e9678e532f3e41f8efd9606bc39c55946",
+        "sha256": "b06c36a94aaaeab2f080530b1065fc4bec7e5e05b06bcfa02cef167bf7f1bb79",
         "requestSha256": "a9ef14423d04c9c413e05ad6aea5fda38f9707729249309f993d0170fc7b7d6f"
       },
       "error": null,
       "identities": [
+        "18a1d65706b51b7f210a2f56167306dd5870ae97a8d37848009e8ba72f71ffc1",
         "1e7327cf7f10b0362a5f4120fbb624c42ddeb4f7bdfa43709a6c059c1a412dcb",
-        "49056f19679dfc5e839cc20d7faf10e5d54865afc2eabc89dc13ee23610dd8cb",
+        "2f53b31bdb7c1db1f4443ad2228bf28a84c65a0aeba48a4ffd7a6c2e15475ba7",
+        "65f8a1472afd4d6ebbf3886523cd8ec3897b5caeba51261633e216d855a03a5c",
         "73e350ebd72ed7c5ddccd7b9041ea47f32a9c2902d212257b7a4037645d61baf",
         "75dd13b2868be757145f86b3f160c352d32528de3d9dc9f5b77699e73868d93d",
         "7d0b2a5cb827f269456d57caeb0e268b880e01625bf057d6039bf289c967a895",
-        "7dbbe62cacfb9bbf1da5107c9d1fbad6a40e1735726263b0daad5b499e5cbfb8",
         "84a836d78af72da19290e754057669b9ce13cdc6d59a88a083c7f8c39c480a26",
-        "ac4aec8575760922b5a8a8de228c196c1f45aac417695437508af7b81ac6b382",
         "ce03f5b962a931d3e07d7b31544dde7fc99ab12d10ebd017e753b2c3f5b7e075",
         "ce602559459264c83aea08f4d26e57c860f8f83aff5e3c9f5dddd964df71225c",
-        "e014279ab9fba397cad0b125126aa34737733a56f8ba46ff4d95ff063ecec010",
-        "eb6a2eacdf2b8b50a349d90185a9bd547b3ea89b3b74775cc221e8fb2f6eeb9e",
         "ee1037387e8cc7f1a3c7bf562e9837d9dded9dfac7697483546728e4d529ad71"
       ],
-      "reportedRows": 13
+      "reportedRows": 11
     },
     {
       "key": "QC/R1S",
@@ -6400,33 +6486,29 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "5461406958b415de79c5edf5ac399b89e3e2a1b364550579ceb47f8b3e7100c5",
+        "sha256": "d4178481c0816df6d40afc9d7c9aece1603ab964e184d84663c15941715d662a",
         "requestSha256": "45bfbdead88db66052f189f4791d6f5fc895ed45f07faef990cf4bdfabfd038f"
       },
       "error": null,
       "identities": [
         "00aed21b99bf5ad425aa956a06c5c7459cf54cc60b4299b261aeb84d9db91bcb",
-        "1a83499c76b74aa3d56eb4d71f904cbe57cfc0fa986293a100e8b1052b271da7",
-        "22434c93aa7f5cb442583870b03562b1688d3ca3b5dea7e6f82abedd0ed62d39",
+        "1e7b592b934dbc7b9b48057aede6517644ac1cb799886933580369ab0ab8edf3",
+        "2bbba63243b0964f564ea375e6c0348a3921d85e74fcbddcebfb631f64e7a805",
+        "315836dfc22d82e71e1dab496b13f6b9731c2dba93b892854ceebd2aa9b4642d",
         "37c0004dfa796f906c62c8d62b9eb8690f1ec1a18c80454f900f052e9639d046",
+        "3a9d9f7faaa13de6ab93da388b4899c8dac92e60ac4ab66e1a0607c388a56c0c",
         "3df5058a901bfacc878063636c9e74f60f441a06baab31662909efa28cb6c116",
-        "50b09a707fc9c68c526ae5932391bc937a4fdb8eacb14a000c6fe97ec63596e6",
-        "7301dd739b6ce6dade4389b1fd3c14d631c7134ddc5a30a8d98e33ed32acc2bf",
-        "756041f51f48589280d739680fefea21a242e4b06a0710f25a6edeb5ba86da1d",
-        "77c38ae9b8e706e60a4262f510f3fb4ae2e10a335097cc72e9f7322bfeadce32",
-        "898f161ff3d346131f3c4aa99782a8f51a245f93323925667ce7439257282906",
+        "4ca4962d63dcd758c06a0a6cfb649f5214eb64adde070a6004ec3bdb9e16286c",
+        "67807940ab38c5f00f7b4fbfe58b49b184ad856bc3b4d9346e6ad5a17dea4816",
         "972e24e97a56b51204fffd831cfa056c39610e4b54896d6ba43aa4739016e4ab",
-        "a39857d4689a89e3b1c48932bc6c235523122d6d762e7fc27ea95905922df6f5",
+        "a1237d0f0521adfaaa1a84f3f0b9b7091664ddf409d8c520c200388e8b4f8bc5",
         "b2ea5698e510603d2a956877b0ea85e8089eadf5fbc02526f86d80db5d90c2e3",
         "b9c9d05e38aeecfbc23f1d04f0c3049ad2b06817bafeea480af705ff56efc920",
-        "d2378d3873a593916743c516aa93e216df21d8ae0a29cdd120b7c380519f9f12",
-        "dbaf650f1e6f38bde123b6c1f5259a1426f6804fcf41e015a3a65b6c3bbd8137",
-        "dc1eb52a5b0cb1068c121e024801203d026e75cedc7704ae983aa4a36aafcc89",
+        "d3b8669ceea2a9caaf5ff83e2f1632f03211df107dc17c0db92a09f27c7bc8cb",
         "eb7573e35abeb467fc34dc234648d7f294b06c66911410d286dcc844dec22e51",
-        "f7e6b02934cf349301d8f34a710ad93707210cea737b76639515ec9165419177",
         "feb2be49c517c1be2f8fd82070d889acee3e7a5864f592fc41f204438284989d"
       ],
-      "reportedRows": 20
+      "reportedRows": 16
     },
     {
       "key": "QC/R1T",
@@ -6436,26 +6518,24 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "2e0d725baf524b645cdc0c26083de3625b89ad103f8f9a448a7d65193c33fb1b",
+        "sha256": "73dade606a8bdbd25fbf7e06d320508de33548cb63d9bc964c74d6aced0259c8",
         "requestSha256": "990493a28254e8f71f7bcf5576d0f44f0cab4b4af88353948d6dccd6887096ef"
       },
       "error": null,
       "identities": [
+        "18a1d65706b51b7f210a2f56167306dd5870ae97a8d37848009e8ba72f71ffc1",
         "1e7327cf7f10b0362a5f4120fbb624c42ddeb4f7bdfa43709a6c059c1a412dcb",
-        "49056f19679dfc5e839cc20d7faf10e5d54865afc2eabc89dc13ee23610dd8cb",
+        "2f53b31bdb7c1db1f4443ad2228bf28a84c65a0aeba48a4ffd7a6c2e15475ba7",
+        "65f8a1472afd4d6ebbf3886523cd8ec3897b5caeba51261633e216d855a03a5c",
         "73e350ebd72ed7c5ddccd7b9041ea47f32a9c2902d212257b7a4037645d61baf",
         "75dd13b2868be757145f86b3f160c352d32528de3d9dc9f5b77699e73868d93d",
         "7d0b2a5cb827f269456d57caeb0e268b880e01625bf057d6039bf289c967a895",
-        "7dbbe62cacfb9bbf1da5107c9d1fbad6a40e1735726263b0daad5b499e5cbfb8",
         "84a836d78af72da19290e754057669b9ce13cdc6d59a88a083c7f8c39c480a26",
-        "ac4aec8575760922b5a8a8de228c196c1f45aac417695437508af7b81ac6b382",
         "ce03f5b962a931d3e07d7b31544dde7fc99ab12d10ebd017e753b2c3f5b7e075",
         "ce602559459264c83aea08f4d26e57c860f8f83aff5e3c9f5dddd964df71225c",
-        "e014279ab9fba397cad0b125126aa34737733a56f8ba46ff4d95ff063ecec010",
-        "eb6a2eacdf2b8b50a349d90185a9bd547b3ea89b3b74775cc221e8fb2f6eeb9e",
         "ee1037387e8cc7f1a3c7bf562e9837d9dded9dfac7697483546728e4d529ad71"
       ],
-      "reportedRows": 13
+      "reportedRows": 11
     },
     {
       "key": "NB/R1S",
@@ -6672,7 +6752,7 @@
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 154190,
       "finalPrice": 154507,
       "vehicleDiscountAmount": 2800,
@@ -6704,7 +6784,7 @@
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 192490,
       "finalPrice": 192807,
       "vehicleDiscountAmount": 2800,
@@ -6740,9 +6820,49 @@
       "searchKeys": ["AB/R1S", "BC/R1S"]
     },
     {
+      "model": "R1T",
+      "modelYear": 2027,
+      "ruleset": "VEHICLE_SHOP_34.1",
+      "listingPrice": 178990,
+      "finalPrice": 182107,
+      "marketingOptions": [
+        { "groupId": "V_GEN", "optionId": "GEN-2" },
+        { "groupId": "MODEL_YEAR", "optionId": "2027" },
+        { "groupId": "RGN", "optionId": "RGN-CAN" },
+        { "groupId": "PKG", "optionId": "PKG-ADV" },
+        { "groupId": "MOT", "optionId": "MOT-201" },
+        { "groupId": "DTN", "optionId": "DTN-202" },
+        { "groupId": "SWUP", "optionId": "SWUP-PERF01" },
+        { "groupId": "BLD", "optionId": "BLD-DR1T" },
+        { "groupId": "BAT", "optionId": "BAT-A01" },
+        { "groupId": "EXP", "optionId": "EXP-RBL" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
+        { "groupId": "WHLPKG", "optionId": "WHLPKG-0AD" },
+        { "groupId": "WHL", "optionId": "WHL-0AD" },
+        { "groupId": "SWH", "optionId": "SWH-FSST" },
+        { "groupId": "ATP", "optionId": "ATP-001" },
+        { "groupId": "INT", "optionId": "INT-GYP" },
+        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
+        { "groupId": "UTL", "optionId": "UTL-T01" },
+        { "groupId": "AUD", "optionId": "AUD-P01" },
+        { "groupId": "TON", "optionId": "TON-P02" },
+        { "groupId": "BUND", "optionId": "BUND-AR01" },
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
+        { "groupId": "UND", "optionId": "UND-SH01" }
+      ],
+      "fees": [
+        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
+        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
+        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
+        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
+      ],
+      "identityHash": "18a1d65706b51b7f210a2f56167306dd5870ae97a8d37848009e8ba72f71ffc1",
+      "searchKeys": ["AB/R1T", "BC/R1T", "ON/R1T", "QC/R1T"]
+    },
+    {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 181890,
       "finalPrice": 182207,
       "vehicleDiscountAmount": 2800,
@@ -6776,12 +6896,12 @@
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
       ],
       "identityHash": "1a83499c76b74aa3d56eb4d71f904cbe57cfc0fa986293a100e8b1052b271da7",
-      "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
+      "searchKeys": ["AB/R1S", "BC/R1S"]
     },
     {
       "model": "R1T",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 153590,
       "finalPrice": 153907,
       "vehicleDiscountAmount": 2800,
@@ -6814,9 +6934,9 @@
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 159990,
-      "finalPrice": 160307,
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 166690,
+      "finalPrice": 167007,
       "vehicleDiscountAmount": 2800,
       "marketingOptions": [
         { "groupId": "V_GEN", "optionId": "GEN-2" },
@@ -6824,12 +6944,14 @@
         { "groupId": "RGN", "optionId": "RGN-CAN" },
         { "groupId": "PKG", "optionId": "PKG-ADV" },
         { "groupId": "MOT", "optionId": "MOT-201" },
+        { "groupId": "SWUP", "optionId": "SWUP-PERF01" },
         { "groupId": "BLD", "optionId": "BLD-DR1S" },
         { "groupId": "BAT", "optionId": "BAT-B01" },
-        { "groupId": "EXP", "optionId": "EXP-MDN" },
-        { "groupId": "ACTBDG", "optionId": "ACTBDG-BRT" },
-        { "groupId": "WHL", "optionId": "WHL-2SS" },
-        { "groupId": "INT", "optionId": "INT-GYP" },
+        { "groupId": "EXP", "optionId": "EXP-ELG" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
+        { "groupId": "WHLPKG", "optionId": "WHLPKG-2SD" },
+        { "groupId": "WHL", "optionId": "WHL-2SD" },
+        { "groupId": "INT", "optionId": "INT-BMP" },
         { "groupId": "ROOF", "optionId": "ROOF-DGP" },
         { "groupId": "UTL", "optionId": "UTL-S01" },
         { "groupId": "AUD", "optionId": "AUD-P01" },
@@ -6842,13 +6964,13 @@
         { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
       ],
-      "identityHash": "22434c93aa7f5cb442583870b03562b1688d3ca3b5dea7e6f82abedd0ed62d39",
+      "identityHash": "1e7b592b934dbc7b9b48057aede6517644ac1cb799886933580369ab0ab8edf3",
       "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
     },
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 184190,
       "finalPrice": 184507,
       "vehicleDiscountAmount": 2800,
@@ -6882,7 +7004,113 @@
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 172790,
+      "finalPrice": 173107,
+      "vehicleDiscountAmount": 2800,
+      "marketingOptions": [
+        { "groupId": "V_GEN", "optionId": "GEN-2" },
+        { "groupId": "MODEL_YEAR", "optionId": "2026" },
+        { "groupId": "RGN", "optionId": "RGN-CAN" },
+        { "groupId": "PKG", "optionId": "PKG-ADV" },
+        { "groupId": "MOT", "optionId": "MOT-201" },
+        { "groupId": "SWUP", "optionId": "SWUP-PERF01" },
+        { "groupId": "BLD", "optionId": "BLD-DR1S" },
+        { "groupId": "BAT", "optionId": "BAT-A01" },
+        { "groupId": "EXP", "optionId": "EXP-FGR" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-BRT" },
+        { "groupId": "WHL", "optionId": "WHL-2SS" },
+        { "groupId": "INT", "optionId": "INT-BMP" },
+        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
+        { "groupId": "UTL", "optionId": "UTL-S01" },
+        { "groupId": "AUD", "optionId": "AUD-P01" },
+        { "groupId": "BUND", "optionId": "BUND-AR01" },
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
+      ],
+      "fees": [
+        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
+        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
+        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
+        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
+      ],
+      "identityHash": "2bbba63243b0964f564ea375e6c0348a3921d85e74fcbddcebfb631f64e7a805",
+      "searchKeys": ["ON/R1S", "QC/R1S"]
+    },
+    {
+      "model": "R1T",
+      "modelYear": 2026,
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 195390,
+      "finalPrice": 187307,
+      "vehicleDiscountAmount": 11200,
+      "marketingOptions": [
+        { "groupId": "V_GEN", "optionId": "GEN-2" },
+        { "groupId": "MODEL_YEAR", "optionId": "2026" },
+        { "groupId": "RGN", "optionId": "RGN-CAN" },
+        { "groupId": "PKG", "optionId": "PKG-ASC" },
+        { "groupId": "MOT", "optionId": "MOT-401" },
+        { "groupId": "BLD", "optionId": "BLD-QR1T" },
+        { "groupId": "BAT", "optionId": "BAT-A01" },
+        { "groupId": "EXP", "optionId": "EXP-MDN" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
+        { "groupId": "WHL", "optionId": "WHL-2SP" },
+        { "groupId": "INT", "optionId": "INT-PBMP" },
+        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
+        { "groupId": "UTL", "optionId": "UTL-T01" },
+        { "groupId": "AUD", "optionId": "AUD-P01" },
+        { "groupId": "TON", "optionId": "TON-P02" },
+        { "groupId": "BUND", "optionId": "BUND-AR01" },
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
+        { "groupId": "UND", "optionId": "UND-SH01" }
+      ],
+      "fees": [
+        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
+        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
+        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
+        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
+      ],
+      "identityHash": "2f53b31bdb7c1db1f4443ad2228bf28a84c65a0aeba48a4ffd7a6c2e15475ba7",
+      "searchKeys": ["AB/R1T", "BC/R1T", "ON/R1T", "QC/R1T"]
+    },
+    {
+      "model": "R1S",
+      "modelYear": 2026,
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 159290,
+      "finalPrice": 159607,
+      "vehicleDiscountAmount": 2800,
+      "marketingOptions": [
+        { "groupId": "V_GEN", "optionId": "GEN-2" },
+        { "groupId": "MODEL_YEAR", "optionId": "2026" },
+        { "groupId": "RGN", "optionId": "RGN-CAN" },
+        { "groupId": "PKG", "optionId": "PKG-ADV" },
+        { "groupId": "MOT", "optionId": "MOT-201" },
+        { "groupId": "BLD", "optionId": "BLD-DR1S" },
+        { "groupId": "BAT", "optionId": "BAT-B01" },
+        { "groupId": "EXP", "optionId": "EXP-ELG" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
+        { "groupId": "WHLPKG", "optionId": "WHLPKG-2SD" },
+        { "groupId": "WHL", "optionId": "WHL-2SD" },
+        { "groupId": "INT", "optionId": "INT-BMP" },
+        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
+        { "groupId": "UTL", "optionId": "UTL-S01" },
+        { "groupId": "AUD", "optionId": "AUD-P01" },
+        { "groupId": "BUND", "optionId": "BUND-AR01" },
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
+      ],
+      "fees": [
+        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
+        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
+        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
+        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
+      ],
+      "identityHash": "315836dfc22d82e71e1dab496b13f6b9731c2dba93b892854ceebd2aa9b4642d",
+      "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
+    },
+    {
+      "model": "R1S",
+      "modelYear": 2026,
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 161590,
       "finalPrice": 161907,
       "vehicleDiscountAmount": 2800,
@@ -6915,7 +7143,42 @@
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 204390,
+      "finalPrice": 196307,
+      "vehicleDiscountAmount": 11200,
+      "marketingOptions": [
+        { "groupId": "V_GEN", "optionId": "GEN-2" },
+        { "groupId": "MODEL_YEAR", "optionId": "2026" },
+        { "groupId": "RGN", "optionId": "RGN-CAN" },
+        { "groupId": "PKG", "optionId": "PKG-ASC" },
+        { "groupId": "MOT", "optionId": "MOT-401" },
+        { "groupId": "BLD", "optionId": "BLD-QR1S" },
+        { "groupId": "BAT", "optionId": "BAT-A01" },
+        { "groupId": "EXP", "optionId": "EXP-SBL" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
+        { "groupId": "WHL", "optionId": "WHL-2SP" },
+        { "groupId": "INT", "optionId": "INT-PBMP" },
+        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
+        { "groupId": "UTL", "optionId": "UTL-S01" },
+        { "groupId": "AUD", "optionId": "AUD-P01" },
+        { "groupId": "BUND", "optionId": "BUND-AR01" },
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
+        { "groupId": "UND", "optionId": "UND-SH01" }
+      ],
+      "fees": [
+        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
+        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
+        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
+        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
+      ],
+      "identityHash": "3a9d9f7faaa13de6ab93da388b4899c8dac92e60ac4ab66e1a0607c388a56c0c",
+      "searchKeys": ["ON/R1S", "QC/R1S"]
+    },
+    {
+      "model": "R1S",
+      "modelYear": 2026,
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 173790,
       "finalPrice": 174107,
       "vehicleDiscountAmount": 2800,
@@ -6951,62 +7214,28 @@
       "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
     },
     {
-      "model": "R1T",
-      "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 194690,
-      "finalPrice": 192207,
-      "vehicleDiscountAmount": 5600,
-      "marketingOptions": [
-        { "groupId": "V_GEN", "optionId": "GEN-2" },
-        { "groupId": "MODEL_YEAR", "optionId": "2026" },
-        { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ASC" },
-        { "groupId": "MOT", "optionId": "MOT-401" },
-        { "groupId": "BLD", "optionId": "BLD-QR1T" },
-        { "groupId": "BAT", "optionId": "BAT-A01" },
-        { "groupId": "EXP", "optionId": "EXP-ELG" },
-        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-0AD" },
-        { "groupId": "SWH", "optionId": "SWH-FSST" },
-        { "groupId": "INT", "optionId": "INT-PBMP" },
-        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
-        { "groupId": "UTL", "optionId": "UTL-T01" },
-        { "groupId": "AUD", "optionId": "AUD-P01" },
-        { "groupId": "TON", "optionId": "TON-P02" },
-        { "groupId": "BUND", "optionId": "BUND-AR01" },
-        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
-        { "groupId": "UND", "optionId": "UND-SH01" }
-      ],
-      "fees": [
-        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
-        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
-        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
-        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
-      ],
-      "identityHash": "49056f19679dfc5e839cc20d7faf10e5d54865afc2eabc89dc13ee23610dd8cb",
-      "searchKeys": ["AB/R1T", "BC/R1T", "ON/R1T", "QC/R1T"]
-    },
-    {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 139290,
-      "finalPrice": 139607,
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 184890,
+      "finalPrice": 185207,
       "vehicleDiscountAmount": 2800,
       "marketingOptions": [
         { "groupId": "V_GEN", "optionId": "GEN-2" },
         { "groupId": "MODEL_YEAR", "optionId": "2026" },
         { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ADV" },
-        { "groupId": "MOT", "optionId": "MOT-201" },
-        { "groupId": "BLD", "optionId": "BLD-DSR1S" },
-        { "groupId": "BAT", "optionId": "BAT-C01" },
-        { "groupId": "EXP", "optionId": "EXP-LSV" },
-        { "groupId": "ACTBDG", "optionId": "ACTBDG-BRT" },
-        { "groupId": "WHL", "optionId": "WHL-0BS" },
-        { "groupId": "INT", "optionId": "INT-BMP" },
-        { "groupId": "ROOF", "optionId": "ROOF-FGP" },
+        { "groupId": "PKG", "optionId": "PKG-ASC" },
+        { "groupId": "MOT", "optionId": "MOT-301" },
+        { "groupId": "BLD", "optionId": "BLD-TR1S" },
+        { "groupId": "BAT", "optionId": "BAT-A01" },
+        { "groupId": "EXP", "optionId": "EXP-MDN" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
+        { "groupId": "WHL", "optionId": "WHL-2SD" },
+        { "groupId": "INT", "optionId": "INT-PBMP" },
+        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
+        { "groupId": "UTL", "optionId": "UTL-S01" },
+        { "groupId": "AUD", "optionId": "AUD-P01" },
+        { "groupId": "BUND", "optionId": "BUND-AR01" },
         { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
       ],
       "fees": [
@@ -7015,13 +7244,13 @@
         { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
       ],
-      "identityHash": "50b09a707fc9c68c526ae5932391bc937a4fdb8eacb14a000c6fe97ec63596e6",
+      "identityHash": "4ca4962d63dcd758c06a0a6cfb649f5214eb64adde070a6004ec3bdb9e16286c",
       "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
     },
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 189590,
       "finalPrice": 189907,
       "vehicleDiscountAmount": 2800,
@@ -7057,9 +7286,84 @@
       "searchKeys": ["AB/R1S", "BC/R1S"]
     },
     {
+      "model": "R1T",
+      "modelYear": 2027,
+      "ruleset": "VEHICLE_SHOP_34.1",
+      "listingPrice": 171590,
+      "finalPrice": 174707,
+      "marketingOptions": [
+        { "groupId": "V_GEN", "optionId": "GEN-2" },
+        { "groupId": "MODEL_YEAR", "optionId": "2027" },
+        { "groupId": "RGN", "optionId": "RGN-CAN" },
+        { "groupId": "PKG", "optionId": "PKG-ADV" },
+        { "groupId": "MOT", "optionId": "MOT-201" },
+        { "groupId": "DTN", "optionId": "DTN-202" },
+        { "groupId": "BLD", "optionId": "BLD-DR1T" },
+        { "groupId": "BAT", "optionId": "BAT-A01" },
+        { "groupId": "EXP", "optionId": "EXP-RBL" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
+        { "groupId": "WHLPKG", "optionId": "WHLPKG-0AD" },
+        { "groupId": "WHL", "optionId": "WHL-0AD" },
+        { "groupId": "SWH", "optionId": "SWH-FSST" },
+        { "groupId": "ATP", "optionId": "ATP-001" },
+        { "groupId": "INT", "optionId": "INT-GYP" },
+        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
+        { "groupId": "UTL", "optionId": "UTL-T01" },
+        { "groupId": "AUD", "optionId": "AUD-P01" },
+        { "groupId": "TON", "optionId": "TON-P02" },
+        { "groupId": "BUND", "optionId": "BUND-AR01" },
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
+        { "groupId": "UND", "optionId": "UND-SH01" }
+      ],
+      "fees": [
+        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
+        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
+        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
+        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
+      ],
+      "identityHash": "65f8a1472afd4d6ebbf3886523cd8ec3897b5caeba51261633e216d855a03a5c",
+      "searchKeys": ["AB/R1T", "BC/R1T", "ON/R1T", "QC/R1T"]
+    },
+    {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 203690,
+      "finalPrice": 195607,
+      "vehicleDiscountAmount": 11200,
+      "marketingOptions": [
+        { "groupId": "V_GEN", "optionId": "GEN-2" },
+        { "groupId": "MODEL_YEAR", "optionId": "2026" },
+        { "groupId": "RGN", "optionId": "RGN-CAN" },
+        { "groupId": "PKG", "optionId": "PKG-ASC" },
+        { "groupId": "MOT", "optionId": "MOT-401" },
+        { "groupId": "BLD", "optionId": "BLD-QR1S" },
+        { "groupId": "BAT", "optionId": "BAT-A01" },
+        { "groupId": "EXP", "optionId": "EXP-FGR" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
+        { "groupId": "WHL", "optionId": "WHL-0AD" },
+        { "groupId": "SWH", "optionId": "SWH-CST" },
+        { "groupId": "INT", "optionId": "INT-PBMP" },
+        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
+        { "groupId": "UTL", "optionId": "UTL-S01" },
+        { "groupId": "AUD", "optionId": "AUD-P01" },
+        { "groupId": "BUND", "optionId": "BUND-AR01" },
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
+        { "groupId": "UND", "optionId": "UND-SH01" }
+      ],
+      "fees": [
+        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
+        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
+        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
+        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
+      ],
+      "identityHash": "67807940ab38c5f00f7b4fbfe58b49b184ad856bc3b4d9346e6ad5a17dea4816",
+      "searchKeys": ["ON/R1S", "QC/R1S"]
+    },
+    {
+      "model": "R1S",
+      "modelYear": 2026,
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 151890,
       "finalPrice": 152207,
       "vehicleDiscountAmount": 2800,
@@ -7089,43 +7393,9 @@
       "searchKeys": ["AB/R1S", "BC/R1S"]
     },
     {
-      "model": "R1S",
-      "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 156390,
-      "finalPrice": 156707,
-      "vehicleDiscountAmount": 2800,
-      "marketingOptions": [
-        { "groupId": "V_GEN", "optionId": "GEN-2" },
-        { "groupId": "MODEL_YEAR", "optionId": "2026" },
-        { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ADV" },
-        { "groupId": "MOT", "optionId": "MOT-201" },
-        { "groupId": "BLD", "optionId": "BLD-DR1S" },
-        { "groupId": "BAT", "optionId": "BAT-B01" },
-        { "groupId": "EXP", "optionId": "EXP-RBL" },
-        { "groupId": "ACTBDG", "optionId": "ACTBDG-BRT" },
-        { "groupId": "WHL", "optionId": "WHL-2SS" },
-        { "groupId": "INT", "optionId": "INT-BMP" },
-        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
-        { "groupId": "UTL", "optionId": "UTL-S01" },
-        { "groupId": "AUD", "optionId": "AUD-P01" },
-        { "groupId": "BUND", "optionId": "BUND-AR01" },
-        { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
-      ],
-      "fees": [
-        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
-        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
-        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
-        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
-      ],
-      "identityHash": "7301dd739b6ce6dade4389b1fd3c14d631c7134ddc5a30a8d98e33ed32acc2bf",
-      "searchKeys": ["ON/R1S", "QC/R1S"]
-    },
-    {
       "model": "R1T",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 179590,
       "finalPrice": 179907,
       "vehicleDiscountAmount": 2800,
@@ -7158,43 +7428,9 @@
       "searchKeys": ["ON/R1T", "QC/R1T"]
     },
     {
-      "model": "R1S",
-      "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 189290,
-      "finalPrice": 189607,
-      "vehicleDiscountAmount": 2800,
-      "marketingOptions": [
-        { "groupId": "V_GEN", "optionId": "GEN-2" },
-        { "groupId": "MODEL_YEAR", "optionId": "2026" },
-        { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ASC" },
-        { "groupId": "MOT", "optionId": "MOT-301" },
-        { "groupId": "BLD", "optionId": "BLD-TR1S" },
-        { "groupId": "BAT", "optionId": "BAT-A01" },
-        { "groupId": "EXP", "optionId": "EXP-SBL" },
-        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-2SD" },
-        { "groupId": "INT", "optionId": "INT-SSWW" },
-        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
-        { "groupId": "UTL", "optionId": "UTL-S01" },
-        { "groupId": "AUD", "optionId": "AUD-P01" },
-        { "groupId": "BUND", "optionId": "BUND-AR01" },
-        { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
-      ],
-      "fees": [
-        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
-        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
-        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
-        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
-      ],
-      "identityHash": "756041f51f48589280d739680fefea21a242e4b06a0710f25a6edeb5ba86da1d",
-      "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
-    },
-    {
       "model": "R1T",
       "modelYear": 2027,
-      "ruleset": "VEHICLE_SHOP_34.0",
+      "ruleset": "VEHICLE_SHOP_34.1",
       "listingPrice": 168790,
       "finalPrice": 171907,
       "marketingOptions": [
@@ -7228,44 +7464,9 @@
       "searchKeys": ["AB/R1T", "BC/R1T", "ON/R1T", "QC/R1T"]
     },
     {
-      "model": "R1S",
-      "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 167390,
-      "finalPrice": 167707,
-      "vehicleDiscountAmount": 2800,
-      "marketingOptions": [
-        { "groupId": "V_GEN", "optionId": "GEN-2" },
-        { "groupId": "MODEL_YEAR", "optionId": "2026" },
-        { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ADV" },
-        { "groupId": "MOT", "optionId": "MOT-201" },
-        { "groupId": "SWUP", "optionId": "SWUP-PERF01" },
-        { "groupId": "BLD", "optionId": "BLD-DR1S" },
-        { "groupId": "BAT", "optionId": "BAT-B01" },
-        { "groupId": "EXP", "optionId": "EXP-MDN" },
-        { "groupId": "ACTBDG", "optionId": "ACTBDG-BRT" },
-        { "groupId": "WHL", "optionId": "WHL-2SS" },
-        { "groupId": "INT", "optionId": "INT-GYP" },
-        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
-        { "groupId": "UTL", "optionId": "UTL-S01" },
-        { "groupId": "AUD", "optionId": "AUD-P01" },
-        { "groupId": "BUND", "optionId": "BUND-AR01" },
-        { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
-      ],
-      "fees": [
-        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
-        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
-        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
-        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
-      ],
-      "identityHash": "77c38ae9b8e706e60a4262f510f3fb4ae2e10a335097cc72e9f7322bfeadce32",
-      "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
-    },
-    {
       "model": "R1T",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 179590,
       "finalPrice": 179907,
       "vehicleDiscountAmount": 2800,
@@ -7300,43 +7501,7 @@
     {
       "model": "R1T",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 195390,
-      "finalPrice": 192907,
-      "vehicleDiscountAmount": 5600,
-      "marketingOptions": [
-        { "groupId": "V_GEN", "optionId": "GEN-2" },
-        { "groupId": "MODEL_YEAR", "optionId": "2026" },
-        { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ASC" },
-        { "groupId": "MOT", "optionId": "MOT-401" },
-        { "groupId": "BLD", "optionId": "BLD-QR1T" },
-        { "groupId": "BAT", "optionId": "BAT-A01" },
-        { "groupId": "EXP", "optionId": "EXP-MDN" },
-        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-2SP" },
-        { "groupId": "INT", "optionId": "INT-PBMP" },
-        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
-        { "groupId": "UTL", "optionId": "UTL-T01" },
-        { "groupId": "AUD", "optionId": "AUD-P01" },
-        { "groupId": "TON", "optionId": "TON-P02" },
-        { "groupId": "BUND", "optionId": "BUND-AR01" },
-        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
-        { "groupId": "UND", "optionId": "UND-SH01" }
-      ],
-      "fees": [
-        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
-        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
-        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
-        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
-      ],
-      "identityHash": "7dbbe62cacfb9bbf1da5107c9d1fbad6a40e1735726263b0daad5b499e5cbfb8",
-      "searchKeys": ["AB/R1T", "BC/R1T", "ON/R1T", "QC/R1T"]
-    },
-    {
-      "model": "R1T",
-      "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 152290,
       "finalPrice": 152607,
       "vehicleDiscountAmount": 2800,
@@ -7370,7 +7535,7 @@
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 171890,
       "finalPrice": 172207,
       "vehicleDiscountAmount": 2800,
@@ -7400,12 +7565,12 @@
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
       ],
       "identityHash": "898f161ff3d346131f3c4aa99782a8f51a245f93323925667ce7439257282906",
-      "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
+      "searchKeys": ["AB/R1S", "BC/R1S"]
     },
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 188790,
       "finalPrice": 189107,
       "vehicleDiscountAmount": 2800,
@@ -7443,7 +7608,7 @@
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 181190,
       "finalPrice": 181507,
       "vehicleDiscountAmount": 2800,
@@ -7482,44 +7647,9 @@
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 208090,
-      "finalPrice": 205607,
-      "vehicleDiscountAmount": 5600,
-      "marketingOptions": [
-        { "groupId": "V_GEN", "optionId": "GEN-2" },
-        { "groupId": "MODEL_YEAR", "optionId": "2026" },
-        { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ASC" },
-        { "groupId": "MOT", "optionId": "MOT-401" },
-        { "groupId": "BLD", "optionId": "BLD-QR1S" },
-        { "groupId": "BAT", "optionId": "BAT-A01" },
-        { "groupId": "EXP", "optionId": "EXP-SBL" },
-        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-2SP" },
-        { "groupId": "INT", "optionId": "INT-OCDW" },
-        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
-        { "groupId": "UTL", "optionId": "UTL-S01" },
-        { "groupId": "AUD", "optionId": "AUD-P01" },
-        { "groupId": "BUND", "optionId": "BUND-AR01" },
-        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
-        { "groupId": "UND", "optionId": "UND-SH01" }
-      ],
-      "fees": [
-        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
-        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
-        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
-        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
-      ],
-      "identityHash": "a2111518cd2653ed8b907e1c3e7af902f754d3477cbbd1dc2acc95368644d699",
-      "searchKeys": ["AB/R1S", "BC/R1S"]
-    },
-    {
-      "model": "R1S",
-      "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 163790,
-      "finalPrice": 164107,
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 165390,
+      "finalPrice": 165707,
       "vehicleDiscountAmount": 2800,
       "marketingOptions": [
         { "groupId": "V_GEN", "optionId": "GEN-2" },
@@ -7527,10 +7657,9 @@
         { "groupId": "RGN", "optionId": "RGN-CAN" },
         { "groupId": "PKG", "optionId": "PKG-ADV" },
         { "groupId": "MOT", "optionId": "MOT-201" },
-        { "groupId": "SWUP", "optionId": "SWUP-PERF01" },
         { "groupId": "BLD", "optionId": "BLD-DR1S" },
-        { "groupId": "BAT", "optionId": "BAT-B01" },
-        { "groupId": "EXP", "optionId": "EXP-RBL" },
+        { "groupId": "BAT", "optionId": "BAT-A01" },
+        { "groupId": "EXP", "optionId": "EXP-FGR" },
         { "groupId": "ACTBDG", "optionId": "ACTBDG-BRT" },
         { "groupId": "WHL", "optionId": "WHL-2SS" },
         { "groupId": "INT", "optionId": "INT-BMP" },
@@ -7546,36 +7675,32 @@
         { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
       ],
-      "identityHash": "a39857d4689a89e3b1c48932bc6c235523122d6d762e7fc27ea95905922df6f5",
+      "identityHash": "a1237d0f0521adfaaa1a84f3f0b9b7091664ddf409d8c520c200388e8b4f8bc5",
       "searchKeys": ["ON/R1S", "QC/R1S"]
     },
     {
       "model": "R1T",
-      "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 195390,
-      "finalPrice": 192907,
-      "vehicleDiscountAmount": 5600,
+      "modelYear": 2027,
+      "ruleset": "VEHICLE_SHOP_34.1",
+      "listingPrice": 148690,
+      "finalPrice": 151807,
       "marketingOptions": [
         { "groupId": "V_GEN", "optionId": "GEN-2" },
-        { "groupId": "MODEL_YEAR", "optionId": "2026" },
+        { "groupId": "MODEL_YEAR", "optionId": "2027" },
         { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ASC" },
-        { "groupId": "MOT", "optionId": "MOT-401" },
-        { "groupId": "BLD", "optionId": "BLD-QR1T" },
-        { "groupId": "BAT", "optionId": "BAT-A01" },
-        { "groupId": "EXP", "optionId": "EXP-SBL" },
+        { "groupId": "PKG", "optionId": "PKG-ADV" },
+        { "groupId": "MOT", "optionId": "MOT-201" },
+        { "groupId": "DTN", "optionId": "DTN-201" },
+        { "groupId": "BLD", "optionId": "BLD-DR1T" },
+        { "groupId": "BAT", "optionId": "BAT-B01" },
+        { "groupId": "EXP", "optionId": "EXP-RBL" },
         { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-0DD" },
-        { "groupId": "SWH", "optionId": "SWH-FSST" },
-        { "groupId": "INT", "optionId": "INT-PBMP" },
-        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
+        { "groupId": "WHL", "optionId": "WHL-0AAS" },
+        { "groupId": "INT", "optionId": "INT-BMP" },
+        { "groupId": "ROOF", "optionId": "ROOF-FGP" },
         { "groupId": "UTL", "optionId": "UTL-T01" },
-        { "groupId": "AUD", "optionId": "AUD-P01" },
         { "groupId": "TON", "optionId": "TON-P02" },
-        { "groupId": "BUND", "optionId": "BUND-AR01" },
-        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
-        { "groupId": "UND", "optionId": "UND-SH01" }
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
       ],
       "fees": [
         { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
@@ -7583,13 +7708,13 @@
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
         { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
       ],
-      "identityHash": "ac4aec8575760922b5a8a8de228c196c1f45aac417695437508af7b81ac6b382",
-      "searchKeys": ["AB/R1T", "BC/R1T", "ON/R1T", "QC/R1T"]
+      "identityHash": "a66292a8be333e568862c2e7dcd5c1b4863fd30ca2daaf47d4d29a5a30faa801",
+      "searchKeys": ["AB/R1T", "BC/R1T"]
     },
     {
       "model": "R1S",
       "modelYear": 2027,
-      "ruleset": "VEHICLE_SHOP_34.0",
+      "ruleset": "VEHICLE_SHOP_34.1",
       "listingPrice": 182990,
       "finalPrice": 186107,
       "marketingOptions": [
@@ -7626,7 +7751,7 @@
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 159290,
       "finalPrice": 159607,
       "vehicleDiscountAmount": 2800,
@@ -7659,7 +7784,7 @@
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 193990,
       "finalPrice": 194307,
       "vehicleDiscountAmount": 2800,
@@ -7697,30 +7822,23 @@
     {
       "model": "R1T",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 199790,
-      "finalPrice": 197307,
-      "vehicleDiscountAmount": 5600,
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 130190,
+      "finalPrice": 133307,
       "marketingOptions": [
         { "groupId": "V_GEN", "optionId": "GEN-2" },
         { "groupId": "MODEL_YEAR", "optionId": "2026" },
         { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ASC" },
-        { "groupId": "MOT", "optionId": "MOT-401" },
-        { "groupId": "BLD", "optionId": "BLD-QR1T" },
-        { "groupId": "BAT", "optionId": "BAT-A01" },
-        { "groupId": "EXP", "optionId": "EXP-SBL" },
-        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-0DD" },
-        { "groupId": "SWH", "optionId": "SWH-FSST" },
-        { "groupId": "INT", "optionId": "INT-SSWW" },
-        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
-        { "groupId": "UTL", "optionId": "UTL-T01" },
-        { "groupId": "AUD", "optionId": "AUD-P01" },
-        { "groupId": "TON", "optionId": "TON-P02" },
-        { "groupId": "BUND", "optionId": "BUND-AR01" },
-        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
-        { "groupId": "UND", "optionId": "UND-SH01" }
+        { "groupId": "PKG", "optionId": "PKG-ADV" },
+        { "groupId": "MOT", "optionId": "MOT-201" },
+        { "groupId": "BLD", "optionId": "BLD-DSR1T" },
+        { "groupId": "BAT", "optionId": "BAT-C01" },
+        { "groupId": "EXP", "optionId": "EXP-LSV" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-BRT" },
+        { "groupId": "WHL", "optionId": "WHL-0BS" },
+        { "groupId": "INT", "optionId": "INT-BMP" },
+        { "groupId": "ROOF", "optionId": "ROOF-FGP" },
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
       ],
       "fees": [
         { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
@@ -7728,13 +7846,13 @@
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
         { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
       ],
-      "identityHash": "c3a5888e3ced67862301b23f1cb79bed3c4da162c7075cd380490dfb9345995c",
+      "identityHash": "c194692de1eb89f7522a951316755aa5340408f922cb6e593b70487ed2ded36f",
       "searchKeys": ["AB/R1T", "BC/R1T"]
     },
     {
       "model": "R1T",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 160990,
       "finalPrice": 161307,
       "vehicleDiscountAmount": 2800,
@@ -7768,7 +7886,7 @@
     {
       "model": "R1T",
       "modelYear": 2027,
-      "ruleset": "VEHICLE_SHOP_34.0",
+      "ruleset": "VEHICLE_SHOP_34.1",
       "listingPrice": 161390,
       "finalPrice": 164507,
       "marketingOptions": [
@@ -7802,27 +7920,31 @@
     },
     {
       "model": "R1S",
-      "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 204390,
-      "finalPrice": 201907,
-      "vehicleDiscountAmount": 5600,
+      "modelYear": 2027,
+      "ruleset": "VEHICLE_SHOP_34.1",
+      "listingPrice": 198490,
+      "finalPrice": 201607,
       "marketingOptions": [
         { "groupId": "V_GEN", "optionId": "GEN-2" },
-        { "groupId": "MODEL_YEAR", "optionId": "2026" },
+        { "groupId": "MODEL_YEAR", "optionId": "2027" },
         { "groupId": "RGN", "optionId": "RGN-CAN" },
         { "groupId": "PKG", "optionId": "PKG-ASC" },
-        { "groupId": "MOT", "optionId": "MOT-401" },
-        { "groupId": "BLD", "optionId": "BLD-QR1S" },
+        { "groupId": "MOT", "optionId": "MOT-301" },
+        { "groupId": "DTN", "optionId": "DTN-301" },
+        { "groupId": "BLD", "optionId": "BLD-TR1S" },
         { "groupId": "BAT", "optionId": "BAT-A01" },
-        { "groupId": "EXP", "optionId": "EXP-SBL" },
+        { "groupId": "EXP", "optionId": "EXP-RBL" },
         { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-2SP" },
-        { "groupId": "INT", "optionId": "INT-PBMP" },
+        { "groupId": "WHLPKG", "optionId": "WHLPKG-0AD" },
+        { "groupId": "WHL", "optionId": "WHL-0AD" },
+        { "groupId": "SWH", "optionId": "SWH-CST" },
+        { "groupId": "ATP", "optionId": "ATP-001" },
+        { "groupId": "INT", "optionId": "INT-OCDW" },
         { "groupId": "ROOF", "optionId": "ROOF-DGP" },
         { "groupId": "UTL", "optionId": "UTL-S01" },
         { "groupId": "AUD", "optionId": "AUD-P01" },
         { "groupId": "BUND", "optionId": "BUND-AR01" },
+        { "groupId": "SEAT", "optionId": "SEAT-CAPT" },
         { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
         { "groupId": "UND", "optionId": "UND-SH01" }
       ],
@@ -7832,13 +7954,13 @@
         { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
       ],
-      "identityHash": "d2378d3873a593916743c516aa93e216df21d8ae0a29cdd120b7c380519f9f12",
+      "identityHash": "d3b8669ceea2a9caaf5ff83e2f1632f03211df107dc17c0db92a09f27c7bc8cb",
       "searchKeys": ["ON/R1S", "QC/R1S"]
     },
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 179290,
       "finalPrice": 179607,
       "vehicleDiscountAmount": 2800,
@@ -7869,12 +7991,12 @@
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
       ],
       "identityHash": "dbaf650f1e6f38bde123b6c1f5259a1426f6804fcf41e015a3a65b6c3bbd8137",
-      "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
+      "searchKeys": ["AB/R1S", "BC/R1S"]
     },
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 174490,
       "finalPrice": 174807,
       "vehicleDiscountAmount": 2800,
@@ -7907,51 +8029,50 @@
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
       ],
       "identityHash": "dc1eb52a5b0cb1068c121e024801203d026e75cedc7704ae983aa4a36aafcc89",
-      "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
+      "searchKeys": ["AB/R1S", "BC/R1S"]
     },
     {
-      "model": "R1T",
+      "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 156790,
-      "finalPrice": 157107,
-      "vehicleDiscountAmount": 2800,
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 208090,
+      "finalPrice": 200007,
+      "vehicleDiscountAmount": 11200,
       "marketingOptions": [
         { "groupId": "V_GEN", "optionId": "GEN-2" },
         { "groupId": "MODEL_YEAR", "optionId": "2026" },
         { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ADV" },
-        { "groupId": "MOT", "optionId": "MOT-201" },
-        { "groupId": "SWUP", "optionId": "SWUP-PERF01" },
-        { "groupId": "BLD", "optionId": "BLD-DR1T" },
-        { "groupId": "BAT", "optionId": "BAT-B01" },
-        { "groupId": "EXP", "optionId": "EXP-HMG" },
+        { "groupId": "PKG", "optionId": "PKG-ASC" },
+        { "groupId": "MOT", "optionId": "MOT-401" },
+        { "groupId": "BLD", "optionId": "BLD-QR1S" },
+        { "groupId": "BAT", "optionId": "BAT-A01" },
+        { "groupId": "EXP", "optionId": "EXP-SBL" },
         { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-2SS" },
-        { "groupId": "INT", "optionId": "INT-BMP" },
+        { "groupId": "WHL", "optionId": "WHL-2SP" },
+        { "groupId": "INT", "optionId": "INT-OCDW" },
         { "groupId": "ROOF", "optionId": "ROOF-DGP" },
-        { "groupId": "UTL", "optionId": "UTL-T01" },
+        { "groupId": "UTL", "optionId": "UTL-S01" },
         { "groupId": "AUD", "optionId": "AUD-P01" },
-        { "groupId": "TON", "optionId": "TON-P02" },
         { "groupId": "BUND", "optionId": "BUND-AR01" },
-        { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
+        { "groupId": "UND", "optionId": "UND-SH01" }
       ],
       "fees": [
-        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
         { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
-        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
-        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
+        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
+        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
+        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
       ],
-      "identityHash": "e014279ab9fba397cad0b125126aa34737733a56f8ba46ff4d95ff063ecec010",
-      "searchKeys": ["ON/R1T", "QC/R1T"]
+      "identityHash": "e9d33e4be310b4e4206cd15045268fae920f41d86dbd0ff6e8148b8323c7a3a6",
+      "searchKeys": ["AB/R1S", "BC/R1S"]
     },
     {
       "model": "R1T",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 194690,
-      "finalPrice": 192207,
-      "vehicleDiscountAmount": 5600,
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 199790,
+      "finalPrice": 191707,
+      "vehicleDiscountAmount": 11200,
       "marketingOptions": [
         { "groupId": "V_GEN", "optionId": "GEN-2" },
         { "groupId": "MODEL_YEAR", "optionId": "2026" },
@@ -7960,11 +8081,11 @@
         { "groupId": "MOT", "optionId": "MOT-401" },
         { "groupId": "BLD", "optionId": "BLD-QR1T" },
         { "groupId": "BAT", "optionId": "BAT-A01" },
-        { "groupId": "EXP", "optionId": "EXP-RBL" },
+        { "groupId": "EXP", "optionId": "EXP-SBL" },
         { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-QAD" },
+        { "groupId": "WHL", "optionId": "WHL-0DD" },
         { "groupId": "SWH", "optionId": "SWH-FSST" },
-        { "groupId": "INT", "optionId": "INT-PBMP" },
+        { "groupId": "INT", "optionId": "INT-SSWW" },
         { "groupId": "ROOF", "optionId": "ROOF-DGP" },
         { "groupId": "UTL", "optionId": "UTL-T01" },
         { "groupId": "AUD", "optionId": "AUD-P01" },
@@ -7979,48 +8100,13 @@
         { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
         { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
       ],
-      "identityHash": "e260f5cb0655369835b57ba382eb136adbf7a446cf842d0b6eb847b8e81c21d6",
+      "identityHash": "e9df9198633be256292a04c54fa8f53234351e97d4df51397801418136da045a",
       "searchKeys": ["AB/R1T", "BC/R1T"]
-    },
-    {
-      "model": "R1T",
-      "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 149390,
-      "finalPrice": 149707,
-      "vehicleDiscountAmount": 2800,
-      "marketingOptions": [
-        { "groupId": "V_GEN", "optionId": "GEN-2" },
-        { "groupId": "MODEL_YEAR", "optionId": "2026" },
-        { "groupId": "RGN", "optionId": "RGN-CAN" },
-        { "groupId": "PKG", "optionId": "PKG-ADV" },
-        { "groupId": "MOT", "optionId": "MOT-201" },
-        { "groupId": "BLD", "optionId": "BLD-DR1T" },
-        { "groupId": "BAT", "optionId": "BAT-B01" },
-        { "groupId": "EXP", "optionId": "EXP-HMG" },
-        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-2SS" },
-        { "groupId": "INT", "optionId": "INT-BMP" },
-        { "groupId": "ROOF", "optionId": "ROOF-DGP" },
-        { "groupId": "UTL", "optionId": "UTL-T01" },
-        { "groupId": "AUD", "optionId": "AUD-P01" },
-        { "groupId": "TON", "optionId": "TON-P02" },
-        { "groupId": "BUND", "optionId": "BUND-AR01" },
-        { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
-      ],
-      "fees": [
-        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
-        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
-        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
-        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
-      ],
-      "identityHash": "eb6a2eacdf2b8b50a349d90185a9bd547b3ea89b3b74775cc221e8fb2f6eeb9e",
-      "searchKeys": ["ON/R1T", "QC/R1T"]
     },
     {
       "model": "R1S",
       "modelYear": 2027,
-      "ruleset": "VEHICLE_SHOP_34.0",
+      "ruleset": "VEHICLE_SHOP_34.1",
       "listingPrice": 175590,
       "finalPrice": 178707,
       "marketingOptions": [
@@ -8055,8 +8141,42 @@
     },
     {
       "model": "R1T",
+      "modelYear": 2027,
+      "ruleset": "VEHICLE_SHOP_34.1",
+      "listingPrice": 156090,
+      "finalPrice": 159207,
+      "marketingOptions": [
+        { "groupId": "V_GEN", "optionId": "GEN-2" },
+        { "groupId": "MODEL_YEAR", "optionId": "2027" },
+        { "groupId": "RGN", "optionId": "RGN-CAN" },
+        { "groupId": "PKG", "optionId": "PKG-ADV" },
+        { "groupId": "MOT", "optionId": "MOT-201" },
+        { "groupId": "DTN", "optionId": "DTN-201" },
+        { "groupId": "SWUP", "optionId": "SWUP-PERF01" },
+        { "groupId": "BLD", "optionId": "BLD-DR1T" },
+        { "groupId": "BAT", "optionId": "BAT-B01" },
+        { "groupId": "EXP", "optionId": "EXP-RBL" },
+        { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
+        { "groupId": "WHL", "optionId": "WHL-0AAS" },
+        { "groupId": "INT", "optionId": "INT-BMP" },
+        { "groupId": "ROOF", "optionId": "ROOF-FGP" },
+        { "groupId": "UTL", "optionId": "UTL-T01" },
+        { "groupId": "TON", "optionId": "TON-P02" },
+        { "groupId": "CHRG", "optionId": "CHRG-NACS01" }
+      ],
+      "fees": [
+        { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
+        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
+        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
+        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
+      ],
+      "identityHash": "eb7a977b0504644b39048b2d2304046e40c86db31e514b787e87867b8e018546",
+      "searchKeys": ["AB/R1T", "BC/R1T"]
+    },
+    {
+      "model": "R1T",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 144890,
       "finalPrice": 145207,
       "vehicleDiscountAmount": 2800,
@@ -8087,45 +8207,46 @@
       "searchKeys": ["ON/R1T", "QC/R1T"]
     },
     {
-      "model": "R1S",
+      "model": "R1T",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
-      "listingPrice": 203690,
-      "finalPrice": 201207,
-      "vehicleDiscountAmount": 5600,
+      "ruleset": "VEHICLE_SHOP_33.1",
+      "listingPrice": 194690,
+      "finalPrice": 186607,
+      "vehicleDiscountAmount": 11200,
       "marketingOptions": [
         { "groupId": "V_GEN", "optionId": "GEN-2" },
         { "groupId": "MODEL_YEAR", "optionId": "2026" },
         { "groupId": "RGN", "optionId": "RGN-CAN" },
         { "groupId": "PKG", "optionId": "PKG-ASC" },
         { "groupId": "MOT", "optionId": "MOT-401" },
-        { "groupId": "BLD", "optionId": "BLD-QR1S" },
+        { "groupId": "BLD", "optionId": "BLD-QR1T" },
         { "groupId": "BAT", "optionId": "BAT-A01" },
-        { "groupId": "EXP", "optionId": "EXP-FGR" },
+        { "groupId": "EXP", "optionId": "EXP-RBL" },
         { "groupId": "ACTBDG", "optionId": "ACTBDG-DRK" },
-        { "groupId": "WHL", "optionId": "WHL-0AD" },
-        { "groupId": "SWH", "optionId": "SWH-CST" },
+        { "groupId": "WHL", "optionId": "WHL-QAD" },
+        { "groupId": "SWH", "optionId": "SWH-FSST" },
         { "groupId": "INT", "optionId": "INT-PBMP" },
         { "groupId": "ROOF", "optionId": "ROOF-DGP" },
-        { "groupId": "UTL", "optionId": "UTL-S01" },
+        { "groupId": "UTL", "optionId": "UTL-T01" },
         { "groupId": "AUD", "optionId": "AUD-P01" },
+        { "groupId": "TON", "optionId": "TON-P02" },
         { "groupId": "BUND", "optionId": "BUND-AR01" },
         { "groupId": "CHRG", "optionId": "CHRG-NACS01" },
         { "groupId": "UND", "optionId": "UND-SH01" }
       ],
       "fees": [
-        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
         { "amount": 22, "currency": "CAD", "code": "OMVIC_FEE" },
-        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" },
-        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" }
+        { "amount": 300, "currency": "CAD", "code": "DOCUMENTATION_FEE" },
+        { "amount": 2695, "currency": "CAD", "code": "DELIVERY_FEE" },
+        { "amount": 100, "currency": "CAD", "code": "AIR_CONDITIONING_RECOVERY_FEE" }
       ],
-      "identityHash": "f7e6b02934cf349301d8f34a710ad93707210cea737b76639515ec9165419177",
-      "searchKeys": ["AB/R1S", "BC/R1S", "ON/R1S", "QC/R1S"]
+      "identityHash": "f0be287bcdbb9720c126d48311cb56f9043a19bb10b6f5147c677c94c0a6d4de",
+      "searchKeys": ["AB/R1T", "BC/R1T"]
     },
     {
       "model": "R1S",
       "modelYear": 2026,
-      "ruleset": "VEHICLE_SHOP_33.0",
+      "ruleset": "VEHICLE_SHOP_33.1",
       "listingPrice": 182690,
       "finalPrice": 183007,
       "vehicleDiscountAmount": 2800,

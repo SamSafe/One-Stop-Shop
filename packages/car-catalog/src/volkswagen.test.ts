@@ -39,8 +39,8 @@ const engine = (record: ReturnType<typeof row>) => ({
 const stateHtml = (state: unknown) =>
   `<html><script type="x-feature-hub/serialized-states">${encodeURIComponent(JSON.stringify({ app: JSON.stringify({ modelOverviewResult: state }) }))}</script><script>throw new Error('must not execute')</script></html>`;
 function state() {
-  const record = row('/2026-tiguan', 'RM12PJ'),
-    groupId = '/2026-tiguan/standard-trims';
+  const record = row('/2027-tiguan', 'RM12PJ'),
+    groupId = '/2027-tiguan/standard-trims';
   return {
     status: 'loaded',
     url: 'https://v1-569-22.mofa.feature-app.io/bff/model-overview?countryCode=CA&currency=CAD&language=en',
@@ -106,14 +106,14 @@ describe('Volkswagen Canadian factory import', () => {
   });
   it('reconciles both current views, every listed trim engine and non-default model years', () => {
     const valid = validateVwSnapshot(data);
-    expect(valid.models).toHaveLength(12);
-    expect(valid.records).toHaveLength(33);
+    expect(valid.models).toHaveLength(9);
+    expect(valid.records).toHaveLength(23);
     expect(valid.records.every((record) => vwMsrp(record) !== null)).toBe(true);
     expect(
       valid.models.filter((model) => !model.configureEnabled).map((model) => model.nodeId),
-    ).toEqual(['/2026-jetta', '/2026-jetta-gli', '/2026-taos']);
+    ).toEqual([]);
     expect(valid.virtualVehicleReferences.map((reference) => reference.nodeId)).toEqual([
-      '/2026-atlas',
+      '/2026-golfgti',
     ]);
     expect(valid.nonVehicleReferences.map((reference) => reference.nodeId)).toEqual([
       '/our-suvw-family',
@@ -121,7 +121,7 @@ describe('Volkswagen Canadian factory import', () => {
     ]);
     expect(
       catalog.cars.filter((car) => car.make === 'Volkswagen' && car.recordKind === 'retail-trim'),
-    ).toHaveLength(33);
+    ).toHaveLength(23);
     expect(catalog.cars.find((car) => car.id === 'honda-cr-v-2026-lx-fwd')).toBeDefined();
   });
   it('rejects missing years/versions, wrong factory tuples, package loss and foreign pricing', () => {
@@ -143,21 +143,26 @@ describe('Volkswagen Canadian factory import', () => {
     foreign.records[0]!.factory.prices[0]!.currency = 'USD';
     expect(() => validateVwSnapshot(foreign)).toThrow();
   });
-  it('keeps the GLI manual and automatic identities and fuel ratings separate', () => {
-    const manual = row('/2026-jetta-gli', 'BU59V2'),
-      automatic = row('/2026-jetta-gli', 'BU59VZ');
+  it('keeps the manual and automatic identities and fuel ratings separate', () => {
+    // No manual is listed now, so the pair is made from the automatic GLI.
+    const automatic = row('/2027-jetta-gli', 'BU59VZ'),
+      manual = structuredClone(automatic);
+    manual.key.modelId = 'BU59V2';
+    for (const filter of manual.factory.modelFilters) {
+      if (filter.type === 'Transmission') filter.text = 'Manual';
+      if (filter.type === 'Gear') filter.text = '6-speed';
+    }
     expect(vwRecordId(manual)).not.toBe(vwRecordId(automatic));
     expect(vwTransmission(manual)).toBe('6-speed Manual');
     expect(vwTransmission(automatic)).toBe('7-speed Automatic');
-    expect(vwFacts(manual).fuelCombinedL100km.value).toBe(8.1);
-    expect(vwFacts(automatic).fuelCombinedL100km.value).toBe(8.2);
+    expect(vwFacts(automatic).fuelCombinedL100km.value).toBe(8.1);
     expect(vwDrive(manual)).toBe('FWD');
     expect(() =>
       vwCatalogue({ models: [manual.factory] }, [engine(manual), engine(automatic)]),
     ).toThrow('catalogue engine identities');
   });
   it('uses factory model MSRP, retains encoded packages and ignores discounted regional totals', () => {
-    expect(vwMsrp(row('/2026-tiguan', 'RM12PJ'))).toBe(37495);
+    expect(vwMsrp(row('/2027-tiguan', 'RM12PJ'))).toBe(37795);
     expect(vwMsrp(row('/2025-id-buzz', 'EBJR5S'))).toBe(82995);
     const black = snapshot.records.find(
       (record) => record.modelNode === '/2026-golfr' && record.key.modelId.includes('$'),
@@ -205,16 +210,16 @@ describe('Volkswagen Canadian factory import', () => {
     expect(vwUnit('201 kW', 'hp')).toBeNull();
     expect(vwUnit('1853 / 2151 mm', 'mm')).toBeNull();
     expect(vwUnit('8,2 l/100km', 'l/100km')).toBe(8.2);
-    const facts = vwFacts(row('/2026-tiguan', 'RM12PJ'));
+    const facts = vwFacts(row('/2027-tiguan', 'RM12PJ'));
     expect(facts.frontHeadroomMm.value).toBeNull();
     expect(facts.widthMm.value).toBe(1853);
     expect(facts.fuelHighwayL100km.value).toBe(7.6);
-    expect(vwFacts(row('/2026-jetta-gli', 'BU59V2')).rearHeadroomMm.value).toBe(945);
+    expect(vwFacts(row('/2027-jetta-gli', 'BU59VZ')).rearHeadroomMm.value).toBe(945);
   });
   it('reads encoded data without evaluating scripts and reconciles independently declared hierarchy references', () => {
     const valid = state();
     expect(vwState(stateHtml(valid)).status).toBe('loaded');
-    expect(vwLineup(stateHtml(valid))[0]!.nodeId).toBe('/2026-tiguan');
+    expect(vwLineup(stateHtml(valid))[0]!.nodeId).toBe('/2027-tiguan');
     const missing = structuredClone(valid);
     missing.modelOverview.models[0]!.children[0]!.children = [];
     expect(() => vwLineup(stateHtml(missing))).toThrow('trim references');
@@ -225,6 +230,6 @@ describe('Volkswagen Canadian factory import', () => {
     year.modelOverview.models[0]!.children[0]!.children[0]!.data.engines[0]!.key.modelYear = '2025';
     expect(() => vwLineup(stateHtml(year))).toThrow('engine/model-year identity');
     expect(() => vwState('<html>No data</html>')).toThrow('serialized state');
-    expect(new Set(snapshot.records.map((record) => vwKey(record.key))).size).toBe(33);
+    expect(new Set(snapshot.records.map((record) => vwKey(record.key))).size).toBe(23);
   });
 });

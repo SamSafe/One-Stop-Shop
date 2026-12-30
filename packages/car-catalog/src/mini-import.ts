@@ -33,8 +33,10 @@ export const miniReceiptSchema = z.strictObject({
     .optional(),
 });
 export type MiniReceipt = z.infer<typeof miniReceiptSchema>;
+// Stock-only codes whose price endpoint fails and whose technical response is "Invalid cacode".
+const unpublishedCodes = ['27YQ', '27HN'];
 export const miniReviewedLineFailure = (source: MiniReceipt, code: string) =>
-  code === '27YQ' &&
+  unpublishedCodes.includes(code) &&
   source.url === miniLineUrl(code) &&
   source.status === 500 &&
   source.sha256 === '149eaa4336ccd232538de8dacd6bc12c73fb341afae12d14352dbd2db60097ea';
@@ -138,7 +140,7 @@ export const miniTechnicalSchema = z.object({
 });
 export function miniTechnical(value: unknown, code: string) {
   if (
-    code === '27YQ' &&
+    unpublishedCodes.includes(code) &&
     z.strictObject({ Error: z.literal('Invalid cacode') }).safeParse(value).success
   )
     return { SpecData: [] };

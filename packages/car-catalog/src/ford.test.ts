@@ -45,8 +45,8 @@ describe('Ford/Lincoln Canadian factory import', () => {
     const showroomExclusions = fordSnapshot.brands.flatMap(
       (brand) => brand.excludedShowroomEntries,
     );
-    expect(showroomExclusions.some((entry) => entry.market.includes('Future'))).toBe(true);
-    expect(showroomExclusions.some((entry) => entry.market.includes('Commercial'))).toBe(true);
+    expect(showroomExclusions.some((entry) => entry.reason.startsWith('End-of-life'))).toBe(true);
+    expect(showroomExclusions.some((entry) => entry.reason.startsWith('Commercial'))).toBe(true);
     expect(
       fordSnapshot.records.every(
         (record) => !excluded.some((variant) => variant.key === record.variantKey),
@@ -84,28 +84,44 @@ describe('Ford/Lincoln Canadian factory import', () => {
     );
   });
   it('filters showroom entries by Canadian retail identity rather than price or primary-year status', () => {
-    const vehicle = (year: number, market = ['Retail']) => ({
-      id: `Ford-Example-${year}`,
-      urlKey: 'example',
-      desc: 'Example',
-      year,
+    const card = (year: number, change = {}) => ({
+      id: `can-example-${year}`,
+      name: `${year} Example`,
+      country: 'CAN',
+      year: String(year),
       segment: 'truck',
-      market,
-      currency: 'CAD',
-      bnpUrl: `/configure/example/${year}/`,
+      urlKey: 'example',
+      vehicleStatus: 'primary',
+      ...change,
     });
+    const read = (...nameplates: unknown[]) => fordShowroom(flightHtml({ nameplates }), 'Ford');
+    const lineup = read(
+      card(2025, { vehicleStatus: 'eol' }),
+      card(2026, { name: '2026 Example Raptor', id: 'raptor' }),
+      card(2026),
+      card(2027, { vehicleStatus: 'secondary' }),
+      card(2027, { urlKey: 'example-commercial', segment: 'commercial-truck' }),
+      card(2028, { urlKey: undefined, year: undefined, segment: undefined }),
+    );
+    expect(lineup.models.map((model) => [model.year, model.name])).toEqual([
+      [2026, 'Example'],
+      [2027, 'Example'],
+    ]);
+    expect(lineup.excluded).toHaveLength(3);
+    expect(read(card(2027, { urlKey: 'bronco-sport' })).models[0]!.key).toBe('broncosport');
     expect(
-      fordShowroom(
-        flightHtml({ vehicles: [vehicle(2026), vehicle(2027), vehicle(2028, ['Future'])] }),
-        'Ford',
-      ).models.map((model) => model.year),
-    ).toEqual([2026, 2027]);
-    expect(() =>
-      fordShowroom(flightHtml({ vehicles: [{ ...vehicle(2026), currency: 'USD' }] }), 'Ford'),
-    ).toThrow('country/identity');
-    expect(() =>
-      fordShowroom(flightHtml({ vehicles: [vehicle(2026), vehicle(2026)] }), 'Ford'),
-    ).toThrow('Duplicate');
+      read(
+        card(2027, {
+          urlKey: undefined,
+          year: undefined,
+          segment: undefined,
+          detailsLink: 'https://www.lincolncanada.com/luxury-suvs/corsair-hybrid/2027/',
+        }),
+      ).models[0],
+    ).toMatchObject({ key: 'corsair', year: 2027, segment: 'luxury-suvs' });
+    expect(() => read(card(2026, { country: 'USA' }))).toThrow();
+    expect(() => read(card(2026, { name: '2027 Example' }))).toThrow('mismatch');
+    expect(() => read(card(2026), card(2026))).toThrow('Duplicate');
   });
   it('accepts published URL aliases while rejecting a different country or model year', () => {
     const metadata = {
@@ -162,10 +178,15 @@ describe('Ford/Lincoln Canadian factory import', () => {
     ).toThrow('identity');
   });
   it('removes fees, allowances, explicit discounts and colour charges from MSRP', () => {
-    expect(f150.build.prices.TRIM_PRICE).toBe(48235);
+    expect(f150.build.prices.TRIM_PRICE).toBe(53735);
     expect(f150.build.prices.Base).toBe(52690);
-    expect(f150.build.prices['Delivery allowance']).toBe(-5500);
     expect(fordMsrp(f150.build)).toBe(52690);
+    const allowance = fordSnapshot.records.find(
+      (record) => record.key === 'explorer' && record.year === 2026,
+    )!;
+    expect(allowance.build.prices.Base).toBe(52500);
+    expect(allowance.build.prices['Delivery allowance']).toBe(-3750);
+    expect(fordMsrp(allowance.build)).toBe(52500);
     const painted = structuredClone(f150.build);
     painted.prices.Options! += 750;
     painted.pricingAdjustments.push({ code: 'PREMIUM', category: 'COLOR', price: 750 });
@@ -223,7 +244,7 @@ describe('Ford/Lincoln Canadian factory import', () => {
   it('joins trim-named ratings only on Ford’s own engine, gearbox and drive', () => {
     const links = fordRatingLinks(manufacturerCatalog, fordSnapshot, nrcanSnapshot);
     const rating = (id: string) => nrcanSnapshot.records.find((row) => row.RecordId === links[id]);
-    expect(Object.keys(links)).toHaveLength(13);
+    expect(Object.keys(links)).toHaveLength(18);
     // The gearbox picks between same-named ratings: the manual Badlands, not the automatic.
     expect(rating('ford-ca-2026-bronco-n390096063886922654')?.TransmissionId).toBe('M7');
     expect(rating('ford-ca-2026-maverick-n6781817976931520858')?.Model).toBe(

@@ -2,27 +2,27 @@
   "schemaVersion": 1,
   "market": "CA",
   "currency": "CAD",
-  "retrievedAt": "2026-12-02T06:49:30.225Z",
+  "retrievedAt": "2026-12-30T09:01:17.294Z",
   "configuratorPage": {
     "url": "https://ineosgrenadier.com/en/ca/the-vehicle/vehicle-configurator",
     "method": "GET",
     "status": 200,
-    "sha256": "d4c66a025861a98cf49bcfc3a69ffd05ce6512181438447452f2f3ab0ae36677",
-    "capturedAt": "2026-12-02T06:49:29.208Z"
+    "sha256": "d31096ab924f3d884bfeeb61c0fc8ca48908eb5c9acf066fec2985609586ca73",
+    "capturedAt": "2026-12-30T09:01:16.097Z"
   },
   "productsFeed": {
     "url": "https://configurator.ineosgrenadier.net/products/products/CA",
     "method": "GET",
     "status": 200,
     "sha256": "f9ca3732b63194b1a5b9aa549dbe2f5b683a9615d2533a157577094c56d2b7dd",
-    "capturedAt": "2026-12-02T06:49:29.789Z"
+    "capturedAt": "2026-12-30T09:01:16.921Z"
   },
   "dictionary": {
     "url": "https://ineosgrenadier.com/api/graphql/v1",
     "method": "POST",
     "status": 200,
     "sha256": "02f5a1a7583ee9be3c2cc9c9672f8b6ba4a1ed5ed32c78c29e0a1819114d774a",
-    "capturedAt": "2026-12-02T06:49:30.225Z"
+    "capturedAt": "2026-12-30T09:01:17.294Z"
   },
   "msrpBasis": "† The price shown is the Manufacturer’s Suggested Retail Price (MSRP). MSRP listed excludes destination fee, license, insurance, registration, sales tax and any optional selected features that require a separate cost for dealer ordering plus the cost of labor to install.",
   "models": [

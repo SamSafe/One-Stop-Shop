@@ -26,50 +26,82 @@ const officialUrl = z.url().refine((value) => {
   );
 });
 const receipt = z.strictObject({ url: officialUrl, sha256: z.string().regex(/^[a-f0-9]{64}$/) });
-const showroomVehicle = z.object({
-  id: z.string(),
-  urlKey: z.string(),
-  desc: z.string(),
-  year: z.union([z.number(), z.string()]).nullable(),
-  segment: z.string(),
-  market: z.array(z.string()),
-  currency: z.string(),
-  bnpUrl: z.string().nullable(),
+const nameplate = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  country: z.literal('CAN'),
+  year: z.string().optional(),
+  segment: z.string().optional(),
+  urlKey: z.string().optional(),
+  urlKeyAliases: z.array(z.string()).default([]),
+  vehicleStatus: z.string().optional(),
+  detailsLink: z.string().optional(),
+  filters: z.array(z.object({ filterId: z.string(), values: z.array(z.string()) })).default([]),
 });
+// Saved record IDs use the build keys from before the showroom renamed them.
+const buildKeys: Record<string, string> = {
+  'bronco-sport': 'broncosport',
+  'transit-van-wagon': 'transitvanwagon',
+  'corsair-hybrid': 'corsair',
+};
+// Cards the showroom files under future vehicles although their model pages offer Build & Price.
+const buildableFuture = ['corsair-hybrid/2027', 'nautilus/2027'];
 export function fordShowroom(html: string, brand: FordBrand) {
-  const vehicles = z.array(showroomVehicle).min(1).parse(fordFlight(html).property('vehicles'));
-  const selected = vehicles.filter(
-    (vehicle) => vehicle.market.includes('Retail') && vehicle.year !== null,
-  );
-  const models = selected.map((vehicle) => {
-    if (vehicle.currency !== 'CAD' || !vehicle.id.startsWith(`${brand}-`) || !vehicle.bnpUrl)
-      throw new Error('Ford showroom country/identity mismatch.');
-    const path = /^\/(?:configure|build)\/([^/]+)\/(\d{4})\/?$/.exec(vehicle.bnpUrl);
-    if (!path || Number(path[2]) !== Number(vehicle.year))
+  const cards = z.array(nameplate).min(1).parse(fordFlight(html).property('nameplates'));
+  const models = new Map<
+    string,
+    {
+      brand: FordBrand;
+      key: string;
+      year: number;
+      name: string;
+      showroomId: string;
+      segment: string;
+    }
+  >();
+  const excluded: { id: string; market: string[]; reason: string }[] = [];
+  for (const card of cards) {
+    const exclude = (reason: string) =>
+      excluded.push({
+        id: card.id,
+        market: card.filters.find((filter) => filter.filterId === 'market')?.values ?? [],
+        reason,
+      });
+    let { urlKey, year, segment } = card;
+    if (!urlKey) {
+      const page = /^https:\/\/[^/]+\/([^/]+)\/([^/]+)\/(\d{4})\/$/.exec(card.detailsLink ?? '');
+      if (!page || !buildableFuture.includes(`${page[2]}/${page[3]}`)) {
+        exclude('Future-only showroom entry; current offering is not established.');
+        continue;
+      }
+      [, segment, urlKey, year] = page;
+    } else if (segment === 'commercial-truck') {
+      exclude('Commercial-only showroom entry outside the passenger-vehicle scope.');
+      continue;
+    } else if (card.vehicleStatus === 'eol') {
+      exclude('End-of-life showroom entry; the manufacturer no longer offers a factory build.');
+      continue;
+    }
+    const name = /^(\d{4}) (.+)$/.exec(card.name);
+    if (!year || !segment || name?.[1] !== year)
       throw new Error('Ford showroom model/year mismatch.');
-    return {
-      brand,
-      key: path[1]!,
-      year: Number(vehicle.year),
-      name: vehicle.desc,
-      showroomId: vehicle.id,
-      segment: vehicle.segment,
-    };
-  });
-  const keys = models.map((model) => `${model.key}/${model.year}`);
-  if (new Set(keys).size !== keys.length) throw new Error('Duplicate Ford retail model years.');
-  return {
-    models,
-    excluded: vehicles
-      .filter((vehicle) => !selected.includes(vehicle))
-      .map((vehicle) => ({
-        id: vehicle.id,
-        market: vehicle.market,
-        reason: vehicle.market.includes('Future')
-          ? 'Future-only showroom entry; current offering is not established.'
-          : 'Commercial-only showroom entry outside the passenger-vehicle scope.',
-      })),
-  };
+    const key = buildKeys[urlKey!] ?? urlKey!,
+      id = `${key}/${year}`,
+      previous = models.get(id);
+    // Performance versions have their own card; the plain nameplate has the shortest name.
+    if (previous && previous.name.length === name[2]!.length)
+      throw new Error('Duplicate Ford retail model years.');
+    if (!previous || name[2]!.length < previous.name.length)
+      models.set(id, {
+        brand,
+        key,
+        year: Number(year),
+        name: name[2]!,
+        showroomId: card.id,
+        segment,
+      });
+  }
+  return { models: [...models.values()], excluded };
 }
 const modelMetadata = z.object({
   id: z.string(),

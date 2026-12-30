@@ -95,7 +95,7 @@ test('comparison selections identify exact trims and can be removed while browsi
 test('matching and inapplicable specs can be hidden and restored while sources remain available', async ({
   page,
 }) => {
-  await page.goto('/?compare=honda-cr-v-2026-lx-fwd,honda-cr-v-2026-sport-hybrid-awd');
+  await page.goto('/?compare=honda-cr-v-2026-lx-fwd,honda-ca-2026-10903-10951');
   const dialog = page.getByRole('dialog');
   const seats = dialog.getByRole('row', { name: /^Seats / });
   const range = dialog.getByRole('row', { name: /^Electric driving range / });

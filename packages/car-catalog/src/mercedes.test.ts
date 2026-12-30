@@ -8,11 +8,14 @@ import {
   mercedesOptionTree,
   mercedesPrice,
   mercedesReceiptSchema,
+  mercedesRollover,
   mercedesRequireNoRegression,
   mercedesText,
+  mercedesUnmappedCard,
   validateMercedesSnapshot,
 } from './mercedes-import';
 import {
+  addMercedesRetail,
   mercedesCarFacts,
   mercedesCarFuel,
   mercedesRatingLinks,
@@ -28,20 +31,18 @@ const retail = catalog.cars.filter(
 const context = "mbNafta.ns('pageData').country = 'ca'; mbNafta.ns('pageData').currency = 'CAD';";
 describe('Canadian Mercedes-Benz base model years, passenger and crew vans', () => {
   it('retains all explicit menu identities and both separate passenger-van selectors without claiming expansion completeness', () => {
-    expect(validateMercedesSnapshot(snapshot).cars).toHaveLength(65);
-    expect(snapshot.cars.filter((r) => r.builder)).toHaveLength(45);
+    expect(validateMercedesSnapshot(snapshot).cars).toHaveLength(70);
+    expect(snapshot.cars.filter((r) => r.builder)).toHaveLength(53);
     expect(snapshot.vans).toHaveLength(11);
     expect(snapshot.selectors.map((s) => [s.kind, s.models.length])).toEqual([
       ['passenger-van', 5],
       ['crew-van', 6],
     ]);
-    expect(retail).toHaveLength(81);
-    expect(retail.filter((c) => c.facts.msrpCad.value !== null)).toHaveLength(80);
+    expect(retail).toHaveLength(90);
+    expect(retail.filter((c) => c.facts.msrpCad.value !== null)).toHaveLength(89);
     expect(new Set(retail.map((c) => c.year))).toEqual(new Set([2025, 2026, 2027]));
-    // The AMG GLC 53 menu card lost its model identity (year 0, no name).
     expect(snapshot.placeholders).toEqual([
       'https://www.mercedes-benz.ca/en/vehicles/class/maybach-eqs/suv',
-      'https://www.mercedes-benz.ca/en/vehicles/model/glc/suv/glc53w4',
     ]);
     expect(
       mercedesReviewGaps(snapshot).some(
@@ -115,14 +116,14 @@ describe('Canadian Mercedes-Benz base model years, passenger and crew vans', () 
     const car = (code: string) => retail.find((c) => c.manufacturerConfiguration?.code === code)!;
     expect(car('DPVH2S').facts.seats.value).toBe(12);
     expect(car('DPVH2L').facts.seats.value).toBe(15);
-    expect(car('DPVH2S').facts.msrpCad.value).toBe(82420);
-    expect(car('DPVA2S').facts.msrpCad.value).toBe(92130);
+    expect(car('DPVH2S').facts.msrpCad.value).toBe(86690);
+    expect(car('DPVA2S').facts.msrpCad.value).toBe(96520);
     expect(car('DPVA2S').drivetrain).toBe('AWD');
     expect(car('DPVH2S').drivetrain).toBe('Not verified');
-    expect(car('DCVS2S').facts.msrpCad.value).toBe(68530);
+    expect(car('DCVS2S').facts.msrpCad.value).toBe(72620);
     expect(car('DCVS2S').facts.seats.value).toBeNull();
     expect(car('DCVS2S').facts.seats.note).toContain('Mixed-year');
-    expect(retail.filter((c) => c.bodyStyle === 'Van')).toHaveLength(16);
+    expect(retail.filter((c) => c.bodyStyle === 'Van')).toHaveLength(20);
   });
   it('rejects missing menu/builder/van entries, duplicate identities, altered years and foreign receipts', () => {
     const omitted = structuredClone(snapshot);
@@ -163,20 +164,72 @@ describe('Canadian Mercedes-Benz base model years, passenger and crew vans', () 
     expect(() => mercedesRequireNoRegression(snapshot, lost)).toThrow(
       /previously represented model year/,
     );
+    // A newer year of the same model replaces the older one; the reverse is a loss.
+    const older = structuredClone(snapshot);
+    older.cars.find((c) => c.key === '2027/GLC300C4')!.key = '2026/GLC300C4';
+    expect(() => mercedesRequireNoRegression(older, snapshot)).not.toThrow();
+    expect(() => mercedesRequireNoRegression(snapshot, older)).toThrow(/2027\/GLC300C4/);
   });
+  const fixturePage = (year: number, fuel = 'Premium unleaded gasoline') =>
+    `${context} mbNafta.ns('pageData').vehicle = { model: "FIXTURE", name: "Fixture", class: "TEST", year: "${year}", bodyStyle: "SUV", msrp: "61000", };<li class="model-specs-list__item"><span class="model-specs-list__item-name">Fuel requirement</span><span class="model-specs-list__item-value">${fuel}</span></li>`;
   it('uses the model page year when Mercedes rolls a model over before its menu', () => {
-    const rolled = reference('2027/GLC300W4');
-    expect(rolled).toMatchObject({ menuYear: 2026, builder: null });
-    expect(rolled.staleBuilder).toContain('/glc300w4');
-    expect(reference('2027/GLC300C4')).toMatchObject({ menuYear: 2026 });
-    expect(reference('2027/GLC300C4').staleBuilder).toBeUndefined();
-    const car = retail.find((c) => c.manufacturerConfiguration?.code === 'GLC300W4')!;
+    const listed = {
+      ...reference('2027/GLC300W4'),
+      key: '2026/FIXTURE',
+      model: 'FIXTURE',
+      year: 2026,
+    };
+    expect(mercedesRollover(listed, fixturePage(2027), null)).toMatchObject({
+      key: '2027/FIXTURE',
+      year: 2027,
+      menuYear: 2026,
+    });
+    expect(mercedesRollover(listed, fixturePage(2026), null)).toBe(listed);
+    expect(mercedesRollover(listed, fixturePage(2028), null)).toBe(listed);
+
+    // A builder still on the menu year is kept for review and its price is not used.
+    const stale = structuredClone(snapshot);
+    const menu = stale.menu.find((m) => m.key === '2027/GLC300C4')!;
+    menu.menuYear = 2026;
+    menu.staleBuilder = menu.builder!;
+    menu.builder = null;
+    menu.modelPath = menu.modelPath.replace('/2027/', '/2026/');
+    stale.cars.find((c) => c.key === menu.key)!.builder = null;
+    expect(() => validateMercedesSnapshot(stale)).not.toThrow();
+    const car = addMercedesRetail(
+      { ...manufacturerCatalog, cars: [], sources: [] },
+      stale,
+    ).cars.find((c) => c.manufacturerConfiguration?.code === 'GLC300C4')!;
     expect(car.year).toBe(2027);
     expect(car.modelYearNote).toContain('still lists this as 2026');
     expect(car.modelYearNote).toContain('price is not used');
-    const regressed = structuredClone(snapshot);
-    regressed.menu.find((m) => m.key === '2027/GLC300W4')!.menuYear = 2025;
-    expect(() => validateMercedesSnapshot(regressed)).toThrow(/identity/);
+    menu.menuYear = 2025;
+    expect(() => validateMercedesSnapshot(stale)).toThrow(/identity/);
+  });
+  it('identifies an unnamed menu card only when its path and model page agree', () => {
+    const card = {
+      family: 'Test SUV',
+      group: 'SUVs',
+      modelPath: '/content/mb-vehicles-data/en_ca/models/2027/test/fixture',
+      page: 'https://www.mercedes-benz.ca/en/vehicles/model/test/suv/fixture',
+      builder: null,
+      inactive: false,
+      comingSoon: false,
+    };
+    expect(mercedesUnmappedCard(card, fixturePage(2027))).toMatchObject({
+      key: '2027/FIXTURE',
+      name: 'Fixture',
+      classCode: 'TEST',
+      bodyCode: 'SUV',
+      unmappedCard: true,
+    });
+    expect(mercedesUnmappedCard(card, fixturePage(2026))).toBeNull();
+    expect(mercedesUnmappedCard(card, fixturePage(2027, 'Electricity'))).toBeNull();
+    expect(mercedesUnmappedCard({ ...card, modelPath: '/other' }, fixturePage(2027))).toBeNull();
+    expect(snapshot.menu.filter((m) => m.unmappedCard).map((m) => m.key)).toEqual([
+      '2027/GLC300W4',
+      '2027/GLC53W4',
+    ]);
   });
   it('rejects unknown/missing price components and prevents double counting included package children', () => {
     const b = row('2026/C300W4').builder!.data;
@@ -253,7 +306,7 @@ describe('Canadian Mercedes-Benz base model years, passenger and crew vans', () 
 
   it('joins ratings only on exact name and agreeing powertrain identity', () => {
     const links = mercedesRatingLinks(manufacturerCatalog, snapshot, nrcanSnapshot);
-    expect(Object.keys(links)).toHaveLength(50);
+    expect(Object.keys(links)).toHaveLength(51);
     const rating = (id: number) => nrcanSnapshot.records.find((r) => r.RecordId === id)!;
     expect(rating(links['mercedes-ca-2027-e450w4']!).Model).toBe('E 450 4MATIC Sedan');
     // The standard 20-inch all-season tires select the all-season rating.

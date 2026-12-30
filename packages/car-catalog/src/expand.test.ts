@@ -22,14 +22,14 @@ describe('rating baseline and retail overlays', () => {
       'porsche-ca-',
       'ford-ca-',
     ];
-    expect(linked.filter((car) => !identity.some((p) => car.id.startsWith(p)))).toHaveLength(47);
-    expect(linked.filter((car) => car.id.startsWith('mercedes-ca-'))).toHaveLength(50);
-    expect(linked.filter((car) => car.id.startsWith('rivian-ca-'))).toHaveLength(20);
-    expect(linked.filter((car) => car.id.startsWith('kia-ca-'))).toHaveLength(40);
-    expect(linked.filter((car) => car.id.startsWith('toyota-ca-'))).toHaveLength(9);
+    expect(linked.filter((car) => !identity.some((p) => car.id.startsWith(p)))).toHaveLength(38);
+    expect(linked.filter((car) => car.id.startsWith('mercedes-ca-'))).toHaveLength(51);
+    expect(linked.filter((car) => car.id.startsWith('rivian-ca-'))).toHaveLength(19);
+    expect(linked.filter((car) => car.id.startsWith('kia-ca-'))).toHaveLength(45);
+    expect(linked.filter((car) => car.id.startsWith('toyota-ca-'))).toHaveLength(6);
     expect(linked.filter((car) => car.id.startsWith('nissan-ca-'))).toHaveLength(15);
     expect(linked.filter((car) => car.id.startsWith('porsche-ca-'))).toHaveLength(11);
-    expect(linked.filter((car) => car.id.startsWith('ford-ca-'))).toHaveLength(13);
+    expect(linked.filter((car) => car.id.startsWith('ford-ca-'))).toHaveLength(18);
     expect(linked.filter((car) => car.id.startsWith('gm-ca-'))).toHaveLength(200);
     for (const link of reviewedLinks.links) {
       const car = catalog.cars.find((car) => car.id === link.retailId)!;

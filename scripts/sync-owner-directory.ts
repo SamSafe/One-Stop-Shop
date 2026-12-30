@@ -13,8 +13,8 @@ const folder = 'data/raw/owner-directory',
 const manifest = JSON.parse(await readFile(`${folder}/manifest.json`, 'utf8')) as {
   sources: Omit<OwnerDirectory['sources'][number], 'records'>[];
 };
-if (manifest.sources.length !== 6)
-  throw new Error('All six reviewed English CSV resources are required.');
+if (manifest.sources.length !== 7)
+  throw new Error('All seven reviewed English CSV resources are required.');
 const canonicalMakes = new Map(catalog.cars.map((c) => [c.make.toLowerCase(), c.make]));
 const canonicalModels = new Map(
   catalog.cars.map((c) => [`${c.make.toLowerCase()}|${c.model.toLowerCase()}`, c.model]),
@@ -55,7 +55,7 @@ for (const source of manifest.sources) {
     const ys = field(row, 'model year');
     if (!/^\d{4}$/.test(ys)) continue;
     const year = Number(ys);
-    if (year < 1995 || year > 2026)
+    if (year < 1995 || year > 2027)
       throw new Error('Review new owner model years before accepting.');
     const make = field(row, 'make'),
       model = field(row, 'model');

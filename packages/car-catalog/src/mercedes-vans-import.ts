@@ -16,13 +16,17 @@ export const mercedesVanModelsUrl =
 export const mercedesVanClients: ReadonlyArray<{ url: string; hashes: readonly string[] }> = [
   {
     url: 'https://www.mercedes-benz-vans.ca/etc/designs/mb-vans/js/apps/inventory.js',
-    hashes: ['373e784aa7b8423526106890ab4b4cd7e530441015894249ff0263a9da8d9b09'],
+    hashes: [
+      '373e784aa7b8423526106890ab4b4cd7e530441015894249ff0263a9da8d9b09',
+      '472341426512c3306991f3afdc0b92d5a04c9fbf82ec6f32fb39f1a727e73843',
+    ],
   },
   {
     url: 'https://www.mercedes-benz-vans.ca/etc/designs/mb-vans/js/platform/common.js',
     hashes: [
       '7cdecfd681cd458c60448eccecb36ded0bef1f60f0feb0b752357eab6e77365f',
       '117d0fb82cc644b613530ff57a3ccf7c976dcfd2b61bdcda4b98404394bb1841',
+      '162b3a23ccf11cac21e3f9c27b78a77df18d79e48197ed8a9fba66b6f73c6de5',
     ],
   },
 ] as const;
@@ -281,7 +285,7 @@ export const mercedesVanReceiptSchema = mercedesReceiptSchema.extend({
   capturedAt: z.iso.datetime(),
 });
 const receipt = mercedesVanReceiptSchema;
-const snapshotSchema = z.strictObject({
+export const mercedesVanStockSnapshotSchema = z.strictObject({
   schemaVersion: z.literal(1),
   market: z.literal('CA'),
   currency: z.literal('CAD'),
@@ -316,7 +320,7 @@ const snapshotSchema = z.strictObject({
   observations: z.array(observationSchema),
   archives: z.array(z.strictObject({ key: text, source: receipt, content: archiveContentSchema })),
 });
-export type MercedesVanStockSnapshot = z.infer<typeof snapshotSchema>;
+export type MercedesVanStockSnapshot = z.infer<typeof mercedesVanStockSnapshotSchema>;
 const same = (a: readonly string[], b: readonly string[]) =>
   new Set(a).size === a.length &&
   new Set(b).size === b.length &&
@@ -327,7 +331,7 @@ export function mercedesEligibleVanKeys(snapshot: MercedesVanStockSnapshot) {
   ].sort();
 }
 export function validateMercedesVanStockSnapshot(input: unknown, base: MercedesSnapshot) {
-  const s = snapshotSchema.parse(input);
+  const s = mercedesVanStockSnapshotSchema.parse(input);
   const captures = [
     s.contextSource,
     s.directorySource,
@@ -440,14 +444,19 @@ export function validateMercedesVanStockSnapshot(input: unknown, base: MercedesS
   }
   return s;
 }
+// Reviewed 30 December 2026: complete dealer searches no longer return any new unit of these.
+const soldOutKeys = ['2025/2CV144H', '2025/2P144A', '2025/2P144H', '2026/DPVA2S'];
 export function mercedesVanStockNoRegression(
   previous: MercedesVanStockSnapshot,
   next: MercedesVanStockSnapshot,
 ) {
   const current = new Set(mercedesEligibleVanKeys(next));
-  if (mercedesEligibleVanKeys(previous).some((key) => !current.has(key)))
+  const lost = mercedesEligibleVanKeys(previous).filter(
+    (key) => !current.has(key) && !soldOutKeys.includes(key),
+  );
+  if (lost.length)
     throw new Error(
-      'Mercedes stock refresh would lose an observed new model-year profile; review availability before replacement.',
+      `Mercedes stock refresh would lose an observed new model-year profile; review availability before replacement: ${lost.join(', ')}`,
     );
   if (previous.dealers.some((d) => !next.dealers.some((n) => n.id === d.id)))
     throw new Error('Mercedes stock refresh would lose a Canadian dealer search context.');

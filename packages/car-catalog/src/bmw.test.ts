@@ -19,7 +19,7 @@ const reference = (code: string) =>
 describe('Canadian BMW stock and factory import', () => {
   it('allows specific dated model gaps and rejects transient, access and unrelated source failures', () => {
     const solver = bmwSolverUrl('2627', snapshot.date, null);
-    const price = row('2550').priceSource.url;
+    const price = row('272A').priceSource.url;
     for (const errorCode of ['RUL_B_1006', 'RUL_B_1007'])
       expect(() =>
         assertBmwSourceResponse(solver, 404, JSON.stringify({ errorCode })),
@@ -45,16 +45,16 @@ describe('Canadian BMW stock and factory import', () => {
     ).toThrow();
   });
   it('retains all observed exact year/code groups while keeping inventory completeness unproven', () => {
-    expect(validateBmwSnapshot(data).records).toHaveLength(110);
-    expect(snapshot.inventory.modelReferences).toHaveLength(110);
-    expect(snapshot.inventory.sources).toHaveLength(202);
-    expect(snapshot.inventory.total).toBe(9666);
-    expect(snapshot.inventory.distinctStockRecords).toBe(9201);
+    expect(validateBmwSnapshot(data).records).toHaveLength(98);
+    expect(snapshot.inventory.modelReferences).toHaveLength(98);
+    expect(snapshot.inventory.sources).toHaveLength(163);
+    expect(snapshot.inventory.total).toBe(7777);
+    expect(snapshot.inventory.distinctStockRecords).toBe(7535);
     expect(new Set(snapshot.inventory.modelReferences.map((reference) => reference.year))).toEqual(
       new Set([2025, 2026, 2027]),
     );
-    expect(snapshot.overview).toHaveLength(55);
-    expect(snapshot.matrixModels).toHaveLength(49);
+    expect(snapshot.overview).toHaveLength(54);
+    expect(snapshot.matrixModels).toHaveLength(40);
     expect(
       snapshot.matrixModels.filter(
         (model) =>
@@ -62,10 +62,10 @@ describe('Canadian BMW stock and factory import', () => {
             (reference) => reference.code === model.code && reference.agCode === model.agCode,
           ),
       ),
-    ).toHaveLength(6);
+    ).toHaveLength(7);
     expect(
       catalog.cars.filter((car) => car.make === 'BMW' && car.recordKind === 'retail-trim'),
-    ).toHaveLength(110);
+    ).toHaveLength(98);
     expect(catalog.cars.find((car) => car.id === 'honda-cr-v-2026-lx-fwd')).toBeDefined();
   });
   it('rejects omitted stock years, count changes, duplicate configurations and wrong factory joins', () => {
@@ -106,7 +106,7 @@ describe('Canadian BMW stock and factory import', () => {
     const wrong = structuredClone(record);
     wrong.prices!.find((price) => price.category === 'MODEL')!.key = 'OTHER';
     expect(bmwMsrp(wrong, ref)).toBeNull();
-    expect(bmwMsrp(row('2550'), reference('2550'))).toBeNull();
+    expect(bmwMsrp(row('25B0'), reference('25B0'))).toBeNull();
   });
   it('rejects foreign currency and invalid/undefined price inputs even with HTTP success', () => {
     const response = {
@@ -141,8 +141,8 @@ describe('Canadian BMW stock and factory import', () => {
     ).toThrow(/undefined/);
   });
   it('uses explicit 48 V and combined BHP evidence without copying engine-only or metric PS output', () => {
-    const record = row('2634'),
-      ref = reference('2634'),
+    const record = row('2721'),
+      ref = reference('2721'),
       facts = bmwFacts(record, ref);
     expect(bmwFuel(record, ref)).toBe('Hybrid');
     expect(record.configuration!.classifiedConfiguration.volt48.isVolt48Variant).toBe(true);
@@ -150,14 +150,14 @@ describe('Canadian BMW stock and factory import', () => {
     expect(record.technical!.values.C_LEISTUNG_HP!.targetValue).toBe(375);
     expect(facts.widthMm.value).toBe(2068);
     expect(facts.widthMm.note).toContain('includes mirrors');
-    expect(facts.seats.value).toBe(5);
+    expect(facts.seats.value).toBe(4);
     expect(facts.fuelCombinedL100km.value).toBeNull();
     expect(facts.cargoSeatsUpL.value).toBeNull();
     expect(facts.electricCombinedKwh100km.value).toBeNull();
   });
   it('retains older new stock without inventing current ordering, hybrid subtype or technical data', () => {
-    const record = row('2550'),
-      ref = reference('2550'),
+    const record = row('25B0'),
+      ref = reference('25B0'),
       facts = bmwFacts(record, ref);
     expect(ref.year).toBe(2025);
     expect(record.configuration).toBeNull();
@@ -177,6 +177,11 @@ describe('Canadian BMW stock and factory import', () => {
     expect(bmwFuel(row('27C1'), reference('27C1'))).toBe('Electric');
     expect(bmwMsrp(row('27C1'), reference('27C1'))).toBe(75900);
     expect(bmwMsrp(row('26I0'), reference('26I0'))).toBe(89900);
+    // Stock BMW no longer configures still carries its plug-in fuel code.
+    const stock = row('2654');
+    expect(stock.configuration).toBeNull();
+    expect(reference('2654').fuel).toBe('X');
+    expect(bmwFuel(stock, reference('2654'))).toBe('Plug-in hybrid');
     const phev = snapshot.records.find((record) => record.model?.hybrid === 'PHEV')!;
     const ref = snapshot.inventory.modelReferences.find(
       (reference) => bmwReferenceKey(reference) === phev.referenceKey,

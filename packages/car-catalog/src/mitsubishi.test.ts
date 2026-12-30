@@ -31,31 +31,31 @@ function html(rows: unknown, market = 'ca') {
 describe('Mitsubishi Canadian factory and inventory import', () => {
   it('reconciles current active codes plus additional new-inventory model years', () => {
     const valid = validateMitsubishiSnapshot(data);
-    expect(valid.models).toHaveLength(9);
-    expect(valid.records).toHaveLength(49);
+    expect(valid.models).toHaveLength(6);
+    expect(valid.records).toHaveLength(33);
     expect(valid.currentModelKeys).toHaveLength(6);
-    expect(valid.records.filter((record) => record.specification)).toHaveLength(32);
-    expect(valid.inventoryReferences).toHaveLength(9);
+    expect(valid.records.filter((record) => record.specification)).toHaveLength(33);
+    expect(valid.inventoryReferences).toHaveLength(7);
     expect(valid.inventoryGaps.map((gap) => [gap.reference.year, gap.reference.model])).toEqual([
-      [2027, 'Outlander'],
+      [2027, 'Outlander PHEV'],
     ]);
     expect(valid.records.every((record) => mitsubishiMsrp(record) !== null)).toBe(true);
     const imported = catalog.cars.filter(
       (car) => car.make === 'Mitsubishi' && car.recordKind === 'retail-trim',
     );
-    expect(imported).toHaveLength(49);
+    expect(imported).toHaveLength(33);
     expect(
       imported.filter((car) => car.availability.status === 'manufacturer-listed'),
-    ).toHaveLength(32);
-    expect(imported.filter((car) => car.availability.status === 'not-checked')).toHaveLength(17);
+    ).toHaveLength(33);
+    expect(imported.filter((car) => car.availability.status === 'not-checked')).toHaveLength(0);
   });
   it('rejects lost trims, omitted inventory years and mismatched sources or model years', () => {
     const missing = structuredClone(data);
     missing.records.pop();
     expect(() => validateMitsubishiSnapshot(missing)).toThrow('factory configurations');
     const lostFamily = structuredClone(snapshot);
-    lostFamily.models = lostFamily.models.filter((model) => model.key !== 'DG/2025');
-    lostFamily.records = lostFamily.records.filter((record) => record.modelKey !== 'DG/2025');
+    lostFamily.models = lostFamily.models.filter((model) => model.key !== 'DG/2026');
+    lostFamily.records = lostFamily.records.filter((record) => record.modelKey !== 'DG/2026');
     expect(() => validateMitsubishiSnapshot(lostFamily)).toThrow('inventory model years');
     const lostGap = structuredClone(snapshot);
     lostGap.inventoryGaps = [];
@@ -74,22 +74,21 @@ describe('Mitsubishi Canadian factory and inventory import', () => {
   });
   it('keeps model-year factory prices and separates returned fees from MSRP', () => {
     expect(facts('DG/2026', '_C61').msrpCad.value).toBe(36398);
-    expect(facts('DG/2025', '_C51').msrpCad.value).toBe(35598);
+    expect(facts('DG/2027', '_C71').msrpCad.value).toBe(37398);
     expect(facts('ZC/2027', '_C71').msrpCad.value).toBe(25278);
-    expect(facts('ZC/2026', '_C61').msrpCad.value).toBe(24998);
     const value = structuredClone(row('DG/2026', '_C61'));
     value.model.price.fees = [{ label: 'Freight', value: 100 }];
     value.model.price.value += 100;
     expect(mitsubishiMsrp(value)).toBe(36398);
     value.model.price.value--;
     expect(mitsubishiMsrp(value)).toBeNull();
-    expect(mitsubishiRecordId(row('ZC/2027', '_C71'))).not.toBe(
-      mitsubishiRecordId(row('ZC/2026', '_C61')),
+    expect(mitsubishiRecordId(row('DG/2027', '_C71'))).not.toBe(
+      mitsubishiRecordId(row('DG/2026', '_C61')),
     );
   });
   it('distinguishes the 48 V mild hybrid, PHEV, EV and exact drive variants', () => {
     expect(mitsubishiFuel(row('DG/2026'))).toBe('Hybrid');
-    expect(mitsubishiFuel(row('DG/2025'))).toBe('Gasoline');
+    expect(mitsubishiFuel(row('ZC/2027'))).toBe('Gasoline');
     expect(mitsubishiFuel(row('DGE/2026'))).toBe('Plug-in hybrid');
     expect(mitsubishiFuel(row('DME/2027'))).toBe('Electric');
     expect(mitsubishiDrive(row('ZC/2027', '_C71'))).toBe('FWD');
@@ -106,7 +105,9 @@ describe('Mitsubishi Canadian factory and inventory import', () => {
     expect(facts('DG/2026', '_C61').cargoSeatsDownL.value).toBe(1822);
     expect(facts('ZC/2027', '_C71').cargoSeatsUpL.value).toBeNull();
     expect(facts('ZC/2027', '_C71').cargoSeatsUpL.note).toContain('generic cargo label');
-    expect(facts('DG/2025', '_C51').lengthMm.value).toBeNull();
+    const model = snapshot.models.find((m) => m.key === 'DG/2026')!;
+    const unspecified = { ...row('DG/2026', '_C61'), specification: null };
+    expect(mitsubishiFacts(unspecified, model).lengthMm.value).toBeNull();
   });
   it('keeps EV equivalence distinct from kWh and preserves PHEV mode/power uncertainty', () => {
     const electric = facts('DME/2027', '_F71'),

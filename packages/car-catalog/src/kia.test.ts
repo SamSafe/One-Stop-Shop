@@ -55,18 +55,20 @@ const model: KiaModel = {
 
 describe('Kia Canadian factory import', () => {
   it('reconciles every model, parent and package, including non-default years and separately confirmed EV4', () => {
-    expect(kiaSnapshot.expectedModelPaths).toHaveLength(24);
-    expect(kiaSnapshot.groupedModelPaths).toHaveLength(23);
-    expect(kiaSnapshot.models).toHaveLength(23);
-    expect(kiaSnapshot.records).toHaveLength(126);
+    expect(kiaSnapshot.expectedModelPaths).toHaveLength(27);
+    expect(kiaSnapshot.groupedModelPaths).toHaveLength(26);
+    expect(kiaSnapshot.models).toHaveLength(26);
+    expect(kiaSnapshot.records).toHaveLength(145);
     expect(kiaSnapshot.additionalModelEvidence).toHaveLength(1);
     expect(kiaSnapshot.additionalModelEvidence[0]!.modelPath).toContain('2027-ev4');
     expect(
-      kiaSnapshot.records.some((record) => record.year === 2025 && record.modelName === 'EV6'),
+      kiaSnapshot.records.some(
+        (record) => record.year === 2025 && record.modelName === 'Telluride',
+      ),
     ).toBe(true);
     expect(
       catalog.cars.filter((car) => car.make === 'Kia' && car.recordKind === 'retail-trim'),
-    ).toHaveLength(126);
+    ).toHaveLength(145);
   });
   it('rejects lost configurations, bad parent/year links, missing additional evidence and changed units/domains', () => {
     const changes = [
@@ -126,7 +128,8 @@ describe('Kia Canadian factory import', () => {
   it('uses complete package MSRP and each package’s own specifications without inheriting base drive/power', () => {
     expect(kiaFacts(get('E9157T')).msrpCad.value).toBe(79495);
     expect(kiaFacts(get('E5153V')).msrpCad.value).toBe(49995);
-    const awd = get('E3153V');
+    const awd = structuredClone(get('E3153V'));
+    delete awd.performance.drivetrain;
     expect(awd.performance.drivetrain).toBeUndefined();
     expect(kiaDrive(awd)).toBe('AWD');
     expect(kiaFacts(awd).horsepower.value).toBe(262);
@@ -166,7 +169,10 @@ describe('Kia Canadian factory import', () => {
     expect(facts.electricRangeKm.value).toBe(407);
     const phev = kiaSnapshot.records.find((record) => record.modelName === 'Sorento PHEV')!;
     expect(kiaFacts(phev).fuelCombinedL100km.value).toBeNull();
-    expect(kiaFacts(get('E5151V')).electricRangeKm.value).toBeNull();
+    expect(kiaFacts(get('E5151V')).electricRangeKm.value).toBe(369);
+    const target = structuredClone(get('E5151V'));
+    target.performance.electricDrivingRange = '335 km (Kia target estimated range) ***';
+    expect(kiaFacts(target).electricRangeKm.value).toBeNull();
   });
   it('distinguishes third-row cargo from second-row space and leaves floor/roof/minimum-volume alternatives unknown', () => {
     const sorento = kiaSnapshot.records.find((record) => record.modelName === 'Sorento PHEV')!;
@@ -192,21 +198,16 @@ describe('Kia Canadian factory import', () => {
     const links = kiaRatingLinks(manufacturerCatalog, kiaSnapshot, nrcanSnapshot);
     const name = (id: string) =>
       nrcanSnapshot.records.find((row) => row.RecordId === links[id])?.Model;
-    expect(Object.keys(links)).toHaveLength(40);
+    expect(Object.keys(links)).toHaveLength(45);
     // Drive picks the rating: the AWD Wind is rated separately from the FWD Wind.
     expect(name('kia-ca-2027-e3152v')).toBe('EV3 Wind');
     expect(name('kia-ca-2027-e3153v')).toBe('EV3 Wind AWD');
     expect(name('kia-ca-2026-e9157t')).toBe('EV9 Land AWD GT-Line');
     expect(name('kia-ca-2026-ne152t')).toBe('Niro EV');
     expect(name('kia-ca-2026-sr65ct')).toBe('Sorento Plug-in Hybrid');
-    // No same-named rating: wheel-qualified EV6 Land ratings, other EV9 packages
-    // and the 2026 EV4 GT-Line Limited stay unjoined, as does the EV5 target range.
-    for (const id of [
-      'kia-ca-2025-e615cs',
-      'kia-ca-2026-e9154t',
-      'kia-ca-2026-e4148t',
-      'kia-ca-2027-e5151v',
-    ])
+    // No matching rating: other EV9 packages, the 2026 EV4 GT-Line Limited and the
+    // FWD EV5 stay unjoined.
+    for (const id of ['kia-ca-2026-e9154t', 'kia-ca-2026-e4148t', 'kia-ca-2027-e5151v'])
       expect(links[id]).toBeUndefined();
     const sorento = catalog.cars.find((car) => car.id === 'kia-ca-2026-sr65ct')!;
     expect(sorento.facts.fuelCombinedL100km.value).toBe(6.9);

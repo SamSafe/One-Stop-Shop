@@ -59,9 +59,9 @@ const sourceSchema = z.strictObject({
 });
 export function validateOwnerDirectory(input: unknown, catalog?: Catalog): OwnerDirectory {
   const d = decodeOwnerDirectory(input);
-  z.array(sourceSchema).length(6).parse(d.sources);
+  z.array(sourceSchema).length(7).parse(d.sources);
   if (
-    new Set(d.sources.map((s) => s.id)).size !== 6 ||
+    new Set(d.sources.map((s) => s.id)).size !== 7 ||
     new Set(d.models.map(ownerModelKey)).size !== d.models.length
   )
     throw new Error('Duplicate owner directory identity or source.');

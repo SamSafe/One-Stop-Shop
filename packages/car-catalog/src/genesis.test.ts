@@ -12,13 +12,13 @@ const row = (id: number) => snapshot.records.find((r) => r.trim.extTrimId === id
 describe('Canadian Genesis ordering, price basis and exact-year specifications', () => {
   it('reconciles every selector family, year, trim and distinct HSC without collapsing editions', () => {
     expect(validateGenesisSnapshot(snapshot).families).toHaveLength(14);
-    expect(snapshot.records).toHaveLength(41);
-    expect(new Set(snapshot.records.map((r) => r.trim.guid)).size).toBe(40);
+    expect(snapshot.records).toHaveLength(35);
+    expect(new Set(snapshot.records.map((r) => r.trim.guid)).size).toBe(34);
     expect(new Set(snapshot.records.map((r) => r.trim.modelYear))).toEqual(new Set([2026, 2027]));
     const cars = catalog.cars.filter((c) => c.make === 'Genesis' && c.recordKind === 'retail-trim');
-    expect(cars).toHaveLength(41);
-    expect(cars.filter((c) => c.publishedPrice)).toHaveLength(39);
-    expect(cars.filter((c) => c.availability.status === 'announced')).toHaveLength(1);
+    expect(cars).toHaveLength(35);
+    expect(cars.filter((c) => c.publishedPrice)).toHaveLength(33);
+    expect(cars.filter((c) => c.availability.status === 'announced')).toHaveLength(0);
     expect(cars.every((c) => c.facts.msrpCad.value === null)).toBe(true);
     expect(catalog.cars.find((c) => c.id === 'honda-cr-v-2026-lx-fwd')).toBeDefined();
   });
@@ -64,12 +64,11 @@ describe('Canadian Genesis ordering, price basis and exact-year specifications',
     expect(
       catalog.cars.find((c) => c.id === genesisRecordId(electric))!.publishedPrice,
     ).toBeUndefined();
-    const preorder = row(1044);
-    expect(preorder.trim.msrp).toBe(0);
+    const listed = row(1044);
+    expect(genesisPublishedPrice(listed)).toBe(99630);
+    const preorder = structuredClone(listed);
+    preorder.trim.msrp = 0;
     expect(genesisPublishedPrice(preorder)).toBeNull();
-    expect(catalog.cars.find((c) => c.id === genesisRecordId(preorder))!.availability.status).toBe(
-      'announced',
-    );
     expect(
       genesisReviewGaps(snapshot).some(
         (g) =>
@@ -84,9 +83,9 @@ describe('Canadian Genesis ordering, price basis and exact-year specifications',
     expect(variants.some((r) => r.colour!.interiorName.includes('Suede'))).toBe(true);
     expect(genesisPublishedPrice(variants[0]!)).toBe(genesisPublishedPrice(variants[1]!));
   });
-  it('quarantines eleven conflicting year tables while keeping thirteen exact joins and older factory features', () => {
-    expect(snapshot.rejectedSpecifications).toHaveLength(11);
-    expect(snapshot.records.filter((r) => r.specification)).toHaveLength(13);
+  it('quarantines ten conflicting year tables while keeping fourteen exact joins and older factory features', () => {
+    expect(snapshot.rejectedSpecifications).toHaveLength(10);
+    expect(snapshot.records.filter((r) => r.specification)).toHaveLength(14);
     expect(
       snapshot.rejectedSpecifications.some(
         (s) => s.requestedYear === 2027 && s.publishedYears.includes(2023),
@@ -126,6 +125,12 @@ describe('Canadian Genesis ordering, price basis and exact-year specifications',
     const missing = structuredClone(snapshot);
     missing.records.pop();
     expect(() => genesisRequireNoRegression(snapshot, missing)).toThrow(/offering/);
+    // Only the trims reviewed as withdrawn may disappear.
+    const withdrawn = structuredClone(snapshot);
+    const old = structuredClone(row(1020));
+    Object.assign(old.trim, { modelYear: 2026, extTrimId: 1022 });
+    withdrawn.records.push(old);
+    expect(() => genesisRequireNoRegression(withdrawn, snapshot)).not.toThrow();
     const technical = structuredClone(snapshot);
     technical.records.find((r) => r.specification)!.specification = null;
     expect(() => genesisRequireNoRegression(snapshot, technical)).toThrow(/technical/);
