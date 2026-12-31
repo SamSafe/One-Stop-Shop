@@ -231,10 +231,14 @@ export function filterCars(
   );
   const partialLast = !/[\s"]$/.test(filters.query);
   const matches = (car: Car) => {
-    const words = searchWords(
-      `${fullName(car)} ${car.fuel} ${car.drivetrain} ${vehicleBodyStyle(car)}`,
-    );
-    const text = ` ${words.join(' ')} `;
+    const description = `${fullName(car)} ${car.fuel} ${car.drivetrain} ${vehicleBodyStyle(car)}`;
+    const joinedWords = searchWords(description);
+    const text = ` ${joinedWords.join(' ')} `;
+    // Mercedes-Benz is also searchable as Mercedes or Benz; short codes like CR-V and CX-5 stay whole.
+    const words = [
+      ...joinedWords,
+      ...searchWords(description.replace(/(\p{L}{2})[-‐‑‒–—−](?=\p{L}{2})/gu, '$1 ')),
+    ];
     return (
       phrases.every((phrase) => text.includes(` ${phrase} `)) &&
       query.every((term, index) =>

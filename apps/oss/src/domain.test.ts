@@ -442,6 +442,29 @@ describe('filters and fuel estimates', () => {
     expect(filterCars([xl, xlt], { ...defaultFilters, query: '"f-150 xl" regular' })).toEqual([xl]);
     expect(filterCars([xl], { ...defaultFilters, query: '"xl f150"' })).toEqual([]);
   });
+  it('finds hyphenated names by either part without loosening short model codes', () => {
+    const named = (make: string, model: string) => ({ ...first, year: 2027, make, model });
+    const glc = named('Mercedes-Benz', 'GLC 300');
+    const maybach = named('Mercedes-Benz', 'Mercedes-Maybach GLS');
+    const crv = named('Honda', 'CR-V');
+    const cx5 = named('Mazda', 'CX-5');
+    const cx50 = named('Mazda', 'CX-50');
+    const x5 = named('BMW', 'X5');
+    const x50 = named('BMW', 'X50');
+    const all = [glc, maybach, crv, cx5, cx50, x5, x50];
+    const search = (query: string) => filterCars(all, { ...defaultFilters, query });
+
+    for (const make of ['Mercedes', 'Mercedes Benz', 'Mercedes-Benz', 'MercedesBenz', 'Benz'])
+      expect(search(`2027 ${make} GLC`), make).toEqual([glc]);
+    expect(search('Mercedes Maybach GLS')).toEqual([maybach]);
+    expect(search('Merced GLC')).toEqual([]);
+    expect(search('CRV')).toEqual([crv]);
+    expect(search('CR-V')).toEqual([crv]);
+    expect(search('CX-5')).toEqual([cx5]);
+    expect(search('X5')).toEqual([x5]);
+    expect(search('"Mercedes-Benz GLC"')).toEqual([glc]);
+    expect(search('"Mercedes GLC"')).toEqual([]);
+  });
   it('combines search, fuel, drivetrain, budget and saved filters', () => {
     expect(
       filterCars(
