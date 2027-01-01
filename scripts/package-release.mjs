@@ -80,7 +80,7 @@ try {
   await writeFile(path.join(staging, 'RELEASE.json'), JSON.stringify(metadata, null, 2) + '\n');
   await writeFile(
     path.join(staging, 'README.txt'),
-    'OSS Canadian comparison release\n\nRequires Node 22.12+ or Node 24. No npm install is required.\nRun: node scripts/serve.mjs\nDefault: http://localhost:8080 ; configure HOST and PORT as needed.\nUse HTTPS at your reverse proxy for public production hosting.\n\nVerify files with: sha256sum -c SHA256SUMS\nFull operation/rollback/source instructions are in the source repository docs.\n',
+    'OSS Canadian comparison release\n\nRequires Node 24. No npm install is required.\nRun: node scripts/serve.mjs\nDefault: http://localhost:8080 ; configure HOST and PORT as needed.\nUse HTTPS at your reverse proxy for public production hosting.\n\nVerify files with: sha256sum -c SHA256SUMS\nFull operation/rollback/source instructions are in the source repository docs.\n',
   );
   await writeFile(path.join(staging, 'SHA256SUMS'), (await manifest(staging)).join('\n') + '\n');
   await verifyBuiltRelease(staging);
