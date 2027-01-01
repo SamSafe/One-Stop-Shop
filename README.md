@@ -66,7 +66,7 @@ See [project status](docs/PROJECT-STATUS.md),
 
 ## Run locally
 
-Requires Node 22.12+ or Node 24. CI and Docker use Node 22.24.0.
+Requires Node 24. CI and Docker use Node 24.24.0.
 
     npm ci
     npm run dev

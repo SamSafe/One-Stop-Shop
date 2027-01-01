@@ -8,7 +8,7 @@ publication is awaiting the user's approval (`docs/RELEASE-REPORT.md`). README i
 
 ## Run and test (Windows)
 
-- Node 22 (`.nvmrc`; engines `>=22.12 <25`, so Node 25 is refused; with fnm set up, `cd` here switches).
+- Node 24 (`.nvmrc`; engines `>=24 <25`, so Node 25 is refused; with fnm set up, `cd` here switches).
   `npm ci`, then `npm run dev` → http://127.0.0.1:5173 (`/garage` for the Garage).
 - Checks before calling a change done: `npm run check` (boundaries, Vitest, catalog validation, types, build)
   and `npm run format:check`. For UI changes also `npm run test:e2e` (Playwright, desktop and mobile on
