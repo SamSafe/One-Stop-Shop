@@ -91,11 +91,8 @@ try {
     if (!(await page.getByRole('button', { name: /Region:\s*Canada/i }).isVisible())) {
       await page.getByRole('button', { name: /^Region:/i }).click();
       await page.getByText('Canada', { exact: true }).last().click();
-      // The cookie banner's close button has the same name but only an icon.
-      await page
-        .getByRole('button', { name: 'Close', exact: true })
-        .filter({ hasText: 'Close' })
-        .click();
+      // Close discards the selected region.
+      await page.getByRole('button', { name: 'Confirm', exact: true }).click();
     }
     await landingResponse;
     const generalResponse = expectResponse(page, (r) => {
