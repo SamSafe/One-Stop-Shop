@@ -1897,6 +1897,31 @@
         {
           "label": "2.7 L · Automatic (8-speed) · Gasoline",
           "engine": "2.7 L · Automatic (8-speed) · Gasoline"
+        },
+        {
+          "label": "WT",
+          "engine": "WT",
+          "catalogId": "gm-ca-chevrolet-2027-488919-l4b-mfc-gu6-none-none"
+        },
+        {
+          "label": "LT",
+          "engine": "LT",
+          "catalogId": "gm-ca-chevrolet-2027-488920-l4b-mfc-gu6-none-none"
+        },
+        {
+          "label": "Trail Boss",
+          "engine": "Trail Boss",
+          "catalogId": "gm-ca-chevrolet-2027-488921-l4b-mfc-gu6-none-none"
+        },
+        {
+          "label": "Z71",
+          "engine": "Z71",
+          "catalogId": "gm-ca-chevrolet-2027-488922-l4b-mfc-gu6-none-none"
+        },
+        {
+          "label": "ZR2",
+          "engine": "ZR2",
+          "catalogId": "gm-ca-chevrolet-2027-488923-l4b-mfc-gu6-none-none"
         }
       ],
       "sourceIds": ["3742215a-704c-4ee5-918a-ab2ca5748d61"]
@@ -1999,6 +2024,36 @@
         {
           "label": "6.7 L · Automatic with selectable gears (8-speed) · Premium gasoline",
           "engine": "6.7 L · Automatic with selectable gears (8-speed) · Premium gasoline"
+        },
+        {
+          "label": "1LT",
+          "engine": "1LT",
+          "catalogId": "gm-ca-chevrolet-2027-487836-ls6-mlg-none-none-none"
+        },
+        {
+          "label": "2LT",
+          "engine": "2LT",
+          "catalogId": "gm-ca-chevrolet-2027-487837-ls6-mlg-none-none-none"
+        },
+        {
+          "label": "3LT",
+          "engine": "3LT",
+          "catalogId": "gm-ca-chevrolet-2027-487838-ls6-mlg-none-none-none"
+        },
+        {
+          "label": "1LT",
+          "engine": "1LT",
+          "catalogId": "gm-ca-chevrolet-2027-487839-ls6-mlg-none-none-none"
+        },
+        {
+          "label": "2LT",
+          "engine": "2LT",
+          "catalogId": "gm-ca-chevrolet-2027-487840-ls6-mlg-none-none-none"
+        },
+        {
+          "label": "3LT",
+          "engine": "3LT",
+          "catalogId": "gm-ca-chevrolet-2027-487841-ls6-mlg-none-none-none"
         }
       ],
       "sourceIds": ["3742215a-704c-4ee5-918a-ab2ca5748d61"]
@@ -2636,6 +2691,39 @@
     {
       "year": 2027,
       "make": "Chevrolet",
+      "model": "Silverado EV",
+      "choices": [
+        {
+          "label": "Work Truck Extended Range",
+          "engine": "Work Truck Extended Range",
+          "catalogId": "gm-ca-chevrolet-2027-488788-en0-mf1-none-eti-xrj"
+        },
+        {
+          "label": "Work Truck Max Range",
+          "engine": "Work Truck Max Range",
+          "catalogId": "gm-ca-chevrolet-2027-488789-en0-mf1-none-etn-xrj"
+        },
+        {
+          "label": "LT Extended Range",
+          "engine": "LT Extended Range",
+          "catalogId": "gm-ca-chevrolet-2027-488790-en0-mf1-none-eti-xrj"
+        },
+        {
+          "label": "Trail Boss Extended Range",
+          "engine": "Trail Boss Extended Range",
+          "catalogId": "gm-ca-chevrolet-2027-488791-en0-mf1-none-eti-xrj"
+        },
+        {
+          "label": "Trail Boss Max Range",
+          "engine": "Trail Boss Max Range",
+          "catalogId": "gm-ca-chevrolet-2027-488792-en0-mf1-none-etn-xrj"
+        }
+      ],
+      "sourceIds": []
+    },
+    {
+      "year": 2027,
+      "make": "Chevrolet",
       "model": "Silverado EV LT Extended Range",
       "choices": [
         { "label": "Electric · Automatic (1-speed)", "engine": "Electric · Automatic (1-speed)" }
@@ -2668,6 +2756,81 @@
         {
           "label": "5.3 L · Automatic (10-speed) · Gasoline",
           "engine": "5.3 L · Automatic (10-speed) · Gasoline"
+        },
+        {
+          "label": "LS",
+          "engine": "LS",
+          "catalogId": "gm-ca-chevrolet-2027-487679-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "LS",
+          "engine": "LS",
+          "catalogId": "gm-ca-chevrolet-2027-487680-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "LT",
+          "engine": "LT",
+          "catalogId": "gm-ca-chevrolet-2027-487681-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "LT",
+          "engine": "LT",
+          "catalogId": "gm-ca-chevrolet-2027-487681-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "RST",
+          "engine": "RST",
+          "catalogId": "gm-ca-chevrolet-2027-487682-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "RST",
+          "engine": "RST",
+          "catalogId": "gm-ca-chevrolet-2027-487682-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "RST",
+          "engine": "RST",
+          "catalogId": "gm-ca-chevrolet-2027-487682-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "Z71",
+          "engine": "Z71",
+          "catalogId": "gm-ca-chevrolet-2027-487683-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "Z71",
+          "engine": "Z71",
+          "catalogId": "gm-ca-chevrolet-2027-487683-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "Z71",
+          "engine": "Z71",
+          "catalogId": "gm-ca-chevrolet-2027-487683-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "Premier",
+          "engine": "Premier",
+          "catalogId": "gm-ca-chevrolet-2027-487684-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "Premier",
+          "engine": "Premier",
+          "catalogId": "gm-ca-chevrolet-2027-487684-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "Premier",
+          "engine": "Premier",
+          "catalogId": "gm-ca-chevrolet-2027-487684-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "High Country",
+          "engine": "High Country",
+          "catalogId": "gm-ca-chevrolet-2027-487685-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "High Country",
+          "engine": "High Country",
+          "catalogId": "gm-ca-chevrolet-2027-487685-lz0-mqc-gu5-none-none"
         }
       ],
       "sourceIds": ["3742215a-704c-4ee5-918a-ab2ca5748d61"]
@@ -2700,6 +2863,81 @@
         {
           "label": "5.3 L · Automatic (10-speed) · Gasoline",
           "engine": "5.3 L · Automatic (10-speed) · Gasoline"
+        },
+        {
+          "label": "LS",
+          "engine": "LS",
+          "catalogId": "gm-ca-chevrolet-2027-487878-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "LS",
+          "engine": "LS",
+          "catalogId": "gm-ca-chevrolet-2027-487882-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "LT",
+          "engine": "LT",
+          "catalogId": "gm-ca-chevrolet-2027-487883-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "LT",
+          "engine": "LT",
+          "catalogId": "gm-ca-chevrolet-2027-487883-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "Z71",
+          "engine": "Z71",
+          "catalogId": "gm-ca-chevrolet-2027-487884-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "Z71",
+          "engine": "Z71",
+          "catalogId": "gm-ca-chevrolet-2027-487884-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "Z71",
+          "engine": "Z71",
+          "catalogId": "gm-ca-chevrolet-2027-487884-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "RST",
+          "engine": "RST",
+          "catalogId": "gm-ca-chevrolet-2027-487885-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "RST",
+          "engine": "RST",
+          "catalogId": "gm-ca-chevrolet-2027-487885-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "RST",
+          "engine": "RST",
+          "catalogId": "gm-ca-chevrolet-2027-487885-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "Premier",
+          "engine": "Premier",
+          "catalogId": "gm-ca-chevrolet-2027-487886-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "Premier",
+          "engine": "Premier",
+          "catalogId": "gm-ca-chevrolet-2027-487886-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "Premier",
+          "engine": "Premier",
+          "catalogId": "gm-ca-chevrolet-2027-487886-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "High Country",
+          "engine": "High Country",
+          "catalogId": "gm-ca-chevrolet-2027-487887-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "High Country",
+          "engine": "High Country",
+          "catalogId": "gm-ca-chevrolet-2027-487887-lz0-mqc-gu5-none-none"
         }
       ],
       "sourceIds": ["3742215a-704c-4ee5-918a-ab2ca5748d61"]
@@ -4260,6 +4498,26 @@
         {
           "label": "2.7 L · Automatic (8-speed) · Gasoline",
           "engine": "2.7 L · Automatic (8-speed) · Gasoline"
+        },
+        {
+          "label": "Elevation",
+          "engine": "Elevation",
+          "catalogId": "gm-ca-gmc-2027-488878-l4b-mfc-gu6-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-488879-l4b-mfc-gu6-none-none"
+        },
+        {
+          "label": "AT4X",
+          "engine": "AT4X",
+          "catalogId": "gm-ca-gmc-2027-488880-l4b-mfc-gu6-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-488881-l4b-mfc-gu6-none-none"
         }
       ],
       "sourceIds": ["3742215a-704c-4ee5-918a-ab2ca5748d61"]
@@ -4324,6 +4582,41 @@
         {
           "label": "Pro",
           "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-489175-l4b-mqc-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-489176-l4b-mqc-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-489176-l76-mhs-gu5-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-489177-l4b-mqc-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-489177-l76-mhs-gu5-none-none"
+        },
+        {
+          "label": "Elevation",
+          "engine": "Elevation",
+          "catalogId": "gm-ca-gmc-2027-489178-l4b-mqc-gu6-none-none"
+        },
+        {
+          "label": "Elevation",
+          "engine": "Elevation",
+          "catalogId": "gm-ca-gmc-2027-489178-l76-mhs-gu5-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
           "catalogId": "gm-ca-gmc-2027-489179-l4b-mqc-gu6-none-none"
         },
         {
@@ -4350,6 +4643,41 @@
           "label": "Elevation",
           "engine": "Elevation",
           "catalogId": "gm-ca-gmc-2027-489180-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-489181-l4b-mqc-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-489182-l4b-mqc-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-489182-l76-mhs-gu5-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-489183-l4b-mqc-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-489183-l76-mhs-gu5-none-none"
+        },
+        {
+          "label": "Elevation",
+          "engine": "Elevation",
+          "catalogId": "gm-ca-gmc-2027-489184-l4b-mqc-gu6-none-none"
+        },
+        {
+          "label": "Elevation",
+          "engine": "Elevation",
+          "catalogId": "gm-ca-gmc-2027-489184-l76-mhs-gu5-none-none"
         },
         {
           "label": "Pro",
@@ -4487,6 +4815,632 @@
     {
       "year": 2027,
       "make": "GMC",
+      "model": "Sierra 2500 HD",
+      "choices": [
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490477-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490477-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490478-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490479-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490480-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490481-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490482-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490482-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490482-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490483-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490483-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490483-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490484-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490484-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490484-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490485-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490485-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490485-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490486-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490486-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490486-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490487-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490487-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490487-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490488-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490488-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490488-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490489-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490489-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490489-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLT",
+          "engine": "SLT",
+          "catalogId": "gm-ca-gmc-2027-490490-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLT",
+          "engine": "SLT",
+          "catalogId": "gm-ca-gmc-2027-490490-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-490491-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-490491-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "AT4X",
+          "engine": "AT4X",
+          "catalogId": "gm-ca-gmc-2027-490492-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "AT4X",
+          "engine": "AT4X",
+          "catalogId": "gm-ca-gmc-2027-490492-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-490493-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-490493-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Denali Ultimate",
+          "engine": "Denali Ultimate",
+          "catalogId": "gm-ca-gmc-2027-490494-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490495-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490495-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490495-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490496-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490496-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490496-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLT",
+          "engine": "SLT",
+          "catalogId": "gm-ca-gmc-2027-490497-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLT",
+          "engine": "SLT",
+          "catalogId": "gm-ca-gmc-2027-490497-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-490498-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-490498-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-490499-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-490499-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Denali Ultimate",
+          "engine": "Denali Ultimate",
+          "catalogId": "gm-ca-gmc-2027-490500-l6p-mgm-gu6-none-none"
+        }
+      ],
+      "sourceIds": []
+    },
+    {
+      "year": 2027,
+      "make": "GMC",
+      "model": "Sierra 3500 HD",
+      "choices": [
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490744-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490744-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490745-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490745-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490747-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490748-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490750-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490752-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490753-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490755-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490755-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490755-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490756-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490756-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490756-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490758-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490758-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490758-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE DRW",
+          "engine": "SLE DRW",
+          "catalogId": "gm-ca-gmc-2027-490759-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE DRW",
+          "engine": "SLE DRW",
+          "catalogId": "gm-ca-gmc-2027-490759-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE DRW",
+          "engine": "SLE DRW",
+          "catalogId": "gm-ca-gmc-2027-490759-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490761-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490761-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490761-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490762-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490762-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490762-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490764-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490764-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490764-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE DRW",
+          "engine": "SLE DRW",
+          "catalogId": "gm-ca-gmc-2027-490765-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE DRW",
+          "engine": "SLE DRW",
+          "catalogId": "gm-ca-gmc-2027-490765-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE DRW",
+          "engine": "SLE DRW",
+          "catalogId": "gm-ca-gmc-2027-490765-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490767-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490767-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490767-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490769-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490769-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490769-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLT",
+          "engine": "SLT",
+          "catalogId": "gm-ca-gmc-2027-490771-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLT",
+          "engine": "SLT",
+          "catalogId": "gm-ca-gmc-2027-490771-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-490773-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-490773-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-490775-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-490775-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Denali Ultimate",
+          "engine": "Denali Ultimate",
+          "catalogId": "gm-ca-gmc-2027-490777-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490779-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490779-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro",
+          "engine": "Pro",
+          "catalogId": "gm-ca-gmc-2027-490779-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490780-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490780-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "Pro DRW",
+          "engine": "Pro DRW",
+          "catalogId": "gm-ca-gmc-2027-490780-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490782-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490782-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE",
+          "engine": "SLE",
+          "catalogId": "gm-ca-gmc-2027-490782-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLE DRW",
+          "engine": "SLE DRW",
+          "catalogId": "gm-ca-gmc-2027-490783-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLE DRW",
+          "engine": "SLE DRW",
+          "catalogId": "gm-ca-gmc-2027-490783-l6p-mgu-gu6-none-none"
+        },
+        {
+          "label": "SLE DRW",
+          "engine": "SLE DRW",
+          "catalogId": "gm-ca-gmc-2027-490783-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLT",
+          "engine": "SLT",
+          "catalogId": "gm-ca-gmc-2027-490785-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLT",
+          "engine": "SLT",
+          "catalogId": "gm-ca-gmc-2027-490785-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "SLT DRW",
+          "engine": "SLT DRW",
+          "catalogId": "gm-ca-gmc-2027-490786-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "SLT DRW",
+          "engine": "SLT DRW",
+          "catalogId": "gm-ca-gmc-2027-490786-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-490788-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-490788-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-490790-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-490790-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Denali DRW",
+          "engine": "Denali DRW",
+          "catalogId": "gm-ca-gmc-2027-490791-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Denali DRW",
+          "engine": "Denali DRW",
+          "catalogId": "gm-ca-gmc-2027-490791-l8s-mkm-gt4-none-none"
+        },
+        {
+          "label": "Denali Ultimate",
+          "engine": "Denali Ultimate",
+          "catalogId": "gm-ca-gmc-2027-490793-l6p-mgm-gu6-none-none"
+        },
+        {
+          "label": "Denali Ultimate DRW",
+          "engine": "Denali Ultimate DRW",
+          "catalogId": "gm-ca-gmc-2027-490794-l6p-mgm-gu6-none-none"
+        }
+      ],
+      "sourceIds": []
+    },
+    {
+      "year": 2027,
+      "make": "GMC",
       "model": "Sierra 4WD",
       "choices": [
         {
@@ -4599,6 +5553,69 @@
     {
       "year": 2027,
       "make": "GMC",
+      "model": "Yukon",
+      "choices": [
+        {
+          "label": "Elevation",
+          "engine": "Elevation",
+          "catalogId": "gm-ca-gmc-2027-487969-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "Elevation",
+          "engine": "Elevation",
+          "catalogId": "gm-ca-gmc-2027-487969-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-487970-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-487970-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-487970-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "AT4 Ultimate",
+          "engine": "AT4 Ultimate",
+          "catalogId": "gm-ca-gmc-2027-487971-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "AT4 Ultimate",
+          "engine": "AT4 Ultimate",
+          "catalogId": "gm-ca-gmc-2027-487971-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-487972-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-487972-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "Denali Ultimate",
+          "engine": "Denali Ultimate",
+          "catalogId": "gm-ca-gmc-2027-487973-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "Denali Ultimate",
+          "engine": "Denali Ultimate",
+          "catalogId": "gm-ca-gmc-2027-487973-lz0-mqc-gu5-none-none"
+        }
+      ],
+      "sourceIds": []
+    },
+    {
+      "year": 2027,
+      "make": "GMC",
       "model": "Yukon 4WD",
       "choices": [
         {
@@ -4615,6 +5632,69 @@
         }
       ],
       "sourceIds": ["3742215a-704c-4ee5-918a-ab2ca5748d61"]
+    },
+    {
+      "year": 2027,
+      "make": "GMC",
+      "model": "Yukon XL",
+      "choices": [
+        {
+          "label": "Elevation",
+          "engine": "Elevation",
+          "catalogId": "gm-ca-gmc-2027-488004-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "Elevation",
+          "engine": "Elevation",
+          "catalogId": "gm-ca-gmc-2027-488004-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-488005-l84-mhs-gu5-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-488005-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "AT4",
+          "engine": "AT4",
+          "catalogId": "gm-ca-gmc-2027-488005-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "AT4 Ultimate",
+          "engine": "AT4 Ultimate",
+          "catalogId": "gm-ca-gmc-2027-488006-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "AT4 Ultimate",
+          "engine": "AT4 Ultimate",
+          "catalogId": "gm-ca-gmc-2027-488006-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-488007-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "Denali",
+          "engine": "Denali",
+          "catalogId": "gm-ca-gmc-2027-488007-lz0-mqc-gu5-none-none"
+        },
+        {
+          "label": "Denali Ultimate",
+          "engine": "Denali Ultimate",
+          "catalogId": "gm-ca-gmc-2027-488008-l87-mhs-gu5-none-none"
+        },
+        {
+          "label": "Denali Ultimate",
+          "engine": "Denali Ultimate",
+          "catalogId": "gm-ca-gmc-2027-488008-lz0-mqc-gu5-none-none"
+        }
+      ],
+      "sourceIds": []
     },
     {
       "year": 2027,
@@ -6633,79 +7713,6 @@
         }
       ],
       "sourceIds": ["3742215a-704c-4ee5-918a-ab2ca5748d61"]
-    },
-    {
-      "year": 2027,
-      "make": "Land Rover",
-      "model": "Range Rover",
-      "choices": [
-        {
-          "label": "Standard Wheelbase · Range Rover SE · 3.0L 6-Cylinder",
-          "engine": "Standard Wheelbase · Range Rover SE · 3.0L 6-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-si6-400-sp2-2027"
-        },
-        {
-          "label": "Standard Wheelbase · Range Rover SE · 3.0L 6-Cylinder Gas Plug-In Hybrid",
-          "engine": "Standard Wheelbase · Range Rover SE · 3.0L 6-Cylinder Gas Plug-In Hybrid",
-          "catalogId": "land-rover-ca-l460-a-si6-550-sp2-2027"
-        },
-        {
-          "label": "Standard Wheelbase · Range Rover SE · 4.4L 8-Cylinder",
-          "engine": "Standard Wheelbase · Range Rover SE · 4.4L 8-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-v8-530-sp2-2027"
-        },
-        {
-          "label": "Standard Wheelbase · Range Rover Autobiography · 4.4L 8-Cylinder",
-          "engine": "Standard Wheelbase · Range Rover Autobiography · 4.4L 8-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-v8-530-sa1-2027"
-        },
-        {
-          "label": "Standard Wheelbase · Range Rover SV · 4.4L 8-Cylinder",
-          "engine": "Standard Wheelbase · Range Rover SV · 4.4L 8-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-v8-615-sv1-2027"
-        },
-        {
-          "label": "Standard Wheelbase · Range Rover SV Black · 4.4L 8-Cylinder",
-          "engine": "Standard Wheelbase · Range Rover SV Black · 4.4L 8-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-v8-615-sv2-2027"
-        },
-        {
-          "label": "Standard Wheelbase · Range Rover Autobiography · EV550 118.5 kWh Electric",
-          "engine": "Standard Wheelbase · Range Rover Autobiography · EV550 118.5 kWh Electric",
-          "catalogId": "land-rover-ca-l460-a-ev-550-sa1-2027"
-        },
-        {
-          "label": "Long Wheelbase · Range Rover Autobiography · 4.4L 8-Cylinder",
-          "engine": "Long Wheelbase · Range Rover Autobiography · 4.4L 8-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-v8-530-sa1-lwb-2027"
-        },
-        {
-          "label": "Long Wheelbase · Range Rover SV · 4.4L 8-Cylinder",
-          "engine": "Long Wheelbase · Range Rover SV · 4.4L 8-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-v8-615-sv1-lwb-2027"
-        },
-        {
-          "label": "Long Wheelbase · Range Rover SV Black · 4.4L 8-Cylinder",
-          "engine": "Long Wheelbase · Range Rover SV Black · 4.4L 8-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-v8-615-sv2-lwb-2027"
-        },
-        {
-          "label": "Long Wheelbase Seven Seats · Range Rover SE · 3.0L 6-Cylinder",
-          "engine": "Long Wheelbase Seven Seats · Range Rover SE · 3.0L 6-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-si6-400-sp2-lwb-7-2027"
-        },
-        {
-          "label": "Long Wheelbase Seven Seats · Range Rover SE · 4.4L 8-Cylinder",
-          "engine": "Long Wheelbase Seven Seats · Range Rover SE · 4.4L 8-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-v8-530-sp2-lwb-7-2027"
-        },
-        {
-          "label": "Long Wheelbase Seven Seats · Range Rover Autobiography · 4.4L 8-Cylinder",
-          "engine": "Long Wheelbase Seven Seats · Range Rover Autobiography · 4.4L 8-Cylinder",
-          "catalogId": "land-rover-ca-l460-a-v8-530-sa1-lwb-7-2027"
-        }
-      ],
-      "sourceIds": []
     },
     {
       "year": 2027,
@@ -16457,54 +17464,6 @@
     {
       "year": 2026,
       "make": "Cadillac",
-      "model": "CT4 Sedan",
-      "choices": [
-        {
-          "label": "Luxury",
-          "engine": "Luxury",
-          "catalogId": "gm-ca-cadillac-2026-472398-lsy-mha-none-none-none"
-        },
-        {
-          "label": "Luxury",
-          "engine": "Luxury",
-          "catalogId": "gm-ca-cadillac-2026-472399-lsy-mha-none-none-none"
-        },
-        {
-          "label": "Premium Luxury",
-          "engine": "Premium Luxury",
-          "catalogId": "gm-ca-cadillac-2026-472401-l3b-mqa-none-none-none"
-        },
-        {
-          "label": "Premium Luxury",
-          "engine": "Premium Luxury",
-          "catalogId": "gm-ca-cadillac-2026-472401-lsy-mha-none-none-none"
-        },
-        {
-          "label": "Premium Luxury",
-          "engine": "Premium Luxury",
-          "catalogId": "gm-ca-cadillac-2026-472402-l3b-mqa-none-none-none"
-        },
-        {
-          "label": "Premium Luxury",
-          "engine": "Premium Luxury",
-          "catalogId": "gm-ca-cadillac-2026-472402-lsy-mha-none-none-none"
-        },
-        {
-          "label": "Sport",
-          "engine": "Sport",
-          "catalogId": "gm-ca-cadillac-2026-472404-lsy-mha-none-none-none"
-        },
-        {
-          "label": "Sport",
-          "engine": "Sport",
-          "catalogId": "gm-ca-cadillac-2026-472405-lsy-mha-none-none-none"
-        }
-      ],
-      "sourceIds": []
-    },
-    {
-      "year": 2026,
-      "make": "Cadillac",
       "model": "CT4-V",
       "choices": [
         {
@@ -16841,64 +17800,6 @@
     {
       "year": 2026,
       "make": "Cadillac",
-      "model": "LYRIQ",
-      "choices": [
-        {
-          "label": "Luxury",
-          "engine": "Luxury",
-          "catalogId": "gm-ca-cadillac-2026-470192-en0-mf1-none-ec6-x0d"
-        },
-        {
-          "label": "Luxury",
-          "engine": "Luxury",
-          "catalogId": "gm-ca-cadillac-2026-470193-en0-mf1-none-ec6-x0e"
-        },
-        {
-          "label": "Premium Luxury",
-          "engine": "Premium Luxury",
-          "catalogId": "gm-ca-cadillac-2026-470194-en0-mf1-none-ec6-x0e"
-        },
-        {
-          "label": "Signature Luxury",
-          "engine": "Signature Luxury",
-          "catalogId": "gm-ca-cadillac-2026-470197-en0-mf1-none-ec6-x0e"
-        },
-        {
-          "label": "Sport",
-          "engine": "Sport",
-          "catalogId": "gm-ca-cadillac-2026-470201-en0-mf1-none-ec6-x0d"
-        },
-        {
-          "label": "Sport",
-          "engine": "Sport",
-          "catalogId": "gm-ca-cadillac-2026-470202-en0-mf1-none-ec6-x0e"
-        },
-        {
-          "label": "Premium Sport",
-          "engine": "Premium Sport",
-          "catalogId": "gm-ca-cadillac-2026-470203-en0-mf1-none-ec6-x0e"
-        },
-        {
-          "label": "Signature Sport",
-          "engine": "Signature Sport",
-          "catalogId": "gm-ca-cadillac-2026-470206-en0-mf1-none-ec6-x0e"
-        },
-        {
-          "label": "V-Series",
-          "engine": "V-Series",
-          "catalogId": "gm-ca-cadillac-2026-470209-en0-mf1-none-ec6-x0e"
-        },
-        {
-          "label": "V-Series Premium",
-          "engine": "V-Series Premium",
-          "catalogId": "gm-ca-cadillac-2026-470210-en0-mf1-none-ec6-x0e"
-        }
-      ],
-      "sourceIds": []
-    },
-    {
-      "year": 2026,
-      "make": "Cadillac",
       "model": "LYRIQ (11.5 kW Charger)",
       "choices": [
         { "label": "Electric · Automatic (1-speed)", "engine": "Electric · Automatic (1-speed)" }
@@ -16949,59 +17850,6 @@
         { "label": "Electric · Automatic (1-speed)", "engine": "Electric · Automatic (1-speed)" }
       ],
       "sourceIds": ["026e45b4-eb63-451f-b34f-d9308ea3a3d9"]
-    },
-    {
-      "year": 2026,
-      "make": "Cadillac",
-      "model": "OPTIQ",
-      "choices": [
-        {
-          "label": "V-Series",
-          "engine": "V-Series",
-          "catalogId": "gm-ca-cadillac-2026-473476-en0-mf1-none-k3z-xfd"
-        },
-        {
-          "label": "Luxury",
-          "engine": "Luxury",
-          "catalogId": "gm-ca-cadillac-2026-473477-en0-mf1-none-k3z-rwl"
-        },
-        {
-          "label": "Luxury",
-          "engine": "Luxury",
-          "catalogId": "gm-ca-cadillac-2026-473478-en0-mf1-none-k3z-xfd"
-        },
-        {
-          "label": "Premium Luxury",
-          "engine": "Premium Luxury",
-          "catalogId": "gm-ca-cadillac-2026-473479-en0-mf1-none-k3z-rwl"
-        },
-        {
-          "label": "Premium Luxury",
-          "engine": "Premium Luxury",
-          "catalogId": "gm-ca-cadillac-2026-473480-en0-mf1-none-k3z-xfd"
-        },
-        {
-          "label": "Sport",
-          "engine": "Sport",
-          "catalogId": "gm-ca-cadillac-2026-473481-en0-mf1-none-k3z-rwl"
-        },
-        {
-          "label": "Sport",
-          "engine": "Sport",
-          "catalogId": "gm-ca-cadillac-2026-473482-en0-mf1-none-k3z-xfd"
-        },
-        {
-          "label": "Premium Sport",
-          "engine": "Premium Sport",
-          "catalogId": "gm-ca-cadillac-2026-473483-en0-mf1-none-k3z-rwl"
-        },
-        {
-          "label": "Premium Sport",
-          "engine": "Premium Sport",
-          "catalogId": "gm-ca-cadillac-2026-473484-en0-mf1-none-k3z-xfd"
-        }
-      ],
-      "sourceIds": []
     },
     {
       "year": 2026,
@@ -17565,27 +18413,7 @@
       "make": "Chevrolet",
       "model": "Equinox EV",
       "choices": [
-        { "label": "Electric · Automatic (1-speed)", "engine": "Electric · Automatic (1-speed)" },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2026-476416-en0-mf1-none-ec3-fwd"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2026-476417-en0-mf1-none-ec3-xrd"
-        },
-        {
-          "label": "RS",
-          "engine": "RS",
-          "catalogId": "gm-ca-chevrolet-2026-476418-en0-mf1-none-ec3-fwd"
-        },
-        {
-          "label": "RS",
-          "engine": "RS",
-          "catalogId": "gm-ca-chevrolet-2026-476419-en0-mf1-none-ec3-xrd"
-        }
+        { "label": "Electric · Automatic (1-speed)", "engine": "Electric · Automatic (1-speed)" }
       ],
       "sourceIds": ["026e45b4-eb63-451f-b34f-d9308ea3a3d9"]
     },
@@ -19097,7 +19925,7 @@
     {
       "year": 2026,
       "make": "Chevrolet",
-      "model": "Silverado Ev",
+      "model": "Silverado EV",
       "choices": [
         {
           "label": "Work Truck Standard Range",
@@ -34488,434 +35316,6 @@
     {
       "year": 2025,
       "make": "Chevrolet",
-      "model": "Silverado 2500 HD",
-      "choices": [
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457619-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457619-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457620-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457620-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457621-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457621-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457622-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457622-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457623-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457623-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457624-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457624-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457625-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457625-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457626-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457626-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457627-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457627-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457628-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457628-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457629-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457629-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LTZ",
-          "engine": "LTZ",
-          "catalogId": "gm-ca-chevrolet-2025-457630-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LTZ",
-          "engine": "LTZ",
-          "catalogId": "gm-ca-chevrolet-2025-457630-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457631-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457631-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457632-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457632-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457633-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457633-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LTZ",
-          "engine": "LTZ",
-          "catalogId": "gm-ca-chevrolet-2025-457634-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LTZ",
-          "engine": "LTZ",
-          "catalogId": "gm-ca-chevrolet-2025-457634-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457635-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457635-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457635-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457636-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457636-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457636-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457637-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457637-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457637-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457638-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457638-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457638-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457639-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457639-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457639-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457640-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457640-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457640-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457641-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457641-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457641-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457642-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457642-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457642-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457643-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457643-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457643-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457644-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457644-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457644-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457645-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457645-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457645-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "ZR2",
-          "engine": "ZR2",
-          "catalogId": "gm-ca-chevrolet-2025-457646-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "ZR2",
-          "engine": "ZR2",
-          "catalogId": "gm-ca-chevrolet-2025-457646-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LTZ",
-          "engine": "LTZ",
-          "catalogId": "gm-ca-chevrolet-2025-457647-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LTZ",
-          "engine": "LTZ",
-          "catalogId": "gm-ca-chevrolet-2025-457647-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "High Country",
-          "engine": "High Country",
-          "catalogId": "gm-ca-chevrolet-2025-457648-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "High Country",
-          "engine": "High Country",
-          "catalogId": "gm-ca-chevrolet-2025-457648-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457649-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457649-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "WT",
-          "engine": "WT",
-          "catalogId": "gm-ca-chevrolet-2025-457649-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457650-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457650-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Custom",
-          "engine": "Custom",
-          "catalogId": "gm-ca-chevrolet-2025-457650-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457651-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457651-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-chevrolet-2025-457651-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "LTZ",
-          "engine": "LTZ",
-          "catalogId": "gm-ca-chevrolet-2025-457652-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "LTZ",
-          "engine": "LTZ",
-          "catalogId": "gm-ca-chevrolet-2025-457652-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "High Country",
-          "engine": "High Country",
-          "catalogId": "gm-ca-chevrolet-2025-457653-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "High Country",
-          "engine": "High Country",
-          "catalogId": "gm-ca-chevrolet-2025-457653-l8t-mkm-gt4-none-none"
-        }
-      ],
-      "sourceIds": []
-    },
-    {
-      "year": 2025,
-      "make": "Chevrolet",
       "model": "Silverado 4WD",
       "choices": [
         {
@@ -36144,24 +36544,6 @@
     {
       "year": 2025,
       "make": "GMC",
-      "model": "Hummer EV Pickup",
-      "choices": [
-        {
-          "label": "2X",
-          "engine": "2X",
-          "catalogId": "gm-ca-gmc-2025-455475-en0-mf1-none-none-none"
-        },
-        {
-          "label": "3X",
-          "engine": "3X",
-          "catalogId": "gm-ca-gmc-2025-455476-en0-mf1-none-none-none"
-        }
-      ],
-      "sourceIds": []
-    },
-    {
-      "year": 2025,
-      "make": "GMC",
       "model": "Hummer EV SUV",
       "choices": [
         {
@@ -36252,74 +36634,6 @@
     {
       "year": 2025,
       "make": "GMC",
-      "model": "Savana Passenger",
-      "choices": [
-        {
-          "label": "LS",
-          "engine": "LS",
-          "catalogId": "gm-ca-gmc-2025-462694-l8t-n8x-gu6-none-none"
-        },
-        {
-          "label": "LS",
-          "engine": "LS",
-          "catalogId": "gm-ca-gmc-2025-462694-lv1-mth-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-gmc-2025-462695-l8t-n8x-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-gmc-2025-462695-lv1-mth-gu6-none-none"
-        },
-        {
-          "label": "LS",
-          "engine": "LS",
-          "catalogId": "gm-ca-gmc-2025-462696-l8t-n8x-gu6-none-none"
-        },
-        {
-          "label": "LS",
-          "engine": "LS",
-          "catalogId": "gm-ca-gmc-2025-462696-lv1-mth-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-gmc-2025-462697-l8t-n8x-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-gmc-2025-462697-lv1-mth-gu6-none-none"
-        },
-        {
-          "label": "LS",
-          "engine": "LS",
-          "catalogId": "gm-ca-gmc-2025-462698-l8t-n8x-gu6-none-none"
-        },
-        {
-          "label": "LS",
-          "engine": "LS",
-          "catalogId": "gm-ca-gmc-2025-462698-lv1-mth-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-gmc-2025-462699-l8t-n8x-gu6-none-none"
-        },
-        {
-          "label": "LT",
-          "engine": "LT",
-          "catalogId": "gm-ca-gmc-2025-462699-lv1-mth-gu6-none-none"
-        }
-      ],
-      "sourceIds": []
-    },
-    {
-      "year": 2025,
-      "make": "GMC",
       "model": "Sierra",
       "choices": [
         {
@@ -36336,847 +36650,6 @@
         }
       ],
       "sourceIds": ["d589f2bc-9a85-4f65-be2f-20f17debfcb1"]
-    },
-    {
-      "year": 2025,
-      "make": "GMC",
-      "model": "Sierra 2500hd",
-      "choices": [
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457272-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457272-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457273-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457273-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457274-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457274-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457275-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457275-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457276-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457276-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457277-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457277-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457278-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457278-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457279-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457279-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-457280-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-457280-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457281-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457281-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457282-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457282-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-457283-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-457283-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457284-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457284-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457284-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457285-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457285-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457285-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457286-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457286-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457286-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457287-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457287-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457287-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457288-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457288-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457288-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457289-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457289-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457289-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457290-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457290-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457290-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457291-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457291-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457291-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-457292-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-457292-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-457293-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-457293-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "AT4X",
-          "engine": "AT4X",
-          "catalogId": "gm-ca-gmc-2025-457294-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "AT4X",
-          "engine": "AT4X",
-          "catalogId": "gm-ca-gmc-2025-457294-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-457295-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-457295-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Denali Ultimate",
-          "engine": "Denali Ultimate",
-          "catalogId": "gm-ca-gmc-2025-457296-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457297-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457297-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-457297-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457298-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457298-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-457298-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-457299-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-457299-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-457300-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-457300-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-457301-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-457301-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Denali Ultimate",
-          "engine": "Denali Ultimate",
-          "catalogId": "gm-ca-gmc-2025-457302-l5p-mgm-gu6-none-none"
-        }
-      ],
-      "sourceIds": []
-    },
-    {
-      "year": 2025,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "choices": [
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458312-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458312-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458313-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458313-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458314-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458314-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458315-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458315-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458316-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458316-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458317-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458317-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458318-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458318-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458319-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458319-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458320-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458320-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458321-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458321-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-458322-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-458322-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458323-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458323-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458324-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458324-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458325-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458325-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458326-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458326-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-458327-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-458327-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLT DRW",
-          "engine": "SLT DRW",
-          "catalogId": "gm-ca-gmc-2025-458328-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLT DRW",
-          "engine": "SLT DRW",
-          "catalogId": "gm-ca-gmc-2025-458328-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458329-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458329-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458329-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458330-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458330-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458330-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458331-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458331-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458331-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458332-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458332-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458332-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458333-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458333-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458333-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458334-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458334-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458334-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458335-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458335-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458335-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458336-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458336-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458336-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458337-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458337-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458337-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458338-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458338-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458338-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-458339-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-458339-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-458340-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-458340-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-458341-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-458341-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Denali Ultimate",
-          "engine": "Denali Ultimate",
-          "catalogId": "gm-ca-gmc-2025-458342-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458343-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458343-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro",
-          "engine": "Pro",
-          "catalogId": "gm-ca-gmc-2025-458343-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458344-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458344-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "Pro DRW",
-          "engine": "Pro DRW",
-          "catalogId": "gm-ca-gmc-2025-458344-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458345-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458345-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE",
-          "engine": "SLE",
-          "catalogId": "gm-ca-gmc-2025-458345-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458346-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458346-l5p-mgu-gu6-none-none"
-        },
-        {
-          "label": "SLE DRW",
-          "engine": "SLE DRW",
-          "catalogId": "gm-ca-gmc-2025-458346-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-458347-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLT",
-          "engine": "SLT",
-          "catalogId": "gm-ca-gmc-2025-458347-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "SLT DRW",
-          "engine": "SLT DRW",
-          "catalogId": "gm-ca-gmc-2025-458348-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "SLT DRW",
-          "engine": "SLT DRW",
-          "catalogId": "gm-ca-gmc-2025-458348-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-458349-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-458349-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-458350-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-458350-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Denali DRW",
-          "engine": "Denali DRW",
-          "catalogId": "gm-ca-gmc-2025-458351-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Denali DRW",
-          "engine": "Denali DRW",
-          "catalogId": "gm-ca-gmc-2025-458351-l8t-mkm-gt4-none-none"
-        },
-        {
-          "label": "Denali Ultimate",
-          "engine": "Denali Ultimate",
-          "catalogId": "gm-ca-gmc-2025-458352-l5p-mgm-gu6-none-none"
-        },
-        {
-          "label": "Denali Ultimate DRW",
-          "engine": "Denali Ultimate DRW",
-          "catalogId": "gm-ca-gmc-2025-458353-l5p-mgm-gu6-none-none"
-        }
-      ],
-      "sourceIds": []
     },
     {
       "year": 2025,
@@ -37273,24 +36746,6 @@
     {
       "year": 2025,
       "make": "GMC",
-      "model": "Sierra EV",
-      "choices": [
-        {
-          "label": "Extended Range Denali",
-          "engine": "Extended Range Denali",
-          "catalogId": "gm-ca-gmc-2025-460672-en0-mf1-none-none-none"
-        },
-        {
-          "label": "Max Range Denali",
-          "engine": "Max Range Denali",
-          "catalogId": "gm-ca-gmc-2025-460673-en0-mf1-none-none-none"
-        }
-      ],
-      "sourceIds": []
-    },
-    {
-      "year": 2025,
-      "make": "GMC",
       "model": "Sierra EV Extended Range",
       "choices": [
         { "label": "Electric · Automatic (1-speed)", "engine": "Electric · Automatic (1-speed)" }
@@ -37324,61 +36779,6 @@
         {
           "label": "5.3 L · Automatic (10-speed) · Gasoline",
           "engine": "5.3 L · Automatic (10-speed) · Gasoline"
-        },
-        {
-          "label": "Elevation",
-          "engine": "Elevation",
-          "catalogId": "gm-ca-gmc-2025-463024-l84-mhs-gu5-none-none"
-        },
-        {
-          "label": "Elevation",
-          "engine": "Elevation",
-          "catalogId": "gm-ca-gmc-2025-463024-lz0-mqc-gu5-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-463025-l84-mhs-gu5-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-463025-l87-mhs-gu5-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-463025-lz0-mqc-gu5-none-none"
-        },
-        {
-          "label": "AT4 Ultimate",
-          "engine": "AT4 Ultimate",
-          "catalogId": "gm-ca-gmc-2025-463026-l87-mhs-gu5-none-none"
-        },
-        {
-          "label": "AT4 Ultimate",
-          "engine": "AT4 Ultimate",
-          "catalogId": "gm-ca-gmc-2025-463026-lz0-mqc-gu5-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-463027-l87-mhs-gu5-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-463027-lz0-mqc-gu5-none-none"
-        },
-        {
-          "label": "Denali Ultimate",
-          "engine": "Denali Ultimate",
-          "catalogId": "gm-ca-gmc-2025-463028-l87-mhs-gu5-none-none"
-        },
-        {
-          "label": "Denali Ultimate",
-          "engine": "Denali Ultimate",
-          "catalogId": "gm-ca-gmc-2025-463028-lz0-mqc-gu5-none-none"
         }
       ],
       "sourceIds": ["d589f2bc-9a85-4f65-be2f-20f17debfcb1"]
@@ -37411,61 +36811,6 @@
         {
           "label": "5.3 L · Automatic (10-speed) · Gasoline",
           "engine": "5.3 L · Automatic (10-speed) · Gasoline"
-        },
-        {
-          "label": "Elevation",
-          "engine": "Elevation",
-          "catalogId": "gm-ca-gmc-2025-463030-l84-mhs-gu5-none-none"
-        },
-        {
-          "label": "Elevation",
-          "engine": "Elevation",
-          "catalogId": "gm-ca-gmc-2025-463030-lz0-mqc-gu5-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-463031-l84-mhs-gu5-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-463031-l87-mhs-gu5-none-none"
-        },
-        {
-          "label": "AT4",
-          "engine": "AT4",
-          "catalogId": "gm-ca-gmc-2025-463031-lz0-mqc-gu5-none-none"
-        },
-        {
-          "label": "AT4 Ultimate",
-          "engine": "AT4 Ultimate",
-          "catalogId": "gm-ca-gmc-2025-463032-l87-mhs-gu5-none-none"
-        },
-        {
-          "label": "AT4 Ultimate",
-          "engine": "AT4 Ultimate",
-          "catalogId": "gm-ca-gmc-2025-463032-lz0-mqc-gu5-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-463033-l87-mhs-gu5-none-none"
-        },
-        {
-          "label": "Denali",
-          "engine": "Denali",
-          "catalogId": "gm-ca-gmc-2025-463033-lz0-mqc-gu5-none-none"
-        },
-        {
-          "label": "Denali Ultimate",
-          "engine": "Denali Ultimate",
-          "catalogId": "gm-ca-gmc-2025-463034-l87-mhs-gu5-none-none"
-        },
-        {
-          "label": "Denali Ultimate",
-          "engine": "Denali Ultimate",
-          "catalogId": "gm-ca-gmc-2025-463034-lz0-mqc-gu5-none-none"
         }
       ],
       "sourceIds": ["d589f2bc-9a85-4f65-be2f-20f17debfcb1"]

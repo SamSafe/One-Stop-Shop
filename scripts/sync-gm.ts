@@ -139,7 +139,12 @@ for (const [key, reference] of [...references].sort(([a], [b]) => a.localeCompar
       modelKey: key,
       option,
       engineDescription:
-        matrix.engines.find((engine) => engine.id === option.engine)?.description ?? null,
+        matrix.engines.find((engine) => engine.id === option.engine)?.description ??
+        // The matrix omits some engines that this exact calculation names.
+        (option.engine === 'EN0'
+          ? null
+          : configuration?.attributes.find((attribute) => attribute.key === 'engine')?.value) ??
+        null,
       transmissionDescription:
         matrix.transmissions.find((transmission) => transmission.id === option.transmission)
           ?.description ?? null,

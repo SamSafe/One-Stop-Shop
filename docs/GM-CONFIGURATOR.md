@@ -1,10 +1,10 @@
 # GM Canadian source contract
 
-This snapshot contains 1,230 passenger factory matrix configurations across
-Chevrolet, GMC, Buick and Cadillac. It reconciles 83 model/year/body references:
-79 retained passenger/pickup entries and four separately identified cargo-only
-Express/Savana entries. The 32 cargo combinations are documented exclusions;
-48 Express/Savana Passenger configurations and personal HD pickups remain included.
+This snapshot, captured 2 January 2027 (UTC), contains 1,120 passenger factory
+matrix configurations across Chevrolet, GMC, Buick and Cadillac. It reconciles 80
+model/year/body references: 77 retained passenger/pickup entries and three
+separately identified cargo-only Express/Savana entries. The 24 cargo combinations
+are documented exclusions; 36 Express/Savana Passenger configurations and personal HD pickups remain included.
 Matrix coverage does not establish every optional equipment package, dealer
 ordering combination or older vehicle still offered new.
 
@@ -85,6 +85,17 @@ date because the lineup and matrices were not rechecked. A published
 fee-inclusive amount is never used to hide a rejected calculation. The application has no runtime dependency on GM's
 services, so a source outage does not prevent local browsing.
 
+The 2 January 2027 capture requested the lineup, every matrix and all 1,120
+passenger calculations one at a time, 2.5 seconds apart, and GM rejected none.
+1,090 records have a reconciled factory MSRP. The other 30 are unknown with
+reasons: 20 include a negative component price, five do not reconcile, three
+return a different factory identity, and GM shows "See Dealer For Pricing" for
+two. Of the 912 configurations also in the October snapshot, one known price
+changed (a 2027 Silverado 1500 Z71) and one was withdrawn. Thirteen model entries
+left the builder or became hidden, mostly 2025 stock and 2026 Cadillacs, and ten
+2027 entries joined. The build pages for the 2025 Blazer and 2025 Envista lead to
+other pages, so they are not used as identity evidence.
+
 ## Specifications and remaining work
 
 Exact calculator key attributes can establish horsepower and explicitly labelled
@@ -104,7 +115,9 @@ rating then supplies combined consumption and the other rating facts, each
 linked to its NRCan vehicle report. NRCan records GM dual-clutch transmissions
 as automatic with select shift. Descriptions without a displacement, such as
 TurboMax, and rating names with additional words (AT4/Denali, Mud Terrain
-Tire) stay unlinked. 149 configurations are joined this way.
+Tire) stay unlinked. 210 configurations are joined this way. Where the trim
+matrix leaves a petrol engine's description blank, the engine named by that exact
+configuration's calculation is used.
 
 Captured features-specs/comparison tables still need exact style/powertrain and
 option joins before measurements or operating-mode facts are applied. Default

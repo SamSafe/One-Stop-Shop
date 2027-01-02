@@ -104,8 +104,8 @@ const v8 = gmSnapshot.records.find(
 
 describe('GM Canadian factory matrices and calculations', () => {
   it('reconciles every captured model and full powertrain tuple without reducing styles to default engines', () => {
-    expect(gmSnapshot.models).toHaveLength(83);
-    expect(gmSnapshot.records).toHaveLength(1230);
+    expect(gmSnapshot.models).toHaveLength(80);
+    expect(gmSnapshot.records).toHaveLength(1120);
     expect(
       new Set(
         gmSnapshot.records
@@ -118,7 +118,7 @@ describe('GM Canadian factory matrices and calculations', () => {
         (record) => record.modelKey === 'chevrolet/silverado-1500/2026/silverado-1500',
       ),
     ).toHaveLength(121);
-    expect(catalog.cars.filter((car) => car.id.startsWith('gm-ca-'))).toHaveLength(1230);
+    expect(catalog.cars.filter((car) => car.id.startsWith('gm-ca-'))).toHaveLength(1120);
   });
   it('rejects missing or duplicate variants, broken country/year identities, missing lineups and calculation-source substitutions', () => {
     const changes = [
@@ -265,24 +265,23 @@ describe('GM Canadian factory matrices and calculations', () => {
       /differs/,
     );
     const unpriced = gmSnapshot.records.find(
-      (record) =>
-        record.modelKey === 'buick/encore-gx/2025/encore-gx' && record.option.trimName === 'Avenir',
+      (record) => record.modelKey === 'gmc/hummer/2026/hummer' && record.option.battery === 'ETN',
     )!;
     expect(unpriced.configuration).toBeNull();
-    expect(unpriced.configurationGap).toContain('HTTP422');
+    expect(unpriced.configurationGap).toContain('different factory identity');
     expect(gmFacts(unpriced, byModel(unpriced)).msrpCad.value).toBeNull();
     expect(gmFacts(unpriced, byModel(unpriced)).msrpCad.note).toContain('unverified');
   });
   it('retains passenger vans and personal HD pickups, excluding only the separately identified cargo bodies', () => {
-    expect(gmSnapshot.models.filter((model) => model.excludedReason)).toHaveLength(4);
+    expect(gmSnapshot.models.filter((model) => model.excludedReason)).toHaveLength(3);
     expect(
       gmSnapshot.models
         .filter((model) => model.excludedReason)
         .reduce((sum, model) => sum + model.expectedKeys.length, 0),
-    ).toBe(32);
+    ).toBe(24);
     expect(
       gmSnapshot.records.filter((record) => record.modelKey.includes('passenger')),
-    ).toHaveLength(48);
+    ).toHaveLength(36);
     expect(gmSnapshot.records.some((record) => record.modelKey.includes('3500hd'))).toBe(true);
     expect(gmSnapshot.records.some((record) => record.modelKey.includes('-cargo'))).toBe(false);
   });
@@ -315,6 +314,10 @@ describe('GM Canadian factory matrices and calculations', () => {
     )!;
     expect(blazer.governmentRating).toMatchObject({ recordId: 28959, engineLitres: 3.6 });
     expect(blazer.facts.fuelCombinedL100km.value).toBe(11.2);
+    // The matrix leaves this engine blank; the exact calculation names it.
+    const envista = cars.find((car) => car.model === 'Envista' && car.year === 2026)!;
+    expect(envista.variant).toContain('ECOTEC 1.2L Turbo');
+    expect(envista.governmentRating!.engineLitres).toBe(1.2);
     // A V-Series sedan never takes the base CT4 rating, even at equal size.
     for (const car of linked.filter((car) => car.model === 'CT4-V Sedan'))
       expect(car.governmentRating!.engineLitres).toBe(2.7);

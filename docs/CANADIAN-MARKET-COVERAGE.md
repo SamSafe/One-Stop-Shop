@@ -1546,7 +1546,13 @@ now has 6,376 records: 3,634 year-qualified retail profiles, 41 year-unverified
 manufacturer offers and 2,701 standalone government variants across 49 makes. All
 2,705 NRCan IDs remain represented, and there are 3,532 verified prices from 1,383
 official sources. Name-matched NRCan ratings join 51 Mercedes-Benz, 45 Kia, 19 Rivian, 18 Ford,
-15 Nissan, 11 Porsche and 6 Toyota configurations. GM and Land Rover still use October captures. Nissan's
+15 Nissan, 11 Porsche and 6 Toyota configurations. GM and Land Rover still used October captures. Nissan's
 specification pages now cover only the 2027 Rogue, Sentra and Pathfinder, so the
 2026 measurements of those models are unknown again. Full market verification
 remains false.
+
+The January 2, 2027 GM and Land Rover captures leave 6,266 records: 3,511
+year-qualified retail profiles, 54 year-unverified manufacturer offers and 2,701
+standalone government variants. Base MSRP is known for 3,415 retail profiles. GM
+removed more configurations than it added, and 13 Range Rover trims became
+year-unverified because Land Rover no longer states their model year.
