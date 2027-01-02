@@ -270,16 +270,14 @@ test('BMW Canadian MSRP, mild hybrids, electric models and older new stock retai
     'href',
     /^https:\/\/prod\.ucp\.bmw\.cloud\/otd\/country-groups\/us\/ag-models\/23GG\//,
   );
-  await page.getByLabel('Model year', { exact: true }).selectOption('2026');
   await page.getByLabel('Powertrain', { exact: true }).selectOption('Hybrid');
-  await page.getByRole('searchbox', { name: 'Search cars' }).fill('X3 30 xDrive');
+  await page.getByRole('searchbox', { name: 'Search cars' }).fill('430i xDrive Gran Coupe');
   await expect(page.getByRole('article')).toHaveCount(2);
-  const mild = page.locator('article[aria-labelledby="title-bmw-ca-2026-26c4-57gp-s02te"]');
+  const mild = page.locator('article[aria-labelledby="title-bmw-ca-2027-274d-33fb-s02tb"]');
   await expect(mild).toContainText('48 V mild hybrid');
-  await expect(mild).toContainText('$60,400');
+  await expect(mild).toContainText('$62,900');
   await mild.getByRole('button', { name: 'Specs & sources' }).click();
   await expect(mild).toContainText('255');
-  await page.getByLabel('Model year', { exact: true }).selectOption('2027');
   await page.getByLabel('Powertrain', { exact: true }).selectOption('Electric');
   await page.getByRole('searchbox', { name: 'Search cars' }).fill('iX3 50 xDrive');
   await expect(page.getByRole('article')).toHaveCount(2);
