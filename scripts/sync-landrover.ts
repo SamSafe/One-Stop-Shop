@@ -9,6 +9,7 @@ import {
   landroverLists,
   landroverVisibleProducts,
   landroverProfile,
+  landroverProfileSchema,
   validateLandroverSnapshot,
   landroverClientHash,
 } from '../packages/car-catalog/src/landrover-import.ts';
@@ -138,11 +139,17 @@ const snapshot = validateLandroverSnapshot({
   profiles,
 });
 try {
-  const before = validateLandroverSnapshot(JSON.parse(await readFile(target, 'utf8')));
+  // The previous snapshot may carry an earlier reviewed client hash.
+  const before = z
+    .object({ profiles: z.array(landroverProfileSchema) })
+    .parse(JSON.parse(await readFile(target, 'utf8')));
   if (
     before.profiles.some(
       (p) =>
-        !snapshot.profiles.some((n) => n.family === p.family && n.id === p.id && n.year === p.year),
+        // A year the source no longer states becomes unverified; a different year needs review.
+        !snapshot.profiles.some(
+          (n) => n.family === p.family && n.id === p.id && (n.year === p.year || n.year === null),
+        ),
     )
   )
     throw new Error(

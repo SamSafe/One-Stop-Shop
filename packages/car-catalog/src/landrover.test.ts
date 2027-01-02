@@ -87,8 +87,8 @@ describe('Canadian Land Rover configuration qualification', () => {
       snapshot,
     );
     expect(c.cars).toHaveLength(42);
-    expect(c.cars.filter((c) => c.year === null)).toHaveLength(13);
-    expect(c.cars.filter((c) => c.year === 2027)).toHaveLength(27);
+    expect(c.cars.filter((c) => c.year === null)).toHaveLength(26);
+    expect(c.cars.filter((c) => c.year === 2027)).toHaveLength(14);
     expect(
       c.cars.find((c) => c.manufacturerConfiguration?.id === 'A-S-P300-I6-110')?.facts.msrpCad
         .value,

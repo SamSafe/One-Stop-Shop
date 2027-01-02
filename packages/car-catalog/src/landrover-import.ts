@@ -3,9 +3,9 @@ import { z } from 'zod';
 export const landroverRulesOrigin = 'https://rules.config.landrover.com';
 export const landroverFamilies = ['l663', 'l462', 'l550', 'l460', 'l461', 'l560', 'l551'] as const;
 export const landroverClientHash =
-  '861ad3af418f09ed2d0b5453f755504f0bb3388bea40c7b7f38509421c2caee0';
+  'bed61d458463a70635f4a707cf0e319acecf991e0c89ebef327d3018ec4bbf30';
 export const landroverClientUrl =
-  'https://modules.jaguarlandrover.com/modules/config-ipr-frontend/2.60.0/assets/normalisationMiddleware.js';
+  'https://modules.jaguarlandrover.com/modules/config-ipr-frontend/2.65.0/assets/featureLists.js';
 const text = z.string().min(1),
   code = z
     .string()
