@@ -177,3 +177,24 @@ function canonical(value: unknown): string {
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
+
+// The first error and the lines after it are useful (a ZodError lists its
+// issues there); stack frames and tsx noise are not. Node marks where an
+// uncaught error was thrown with a caret line and prints the error below it.
+export function failureDetail(output: string) {
+  const lines = output.split('\n').map((line) => line.trim());
+  const caret = lines.findIndex((line) => /^\^+$/.test(line));
+  const at =
+    caret >= 0
+      ? caret + 1
+      : lines.findIndex((line) =>
+          /^(?:[\w.]+: )?(?:\w*Error:|Timed out)|^browserType\.launch:/.test(line),
+        );
+  const relevant =
+    at < 0
+      ? lines.filter(Boolean).slice(-1)
+      : lines
+          .slice(at)
+          .filter((line) => line && !line.startsWith('at ') && !line.startsWith('Node.js v'));
+  return relevant.join(' ').replace(/\s+/g, ' ').slice(0, 300) || 'No output';
+}

@@ -3,7 +3,13 @@ import { appendFile, cp, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { changedFields, freshness, importers, liveArgs } from './lib/catalog-sources.ts';
+import {
+  changedFields,
+  failureDetail,
+  freshness,
+  importers,
+  liveArgs,
+} from './lib/catalog-sources.ts';
 import type { Freshness, Importer } from './lib/catalog-sources.ts';
 
 const usage = `Usage: npm run catalog:health -- [options]
@@ -77,22 +83,6 @@ function run(script: string, args: string[], cwd: string) {
   });
 }
 
-// The first error and the lines after it are useful (a ZodError lists its
-// issues there); stack frames and tsx noise are not.
-function failure(output: string) {
-  const lines = output.split('\n').map((line) => line.trim());
-  const at = lines.findIndex((line) =>
-    /^(?:[\w.]+: )?(?:\w*Error:|Timed out)|^browserType\.launch:/.test(line),
-  );
-  const relevant =
-    at < 0
-      ? lines.filter(Boolean).slice(-1)
-      : lines
-          .slice(at)
-          .filter((line) => line && !line.startsWith('at ') && !line.startsWith('Node.js v'));
-  return relevant.join(' ').replace(/\s+/g, ' ').slice(0, 300) || 'No output';
-}
-
 // Importers resolve paths from the working directory or their own location, so
 // copies of the scripts and catalog package make a sandbox they cannot escape.
 async function sandbox(rawCaptures: 'link' | 'empty') {
@@ -128,7 +118,7 @@ async function verify(importer: Importer, tracked: unknown, cwd: string): Promis
     if (!ok)
       return {
         outcome: 'failed',
-        detail: `${path.basename(step.script)}: ${failure(output)}`,
+        detail: `${path.basename(step.script)}: ${failureDetail(output)}`,
         seconds: Math.round((Date.now() - started) / 1000),
       };
   }
