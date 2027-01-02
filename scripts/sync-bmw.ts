@@ -88,6 +88,8 @@ async function capture(url: string, headers: Record<string, string> = {}, reques
       headers: { ...headers, ...(body ? { 'Content-Type': 'application/json' } : {}) },
       ...(body ? { method: 'POST', body } : {}),
       signal: AbortSignal.timeout(45000),
+    }).catch((cause: unknown) => {
+      throw new Error(`BMW source request failed: ${url} (${String(cause)})`, { cause });
     });
     bytes = Buffer.from(await response.arrayBuffer());
     source = {

@@ -27,10 +27,18 @@ if (!bootstrap.text.includes('src="./assets/index-BNg9rp8r.js"'))
 const client = await capture(`${origin}/mclaren-ui/assets/index-BNg9rp8r.js`);
 if (client.source.sha256 !== 'c75be33d5426536b2150de6d8512d239ad652816ccfe7272561dc9827ceb038f')
   throw new Error('McLaren public client checksum changed.');
+// Starts waiting before the action that triggers the response. If that action
+// fails first, its error is reported instead of this abandoned wait.
+function expectResponse(page, matches) {
+  const response = page.waitForResponse(matches);
+  response.catch(() => {});
+  return response;
+}
 const browser = await chromium.launch({ headless: true });
 try {
   const menuPage = await browser.newPage();
-  const menuResponse = menuPage.waitForResponse(
+  const menuResponse = expectResponse(
+    menuPage,
     (r) => r.url() === 'https://mclaren-cms.production.aws.mclaren.com/api/mainnav?site=1',
   );
   await menuPage.goto('https://www.mclaren.com/cars/gl_en/retailers/Toronto', {
@@ -66,7 +74,7 @@ try {
         })(),
       );
     });
-    const landingResponse = page.waitForResponse((r) => {
+    const landingResponse = expectResponse(page, (r) => {
       const u = new URL(r.url());
       return (
         u.origin === origin &&
@@ -86,7 +94,7 @@ try {
       await page.getByRole('button', { name: 'Close', exact: true }).click();
     }
     await landingResponse;
-    const generalResponse = page.waitForResponse((r) => {
+    const generalResponse = expectResponse(page, (r) => {
       const u = new URL(r.url());
       return (
         u.origin === origin &&
