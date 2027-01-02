@@ -515,13 +515,14 @@ test('GM factory prices exclude fees, unavailable prices remain visible, and pas
   await page.getByRole('searchbox', { name: 'Search cars' }).fill('Envista');
   await expect(page.getByRole('article')).toHaveCount(3);
   await expect(page.getByRole('article').filter({ hasText: 'Preferred' })).toContainText('$29,749');
-  await page.getByLabel('Model year', { exact: true }).selectOption('2025');
-  await page.getByRole('searchbox', { name: 'Search cars' }).fill('Encore Avenir');
+  await page.getByLabel('Model year', { exact: true }).selectOption('2027');
+  await page.getByRole('searchbox', { name: 'Search cars' }).fill('Enclave Sport Touring');
   await expect(page.getByRole('article')).toHaveCount(1);
   await expect(page.getByRole('article')).toContainText('Not verified');
   await page.getByLabel('Max base MSRP', { exact: true }).selectOption('50000');
   await expect(page.getByRole('article')).toHaveCount(0);
   await page.getByLabel('Max base MSRP', { exact: true }).selectOption('all');
+  await page.getByLabel('Model year', { exact: true }).selectOption('2026');
   await page.getByLabel('Make', { exact: true }).selectOption('GMC');
   await page.getByRole('searchbox', { name: 'Search cars' }).fill('Savana');
   await expect(page.getByRole('article')).toHaveCount(12);

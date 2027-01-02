@@ -22,8 +22,8 @@ byte. The seven that still failed on December 2 were repaired:
 | Rivian                       | New builder address and wheel client.                                                                                                                |
 
 Ford, MINI, Mercedes-Benz Vans and the owner directory also changed shape and were
-updated. GM and Land Rover import only reviewed captures and still show their
-October data. Stellantis brands reject automated requests and were not contacted.
+updated. GM and Land Rover import only reviewed captures, which were
+renewed on January 2, 2027. Stellantis brands reject automated requests and were not contacted.
 
 ## Checking source health
 

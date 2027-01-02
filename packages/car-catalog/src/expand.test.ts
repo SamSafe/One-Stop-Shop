@@ -30,7 +30,7 @@ describe('rating baseline and retail overlays', () => {
     expect(linked.filter((car) => car.id.startsWith('nissan-ca-'))).toHaveLength(15);
     expect(linked.filter((car) => car.id.startsWith('porsche-ca-'))).toHaveLength(11);
     expect(linked.filter((car) => car.id.startsWith('ford-ca-'))).toHaveLength(18);
-    expect(linked.filter((car) => car.id.startsWith('gm-ca-'))).toHaveLength(200);
+    expect(linked.filter((car) => car.id.startsWith('gm-ca-'))).toHaveLength(210);
     for (const link of reviewedLinks.links) {
       const car = catalog.cars.find((car) => car.id === link.retailId)!;
       const original = retailCatalog.cars.find((car) => car.id === link.retailId)!;
