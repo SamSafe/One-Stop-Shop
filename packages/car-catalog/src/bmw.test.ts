@@ -3,6 +3,7 @@ import data from '../data/manufacturers/bmw.json';
 import { catalog, bmwSnapshot as snapshot } from './index';
 import {
   assertBmwSourceResponse,
+  bmwModels,
   bmwPrices,
   bmwRecordKey,
   bmwReferenceKey,
@@ -17,6 +18,24 @@ const row = (code: string) =>
 const reference = (code: string) =>
   snapshot.inventory.modelReferences.find((reference) => reference.code === code)!;
 describe('Canadian BMW stock and factory import', () => {
+  it('reads a model tree returned for the closest date and rejects other extra fields', () => {
+    const model = {
+      modelCode: '272A',
+      agModelCode: '2627',
+      brand: 'BM',
+      modelRange: 'F74',
+      phrases: { longDescription: '228 xDrive Gran Coupe' },
+      driveType: 'A',
+      hybridCode: '',
+      fuelType: 'O',
+      bodyStyle: 'CO',
+    };
+    const tree = { '2': { modelRanges: { F74: { models: { '272A': model } } } } };
+    const closest = { closestEffectDate: '2027-01-01', closestOrderDate: '2027-01-01' };
+    expect(bmwModels(tree, true).map((entry) => entry.code)).toEqual(['272A']);
+    expect(bmwModels({ ...tree, ...closest }, true)).toEqual(bmwModels(tree, true));
+    expect(() => bmwModels({ ...tree, note: '2027-01-01' }, true)).toThrow();
+  });
   it('allows specific dated model gaps and rejects transient, access and unrelated source failures', () => {
     const solver = bmwSolverUrl('2627', snapshot.date, null);
     const price = row('272A').priceSource.url;

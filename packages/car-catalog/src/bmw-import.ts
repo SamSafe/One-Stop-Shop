@@ -234,20 +234,24 @@ export function bmwModels(value: unknown, matrix: boolean): BmwModel[] {
       matrix,
     });
   };
-  if (matrix)
-    for (const series of Object.values(
-      z
-        .record(
-          text,
-          z.object({
-            modelRanges: z.record(text, z.object({ models: z.record(text, z.unknown()) })),
-          }),
-        )
-        .parse(value),
-    ))
+  if (matrix) {
+    // When BMW has no tree for the requested date it returns the closest one and
+    // names that tree's dates beside the series.
+    const { closestEffectDate, closestOrderDate, ...tree } = z
+      .object({
+        closestEffectDate: z.iso.date().optional(),
+        closestOrderDate: z.iso.date().optional(),
+      })
+      .catchall(
+        z.object({
+          modelRanges: z.record(text, z.object({ models: z.record(text, z.unknown()) })),
+        }),
+      )
+      .parse(value);
+    for (const series of Object.values(tree))
       for (const range of Object.values(series.modelRanges))
         for (const raw of Object.values(range.models)) rows.push(parse(raw));
-  else
+  } else
     for (const raw of Object.values(z.record(text, z.unknown()).parse(value)))
       rows.push(parse(raw));
   return [...new Map(rows.map((row) => [row.code, row])).values()];

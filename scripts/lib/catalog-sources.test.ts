@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { changedFields, freshness, importers, liveArgs } from './catalog-sources.ts';
+import { changedFields, failureDetail, freshness, importers, liveArgs } from './catalog-sources.ts';
 
 describe('importer registry', () => {
   it('covers every sync and capture script with an existing snapshot', () => {
@@ -31,6 +31,31 @@ describe('importer registry', () => {
       '2026',
       '2027',
     ]);
+  });
+});
+
+describe('failureDetail', () => {
+  const uncaught = (error: string) =>
+    `Captured page 1\nscripts/x.ts:16\n      throw error;\n            ^\n\n${error}\n    at run (x.ts:16:13)\n\nNode.js v24.24.0\n`;
+
+  it('reports uncaught errors whatever their first line looks like', () => {
+    expect(
+      failureDetail(
+        uncaught('DOMException [TimeoutError]: The operation was aborted due to timeout'),
+      ),
+    ).toBe('DOMException [TimeoutError]: The operation was aborted due to timeout');
+    expect(failureDetail(uncaught('page.goto: net::ERR_FAILED at https://example.com/'))).toBe(
+      'page.goto: net::ERR_FAILED at https://example.com/',
+    );
+    expect(failureDetail(uncaught('ZodError: [\n  { "code": "invalid_type" }\n]'))).toBe(
+      'ZodError: [ { "code": "invalid_type" } ]',
+    );
+  });
+
+  it('falls back to a recognised message, then the last line', () => {
+    expect(failureDetail('Saved\nTimed out after 15 minutes.')).toBe('Timed out after 15 minutes.');
+    expect(failureDetail('first\nlast\n')).toBe('last');
+    expect(failureDetail('')).toBe('No output');
   });
 });
 
