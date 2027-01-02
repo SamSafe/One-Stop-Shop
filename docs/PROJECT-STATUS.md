@@ -5,8 +5,8 @@ This is the current implementation summary. Earlier release and review reports d
 ## Catalog refresh — 30 December and 2 January
 
 Every live source was refreshed and the failing importers repaired. The catalog has
-6,266 records, including 3,511 retail configurations, after GM, Land Rover
-and BMW were recaptured on 2 January. See
+6,266 records, including 3,511 retail configurations, after GM, Land Rover, BMW,
+Ford and Rivian were recaptured on 2 January. See
 [the refresh review](CATALOG-SOURCES.md#december-30-2026-refresh).
 
 ## One card per model — 30 October

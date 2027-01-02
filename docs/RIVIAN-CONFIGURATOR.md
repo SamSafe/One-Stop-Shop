@@ -190,3 +190,7 @@ redirects to the home page. The new one picks its market from the visitor's
 location, so the importer accepts only responses that declare `en-CA`. Models open
 for ordering are read from the Canadian navigation's **Design yours** links. The
 refresh has 102 profiles: 72 for 2027 and 30 for 2026.
+
+## January 2, 2027 refresh
+
+Current profiles, rules, prices and all 43 stock configurations are unchanged.

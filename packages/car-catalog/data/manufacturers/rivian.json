@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-30T09:23:11.002Z",
+  "retrievedAt": "2027-01-02T09:23:20.907Z",
   "homeSource": {
     "url": "https://rivian.com/en-CA",
     "status": 200,
-    "sha256": "a5e9ac138139f561821004f1e05c93b4d24729b94610d3462f7ee69ccd2c954b"
+    "sha256": "8056ad59336be4027fe2957bc85a5fa7962c1e0f471bec58e2f50116c490dc28"
   },
   "wheelSelectorSource": {
     "url": "https://rivian.com/configurations/assets/CknE3ibi.js",
@@ -18,7 +18,7 @@
       "source": {
         "url": "https://rivian.com/en-CA/r2",
         "status": 200,
-        "sha256": "eb5301725366e0c6458cb56571306f6887510c810e0354ba153a543420402627"
+        "sha256": "b0425343e71cc27321df582c674ac177fa17494b3318328ccc038af838d94613"
       },
       "reason": "The Canadian page advertises Coming 2027 and reservations. An exact Canadian model-year/retail-trim ordering identity is not yet reconciled; a launch calendar year is not assumed to be a model year."
     },
@@ -27,7 +27,7 @@
       "source": {
         "url": "https://rivian.com/en-CA/r3",
         "status": 200,
-        "sha256": "f0f9c712a477c64169f49896b958666d002d492527df50702eec9a48ec6900c0"
+        "sha256": "a901dbe39b0e99652ba63919a96424e6483539a2960608edc491f33a24d56ee4"
       },
       "reason": "The Canadian R3 page and gallery are captured, but no exact Canadian retail-trim/model-year ordering identity is reconciled. Availability remains a research gap."
     }
@@ -36,7 +36,7 @@
     "standardSource": {
       "url": "https://rivian.com/en-CA/r2",
       "status": 200,
-      "sha256": "eb5301725366e0c6458cb56571306f6887510c810e0354ba153a543420402627"
+      "sha256": "b0425343e71cc27321df582c674ac177fa17494b3318328ccc038af838d94613"
     },
     "captainsSource": {
       "url": "https://rivian.com/configurations/locales/en-CA/common.json",
@@ -51,7 +51,7 @@
       "source": {
         "url": "https://rivian.com/configurations/builder/r1s",
         "status": 200,
-        "sha256": "7c42db7df99c1b38565bfffc7b4cf3bcd00ec5a228cdf839e4e8d4d27c5def62"
+        "sha256": "951edfb9838cb7e20c9e368b2b427295ce4cf4fb7a4532e86b355c3b20670073"
       },
       "builder": {
         "sku": "R1S",
@@ -1156,7 +1156,7 @@
       "source": {
         "url": "https://rivian.com/configurations/builder/r1t",
         "status": 200,
-        "sha256": "6aa429a419bd3108df73add45c847cabbcf6692880e768fde13cb325765f6e38"
+        "sha256": "867fc44d0c3c969306b1f76c60f05dd0b3c8a8091ad541471f11ee63c0c28ac5"
       },
       "builder": {
         "sku": "R1T",
@@ -6241,7 +6241,7 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "42c2fd201353a3928e54f8c2521cddbfee69f87af7516a049b5b0a7a574b5032",
+        "sha256": "17fb711577fcde1f0458819db011681a03d90b376687dad216ced90acdccc514",
         "requestSha256": "524ea2262c9b21e3f7ce2b12544857ebb57f2704cdf5df71e14d2f52e0b384a1"
       },
       "error": null,
@@ -6277,7 +6277,7 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "973b652b8fdd2e009b4193e6f4e20d54ac7f482317d130ff64a4624388ab371f",
+        "sha256": "eda66c5ede0b2ab6b9d5db08322efc3646a2bfaeb4d2eb3d3ec56b2efad32384",
         "requestSha256": "de210f5a484c9f6d234c28fc467bd32d4c7be84940c107b6336221ac02ba985d"
       },
       "error": null,
@@ -6304,7 +6304,7 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "a6129febd00cba424ac1c343822a9e4cd25c104747b9e81940868cd7901dccc5",
+        "sha256": "7724281e8d5ac331845150639b05f8b41dd0e60ffd36578fb01ef1a1479b7a38",
         "requestSha256": "247dd916d148d1efb5309d6d7b2358f1f25a6e3bc585d55e790ea35e7aec53ad"
       },
       "error": null,
@@ -6340,7 +6340,7 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "4a871cdd3e3bd2e1432b55e9f987c3d9ff516a2545e8bb184e1fc2663c02d5ed",
+        "sha256": "9751f84234781527677d697759f95292be47903013bd969510d23fd7f0f6e860",
         "requestSha256": "229f3569dbc222cce6d9dd04cc800ce4a1435e31698a7c8c7771921bfd8b6670"
       },
       "error": null,
@@ -6427,7 +6427,7 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "6dfc4421bda0e46c2c0085737febd96f428d36f32875f6e43af5527b6ac3364e",
+        "sha256": "a7a05855b3dc527847aa7ef14370dd6571c3d3eca42127cbc5332bfe48d68b54",
         "requestSha256": "855ee7d1a79a93490fc4cacaa6430f1bc1b02e8617b7c1bed6f973bcd45c6cc4"
       },
       "error": null,
@@ -6459,7 +6459,7 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "b06c36a94aaaeab2f080530b1065fc4bec7e5e05b06bcfa02cef167bf7f1bb79",
+        "sha256": "097720260eb0da7bd7ddc02dec9e472fcb7614fa7fb741ad6776f23aa912e858",
         "requestSha256": "a9ef14423d04c9c413e05ad6aea5fda38f9707729249309f993d0170fc7b7d6f"
       },
       "error": null,
@@ -6486,7 +6486,7 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "d4178481c0816df6d40afc9d7c9aece1603ab964e184d84663c15941715d662a",
+        "sha256": "164315d992d9cd18d2bdc99bf04a398f3fdbff055af4b3c820f9b7ac1dc3742c",
         "requestSha256": "45bfbdead88db66052f189f4791d6f5fc895ed45f07faef990cf4bdfabfd038f"
       },
       "error": null,
@@ -6518,7 +6518,7 @@
       "source": {
         "url": "https://rivian.com/configurations/api/v1/shop/search",
         "status": 200,
-        "sha256": "73dade606a8bdbd25fbf7e06d320508de33548cb63d9bc964c74d6aced0259c8",
+        "sha256": "7fd96c09278e41f075ee50e9b48ba782cc273d1375eff1080f15310c64367e7d",
         "requestSha256": "990493a28254e8f71f7bcf5576d0f44f0cab4b4af88353948d6dccd6887096ef"
       },
       "error": null,
