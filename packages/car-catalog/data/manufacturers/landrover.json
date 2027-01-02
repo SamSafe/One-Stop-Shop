@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
   "market": "CA",
-  "retrievedAt": "2026-10-26T07:49:30.950Z",
+  "retrievedAt": "2027-01-02T00:13:53.875Z",
   "normalizer": {
-    "url": "https://modules.jaguarlandrover.com/modules/config-ipr-frontend/2.60.0/assets/normalisationMiddleware.js",
+    "url": "https://modules.jaguarlandrover.com/modules/config-ipr-frontend/2.65.0/assets/featureLists.js",
     "status": 200,
-    "sha256": "861ad3af418f09ed2d0b5453f755504f0bb3388bea40c7b7f38509421c2caee0",
-    "capturedAt": "2026-10-26T06:30:30.836Z"
+    "sha256": "bed61d458463a70635f4a707cf0e319acecf991e0c89ebef327d3018ec4bbf30",
+    "capturedAt": "2027-01-02T00:12:59.039Z"
   },
   "lineup": {
     "url": "https://www.landrover.ca/en/build-your-own/index.html",
     "status": 200,
-    "sha256": "86e1a4425e80c4569b2257c02487f864eb2d312142bafd0db888fa8493361065",
-    "capturedAt": "2026-10-26T06:11:31.425Z"
+    "sha256": "68f876a924df5dd9e245948fa4b665f4c21224127dae2914012eede588763468",
+    "capturedAt": "2027-01-02T00:12:57.015Z"
   },
   "yearSource": {
     "url": "https://www.rangerover.com/en-ca/range-rover/index.html",
     "status": 200,
-    "sha256": "5d400894a87d4f3c7ef63ffb033a95dbdc39edb513716bac5c8af15e51567bc9",
-    "capturedAt": "2026-10-26T06:37:16.740Z"
+    "sha256": "3861aedbdaed16fb0be6d7dd5f993a8efe85e9e52ccab75fd18d697727f4423a",
+    "capturedAt": "2027-01-02T00:12:58.186Z"
   },
   "families": [
     {
       "family": "l663",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-110/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-sv-110/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "1924d8e7df2d8b9ba5e809dab7ccb6ab80232e985de1378e13f5772d82b03b52",
-        "capturedAt": "2026-10-26T06:22:19.537Z"
+        "sha256": "ea631745ebef8cb9aeb79d1641ae40e199e1bd069341cad0a5bd30cb83f8467a",
+        "capturedAt": "2027-01-02T00:13:01.142Z"
       },
       "productIds": [
         "A-SV1-P635-110",
@@ -50,10 +50,10 @@
     {
       "family": "l462",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l462_k27/4d5lq.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l462_k27/4d8gw.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "a61282ae7bafe319b5a0b17fcdd3c5959382ba6860720b94f7d33325079d5112",
-        "capturedAt": "2026-10-26T06:32:21.866Z"
+        "sha256": "7fddf42d348cff5441754a49744c3930a95ffe8b4bc90a389bab83a508c2fec1",
+        "capturedAt": "2027-01-02T00:13:18.513Z"
       },
       "productIds": ["A-P360-VD2", "A-P360-LE9"],
       "excluded": []
@@ -61,10 +61,10 @@
     {
       "family": "l550",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l550_k265/4d5lq.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l550_k265/4d8gw.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "3553fd78cde29e813a8465ce83177488cb86be9a1e2bed7f52e83885a56526d1",
-        "capturedAt": "2026-10-26T06:32:22.732Z"
+        "sha256": "6c3a641824ad59ec57e782ef1d1c68b0cb812e50853f1e39259e70e1d737b0ee",
+        "capturedAt": "2027-01-02T00:13:22.013Z"
       },
       "productIds": ["A-20P-249AAWD-VD2"],
       "excluded": []
@@ -72,10 +72,10 @@
     {
       "family": "l460",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "b1478ab3ee6cf6f5b6f9be1428df140eba5dbb2fb70f12f4fc2080f01dd482ca",
-        "capturedAt": "2026-10-26T06:32:23.203Z"
+        "sha256": "ef792deaaebfd1ecaf6cb88b1d8299ac883dbeca6f6c103e59665b4bae1a7365",
+        "capturedAt": "2027-01-02T00:13:25.216Z"
       },
       "productIds": [
         "A-SI6-400-SP2",
@@ -122,10 +122,10 @@
     {
       "family": "l461",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "7718744940d50cd34c6b8775fc13630cd6ee04d888ca2558edf0589151ee316f",
-        "capturedAt": "2026-10-26T06:32:23.594Z"
+        "sha256": "31e12dfc346b0670b3e8718e51f9c2a39cb71ac38a64301695906e7216ea834a",
+        "capturedAt": "2027-01-02T00:13:40.168Z"
       },
       "productIds": [
         "A-E460-VD2",
@@ -156,10 +156,10 @@
     {
       "family": "l560",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l560_k2675/4d5lr.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l560_k2675/4d8gx.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "a8b3865bc555bb94c240df72a18f9105321a4e6e1e3f1ac3ff1f4cc1e8960497",
-        "capturedAt": "2026-10-26T06:32:24.273Z"
+        "sha256": "bac2e782ae9393b0e2f0ae78f3456cbc3a4e0ccbe2afa506eabef65b4d870158",
+        "capturedAt": "2027-01-02T00:13:50.326Z"
       },
       "productIds": ["A-SA-400"],
       "excluded": ["A-LE5-250SI4", "A-LE5-340"]
@@ -167,10 +167,10 @@
     {
       "family": "l551",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l551_k2675/4d5nd.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l551_k2675/4d8ij.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "55883defdad614072d0c6e59796dd87c0a322fc41f9ea747d83735b99c40c8f0",
-        "capturedAt": "2026-10-26T06:32:24.313Z"
+        "sha256": "0526588e0b1ada45a14a44333e0a9a682632c2f6bb049c2bc9342c78a7fbea0d",
+        "capturedAt": "2027-01-02T00:13:53.133Z"
       },
       "productIds": ["N-LE5-P249-A-AWD"],
       "excluded": ["N-AB-P249-A-AWD", "N-S-P249-A-AWD"]
@@ -190,10 +190,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-p635-110_a-sv-110_a-sv1_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-p635-110_a-sv-110_a-sv1_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "2ec2434d7db5cc20a2debf2d495af00c069f02eff65d2d5ab067fa272828f101",
-        "capturedAt": "2026-10-26T07:49:27.514Z"
+        "sha256": "4d78bc5529470030abbe7cafae9846b1579227d0535cb6d3f48a730259c5256d",
+        "capturedAt": "2027-01-02T00:13:01.955Z"
       }
     },
     {
@@ -209,10 +209,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-p635-110_a-sv-110_a-sv3_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-p635-110_a-sv-110_a-sv3_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "6acddd1cfed5475dd014754fb34c5e5708ba3badd1ed19d27a7c136b64c219a6",
-        "capturedAt": "2026-10-26T07:49:27.557Z"
+        "sha256": "a8a49889f49731b5e195d3fa5a768bea5d61574835a67255322ffb400ce9e2ee",
+        "capturedAt": "2027-01-02T00:13:02.724Z"
       }
     },
     {
@@ -228,10 +228,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-90_a-l663-s_a-p300-i6_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-90_a-l663-s_a-p300-i6_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "acefc0137a0c6519107d91a567ee69a97002f70c618fc085a5db84c2630bc904",
-        "capturedAt": "2026-10-26T07:49:27.742Z"
+        "sha256": "a5d8caf76f234f5153392951306e46910d747f3e4e363bcb62a711043f98a7be",
+        "capturedAt": "2027-01-02T00:13:04.976Z"
       }
     },
     {
@@ -247,10 +247,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-90_a-p400_a-xdyn-se_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-90_a-p400_a-xdyn-se_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "6b5574bb3d31a72b88bd35450ac0b8d0d0106e82eb749dd7c8a3cd2a67a821f3",
-        "capturedAt": "2026-10-26T07:49:28.104Z"
+        "sha256": "d0f0af1cde1344b974cb8e2d84b2dcde130c671f46262617e2eb6651f6602d45",
+        "capturedAt": "2027-01-02T00:13:05.787Z"
       }
     },
     {
@@ -266,10 +266,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-90_a-p400_a-xs_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-90_a-p400_a-xs_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "db62d29f4aabd7a9e5eb688e0d983deeb391651f1ee6edca45790132a885bb33",
-        "capturedAt": "2026-10-26T07:49:28.150Z"
+        "sha256": "196d3add5deebcd06aeab2c14b4dfd118fcca1c48f0ab3fef5880421b6ea35c0",
+        "capturedAt": "2027-01-02T00:13:06.579Z"
       }
     },
     {
@@ -285,10 +285,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-110_a-l663-s_a-p300-i6-110_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-110_a-l663-s_a-p300-i6-110_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "00035eba42414158c28559de5b4c072b13b8e5b7ca210bb6c88de752ba16a035",
-        "capturedAt": "2026-10-26T07:49:28.195Z"
+        "sha256": "895bf5845682232906c3e0049b80956382b1b418fee30024eb4420002ce99f82",
+        "capturedAt": "2027-01-02T00:13:08.849Z"
       }
     },
     {
@@ -304,10 +304,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-110_a-p400-110_a-xdyn-se_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-110_a-p400-110_a-xdyn-se_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "359e81b008846e11b82c852c259537adf799762723be3994acd68bfd39768be4",
-        "capturedAt": "2026-10-26T07:49:27.670Z"
+        "sha256": "1466a1b0351f26b0f10bdfa73cb54eee1fa450aa64a2b423337cad4ba4548b99",
+        "capturedAt": "2027-01-02T00:13:09.624Z"
       }
     },
     {
@@ -323,10 +323,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-110_a-p400-110_a-x_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-110_a-p400-110_a-x_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "e89fd764b2cc88b861829f49a7f4e9142bd6f1c15e34fefd635df7d8a11b941e",
-        "capturedAt": "2026-10-26T07:49:27.713Z"
+        "sha256": "4e3486b4816115830238a1904ba80a4d5a220555fd0d78b9d43e14fd7280b814",
+        "capturedAt": "2027-01-02T00:13:10.393Z"
       }
     },
     {
@@ -342,10 +342,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-110_a-p400-110_a-xs_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-110_a-p400-110_a-xs_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "2738e8e49f0763fe304171b4405910de213cd7834dbafe43bc9acb1c517a74fe",
-        "capturedAt": "2026-10-26T07:49:27.755Z"
+        "sha256": "cd1ecb93bf94c7b26d443b9fd156f6866da73b0159347378c9ce5866ed44df07",
+        "capturedAt": "2027-01-02T00:13:11.146Z"
       }
     },
     {
@@ -361,10 +361,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-110_a-le17_a-p400-110_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-110_a-le17_a-p400-110_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "ca3335aaaa5eaade5683ce958a460833a63bcef656632b5e329a101b7d74668f",
-        "capturedAt": "2026-10-26T07:49:26.998Z"
+        "sha256": "18918d37ccd6b3bf1d67f23512fdc99a0eab87871f4f69f689343650d1132114",
+        "capturedAt": "2027-01-02T00:13:11.917Z"
       }
     },
     {
@@ -380,10 +380,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-110_a-le20_a-p400-110_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-110_a-le20_a-p400-110_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "8a0b14a4382372094f80f65a95f1b5247e9c1d4dfc4a32aa02d11aee039bb750",
-        "capturedAt": "2026-10-26T07:49:27.038Z"
+        "sha256": "1fc0fef49bfae078a2b2d29ee1b59e77d5b8db36fa1e4e2a7cf6c89ae5046d9e",
+        "capturedAt": "2027-01-02T00:13:12.672Z"
       }
     },
     {
@@ -399,10 +399,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-130_a-l663-s_a-p300-130_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-130_a-l663-s_a-p300-130_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "5a7d7dd815aa941084bbe64a68f203f4e86a0d842ee43b77020de02bb05a3409",
-        "capturedAt": "2026-10-26T07:49:27.147Z"
+        "sha256": "be8ac24c34303246a6b6e8065005535dcf233fb61bdbd063c1260efe8ffec770",
+        "capturedAt": "2027-01-02T00:13:15.027Z"
       }
     },
     {
@@ -418,10 +418,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-130_a-p400-130_a-xdyn-se_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-130_a-p400-130_a-xdyn-se_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "d22779d70b3109a876fdddd8a5115e768c3418c9f4e03ed60ebaa7d591328731",
-        "capturedAt": "2026-10-26T07:49:27.191Z"
+        "sha256": "3e3b4d85b1e6b6549adcfc492aa2975cdf01410657d46356c5270bea754d042a",
+        "capturedAt": "2027-01-02T00:13:15.787Z"
       }
     },
     {
@@ -437,10 +437,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d5qi/a-130_a-p400-130_a-xs_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l663_k27/4d8lx/a-130_a-p400-130_a-xs_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "46bd6c76342e4caa3febab3768db7446edaf2d38b96cb73da3a0f9798138e331",
-        "capturedAt": "2026-10-26T07:49:27.237Z"
+        "sha256": "db53ed6bfad15fc96681e969a6d50aaf7c8dbc6ef6269c42d57fd3fccfee82ff",
+        "capturedAt": "2027-01-02T00:13:16.551Z"
       }
     },
     {
@@ -456,10 +456,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l462_k27/4d5lq/a-p360_a-std-wb_a-vdyn_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l462_k27/4d8gw/a-p360_a-std-wb_a-vdyn_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "35849f1635ea76f1ddbe049981493944db9368fc09a55f8692c679f9d4a9deda",
-        "capturedAt": "2026-10-26T07:49:27.508Z"
+        "sha256": "f60570fdd5b49142ab12c6b2b1f9ad49143721326d12e1a44701e1106de31ea5",
+        "capturedAt": "2027-01-02T00:13:19.273Z"
       }
     },
     {
@@ -475,10 +475,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l462_k27/4d5lq/a-le9_a-p360_a-std-wb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l462_k27/4d8gw/a-le9_a-p360_a-std-wb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "3301d720f9be439a339ba4bb69b2b717bca8a12aff0ba921cb106c53328a9e18",
-        "capturedAt": "2026-10-26T07:49:27.734Z"
+        "sha256": "563fae39a78f1e1d8fe282d7ec7f82783465f8e000155375110cb2b5b5b516b8",
+        "capturedAt": "2027-01-02T00:13:20.221Z"
       }
     },
     {
@@ -494,10 +494,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l550_k265/4d5lq/a-p249_a-rdyn-se_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l550_k265/4d8gw/a-p249_a-rdyn-se_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "71839cc2ffa9b01c94e21d9c96fb382461324b1db74f309cefa29dc7fa16b2f9",
-        "capturedAt": "2026-10-26T07:49:27.774Z"
+        "sha256": "f6846501429bd4aa2d08db18bdc763581ed3b02b4e45b4ad3d5bfd5ca07990c5",
+        "capturedAt": "2027-01-02T00:13:22.761Z"
       }
     },
     {
@@ -506,17 +506,17 @@
       "body": "Standard Wheelbase",
       "model": "Range Rover SE",
       "engine": "3.0L 6-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 136400,
       "fuel": "Hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-si6-400_a-std-se_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-si6-400_a-std-se_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "02bfac41850bf3ea9f78ccd49ae80bf79f221b9534d060be3ab66eaa8f1b9af6",
-        "capturedAt": "2026-10-26T07:49:27.828Z"
+        "sha256": "3ae8316e0b3828ce83c7fa643c348cde99f9e7daae56fafb4f18c9f66217fa68",
+        "capturedAt": "2027-01-02T00:13:25.983Z"
       }
     },
     {
@@ -525,17 +525,17 @@
       "body": "Standard Wheelbase",
       "model": "Range Rover SE",
       "engine": "3.0L 6-Cylinder Gas Plug-In Hybrid",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 159600,
       "fuel": "Plug-in hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-si6-550_a-std-se_a-swb_h/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-si6-550_a-std-se_a-swb_h/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "70d34062a4f15f3d48882358f44b84e1eb612bba5abce23187cbe98c640f18f2",
-        "capturedAt": "2026-10-26T07:49:27.870Z"
+        "sha256": "da929bbc53abe1103a05670c2a9f59ff4eed8882245075676201bd87c4191b48",
+        "capturedAt": "2027-01-02T00:13:26.738Z"
       }
     },
     {
@@ -544,17 +544,17 @@
       "body": "Standard Wheelbase",
       "model": "Range Rover SE",
       "engine": "4.4L 8-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 158500,
       "fuel": "Gasoline / hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-std-se_a-swb_a-v8-530_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-std-se_a-swb_a-v8-530_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "47092b13ae2d793de53ff946d926eea22619f6bf441202f05fdcaf9720a9d285",
-        "capturedAt": "2026-10-26T07:49:27.914Z"
+        "sha256": "11eaee3ea33f98727f4380f9d588cd03dda18b1ef4ed496ac712f7abb482feba",
+        "capturedAt": "2027-01-02T00:13:27.507Z"
       }
     },
     {
@@ -563,17 +563,17 @@
       "body": "Standard Wheelbase",
       "model": "Range Rover Autobiography",
       "engine": "4.4L 8-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 198900,
       "fuel": "Gasoline / hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-ab_a-swb_a-v8-530_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-ab_a-swb_a-v8-530_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "af07a086345e8c13cd3ac9ae159920b485663a1303cb8b0f422505f90ce856b8",
-        "capturedAt": "2026-10-26T07:49:28.002Z"
+        "sha256": "07de9c4181eed0bebfe8704a627daf78ddbb3befdf1645d1ba37c2ac4dcc9ab1",
+        "capturedAt": "2027-01-02T00:13:28.268Z"
       }
     },
     {
@@ -582,17 +582,17 @@
       "body": "Standard Wheelbase",
       "model": "Range Rover SV",
       "engine": "4.4L 8-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 247600,
       "fuel": "Gasoline / hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-sv_a-swb_a-v8-615_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-sv_a-swb_a-v8-615_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "210a34f0f0f851bab9bbb8104cc20df54f79e8e484f90acb7e5950944cb86f0c",
-        "capturedAt": "2026-10-26T07:49:28.045Z"
+        "sha256": "8d26f5750c6d8c9fba055bd9d2364a52b8eedec4cceaa7f00b7b0373260228e5",
+        "capturedAt": "2027-01-02T00:13:29.024Z"
       }
     },
     {
@@ -601,17 +601,17 @@
       "body": "Standard Wheelbase",
       "model": "Range Rover SV Black",
       "engine": "4.4L 8-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 267300,
       "fuel": "Gasoline / hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-svb_a-swb_a-v8-615_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-svb_a-swb_a-v8-615_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "793d07f2255aae96806c7ded69838656aec382f8bb6f65ceaa2f8b8270eb8e1c",
-        "capturedAt": "2026-10-26T07:49:28.101Z"
+        "sha256": "47ccabc9416037763fd8683714044563edc87eb84c0ebb86e8d5ec375493dca0",
+        "capturedAt": "2027-01-02T00:13:29.808Z"
       }
     },
     {
@@ -620,17 +620,17 @@
       "body": "Standard Wheelbase",
       "model": "Range Rover Autobiography",
       "engine": "EV550 118.5 kWh Electric",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 200800,
       "fuel": "Electric",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-ab_a-ev-550_a-swb_e/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-ab_a-ev-550_a-swb_e/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "d0f80098c85fe33d46c387873273c1e22be1a96ee714c5e4c3289389288f52ba",
-        "capturedAt": "2026-10-26T07:49:28.143Z"
+        "sha256": "a5d122bbba20ec45da2a638303477e83eebbcec096608dbece149ac032f1055c",
+        "capturedAt": "2027-01-02T00:13:30.577Z"
       }
     },
     {
@@ -639,17 +639,17 @@
       "body": "Long Wheelbase",
       "model": "Range Rover Autobiography",
       "engine": "4.4L 8-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 202200,
       "fuel": "Gasoline / hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-ab_a-lwb_a-v8-530_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-ab_a-lwb_a-v8-530_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "21271ea9402ea8f27a0319ea59847019d709f87749f34a87d29131b68be29285",
-        "capturedAt": "2026-10-26T07:49:28.582Z"
+        "sha256": "1b3ce346b0a7f96c623d6e3e540f81e9dfa644677af0bede0cdacedb9c26e4b4",
+        "capturedAt": "2027-01-02T00:13:32.832Z"
       }
     },
     {
@@ -658,17 +658,17 @@
       "body": "Long Wheelbase",
       "model": "Range Rover SV",
       "engine": "4.4L 8-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 278800,
       "fuel": "Gasoline / hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-lwb_a-sv_a-v8-615_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-lwb_a-sv_a-v8-615_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "3efc40081595688c97ef67fd08005c7068572027ff3331b4f2c8b6a2799ecf19",
-        "capturedAt": "2026-10-26T07:49:28.630Z"
+        "sha256": "8ff5ab3a36b2eedbd47f7a5715d820c38ab33e59a9a05487a3b82c7d1d998de7",
+        "capturedAt": "2027-01-02T00:13:33.658Z"
       }
     },
     {
@@ -677,17 +677,17 @@
       "body": "Long Wheelbase",
       "model": "Range Rover SV Black",
       "engine": "4.4L 8-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 294100,
       "fuel": "Gasoline / hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-lwb_a-svb_a-v8-615_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-lwb_a-svb_a-v8-615_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "7d58532b7d9a9b9a3edac54ea73ab6cc0d291a307b1d923f3d5923f39528925d",
-        "capturedAt": "2026-10-26T07:49:28.674Z"
+        "sha256": "8805b6f467843c603cb2982d3aff6b28026605b9ecd0864c1041ba32e3000619",
+        "capturedAt": "2027-01-02T00:13:34.697Z"
       }
     },
     {
@@ -696,17 +696,17 @@
       "body": "Long Wheelbase Seven Seats",
       "model": "Range Rover SE",
       "engine": "3.0L 6-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 140100,
       "fuel": "Hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-lwb-7_a-si6-400_a-std-se_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-lwb-7_a-si6-400_a-std-se_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "dbc08457448428f372b78d0a9fceb6cb5926f87bedee03eeb91a0892315ccc03",
-        "capturedAt": "2026-10-26T07:49:28.761Z"
+        "sha256": "52a894f5e935031de3d1b407ffbf3534065b86b365d73905fe10c7e9629564ae",
+        "capturedAt": "2027-01-02T00:13:36.295Z"
       }
     },
     {
@@ -715,17 +715,17 @@
       "body": "Long Wheelbase Seven Seats",
       "model": "Range Rover SE",
       "engine": "4.4L 8-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 165500,
       "fuel": "Gasoline / hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-lwb-7_a-std-se_a-v8-530_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-lwb-7_a-std-se_a-v8-530_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "975a9673f14286a8c417adbf0994e9800ce92f168f0e3216ff52d5c2d1bd1b71",
-        "capturedAt": "2026-10-26T07:49:28.805Z"
+        "sha256": "e8a397f0dff51947fe1706415d9257deab50320847104d3445702346a51872c3",
+        "capturedAt": "2027-01-02T00:13:37.070Z"
       }
     },
     {
@@ -734,17 +734,17 @@
       "body": "Long Wheelbase Seven Seats",
       "model": "Range Rover Autobiography",
       "engine": "4.4L 8-Cylinder",
-      "year": 2027,
-      "yearBasis": "canadian-overview-title",
+      "year": null,
+      "yearBasis": "unverified",
       "price": 202500,
       "fuel": "Gasoline / hybrid",
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d5np/a-ab_a-lwb-7_a-v8-530_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l460_k27/4d8iz/a-ab_a-lwb-7_a-v8-530_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "e6b1632558e70cf46fcff7c8955b987c5c825f020d502a916fcd5a36289fae0c",
-        "capturedAt": "2026-10-26T07:49:28.855Z"
+        "sha256": "aaa45ca4160b8603dbb12f6fc3781330d5e5d8893455dd1e708a4f0b3f7df0ae",
+        "capturedAt": "2027-01-02T00:13:37.839Z"
       }
     },
     {
@@ -752,7 +752,7 @@
       "id": "A-E460-VD2",
       "body": "RANGE ROVER SPORT",
       "model": "Range Rover Sport Dynamic SE",
-      "engine": "P460e Gas Plug-in Hybrid",
+      "engine": "P460e Plug-in Electric Hybrid",
       "year": null,
       "yearBasis": "unverified",
       "price": 123230,
@@ -760,10 +760,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3/a-dyn-se_a-e460_a-swb_h/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic/a-dyn-se_a-e460_a-swb_h/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "fa6dc5fc3bd2e520dbc2fefb1692a8aff25934a08b192edb2e1a7f1fb69d3178",
-        "capturedAt": "2026-10-26T07:49:28.904Z"
+        "sha256": "af58f54245fc4c0a5ffbbefa4505573ddba66dfc9ec188cca7c3912ef28d443e",
+        "capturedAt": "2027-01-02T00:13:40.953Z"
       }
     },
     {
@@ -771,7 +771,7 @@
       "id": "A-E550-LE5",
       "body": "RANGE ROVER SPORT",
       "model": "Range Rover Sport Battersea Edition",
-      "engine": "P550e Gas Plug-in Hybrid",
+      "engine": "P550e Plug-in Electric Hybrid",
       "year": null,
       "yearBasis": "unverified",
       "price": 137570,
@@ -779,10 +779,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3/a-e550_a-le-5_a-swb_h/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic/a-e550_a-le-5_a-swb_h/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "1bf2d7ce97a346dac19de6286f3f9c19d1719ca3ee6bd420d99ec05ad45eec3a",
-        "capturedAt": "2026-10-26T07:49:29.200Z"
+        "sha256": "1964fce19a9457ad51ec88a7f2fb239541c1ff3fb17265870dee2d28ff8935cf",
+        "capturedAt": "2027-01-02T00:13:41.711Z"
       }
     },
     {
@@ -798,10 +798,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3/a-p360_a-std-s_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic/a-p360_a-std-s_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "15041cc0f427ccf778201c88919c5fb3442baead808a2ee154a59c4f28af2a4b",
-        "capturedAt": "2026-10-26T07:49:29.260Z"
+        "sha256": "24b76a8e8e7175fa82e26b0788621399dc9f5ab8e3b73a0b12c9c588ba247e29",
+        "capturedAt": "2027-01-02T00:13:42.476Z"
       }
     },
     {
@@ -817,10 +817,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3/a-dyn-se_a-p400_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic/a-dyn-se_a-p400_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "51d1de5f17c4f8ad061732a61f8d284a69f6f04447e29dd06dbc400aea892534",
-        "capturedAt": "2026-10-26T07:49:29.321Z"
+        "sha256": "2972d0bf08cc7532421ee5acb37120ee1ebd8907755ce2120ed62efc0a5fd15f",
+        "capturedAt": "2027-01-02T00:13:43.251Z"
       }
     },
     {
@@ -836,10 +836,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3/a-dyn-se_a-p530_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic/a-dyn-se_a-p530_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "20c4cc37f226e34e63ba5d0775c7d11b7b1768988ee84551dd28608b51654103",
-        "capturedAt": "2026-10-26T07:49:29.578Z"
+        "sha256": "8a81869670110060a9bab59cd2ebe40d608bd64a5610daf5280a0f2f29c5954e",
+        "capturedAt": "2027-01-02T00:13:44.254Z"
       }
     },
     {
@@ -855,10 +855,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3/a-le-6_a-p530_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic/a-le-6_a-p530_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "982097e719521f4872f4e96a068a592bb76196298cce67938b564da0265a4531",
-        "capturedAt": "2026-10-26T07:49:30.471Z"
+        "sha256": "d72499949c59ff6a2b414c48f050b0fc75a56102af96810c19ac6ad4364193ae",
+        "capturedAt": "2027-01-02T00:13:45.024Z"
       }
     },
     {
@@ -874,10 +874,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3/a-ab_a-p530_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic/a-ab_a-p530_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "958cd106f85df0ba9a22eb1b50c392a88c6b6224c55e1e919a4c486ac3bb9697",
-        "capturedAt": "2026-10-26T07:49:30.513Z"
+        "sha256": "b34f412a3002582dd03b0d9c42be4ce0309e080d1871bb8045d457e9d8fddd2f",
+        "capturedAt": "2027-01-02T00:13:45.800Z"
       }
     },
     {
@@ -893,10 +893,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3/a-p635_a-sv-0_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic/a-p635_a-sv-0_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "6db30c264a2cce921dda769a81f4779293af45cb2c1073c43df8d08ea71bbcda",
-        "capturedAt": "2026-10-26T07:49:30.565Z"
+        "sha256": "512e88c3f1409656e8b071a6d303ba29146421d8095a1b7f82f1d2e380821ede",
+        "capturedAt": "2027-01-02T00:13:46.784Z"
       }
     },
     {
@@ -912,10 +912,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3/a-p635_a-sv-2_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic/a-p635_a-sv-2_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "53706340532872047ec53de58c1504a49befb1faae6fe615995326cb17ab60f7",
-        "capturedAt": "2026-10-26T07:49:30.820Z"
+        "sha256": "7aacf31b5321df87c10a25373b00dc0972b4501fbf8c4d075a4b711868d193d0",
+        "capturedAt": "2027-01-02T00:13:47.535Z"
       }
     },
     {
@@ -931,10 +931,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d5n3/a-p635_a-sv-3_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l461_k27/4d8ic/a-p635_a-sv-3_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "0329473505d83e45bd958fe90fbc1ebd06278a128283c6fd6d59f985da183118",
-        "capturedAt": "2026-10-26T07:49:30.862Z"
+        "sha256": "9d17d94459d0686440b90ef0ca57ad41e5874af717ef4b57f4b164ccfd6727a0",
+        "capturedAt": "2027-01-02T00:13:48.286Z"
       }
     },
     {
@@ -950,10 +950,10 @@
       "drivetrain": "AWD",
       "transmission": "Automatic",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l560_k2675/4d5lr/a-p400_a-sa_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l560_k2675/4d8gx/a-p400_a-sa_a-swb_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "d31434df72aa807891de9e3b4721b83c8c96b16900e4c96624c2e24101492894",
-        "capturedAt": "2026-10-26T07:49:30.906Z"
+        "sha256": "b25ca5a3bd7d344590ef30480feeafd2a9437ae6b5ac64fc333f98af4caab118",
+        "capturedAt": "2027-01-02T00:13:51.091Z"
       }
     },
     {
@@ -969,10 +969,10 @@
       "drivetrain": "AWD",
       "transmission": "Not verified",
       "source": {
-        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l551_k2675/4d5nd/a-p249-a-awd_a-swb_le5_p/.jsonp?view=personalise&callback=config_rcjson",
+        "url": "https://rules.config.landrover.com/rc/lr/en_ca/l551_k2675/4d8ij/a-p249-a-awd_a-swb_le5_p/.jsonp?view=personalise&callback=config_rcjson",
         "status": 200,
-        "sha256": "b4f0f376ad7454e1827f5d89e2e2d93a9e4985f70bd138a3e50a71d3cb9f5e84",
-        "capturedAt": "2026-10-26T07:49:30.950Z"
+        "sha256": "b443d58accc915830945486289d09d17a145fe98f326cace87c6a138cdc466ee",
+        "capturedAt": "2027-01-02T00:13:53.875Z"
       }
     }
   ]

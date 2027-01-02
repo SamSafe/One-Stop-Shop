@@ -10,7 +10,7 @@ test('Land Rover shows visible Canadian derivatives while keeping unknown model 
     .getByLabel('Availability evidence', { exact: true })
     .selectOption('manufacturer-listed');
   await page.getByLabel('Model year', { exact: true }).selectOption('2027');
-  await expect(page.getByRole('article')).toHaveCount(27);
+  await expect(page.getByRole('article')).toHaveCount(14);
   const octa = page.locator(
     'article[aria-labelledby="title-land-rover-ca-l663-a-sv1-p635-110-2027"]',
   );
@@ -25,6 +25,6 @@ test('Land Rover shows visible Canadian derivatives while keeping unknown model 
   await page.getByLabel('Model year', { exact: true }).selectOption('2026');
   await expect(page.getByRole('article')).toHaveCount(2);
   await page.getByLabel('Model year', { exact: true }).selectOption('unverified');
-  await expect(page.getByRole('article')).toHaveCount(13);
+  await expect(page.getByRole('article')).toHaveCount(26);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
