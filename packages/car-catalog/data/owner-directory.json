@@ -16105,7 +16105,7 @@
         {
           "label": "230i xDrive Coupe",
           "engine": "230i xDrive Coupe",
-          "catalogId": "bmw-ca-2026-2620-33cm-s02te"
+          "catalogId": "bmw-ca-2026-2620-33cm-base"
         },
         {
           "label": "M240i xDrive Coupe",
@@ -16366,17 +16366,17 @@
         {
           "label": "i4 eDrive40 Gran Coupe",
           "engine": "i4 eDrive40 Gran Coupe",
-          "catalogId": "bmw-ca-2026-2645-63hd-automatic"
+          "catalogId": "bmw-ca-2026-2645-63hd-base"
         },
         {
           "label": "i4 xDrive40 Gran Coupe",
           "engine": "i4 xDrive40 Gran Coupe",
-          "catalogId": "bmw-ca-2026-2646-43hd-automatic"
+          "catalogId": "bmw-ca-2026-2646-43hd-base"
         },
         {
           "label": "i4 M60 xDrive Gran Coupe",
           "engine": "i4 M60 xDrive Gran Coupe",
-          "catalogId": "bmw-ca-2026-2647-73hd-automatic"
+          "catalogId": "bmw-ca-2026-2647-73hd-base"
         }
       ],
       "sourceIds": []
@@ -17005,7 +17005,7 @@
         {
           "label": "X3 30 xDrive",
           "engine": "X3 30 xDrive",
-          "catalogId": "bmw-ca-2026-26c4-57gp-s02te"
+          "catalogId": "bmw-ca-2026-26c4-57gp-base"
         },
         {
           "label": "X3 30 xDrive",
@@ -17015,7 +17015,7 @@
         {
           "label": "X3 30 xDrive M Sport Edition",
           "engine": "X3 30 xDrive M Sport Edition",
-          "catalogId": "bmw-ca-2026-26cd-57gp-s02te"
+          "catalogId": "bmw-ca-2026-26cd-57gp-base"
         },
         {
           "label": "X3 M50 xDrive",

@@ -119,3 +119,19 @@ and the running app use the normalized snapshot with no manufacturer requests.
 Stock fuel code `X` is classified as plug-in hybrid: every model with that code
 that is still in the configurator carries BMW's own PHEV code. This resolved the
 2026 X5 xDrive50e that had stopped the refresh.
+
+## January 2, 2027 refresh
+
+The stock feed reported 7,634 rows over 160 pages (7,358 distinct vehicles) and
+the same 98 model/year/AG groups as December 30. No base price changed.
+
+BMW's rule solver now answers "Invalid timeslice: Model … not available" for six
+2026 models that are still in new stock: 230i xDrive Coupe, X3 30 xDrive, X3 30
+xDrive M Sport Edition, i4 eDrive40, i4 xDrive40 and i4 M60. They keep their
+published bare-model price, but their power, seats, dimensions, drivetrain and
+transmission return to unknown, and their record IDs now end in `-base`. That
+leaves 42 profiles with configured technical joins, down from 48.
+
+The 2027 230i xDrive Coupe (code 2720) left the vehicle tree. Six tree codes still
+have no stock year: 330 xDrive Sedan, M350 xDrive Sedan, i3 50 xDrive, XM Label,
+iX4 50 xDrive and X5 40 xDrive.

@@ -66,14 +66,14 @@ describe('Canadian BMW stock and factory import', () => {
   it('retains all observed exact year/code groups while keeping inventory completeness unproven', () => {
     expect(validateBmwSnapshot(data).records).toHaveLength(98);
     expect(snapshot.inventory.modelReferences).toHaveLength(98);
-    expect(snapshot.inventory.sources).toHaveLength(163);
-    expect(snapshot.inventory.total).toBe(7777);
-    expect(snapshot.inventory.distinctStockRecords).toBe(7535);
+    expect(snapshot.inventory.sources).toHaveLength(160);
+    expect(snapshot.inventory.total).toBe(7634);
+    expect(snapshot.inventory.distinctStockRecords).toBe(7358);
     expect(new Set(snapshot.inventory.modelReferences.map((reference) => reference.year))).toEqual(
       new Set([2025, 2026, 2027]),
     );
     expect(snapshot.overview).toHaveLength(54);
-    expect(snapshot.matrixModels).toHaveLength(40);
+    expect(snapshot.matrixModels).toHaveLength(39);
     expect(
       snapshot.matrixModels.filter(
         (model) =>
@@ -81,7 +81,7 @@ describe('Canadian BMW stock and factory import', () => {
             (reference) => reference.code === model.code && reference.agCode === model.agCode,
           ),
       ),
-    ).toHaveLength(7);
+    ).toHaveLength(6);
     expect(
       catalog.cars.filter((car) => car.make === 'BMW' && car.recordKind === 'retail-trim'),
     ).toHaveLength(98);
