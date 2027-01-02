@@ -101,3 +101,7 @@ The showroom now publishes `nameplates`. Three build keys differ from the namepl
 Two Lincolns marked future-only, the 2027 Corsair Hybrid and 2027 Nautilus, are
 imported because their own pages offer Build & Price. Commercial, discontinued and
 other future-only entries keep a recorded exclusion reason.
+
+## January 2, 2027 refresh
+
+The same 24 model years and 239 configurations, with no price or feature change.

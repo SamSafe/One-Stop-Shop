@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-30T16:14:05.143Z",
+  "retrievedAt": "2027-01-02T09:23:20.896Z",
   "brands": [
     {
       "brand": "Ford",
       "source": {
         "url": "https://shop.ford.ca/showroom/",
-        "sha256": "7b7daa50df8440fc7ed2a395b56c087ba596aabeae8f99e13ea6345f45bc9406"
+        "sha256": "7a25f020881e806b96f32663db74277ed55d5220a70c8bedba93e8681b3b5cd4"
       },
       "expectedModelKeys": [
         "f150/2027",
@@ -139,7 +139,7 @@
       "brand": "Lincoln",
       "source": {
         "url": "https://shop.lincolncanada.com/showroom/",
-        "sha256": "b7071fec5739ced95b7780b95d5535c8b6ee2a8bc047873208af4bac277e6056"
+        "sha256": "5fbbe11362f9a8264c675cf586278eca76414e4a8f35c413c03fd3b744f0d75c"
       },
       "expectedModelKeys": [
         "corsair/2027",
@@ -164,7 +164,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/bronco/2026/choose-model",
-        "sha256": "99d1efd46c7e933c9baadd32ffce21b901ed43d139d5806172c5702e4348f967"
+        "sha256": "e327a9a0a1ee970e05f4e747542ceea11b814aeef2387c99562fbed70b029108"
       },
       "variants": [
         {
@@ -296,7 +296,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/broncosport/2026/choose-model",
-        "sha256": "74be607e5ac38c05c1e6b4ca7522bf257a5915eebb722f5f4b5bba3f7500405a"
+        "sha256": "a71b001f236455b717a1fdee37b342f15b0798c5f1b118e7c6fd9ff09ecabea9"
       },
       "variants": [
         {
@@ -363,7 +363,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/broncosport/2027/choose-model",
-        "sha256": "ee76ecd4fd239b35020d93997764d2040b0f5f64fc7415445936ac904f1b1203"
+        "sha256": "d898672473e2223dd6c0fb4d06680e046c1a9e3c55a1f9bd213e5c63207f0a4a"
       },
       "variants": [
         {
@@ -430,7 +430,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/expedition/2027/choose-model",
-        "sha256": "8d02ef4ba6e1e9c7985b7c2725c978da943fa7c76124f0ff5dd36c9d53cf2cbe"
+        "sha256": "2bd4643e523349e51cdca5c83587ed99b439fe52e7f640092b322430da5acb75"
       },
       "variants": [
         {
@@ -536,7 +536,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/explorer/2026/choose-model",
-        "sha256": "a64a7afabe6357a1ee69493411ac4bfabc25e22acb852bfbfab29b0dc4127eb0"
+        "sha256": "f57cc8ef89f5b066a477edc56fa052b518be367ee82389878233e4b9c7d1443a"
       },
       "variants": [
         {
@@ -616,7 +616,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/explorer/2027/choose-model",
-        "sha256": "9e5c7385becda82023d80b335b09f7427755d01b3982c490f0630c3bc5f07bb6"
+        "sha256": "4e3af455c78804a8d13ddda103a13eed2a74f29941591adfc8f750f076e77517"
       },
       "variants": [
         {
@@ -696,7 +696,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model",
-        "sha256": "b730479aff876d05cdea1bed36af05f7f2a1040faeaa545ee173bd19d3f6833e"
+        "sha256": "4471299586e4f2d244e805cb81c9cb789fc36603b7d1e30ed05a2202e05b29ef"
       },
       "variants": [
         {
@@ -999,7 +999,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model",
-        "sha256": "34d76a0c4045871cc5701ca0592d9ecd8ad46475471831446b7e2b588677bf76"
+        "sha256": "300669203988c52413ce82f0aa97fc198c9d4ac51985736e29a96b93098be294"
       },
       "variants": [
         {
@@ -1302,7 +1302,7 @@
       "electric": true,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/mach-e/2026/choose-model",
-        "sha256": "cee214af948b163dd8604d9a1ee8aea06979f1a659f74bb70f465e16d1a4bdd2"
+        "sha256": "90da8cbeb6262de50eed6015483140a8f5674db525ec164a255a337640094f74"
       },
       "variants": [
         {
@@ -1369,7 +1369,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/maverick/2026/choose-model",
-        "sha256": "654f050b28a00090e68f5af1e4b013549ba270d41e16d537fd90ca7ce38d6f33"
+        "sha256": "468d74b8373a4978438a21be373f96f2767fa23a053a9d7a513a67c9183ce3a2"
       },
       "variants": [
         {
@@ -1488,7 +1488,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/maverick/2027/choose-model",
-        "sha256": "9fc212d2ee8ef6d0d3abb4ce627be9fd8a13a56d7f3c55fceb4de3eb06c8ffc3"
+        "sha256": "14eaf7214a5599c1507ed5cb1ee154d84720dca9c5bca7a3f1e5fcd9cfc5058b"
       },
       "variants": [
         {
@@ -1607,7 +1607,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model",
-        "sha256": "7f879793242861617a75a7b49446eaa4d7712460eecb7793ad4fa77a9ffbae94"
+        "sha256": "c41f7b448ffc221d3e78f81428868a147d1c6b8563c7d3165552310f9cb7b7ee"
       },
       "variants": [
         {
@@ -1752,7 +1752,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/ranger/2026/choose-model",
-        "sha256": "e2ec5e098d8e64a224f07ce1c5782e10608cb16ef3fc6450e20a4355587516df"
+        "sha256": "3858ed1a9ed59a3a2a8b93ceb25e06f0d918fb6dd86f0c75c29f99b4439b9ff2"
       },
       "variants": [
         {
@@ -1819,7 +1819,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model",
-        "sha256": "6361362078b8fe7a4211de5a3926d69958a7236859cb3baccc2b19f9614453b6"
+        "sha256": "b3a7856f3288d6bf1f3fa27a2788d6cadaf880ad4093f28bb643e594f3bbb08c"
       },
       "variants": [
         {
@@ -2662,7 +2662,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model",
-        "sha256": "ee404ddab345c0b729e31bff574c36ffd66807d8c7e19d0693d2a96a57a8b92f"
+        "sha256": "7f94c36b1c8e4de61853e0d4db9ed3f64a0232f4937be6faec0240d59fe5dde5"
       },
       "variants": [
         {
@@ -3505,7 +3505,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2026/choose-model",
-        "sha256": "b4356ea7e35494a3cccdfd32dfa867deccaf44914d2a4a5a0d5eb406629ea159"
+        "sha256": "8a61d0d50ccfa36c3fa39a70fc4d852822875818db9c657a470e44eb7fde432f"
       },
       "variants": [
         {
@@ -3979,7 +3979,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2027/choose-model",
-        "sha256": "4f53f13081edd36390ba6262ceb8706035dcbe514689ea934cc7816b48e765dc"
+        "sha256": "8818628f0fc713fa98a6f7a1c7fcc15055384751602e13c572258cb3045139ca"
       },
       "variants": [
         {
@@ -4521,7 +4521,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.lincolncanada.com/build-price/aviator/2026/choose-model",
-        "sha256": "246dea86a6ce1b65aa1a85cb16bac6f9cb5e86a6cfe2d73e1aa5c15927408493"
+        "sha256": "4748b81f1325e41a99aa664fd0050db357f13cd630dd74e491fa4f59a1b56ff4"
       },
       "variants": [
         {
@@ -4562,7 +4562,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.lincolncanada.com/build-price/aviator/2027/choose-model",
-        "sha256": "9def906ae47c58a3606fa29f9296cfc4c7cc42cbab04bdebf022322d3701ad98"
+        "sha256": "d73bbc83ba3c507347149110a7e97af98e74d1c8e3f7a9a95032e1db19380c1d"
       },
       "variants": [
         {
@@ -4616,7 +4616,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.lincolncanada.com/build-price/corsair/2027/choose-model",
-        "sha256": "579f5426a3c3cb5d1a0d0fc96a41a7ecffb92f0d5bf4ea5200a6aeb2ba95b6de"
+        "sha256": "c6d45bdf18f6bd896c867e706223808d977bc24d672a22007223998429b2693c"
       },
       "variants": [
         {
@@ -4657,7 +4657,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.lincolncanada.com/build-price/nautilus/2026/choose-model",
-        "sha256": "77b8f640c9f7d182fc2e7e43284e4accbb0525cbda7ea7a15c0cebc0d046db5c"
+        "sha256": "440157d831fb90d7f964ddfa0fab0265aadd291293fc2117be554021393ad11a"
       },
       "variants": [
         {
@@ -4724,7 +4724,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.lincolncanada.com/build-price/nautilus/2027/choose-model",
-        "sha256": "3869923ca3834d355910712c7e8df692d4f3cfd2bedd70df2978450fc52fe30d"
+        "sha256": "b2da1e7b99d2ffdf35ae036ea43146ce515dc3096ef99f8c3f4fb28856e17354"
       },
       "variants": [
         {
@@ -4791,7 +4791,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2026/choose-model",
-        "sha256": "ea797486766d68651fa9a7cf1d6daddde587b586dc2af1a66a53a8372deb08ee"
+        "sha256": "2a3820fa087d4bc3b0ec3ecdfcde1d69a825e49ab92ee1989eea8f4b25fc6be1"
       },
       "variants": [
         {
@@ -4884,7 +4884,7 @@
       "electric": false,
       "selectionSource": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2027/choose-model",
-        "sha256": "7b27f0a5476cd79210391adccda612e4ce72046cf16eb8b8d9d114583a336eab"
+        "sha256": "694a7d6acfa6e759a6ff773ac72bd027292dd9b5bc1a373e610ce3e01da8d211"
       },
       "variants": [
         {
@@ -4976,7 +4976,7 @@
       "variantKey": "CANBronco2026/badlands/-390096063886922654",
       "source": {
         "url": "https://www.ford.ca/build-price/bronco/2026/choose-model/build?configId=CANBronco2026&config=-390096063886922654&trimConfig=-390096063886922654&complex=true&vehicleTrim=badlands",
-        "sha256": "29788cbca344b3317c2fdf8ad7ef2b8c84dab7b8ab15884bae967616d9a4b486"
+        "sha256": "b95f4888081ce2ed175b4aabd94883917a0c134fdc4c4500c22d6700afc879bd"
       },
       "build": {
         "configId": "CANBronco2026",
@@ -5141,7 +5141,7 @@
       "variantKey": "CANBronco2026/badlands/-8873393068813819150",
       "source": {
         "url": "https://www.ford.ca/build-price/bronco/2026/choose-model/build?configId=CANBronco2026&config=-8873393068813819150&trimConfig=-8873393068813819150&complex=true&vehicleTrim=badlands",
-        "sha256": "0731432f7cb6442e2a69e0d2d79612f47d8ca0d198e40e3c82cbdda9085ef7bb"
+        "sha256": "3bef25b9226cf54073089a0a703dd303b994ba312a51571ebb3f08f9f184907a"
       },
       "build": {
         "configId": "CANBronco2026",
@@ -5306,7 +5306,7 @@
       "variantKey": "CANBronco2026/base/3279430926502878820",
       "source": {
         "url": "https://www.ford.ca/build-price/bronco/2026/choose-model/build?configId=CANBronco2026&config=3279430926502878820&trimConfig=3279430926502878820&complex=true&vehicleTrim=base",
-        "sha256": "2f361ae8ba3c5fa2918f1767bbdfef055cce650d32a71af2515f398d772434cc"
+        "sha256": "d5517ba539feac75b589d98dd53afeceb09ff8b3e095857fdc59c736d08ddea8"
       },
       "build": {
         "configId": "CANBronco2026",
@@ -5485,7 +5485,7 @@
       "variantKey": "CANBronco2026/base/6569669644885981748",
       "source": {
         "url": "https://www.ford.ca/build-price/bronco/2026/choose-model/build?configId=CANBronco2026&config=6569669644885981748&trimConfig=6569669644885981748&complex=true&vehicleTrim=base",
-        "sha256": "03b0bf491f0235911d5a8ed50d12794a0a569410aaf8116b27f66c37caac20f3"
+        "sha256": "aec2811c654ecedbb7b33787c9947065ad15a3f53104f9bf09ff285033636bc9"
       },
       "build": {
         "configId": "CANBronco2026",
@@ -5664,7 +5664,7 @@
       "variantKey": "CANBronco2026/bigbend/-6073698749953948115",
       "source": {
         "url": "https://www.ford.ca/build-price/bronco/2026/choose-model/build?configId=CANBronco2026&config=-6073698749953948115&trimConfig=-6073698749953948115&complex=true&vehicleTrim=bigbend",
-        "sha256": "ffd2ac6e2bbbaa133690c74bb1f6b7de06a0d1f702d61c888e5b69776978ca9e"
+        "sha256": "134931c5b719fa2001a6d778c6088c10acea403a354f06be27a0cfa38df05030"
       },
       "build": {
         "configId": "CANBronco2026",
@@ -5843,7 +5843,7 @@
       "variantKey": "CANBronco2026/heritageedition/1430884107715640804",
       "source": {
         "url": "https://www.ford.ca/build-price/bronco/2026/choose-model/build?configId=CANBronco2026&config=1430884107715640804&trimConfig=1430884107715640804&complex=true&vehicleTrim=heritageedition",
-        "sha256": "8aa2171a2c8d62a3861e5d877808a92046529cf994ca5d2d2fdb8781ba54354e"
+        "sha256": "95aa1863e0d821633997177188401eea84b44e61b2ad0c93992be9a9efb11f21"
       },
       "build": {
         "configId": "CANBronco2026",
@@ -6001,7 +6001,7 @@
       "variantKey": "CANBronco2026/outerbanks/8757697853214917914",
       "source": {
         "url": "https://www.ford.ca/build-price/bronco/2026/choose-model/build?configId=CANBronco2026&config=8757697853214917914&trimConfig=8757697853214917914&complex=true&vehicleTrim=outerbanks",
-        "sha256": "e4b71e3160a06e058e820dbf9af39085f293f7157e13237d16f5211ca4f1984e"
+        "sha256": "ad38c9c0eaa61bd389b518a4c629bda8ce08b49cc7e919df8d96282d48d7ea71"
       },
       "build": {
         "configId": "CANBronco2026",
@@ -6173,7 +6173,7 @@
       "variantKey": "CANBronco2026/raptor/-5670752115599624765",
       "source": {
         "url": "https://www.ford.ca/build-price/bronco/2026/choose-model/build?configId=CANBronco2026&config=-5670752115599624765&trimConfig=-5670752115599624765&complex=true&vehicleTrim=raptor",
-        "sha256": "dab307a181e58497c23a3c374e0236ed712f304561a620211239a812ae0924ce"
+        "sha256": "4fff4792c11a6ffc49f962d54b8fdaf046260b37f011467c3ad7f8584e64d62e"
       },
       "build": {
         "configId": "CANBronco2026",
@@ -6317,7 +6317,7 @@
       "variantKey": "CANBronco2026/stroppeedition/-6692458528575830576",
       "source": {
         "url": "https://www.ford.ca/build-price/bronco/2026/choose-model/build?configId=CANBronco2026&config=-6692458528575830576&trimConfig=-6692458528575830576&complex=true&vehicleTrim=stroppeedition",
-        "sha256": "0f06637b43dc1dd3d5da486011aa7efbf1c73d0dbd9a22129160c2ae40558a03"
+        "sha256": "db36ccc26ce03a1d5ae4e9700697b280cc8e00f7521ff0794e135418db4d8645"
       },
       "build": {
         "configId": "CANBronco2026",
@@ -6461,7 +6461,7 @@
       "variantKey": "CANBroncoSport2026/badlands/-8419119966390525958",
       "source": {
         "url": "https://www.ford.ca/build-price/broncosport/2026/choose-model/build?configId=CANBroncoSport2026&config=-8419119966390525958&trimConfig=-8419119966390525958&complex=true&vehicleTrim=badlands",
-        "sha256": "afcea7d76aa22632dee5b692d3203af433dcafbee1afa0697de368e03071bcd3"
+        "sha256": "10b42017ea93cc7936f128c2c11996a8d187da6d9b43fd0e1699db401fa6850c"
       },
       "build": {
         "configId": "CANBroncoSport2026",
@@ -6582,7 +6582,7 @@
       "variantKey": "CANBroncoSport2026/bigbend/-8955349097158450921",
       "source": {
         "url": "https://www.ford.ca/build-price/broncosport/2026/choose-model/build?configId=CANBroncoSport2026&config=-8955349097158450921&trimConfig=-8955349097158450921&complex=true&vehicleTrim=bigbend",
-        "sha256": "f75436c99baf0372ffec2efd912a100952f01b545dd2f04e2abd53241212ac7e"
+        "sha256": "9993a836f53bbfa927c33d9b0262f5185b32b95194be0e737cd17e5e24d163c1"
       },
       "build": {
         "configId": "CANBroncoSport2026",
@@ -6696,7 +6696,7 @@
       "variantKey": "CANBroncoSport2026/heritage/-606369481030066753",
       "source": {
         "url": "https://www.ford.ca/build-price/broncosport/2026/choose-model/build?configId=CANBroncoSport2026&config=-606369481030066753&trimConfig=-606369481030066753&complex=true&vehicleTrim=heritage",
-        "sha256": "5d5f1bd40dcd45d35ebc60c54ab73cba08e8abda16c175ae473bbf149e167956"
+        "sha256": "1fef50fc0ba05fc6c016d3207ee4d17093a53b0fa7428e5d9a78c70140fe844f"
       },
       "build": {
         "configId": "CANBroncoSport2026",
@@ -6810,7 +6810,7 @@
       "variantKey": "CANBroncoSport2026/outerbanks/-6682397226561923498",
       "source": {
         "url": "https://www.ford.ca/build-price/broncosport/2026/choose-model/build?configId=CANBroncoSport2026&config=-6682397226561923498&trimConfig=-6682397226561923498&complex=true&vehicleTrim=outerbanks",
-        "sha256": "f1fb8322dbe8de10c49bca73ebc3512441e8c57587ee16117dcc02511c26a106"
+        "sha256": "09b47bf8954f261979e14f05c54572d0579f4a1794d8b9bb7b23e4db4f1772d0"
       },
       "build": {
         "configId": "CANBroncoSport2026",
@@ -6931,7 +6931,7 @@
       "variantKey": "CANBroncoSport2027/badlands/-8935601971836164573",
       "source": {
         "url": "https://www.ford.ca/build-price/broncosport/2027/choose-model/build?configId=CANBroncoSport2027&config=-8935601971836164573&trimConfig=-8935601971836164573&complex=true&vehicleTrim=badlands",
-        "sha256": "4a4b427df8037fcc035befbbb68b9db18a284cf9620b0c68ecc43ed0852d843d"
+        "sha256": "dda47eee40eb165827c6b94268d7bf441133c42833b14e70d79058ae30143542"
       },
       "build": {
         "configId": "CANBroncoSport2027",
@@ -7050,7 +7050,7 @@
       "variantKey": "CANBroncoSport2027/bigbend/-4720231735896662270",
       "source": {
         "url": "https://www.ford.ca/build-price/broncosport/2027/choose-model/build?configId=CANBroncoSport2027&config=-4720231735896662270&trimConfig=-4720231735896662270&complex=true&vehicleTrim=bigbend",
-        "sha256": "a0fa940760cae04fd5730381bca52041deea45423b1958152465ab2e628fa881"
+        "sha256": "e0ac66df896d7c35c4f4a3615d254ec2a970947b287e25c2ce79c16b1a19d4d1"
       },
       "build": {
         "configId": "CANBroncoSport2027",
@@ -7163,7 +7163,7 @@
       "variantKey": "CANBroncoSport2027/heritage/4499876313602260611",
       "source": {
         "url": "https://www.ford.ca/build-price/broncosport/2027/choose-model/build?configId=CANBroncoSport2027&config=4499876313602260611&trimConfig=4499876313602260611&complex=true&vehicleTrim=heritage",
-        "sha256": "6552f1e39855ad6cb01848b374a14675bb7ff7971a695ccf6c7819e902439879"
+        "sha256": "a3956637b830179ea777506122146edce44c655710cf989a74c97fa97736ebd8"
       },
       "build": {
         "configId": "CANBroncoSport2027",
@@ -7276,7 +7276,7 @@
       "variantKey": "CANBroncoSport2027/outerbanks/5822942232615524617",
       "source": {
         "url": "https://www.ford.ca/build-price/broncosport/2027/choose-model/build?configId=CANBroncoSport2027&config=5822942232615524617&trimConfig=5822942232615524617&complex=true&vehicleTrim=outerbanks",
-        "sha256": "f55440a916ac93ec56207091809a1b0572bcf15f304f99a1f883def14741db19"
+        "sha256": "3b3717f589b1bbbcb660f2af58aa008c873f19a4f274c2125b25b3f357b26590"
       },
       "build": {
         "configId": "CANBroncoSport2027",
@@ -7396,7 +7396,7 @@
       "variantKey": "CANExpedition2027/active/4933517436185928558",
       "source": {
         "url": "https://www.ford.ca/build-price/expedition/2027/choose-model/build?configId=CANExpedition2027&config=4933517436185928558&trimConfig=4933517436185928558&complex=true&vehicleTrim=active",
-        "sha256": "6de1061c9e734a507efdd01bd39ad79819d33b1f933228617ed54e63454aecce"
+        "sha256": "33aa9c7ec961af874e220803d4d6faec7c5fe41a17d8875b6bf2d777bf1e2bbb"
       },
       "build": {
         "configId": "CANExpedition2027",
@@ -7532,7 +7532,7 @@
       "variantKey": "CANExpedition2027/activemax/1613544458465803782",
       "source": {
         "url": "https://www.ford.ca/build-price/expedition/2027/choose-model/build?configId=CANExpedition2027&config=1613544458465803782&trimConfig=1613544458465803782&complex=true&vehicleTrim=activemax",
-        "sha256": "1f851ae1ee001a45c22efeb0d623e35a841e59ea403d949b458740230d924d17"
+        "sha256": "b1500ecf6d97f1568b6cdac43d126594477e7f30b82e72cfec2c0a56f2f1e734"
       },
       "build": {
         "configId": "CANExpedition2027",
@@ -7664,7 +7664,7 @@
       "variantKey": "CANExpedition2027/kingranch/-1305512270165571760",
       "source": {
         "url": "https://www.ford.ca/build-price/expedition/2027/choose-model/build?configId=CANExpedition2027&config=-1305512270165571760&trimConfig=-1305512270165571760&complex=true&vehicleTrim=kingranch",
-        "sha256": "fd1d0c62d8d8d86239643f896da01d76d787c396d49a620deed419982966f7a4"
+        "sha256": "0be3ae021f5294a2cd75bd82322f2060b2b1d622d8c5f72e23606d6c0eac8a6f"
       },
       "build": {
         "configId": "CANExpedition2027",
@@ -7800,7 +7800,7 @@
       "variantKey": "CANExpedition2027/kingranchmax/126278207416108711",
       "source": {
         "url": "https://www.ford.ca/build-price/expedition/2027/choose-model/build?configId=CANExpedition2027&config=126278207416108711&trimConfig=126278207416108711&complex=true&vehicleTrim=kingranchmax",
-        "sha256": "043de14fc9afc744013b37927bd5f53fb8c1013418142eaac978fafcaa6b5ed3"
+        "sha256": "65a7df16aa64f67e6c324c2407e79e8300bffe1f8294f0e0ec37b460af8e0a4a"
       },
       "build": {
         "configId": "CANExpedition2027",
@@ -7932,7 +7932,7 @@
       "variantKey": "CANExpedition2027/platinum/-41076840646132632",
       "source": {
         "url": "https://www.ford.ca/build-price/expedition/2027/choose-model/build?configId=CANExpedition2027&config=-41076840646132632&trimConfig=-41076840646132632&complex=true&vehicleTrim=platinum",
-        "sha256": "d2d6b5fbd4607b06c0d28b6f752157fd8ecbcf8a1d416e0992a7d252e2fbe057"
+        "sha256": "5b9db626a73d4d67113838979eec4685df973b3959dff268ae197c1e91dbe840"
       },
       "build": {
         "configId": "CANExpedition2027",
@@ -8068,7 +8068,7 @@
       "variantKey": "CANExpedition2027/platinummax/-7859734448105958065",
       "source": {
         "url": "https://www.ford.ca/build-price/expedition/2027/choose-model/build?configId=CANExpedition2027&config=-7859734448105958065&trimConfig=-7859734448105958065&complex=true&vehicleTrim=platinummax",
-        "sha256": "5387c56e5e5630face52403a82c991af4f2c5d7f8f42e99c2e735d2b342fa33a"
+        "sha256": "eb545d30a1d782c4a86ded936f75794d138e6d04f5d78afcbe4dce440717e7fd"
       },
       "build": {
         "configId": "CANExpedition2027",
@@ -8200,7 +8200,7 @@
       "variantKey": "CANExpedition2027/tremor/-742710479155705788",
       "source": {
         "url": "https://www.ford.ca/build-price/expedition/2027/choose-model/build?configId=CANExpedition2027&config=-742710479155705788&trimConfig=-742710479155705788&complex=true&vehicleTrim=tremor",
-        "sha256": "1625dfa428e7109b9046ba9da6a01f6e4dc0e3eed7f30d9c11f70e0ef968a00f"
+        "sha256": "f3bcac1d13f59cb52dedcd2c3ca5e57cf684dfa8668887b2200ba794555b39ca"
       },
       "build": {
         "configId": "CANExpedition2027",
@@ -8336,7 +8336,7 @@
       "variantKey": "CANExplorer2026/active/1902510393126667006",
       "source": {
         "url": "https://www.ford.ca/build-price/explorer/2026/choose-model/build?configId=CANExplorer2026&config=1902510393126667006&trimConfig=1902510393126667006&complex=true&vehicleTrim=active",
-        "sha256": "eee4ee1b3f9ed78dd70e1944562232ab36a2f5671cb8caa063bb650b3d1e165b"
+        "sha256": "d1edb55cb8a4577eee03df5ba4936b89a72a6f9582c5eb3ae29e2cb473058c16"
       },
       "build": {
         "configId": "CANExplorer2026",
@@ -8462,7 +8462,7 @@
       "variantKey": "CANExplorer2026/platinum/3170747699329678606",
       "source": {
         "url": "https://www.ford.ca/build-price/explorer/2026/choose-model/build?configId=CANExplorer2026&config=3170747699329678606&trimConfig=3170747699329678606&complex=true&vehicleTrim=platinum",
-        "sha256": "1abaac4ad1406a84ee8952d94065e053b2128a0d6b492b2f32e9979240d37ce7"
+        "sha256": "bd4c7e169685cb9c037060e90d393320fab269cc8b22c90d2c92263318e63042"
       },
       "build": {
         "configId": "CANExplorer2026",
@@ -8588,7 +8588,7 @@
       "variantKey": "CANExplorer2026/st-line/-2619122592965986169",
       "source": {
         "url": "https://www.ford.ca/build-price/explorer/2026/choose-model/build?configId=CANExplorer2026&config=-2619122592965986169&trimConfig=-2619122592965986169&complex=true&vehicleTrim=st-line",
-        "sha256": "fe6823e71f7b7ebac33da2ac76060afcece7b0b228965a706c5ca3d55657cd73"
+        "sha256": "c2fb8b169818aa60ba980f03e84a42cbcf7df919f55058adf9514de0b5d6672a"
       },
       "build": {
         "configId": "CANExplorer2026",
@@ -8714,7 +8714,7 @@
       "variantKey": "CANExplorer2026/st/6395759862884000249",
       "source": {
         "url": "https://www.ford.ca/build-price/explorer/2026/choose-model/build?configId=CANExplorer2026&config=6395759862884000249&trimConfig=6395759862884000249&complex=true&vehicleTrim=st",
-        "sha256": "4cc0e99d81cd45fb7fb3636197f49276af77754dcf00946a06df0a95afa22358"
+        "sha256": "24f4097bb23eb1daa6259083bf2a998c44643daed9fd6adfbe95f7ece09102be"
       },
       "build": {
         "configId": "CANExplorer2026",
@@ -8840,7 +8840,7 @@
       "variantKey": "CANExplorer2026/tremor/-1952816793044840317",
       "source": {
         "url": "https://www.ford.ca/build-price/explorer/2026/choose-model/build?configId=CANExplorer2026&config=-1952816793044840317&trimConfig=-1952816793044840317&complex=true&vehicleTrim=tremor",
-        "sha256": "e10976c16c6a89976029b4975ad119d2cfc97d88a0d59577ebc4abd26ecacaa7"
+        "sha256": "947bf2dd7ab570fcd7c89ba74213ddb4c47c02103960f972a5e7502ce1bed93d"
       },
       "build": {
         "configId": "CANExplorer2026",
@@ -8980,7 +8980,7 @@
       "variantKey": "CANExplorer2027/active/462409339660348772",
       "source": {
         "url": "https://www.ford.ca/build-price/explorer/2027/choose-model/build?configId=CANExplorer2027&config=462409339660348772&trimConfig=462409339660348772&complex=true&vehicleTrim=active",
-        "sha256": "45d8e5179c674dbdc62b8a4e907c03cfa5308a3fca0ad4227cec70fc0242255f"
+        "sha256": "7d21d99d2d82e0e6a8e222a70adb23de05c85542661e0f53f45a5ec6419e6f13"
       },
       "build": {
         "configId": "CANExplorer2027",
@@ -9110,7 +9110,7 @@
       "variantKey": "CANExplorer2027/platinum/6105373270515845009",
       "source": {
         "url": "https://www.ford.ca/build-price/explorer/2027/choose-model/build?configId=CANExplorer2027&config=6105373270515845009&trimConfig=6105373270515845009&complex=true&vehicleTrim=platinum",
-        "sha256": "2eb15042d5d4d688b1ca2918caec24b8651fb62ccf96e2fccc290098aba4afed"
+        "sha256": "164485b78085a0f6db90a0a8408229630f1c80bef1cd67b8d116ac288f94d794"
       },
       "build": {
         "configId": "CANExplorer2027",
@@ -9254,7 +9254,7 @@
       "variantKey": "CANExplorer2027/st-line/7855237080358686765",
       "source": {
         "url": "https://www.ford.ca/build-price/explorer/2027/choose-model/build?configId=CANExplorer2027&config=7855237080358686765&trimConfig=7855237080358686765&complex=true&vehicleTrim=st-line",
-        "sha256": "4d4c2aaa9aee12133d23f94efda7051bbf1dddcf2e2b60b17e7c92a8f936f286"
+        "sha256": "e64e603d287552b751cc7fe58aa684b3d1cc5eed62f1d6fea4abb60463f58323"
       },
       "build": {
         "configId": "CANExplorer2027",
@@ -9384,7 +9384,7 @@
       "variantKey": "CANExplorer2027/st/7123022370787357183",
       "source": {
         "url": "https://www.ford.ca/build-price/explorer/2027/choose-model/build?configId=CANExplorer2027&config=7123022370787357183&trimConfig=7123022370787357183&complex=true&vehicleTrim=st",
-        "sha256": "7e8a6b9bf231f92dfa0f15bae23525aca6785f06ac65de773fa952d27d8fa232"
+        "sha256": "f223856b682aa6f7e2203136f9c6fd31fef70b9d1c7207712b22a93e59783214"
       },
       "build": {
         "configId": "CANExplorer2027",
@@ -9514,7 +9514,7 @@
       "variantKey": "CANExplorer2027/tremor/5453449174399323409",
       "source": {
         "url": "https://www.ford.ca/build-price/explorer/2027/choose-model/build?configId=CANExplorer2027&config=5453449174399323409&trimConfig=5453449174399323409&complex=true&vehicleTrim=tremor",
-        "sha256": "89d2ea2d86027e72597ed0936aa8a887166f63b5536446a393ffe7bbc92552c5"
+        "sha256": "87d7f0df04697ac8603ef38c9186ab252395b4f265c65235a62b6bbe58d37bb7"
       },
       "build": {
         "configId": "CANExplorer2027",
@@ -9658,7 +9658,7 @@
       "variantKey": "CANF-1502026/kingranch/-339596020601420217",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=-339596020601420217&trimConfig=-339596020601420217&complex=true&vehicleTrim=kingranch",
-        "sha256": "b07db4dda2f75e3f23f01d25cb980bc90075de72e47fa61050afcf0496943922"
+        "sha256": "c2c1f80ff189dd19c9f58e7ea303452435d6c1d8e2db93d38f37a12316d1a4db"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -9813,7 +9813,7 @@
       "variantKey": "CANF-1502026/kingranch/4708150106279094693",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=4708150106279094693&trimConfig=4708150106279094693&complex=true&vehicleTrim=kingranch",
-        "sha256": "317306459ac0f6887c22782228217d267e9be289a3f83d55e51f5abe5b81e871"
+        "sha256": "4555d0c646f39dba78b8ebb2314a7471366d649e8236f546b0e57606d09dae5e"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -9968,7 +9968,7 @@
       "variantKey": "CANF-1502026/lariat/1051562469074193141",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=1051562469074193141&trimConfig=1051562469074193141&complex=true&vehicleTrim=lariat",
-        "sha256": "8344c0b6c420b035d67a6548326f85beb733f131478ee8958a1d87ea14773475"
+        "sha256": "197502e1247058ceab04e53bff95972b3dc3a42c773148436b1b47c9d0e64247"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -10145,7 +10145,7 @@
       "variantKey": "CANF-1502026/lariat/6946363529070127868",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=6946363529070127868&trimConfig=6946363529070127868&complex=true&vehicleTrim=lariat",
-        "sha256": "f99481ae37a22a9774fe4b350b0cbf4319b9345afaa61205570382ad3088939b"
+        "sha256": "b6f2a28344d43beebeadebacacf078a50459098a6a9cd9f56c9a6d5c1a74ffd7"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -10322,7 +10322,7 @@
       "variantKey": "CANF-1502026/platinum/7978969540090646265",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=7978969540090646265&trimConfig=7978969540090646265&complex=true&vehicleTrim=platinum",
-        "sha256": "03831a43b3ff127826ab13006a2c207bd86042d0cfd071493f7e3dc757f9f117"
+        "sha256": "576bc262517f85fe203fb0461394d74930f7af5749e6b1b3a9088925be01a947"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -10477,7 +10477,7 @@
       "variantKey": "CANF-1502026/platinum/9109723389857930681",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=9109723389857930681&trimConfig=9109723389857930681&complex=true&vehicleTrim=platinum",
-        "sha256": "025e16120f77da3e9b1426635845f032f6cb55d2de700270fe63ccfee8b9330c"
+        "sha256": "c6fb0a9c565e2168ffd02d391bff7584134c7b4a210b0d411aa19f95ee705cbf"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -10632,7 +10632,7 @@
       "variantKey": "CANF-1502026/raptor/-6941972921760518805",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=-6941972921760518805&trimConfig=-6941972921760518805&complex=true&vehicleTrim=raptor",
-        "sha256": "3de5a6800089ac7e98765fbbcef96709fd23493d054300ddf1d424eb3d1b9f3f"
+        "sha256": "aad72580c3c3b4b33a5bf5d8f4b8537a9e667428541015a2b1ede419beeaad92"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -10759,7 +10759,7 @@
       "variantKey": "CANF-1502026/stx/-4841732209463297476",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=-4841732209463297476&trimConfig=-4841732209463297476&complex=true&vehicleTrim=stx",
-        "sha256": "458b3c7b9a19c883d4f06a75bf935deb5737a486220f4f9d37ceb4814cc4b532"
+        "sha256": "cd208a68ccba5758e36a38431683c57ec842ccce4b47b12d291875a08b1b493a"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -10943,7 +10943,7 @@
       "variantKey": "CANF-1502026/stx/8561075821388752840",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=8561075821388752840&trimConfig=8561075821388752840&complex=true&vehicleTrim=stx",
-        "sha256": "d0686dfe60a8aa5dcdf1a4cd88b39793ef27eebd7c4e31af2541894126f6fb5f"
+        "sha256": "ae984168cb9ae89ae6bc3cc64d52ff83bbbc9ed8eb0ff4ff9e208a6d80d6df8f"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -11127,7 +11127,7 @@
       "variantKey": "CANF-1502026/tremor/5094748129553916175",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=5094748129553916175&trimConfig=5094748129553916175&complex=true&vehicleTrim=tremor",
-        "sha256": "1b6f184f826053ca7225954eee6013eb604c71f7fea1060d323f07852e06e889"
+        "sha256": "03a76e9da71e6be29b51026df6dfe46da1bb3954fde62b5b5cb258af62c0f6c9"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -11254,7 +11254,7 @@
       "variantKey": "CANF-1502026/xl/-282416743477583007",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=-282416743477583007&trimConfig=-282416743477583007&complex=true&vehicleTrim=xl",
-        "sha256": "b12967ae94ea068af8532d2fd166f1fccd71fd57f46afa0945641ce1b32fe00a"
+        "sha256": "3f74b4ae1f0fa027968010b8263bcc5bf9b473a4dae8d79dd7d9ffcb0ee61a6c"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -11431,7 +11431,7 @@
       "variantKey": "CANF-1502026/xl/6554714305532220531",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=6554714305532220531&trimConfig=6554714305532220531&complex=true&vehicleTrim=xl",
-        "sha256": "f943015366032ac5470ec0575559fc0ae2c4925eb12fcea91132bbf5ed98d9f7"
+        "sha256": "b3f55e76bca64924b5ff631e808c655ca8bf1d5d8202db6916c3fa493de7e9a4"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -11608,7 +11608,7 @@
       "variantKey": "CANF-1502026/xl/7315483085936032445",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=7315483085936032445&trimConfig=7315483085936032445&complex=true&vehicleTrim=xl",
-        "sha256": "72fe70122b9f72bec9bd99743b00b832346732310bae7b7fd6b19863e6620841"
+        "sha256": "53ab30354a03bf79ae3c2284a6e4d6c1b31ac1f3dca83fd7f571c65391ed4df3"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -11779,7 +11779,7 @@
       "variantKey": "CANF-1502026/xl/7955409899680071396",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=7955409899680071396&trimConfig=7955409899680071396&complex=true&vehicleTrim=xl",
-        "sha256": "c5039a39e50a4d88256a7da37a51c46c239226a3b0e98fef40eb6f7732bd3f0f"
+        "sha256": "bf1955c3b7469698a36eb6522c1e76f3259666f7f8554e579eb5ec56374fbaac"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -11956,7 +11956,7 @@
       "variantKey": "CANF-1502026/xl/8965240618688780307",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=8965240618688780307&trimConfig=8965240618688780307&complex=true&vehicleTrim=xl",
-        "sha256": "5a9aa2acae0c7c2194df71b960c2294d13e559e7fa6e7e65f2faae3689532a9d"
+        "sha256": "c7899fd8dc33af10e48bef3dfe27243db8f7c18ca8903cce435f5e7b90b9b7f4"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -12133,7 +12133,7 @@
       "variantKey": "CANF-1502026/xlt/-8647485478431283039",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=-8647485478431283039&trimConfig=-8647485478431283039&complex=true&vehicleTrim=xlt",
-        "sha256": "3ada71b6a70bb11ae87329ef3c14a5e6a8c6670de459690e865b38e0e3bb3ed7"
+        "sha256": "48119b38ce11720cd788f56b9f29e059a4d363aba9a09da5e3bfabe92fdda4c5"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -12339,7 +12339,7 @@
       "variantKey": "CANF-1502026/xlt/4653686378007512978",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=4653686378007512978&trimConfig=4653686378007512978&complex=true&vehicleTrim=xlt",
-        "sha256": "99518faf297f9c9f5c2466f34d9895265a6ada45d5061a73223643fcf6a2f8d2"
+        "sha256": "24a3baad2ab290c40d2094c132d80aae4e87a248111a846478b677098d20f0ab"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -12545,7 +12545,7 @@
       "variantKey": "CANF-1502026/xlt/7826410514157046186",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2026/choose-model/build?configId=CANF-1502026&config=7826410514157046186&trimConfig=7826410514157046186&complex=true&vehicleTrim=xlt",
-        "sha256": "40b5cd5064c346d85f6f54f948dbdaca3a6b95c5033974f901750885df407d7f"
+        "sha256": "0e38cffdb4eb7c13e23435239b87cb6515f3b5ea3ba1d707a33ec17306d17802"
       },
       "build": {
         "configId": "CANF-1502026",
@@ -12744,7 +12744,7 @@
       "variantKey": "CANF1502027/kingranch/-8780209061513225036",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-8780209061513225036&trimConfig=-8780209061513225036&complex=true&vehicleTrim=kingranch",
-        "sha256": "f7f0de3d577e58dfbd9fe37251d30d5e386f59564c7edbd5087201c4d0a23701"
+        "sha256": "b46e0d341cd5e3c02f72113ae7bfbd0c9c0e53e1b9fd2b1374cb7ef9170d8be7"
       },
       "build": {
         "configId": "CANF1502027",
@@ -12917,7 +12917,7 @@
       "variantKey": "CANF1502027/kingranch/3376317299600383961",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=3376317299600383961&trimConfig=3376317299600383961&complex=true&vehicleTrim=kingranch",
-        "sha256": "103cadf7c76e4405729c976c8e337eb9ffca7d8f4a5641931129c4dc8fa12f9b"
+        "sha256": "f2f1a6e8b158d27d4640d8336506d59f5489f04a75ca1cc1ff95f6f0b2cc3d2c"
       },
       "build": {
         "configId": "CANF1502027",
@@ -13090,7 +13090,7 @@
       "variantKey": "CANF1502027/lariat/-2908226420612227756",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-2908226420612227756&trimConfig=-2908226420612227756&complex=true&vehicleTrim=lariat",
-        "sha256": "90e324127bf6c8bbcd379b8b35437103ba1a2bab589f73c30f1216cc36960cac"
+        "sha256": "b308d9e45e43d6eecfc6b8a5d81625f4966677ed30ca9d836c6ea8397a5f899a"
       },
       "build": {
         "configId": "CANF1502027",
@@ -13299,7 +13299,7 @@
       "variantKey": "CANF1502027/lariat/-6450539885716549060",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-6450539885716549060&trimConfig=-6450539885716549060&complex=true&vehicleTrim=lariat",
-        "sha256": "3d3ecffd3d2e6d9f2e3a28d43d5f89d61708bcaf692f9d07af876efc291784d3"
+        "sha256": "d2f7b9ed7d2e0f0b5d9844432647b9ef7fd8de078219e6e5a3e0d5328960c432"
       },
       "build": {
         "configId": "CANF1502027",
@@ -13508,7 +13508,7 @@
       "variantKey": "CANF1502027/platinum/-6027168701095890488",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-6027168701095890488&trimConfig=-6027168701095890488&complex=true&vehicleTrim=platinum",
-        "sha256": "beb3e12d75244e0c469d8c8e9561c92236b230d367f92ea4e1e92d1eab0517db"
+        "sha256": "3938038e284c1199a1ad8aeb608c7138decc1edc815333b744eeaf659eecfc1d"
       },
       "build": {
         "configId": "CANF1502027",
@@ -13681,7 +13681,7 @@
       "variantKey": "CANF1502027/platinum/-6534969836548453482",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-6534969836548453482&trimConfig=-6534969836548453482&complex=true&vehicleTrim=platinum",
-        "sha256": "986bd96cd574183914e305537a746b73bc6b3cb63b2dc865c4732421d9fafb19"
+        "sha256": "9b5d39587918164fa7e71dfd58fc74eb3605e98b0c587a11c536326ab0902b68"
       },
       "build": {
         "configId": "CANF1502027",
@@ -13854,7 +13854,7 @@
       "variantKey": "CANF1502027/raptor/-5107272862653131674",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-5107272862653131674&trimConfig=-5107272862653131674&complex=true&vehicleTrim=raptor",
-        "sha256": "2921343a59842049f018fd4340fa2cf45af6e7704458f5d48d7974b173ff8e5f"
+        "sha256": "d15bc7b300d3dcecbec2c5cb495b514a565529ec3331bc4a2cab6949fd3ffc01"
       },
       "build": {
         "configId": "CANF1502027",
@@ -13999,7 +13999,7 @@
       "variantKey": "CANF1502027/stx/-6171204511417804678",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-6171204511417804678&trimConfig=-6171204511417804678&complex=true&vehicleTrim=stx",
-        "sha256": "58034e88ab9d0ea53ed4ae64b6f15b3c3955de33da3cc11e1ccba41b1018bbee"
+        "sha256": "fbf881f1251815b4f6726f2ed563a9b4deedd7ff427d4972a1824bfc67bd1ecd"
       },
       "build": {
         "configId": "CANF1502027",
@@ -14187,7 +14187,7 @@
       "variantKey": "CANF1502027/stx/-7701606441595830115",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-7701606441595830115&trimConfig=-7701606441595830115&complex=true&vehicleTrim=stx",
-        "sha256": "25692a137a0e201c8ddca18fe7e799307eae125a0579e652f7c6c3ddfae2f66e"
+        "sha256": "c0094edac0ced4a7c9b0837e691c05b3d812f57bc2d8c9ce43571240e3de9170"
       },
       "build": {
         "configId": "CANF1502027",
@@ -14375,7 +14375,7 @@
       "variantKey": "CANF1502027/tremor/4600249884518692080",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=4600249884518692080&trimConfig=4600249884518692080&complex=true&vehicleTrim=tremor",
-        "sha256": "206a5c42497fac2742efb8ae3d1eec0e734175d2887a1da0905f36ffc373856e"
+        "sha256": "5fb9530b744a1c034ce1115946bf7222b6839fe87e439f3ac81e24a1f309689c"
       },
       "build": {
         "configId": "CANF1502027",
@@ -14520,7 +14520,7 @@
       "variantKey": "CANF1502027/xl/-2213218836857117003",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-2213218836857117003&trimConfig=-2213218836857117003&complex=true&vehicleTrim=xl",
-        "sha256": "6a603338c0b5a2caeacbc2f7bdf6d6ccb789ac72bd849c509d42fd433eb4e85d"
+        "sha256": "3b20dc7be682f3f9d54eca9ec35876de196f7549c8a48a9ff1e5b63d87cb99e8"
       },
       "build": {
         "configId": "CANF1502027",
@@ -14715,7 +14715,7 @@
       "variantKey": "CANF1502027/xl/-3206734145286848536",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-3206734145286848536&trimConfig=-3206734145286848536&complex=true&vehicleTrim=xl",
-        "sha256": "f011c600031ee04b0b9b529dc95300de2b72f30afe7abbc1bab6afc0ec0ccfed"
+        "sha256": "c5397d0115c9b5d0f75e3710c5c3679efe4e3dac8c70893af4443623f343a6f6"
       },
       "build": {
         "configId": "CANF1502027",
@@ -14910,7 +14910,7 @@
       "variantKey": "CANF1502027/xl/-702223173717640571",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-702223173717640571&trimConfig=-702223173717640571&complex=true&vehicleTrim=xl",
-        "sha256": "ec568cb3d12c3f52651f202fc7bbd34d5360148764d0cc9a996753eb7bfcc2db"
+        "sha256": "ccb8b3b1ce218f3963aeff3219a26dc8b7e44bfdda32d6d55327511a9d6486da"
       },
       "build": {
         "configId": "CANF1502027",
@@ -15105,7 +15105,7 @@
       "variantKey": "CANF1502027/xl/-834226285854765191",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-834226285854765191&trimConfig=-834226285854765191&complex=true&vehicleTrim=xl",
-        "sha256": "393041908fc221ac7703a59c172fe6afbd27a72df4d6cfdfe056afe207ccca4b"
+        "sha256": "c1553bae7b80b0541d1aaff187a296e1f18b26c8fdc9611c36b8a11f92a86e69"
       },
       "build": {
         "configId": "CANF1502027",
@@ -15294,7 +15294,7 @@
       "variantKey": "CANF1502027/xl/3371951761916090654",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=3371951761916090654&trimConfig=3371951761916090654&complex=true&vehicleTrim=xl",
-        "sha256": "0c14ba13b557f9f2586233cdc3104bcdb8f4d0e53f0040152d93aca4e76e535b"
+        "sha256": "782fc7eafdfb9cdafc3f4b96d44fe94d03d0686d55d27fe479007ab4bda7bfd5"
       },
       "build": {
         "configId": "CANF1502027",
@@ -15489,7 +15489,7 @@
       "variantKey": "CANF1502027/xlt/-2958401391907745873",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-2958401391907745873&trimConfig=-2958401391907745873&complex=true&vehicleTrim=xlt",
-        "sha256": "5e338dfa702d9ee16f260518259dd4902ab1990333a3ed9e0205ebbce3e9ce44"
+        "sha256": "a810b476217a504fea25c9a871e2762b4dab6a49a5576defa9302235116bae93"
       },
       "build": {
         "configId": "CANF1502027",
@@ -15706,7 +15706,7 @@
       "variantKey": "CANF1502027/xlt/-6764711509753076891",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=-6764711509753076891&trimConfig=-6764711509753076891&complex=true&vehicleTrim=xlt",
-        "sha256": "9c1c8fae49c9195c63bd21f741766a99a37b2a8255f20c89ba6526bd2d118288"
+        "sha256": "596969272ae7178a6a712f4ae4d7c6af748b0168d33874c3dd095b9bb04211a6"
       },
       "build": {
         "configId": "CANF1502027",
@@ -15929,7 +15929,7 @@
       "variantKey": "CANF1502027/xlt/8076332865508670556",
       "source": {
         "url": "https://www.ford.ca/build-price/f150/2027/choose-model/build?configId=CANF1502027&config=8076332865508670556&trimConfig=8076332865508670556&complex=true&vehicleTrim=xlt",
-        "sha256": "d59e7c09da024f4c9f069200e9e408d2672fa3cb81219af83b4b790a6bd81493"
+        "sha256": "55f1a6f849e512ad3387d3bb5000cab8cff7aa0bb856c50b98530f2453670c39"
       },
       "build": {
         "configId": "CANF1502027",
@@ -16152,7 +16152,7 @@
       "variantKey": "CANMache2026/gt/8809202913134937132",
       "source": {
         "url": "https://www.ford.ca/build-price/mach-e/2026/choose-model/build?configId=CANMache2026&config=8809202913134937132&trimConfig=8809202913134937132&complex=true&vehicleTrim=gt",
-        "sha256": "e032712a10e1fd7c36cfdebf2e1fd64a0b21bbaf3bf78234fd044bdf13da5dd4"
+        "sha256": "912fa720f3707eb991227207f116ab0db48616afcbeccc709e85359726922047"
       },
       "build": {
         "configId": "CANMache2026",
@@ -16294,7 +16294,7 @@
       "variantKey": "CANMache2026/premium/1544598856752533263",
       "source": {
         "url": "https://www.ford.ca/build-price/mach-e/2026/choose-model/build?configId=CANMache2026&config=1544598856752533263&trimConfig=1544598856752533263&complex=true&vehicleTrim=premium",
-        "sha256": "9bcf9ffdfc821adb066d12c5af3ce5bfdff4585c14ab8811717b8c6e809b9bba"
+        "sha256": "cbff025ca28b2edf5285dff26d0965d3b2d843c49f87f5c2d2fe84b2381e9da5"
       },
       "build": {
         "configId": "CANMache2026",
@@ -16443,7 +16443,7 @@
       "variantKey": "CANMache2026/rally/8140919693283509677",
       "source": {
         "url": "https://www.ford.ca/build-price/mach-e/2026/choose-model/build?configId=CANMache2026&config=8140919693283509677&trimConfig=8140919693283509677&complex=true&vehicleTrim=rally",
-        "sha256": "49f18182f866ce185063a8154f693b85bbfebd2f9c1bfb0b078635e8f3940616"
+        "sha256": "b0f8dfe0fc1880f42330b0e3ed974b1e2acc55706f9feac82074e47b85a44e00"
       },
       "build": {
         "configId": "CANMache2026",
@@ -16585,7 +16585,7 @@
       "variantKey": "CANMache2026/select/3735477795209883959",
       "source": {
         "url": "https://www.ford.ca/build-price/mach-e/2026/choose-model/build?configId=CANMache2026&config=3735477795209883959&trimConfig=3735477795209883959&complex=true&vehicleTrim=select",
-        "sha256": "dce867642f03f925e2a49dc8f73d2a3bc32e9b20676be8baed0dd96dda1ad01a"
+        "sha256": "01ca0284de2ccd788ececd980e71a426cf6bb79bf1bed3b88220b06c5fc9efb1"
       },
       "build": {
         "configId": "CANMache2026",
@@ -16734,7 +16734,7 @@
       "variantKey": "CANMaverick2026/lariat/-2277365681815236529",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2026/choose-model/build?configId=CANMaverick2026&config=-2277365681815236529&trimConfig=-2277365681815236529&complex=true&vehicleTrim=lariat",
-        "sha256": "6b8546405e94950326b27e9ed7e3aebf6ac6b222707c57ee5a12471e13d0cbc7"
+        "sha256": "536c59de23171c4f0c8123e9235531cb331a7e11a49259c16912c47cff6526b8"
       },
       "build": {
         "configId": "CANMaverick2026",
@@ -16877,7 +16877,7 @@
       "variantKey": "CANMaverick2026/lariat/-6781817976931520858",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2026/choose-model/build?configId=CANMaverick2026&config=-6781817976931520858&trimConfig=-6781817976931520858&complex=true&vehicleTrim=lariat",
-        "sha256": "6b077f7e48c14875d2745d7bc716bd582db4d5bd91d8ece577da0d1ec31ec214"
+        "sha256": "a62404ba740153d113a857f4c6603739a323183433d676bfa07071269292333f"
       },
       "build": {
         "configId": "CANMaverick2026",
@@ -17020,7 +17020,7 @@
       "variantKey": "CANMaverick2026/lobo/-9219771251209261788",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2026/choose-model/build?configId=CANMaverick2026&config=-9219771251209261788&trimConfig=-9219771251209261788&complex=true&vehicleTrim=lobo",
-        "sha256": "f20a198f259c7fb63391dfae6b405e22744c6e3cbfbd22cdbf8ac900f7de8060"
+        "sha256": "7f71d52eeee5907666dd116e17ad46b5eb09dc4e500a151c825635817181b610"
       },
       "build": {
         "configId": "CANMaverick2026",
@@ -17159,7 +17159,7 @@
       "variantKey": "CANMaverick2026/tremor/-6451016512029292766",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2026/choose-model/build?configId=CANMaverick2026&config=-6451016512029292766&trimConfig=-6451016512029292766&complex=true&vehicleTrim=tremor",
-        "sha256": "d4a49d960bdafe406fba02cc8d8e375e29d79b6cdeed4c06fcc78dbe075546b5"
+        "sha256": "7b16673d894b04d72d4b42835f62c729c19fc234c25f0c52bb343289f4723f4b"
       },
       "build": {
         "configId": "CANMaverick2026",
@@ -17298,7 +17298,7 @@
       "variantKey": "CANMaverick2026/xl/-6699908546880881706",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2026/choose-model/build?configId=CANMaverick2026&config=-6699908546880881706&trimConfig=-6699908546880881706&complex=true&vehicleTrim=xl",
-        "sha256": "99d512efcd28667b7a75a2aa8e47594cc48ce675cf25768df68c506b7bb0964b"
+        "sha256": "edb0197ec6458ab70a4f73d1822409884291e07d4c354bc8e96f9423bc5fd53c"
       },
       "build": {
         "configId": "CANMaverick2026",
@@ -17442,7 +17442,7 @@
       "variantKey": "CANMaverick2026/xl/-9011178608039928452",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2026/choose-model/build?configId=CANMaverick2026&config=-9011178608039928452&trimConfig=-9011178608039928452&complex=true&vehicleTrim=xl",
-        "sha256": "38fd7ccf7081e595b92aa7d3dc9688e805ef59c80fa56077c47f3c3566ca4650"
+        "sha256": "813775dc798268641a8421e0a7d1039272d21bc1d3f2dbd3fa97854ec7b8b48d"
       },
       "build": {
         "configId": "CANMaverick2026",
@@ -17586,7 +17586,7 @@
       "variantKey": "CANMaverick2026/xlt/-761498338626020670",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2026/choose-model/build?configId=CANMaverick2026&config=-761498338626020670&trimConfig=-761498338626020670&complex=true&vehicleTrim=xlt",
-        "sha256": "f8814b799623daf530a2783271b819533e357635ddff4316865b1d2ce697657e"
+        "sha256": "ff4ae2606211c9297a62d35747f124a1bfffa3cabc2c794922e33440f50a8dbf"
       },
       "build": {
         "configId": "CANMaverick2026",
@@ -17730,7 +17730,7 @@
       "variantKey": "CANMaverick2026/xlt/-849954612696583407",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2026/choose-model/build?configId=CANMaverick2026&config=-849954612696583407&trimConfig=-849954612696583407&complex=true&vehicleTrim=xlt",
-        "sha256": "b97d80427bbe6a3ec0d3740bf8467a81a6c3490943349f737b1977aeaef587be"
+        "sha256": "035aa70df5aa46bdf63f6ea3ed95522170f6d61c390f4819669975068c7b6a1c"
       },
       "build": {
         "configId": "CANMaverick2026",
@@ -17874,7 +17874,7 @@
       "variantKey": "CANMaverick2027/lariat/-4819698282221707752",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2027/choose-model/build?configId=CANMaverick2027&config=-4819698282221707752&trimConfig=-4819698282221707752&complex=true&vehicleTrim=lariat",
-        "sha256": "7a1d3866b5ac79a3d48d58ffdd9a71902739a362b76204a4277c15e3c97784bb"
+        "sha256": "8656dc552f70d6039001491b01a5a6a2b5975377bca90c8372722717109510e9"
       },
       "build": {
         "configId": "CANMaverick2027",
@@ -17989,7 +17989,7 @@
       "variantKey": "CANMaverick2027/lobo/-2372027584582091854",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2027/choose-model/build?configId=CANMaverick2027&config=-2372027584582091854&trimConfig=-2372027584582091854&complex=true&vehicleTrim=lobo",
-        "sha256": "5fd41db54a550aad21d5274350041189f0424e726916325765c4b52025aba7fe"
+        "sha256": "3a64072b46d7d2be934eb4431cf147ff0659f164fc7135650f87f88df0c3a6b8"
       },
       "build": {
         "configId": "CANMaverick2027",
@@ -18114,7 +18114,7 @@
       "variantKey": "CANMaverick2027/lobopremium/5773768129114895849",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2027/choose-model/build?configId=CANMaverick2027&config=5773768129114895849&trimConfig=5773768129114895849&complex=true&vehicleTrim=lobopremium",
-        "sha256": "52653f5e34f66386ba48d4f9259c8a427adf72db59a3ad8d699a0346fe6483bb"
+        "sha256": "bee135351b86100318bc4bf748c47dbef837819f3e0e8f4b7aa1dcb492755a59"
       },
       "build": {
         "configId": "CANMaverick2027",
@@ -18239,7 +18239,7 @@
       "variantKey": "CANMaverick2027/tremor/6192601758253373972",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2027/choose-model/build?configId=CANMaverick2027&config=6192601758253373972&trimConfig=6192601758253373972&complex=true&vehicleTrim=tremor",
-        "sha256": "8e1912f7fa37e83da54de598c32e9b7c2dfdd282e9e074890ac4f8a3b0654560"
+        "sha256": "a08c22159af580b3b49b143a4e81dcfa7e1739d5ae2fe07918a3c94d824fc598"
       },
       "build": {
         "configId": "CANMaverick2027",
@@ -18364,7 +18364,7 @@
       "variantKey": "CANMaverick2027/xl/-8753860875068770397",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2027/choose-model/build?configId=CANMaverick2027&config=-8753860875068770397&trimConfig=-8753860875068770397&complex=true&vehicleTrim=xl",
-        "sha256": "d27c90770b73a315596db894e235869a9221325d2163e6ab260be433ea68d4ac"
+        "sha256": "e449e6e01fa0c3fba445e83e56d23f8b7735c7f9e7441a528fd003c44c90287c"
       },
       "build": {
         "configId": "CANMaverick2027",
@@ -18486,7 +18486,7 @@
       "variantKey": "CANMaverick2027/xl/2910960779915702905",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2027/choose-model/build?configId=CANMaverick2027&config=2910960779915702905&trimConfig=2910960779915702905&complex=true&vehicleTrim=xl",
-        "sha256": "e9fd6da686a661d819bf7ffe8f2333b43a0a8d56b7eda221029faea88300c842"
+        "sha256": "5882b242303a28ff06ef6172e6df7859bfb75142dfad62f151cccdd3acf32bf3"
       },
       "build": {
         "configId": "CANMaverick2027",
@@ -18602,7 +18602,7 @@
       "variantKey": "CANMaverick2027/xlt/-51663559162844814",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2027/choose-model/build?configId=CANMaverick2027&config=-51663559162844814&trimConfig=-51663559162844814&complex=true&vehicleTrim=xlt",
-        "sha256": "4f4127ed7421cde660ae938eb6efc62b1402dbdf33a9c7771099c0c9fcb6f830"
+        "sha256": "c87f007b189ca79c24b7b89e061b11f51cdbd53ea51ed64ef7faf910e9478332"
       },
       "build": {
         "configId": "CANMaverick2027",
@@ -18738,7 +18738,7 @@
       "variantKey": "CANMaverick2027/xlt/-5958753384616298195",
       "source": {
         "url": "https://www.ford.ca/build-price/maverick/2027/choose-model/build?configId=CANMaverick2027&config=-5958753384616298195&trimConfig=-5958753384616298195&complex=true&vehicleTrim=xlt",
-        "sha256": "a6c7cf228843fc4bf7267d9735542f63a0de6bbaf955ebc2d0a2e6e8d6811ef0"
+        "sha256": "b799473db5785a02d2fefe04408b72a37cf059d83d24f61503bc85f181971156"
       },
       "build": {
         "configId": "CANMaverick2027",
@@ -18868,7 +18868,7 @@
       "variantKey": "CANMustang2026/darkhorse/5067705665467056813",
       "source": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model/build?configId=CANMustang2026&config=5067705665467056813&trimConfig=5067705665467056813&complex=true&vehicleTrim=darkhorse",
-        "sha256": "e8697faca6a35e7d7e5f68533b85975cb07b9ee8b14c638e8371872baa568715"
+        "sha256": "85ddd117b097a861efdba0221b04a92ce4eca8090e09d38f7357026fe3b05563"
       },
       "build": {
         "configId": "CANMustang2026",
@@ -19030,7 +19030,7 @@
       "variantKey": "CANMustang2026/darkhorsepremium/-6818111577140344909",
       "source": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model/build?configId=CANMustang2026&config=-6818111577140344909&trimConfig=-6818111577140344909&complex=true&vehicleTrim=darkhorsepremium",
-        "sha256": "e71112bad4386bc4185127ccf9a40679068a76533e8352befe19fa69af741563"
+        "sha256": "8a000c34cc5da60344482e918d5c768552466433a138e2da046b9203f04c387e"
       },
       "build": {
         "configId": "CANMustang2026",
@@ -19192,7 +19192,7 @@
       "variantKey": "CANMustang2026/darkhorsesc/2316312139637010427",
       "source": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model/build?configId=CANMustang2026&config=2316312139637010427&trimConfig=2316312139637010427&complex=true&vehicleTrim=darkhorsesc",
-        "sha256": "9b3293690ae3e12ba0bb89a2cb6cb2dc23add2e0d6b94619c506999ca3f2b354"
+        "sha256": "c519980cf847fad57c832cc89f2674afcfcd0efa779645a219ba3d7acf4dd961"
       },
       "build": {
         "configId": "CANMustang2026",
@@ -19333,7 +19333,7 @@
       "variantKey": "CANMustang2026/ecoboostconvertible/1698733849825013865",
       "source": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model/build?configId=CANMustang2026&config=1698733849825013865&trimConfig=1698733849825013865&complex=true&vehicleTrim=ecoboostconvertible",
-        "sha256": "1c73677725d6cbc5a4c4da38fda3c7fff20b1399a8fedd5887967f78f830f3d7"
+        "sha256": "0a532ca955227c2d3885fd07ec669506696bbfb43b1a4cf95f0a13774defe012"
       },
       "build": {
         "configId": "CANMustang2026",
@@ -19481,7 +19481,7 @@
       "variantKey": "CANMustang2026/ecoboostfastback/-3516859599166766401",
       "source": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model/build?configId=CANMustang2026&config=-3516859599166766401&trimConfig=-3516859599166766401&complex=true&vehicleTrim=ecoboostfastback",
-        "sha256": "585e46713baa08bdcfc356b46d7e4d06cdb437ff932c7ba426fe8d2b849670cf"
+        "sha256": "06cf3f83c0ad4601d4210b07a97999ab8b1eb2678bb862f52608d37afa2e238f"
       },
       "build": {
         "configId": "CANMustang2026",
@@ -19643,7 +19643,7 @@
       "variantKey": "CANMustang2026/ecoboostpremiumconvertible/-6054853195214427011",
       "source": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model/build?configId=CANMustang2026&config=-6054853195214427011&trimConfig=-6054853195214427011&complex=true&vehicleTrim=ecoboostpremiumconvertible",
-        "sha256": "f4c84a6733c1cd440604770f30d5c24b8692f6acfdfacbec94d794f096ae70dc"
+        "sha256": "819626b5d638d53312c177ae04771eefb2933f7e211a40224f403481e5c2150a"
       },
       "build": {
         "configId": "CANMustang2026",
@@ -19791,7 +19791,7 @@
       "variantKey": "CANMustang2026/ecoboostpremiumfastback/-2237254484242822665",
       "source": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model/build?configId=CANMustang2026&config=-2237254484242822665&trimConfig=-2237254484242822665&complex=true&vehicleTrim=ecoboostpremiumfastback",
-        "sha256": "5a8b5aab6f3e07da4c278d07a2ad67e60dedf322af47aa0eeadef6bc3d62f0ec"
+        "sha256": "1cde89d987bb16c978c241e4db7c3d420e49cae96e4ebe856b338d3cd70c766f"
       },
       "build": {
         "configId": "CANMustang2026",
@@ -19953,7 +19953,7 @@
       "variantKey": "CANMustang2026/gtfastback/5641630992155912686",
       "source": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model/build?configId=CANMustang2026&config=5641630992155912686&trimConfig=5641630992155912686&complex=true&vehicleTrim=gtfastback",
-        "sha256": "52ee2ef57ff10aed923e1fc3bcaf697817a6bd77e763a038ae6a343188343fff"
+        "sha256": "4d4afd96d277b7199c521bd26a53df81cce4f7dcd466d5400f2218a90e9d26e9"
       },
       "build": {
         "configId": "CANMustang2026",
@@ -20125,7 +20125,7 @@
       "variantKey": "CANMustang2026/gtpremiumconvertible/8565391786685431216",
       "source": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model/build?configId=CANMustang2026&config=8565391786685431216&trimConfig=8565391786685431216&complex=true&vehicleTrim=gtpremiumconvertible",
-        "sha256": "b397654ed66f0543739feeceffaed0368f72018ceaca8d2f89bf4c1686832729"
+        "sha256": "c9538a0d9047f0a60bc8273e6a045e2375772595d3a81b9325145b309d0f420e"
       },
       "build": {
         "configId": "CANMustang2026",
@@ -20297,7 +20297,7 @@
       "variantKey": "CANMustang2026/gtpremiumfastback/-8161808201690663193",
       "source": {
         "url": "https://www.ford.ca/build-price/mustang/2026/choose-model/build?configId=CANMustang2026&config=-8161808201690663193&trimConfig=-8161808201690663193&complex=true&vehicleTrim=gtpremiumfastback",
-        "sha256": "9fafba9f718ef32950ac098111cde9035c84c155e13fa1af58692747c50d0ce7"
+        "sha256": "2957e32d97719af0d0ed83f5354eccc18694e072420342f708edbfc0bccf24ee"
       },
       "build": {
         "configId": "CANMustang2026",
@@ -20469,7 +20469,7 @@
       "variantKey": "CANRanger2026/lariat/-531666625730273956",
       "source": {
         "url": "https://www.ford.ca/build-price/ranger/2026/choose-model/build?configId=CANRanger2026&config=-531666625730273956&trimConfig=-531666625730273956&complex=true&vehicleTrim=lariat",
-        "sha256": "28e7b715c49ed33cda1e50dcaffd45718ea79795e28f7e2eabecdac69db583f6"
+        "sha256": "5ea7ac3b4141fc48a40ca715025118b15c62f17396248f7ac7a47208618cd616"
       },
       "build": {
         "configId": "CANRanger2026",
@@ -20614,7 +20614,7 @@
       "variantKey": "CANRanger2026/raptor/-3001237672710475861",
       "source": {
         "url": "https://www.ford.ca/build-price/ranger/2026/choose-model/build?configId=CANRanger2026&config=-3001237672710475861&trimConfig=-3001237672710475861&complex=true&vehicleTrim=raptor",
-        "sha256": "15461705b5d1af68bd5ae5349106418b9ab8a1d9db09bdab62196a6494850342"
+        "sha256": "c8bdb77e1bd4ced6f0b0633a4c32a89c6559f8e832d9b89db22cdacc274b86ec"
       },
       "build": {
         "configId": "CANRanger2026",
@@ -20752,7 +20752,7 @@
       "variantKey": "CANRanger2026/xl/-6445398719156228850",
       "source": {
         "url": "https://www.ford.ca/build-price/ranger/2026/choose-model/build?configId=CANRanger2026&config=-6445398719156228850&trimConfig=-6445398719156228850&complex=true&vehicleTrim=xl",
-        "sha256": "9d67ff6720102f8f14fc0ad8391e1e603721bafc0c95273c0e79003ffbef20ac"
+        "sha256": "be495626fd1b91dab84d2e5a0945400c984e443bee36c929d383f48899d9b389"
       },
       "build": {
         "configId": "CANRanger2026",
@@ -20890,7 +20890,7 @@
       "variantKey": "CANRanger2026/xlt/-6830930538358607075",
       "source": {
         "url": "https://www.ford.ca/build-price/ranger/2026/choose-model/build?configId=CANRanger2026&config=-6830930538358607075&trimConfig=-6830930538358607075&complex=true&vehicleTrim=xlt",
-        "sha256": "570e7e20cd36134d923731acd1373b10918714084019d25f81b7ff0a0da7f066"
+        "sha256": "fa35f512de821536ba233f280a2f373818d68b840ad97dad5ae3fa296a34c0e8"
       },
       "build": {
         "configId": "CANRanger2026",
@@ -21035,7 +21035,7 @@
       "variantKey": "CANSuperduty2026/f-250kingranch/-6413023750404110809",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-6413023750404110809&trimConfig=-6413023750404110809&complex=true&vehicleTrim=f-250kingranch",
-        "sha256": "4539ab059411c4a44f12fbac9307dc78053c545db368fd9d8277b9e900020f17"
+        "sha256": "d5203ae6f33018a2dfe19da36f291da0a2298684e06948ae9a6957722820cfc2"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -21212,7 +21212,7 @@
       "variantKey": "CANSuperduty2026/f-250kingranch/8863014188160531398",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=8863014188160531398&trimConfig=8863014188160531398&complex=true&vehicleTrim=f-250kingranch",
-        "sha256": "c6d7357339c3f69cb91c5fc6d3e1fc98e2af7520c8bfd979878f29e93fbf191b"
+        "sha256": "769c5d34d0522c8944119e040aebaf00f845d092680d56f3b18fd955576bcc88"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -21389,7 +21389,7 @@
       "variantKey": "CANSuperduty2026/f-250lariat/1797772957708363830",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=1797772957708363830&trimConfig=1797772957708363830&complex=true&vehicleTrim=f-250lariat",
-        "sha256": "91cebbbe10828a53ab2409f4872432605823198f67ec5d7e41aeb2bf7308bc33"
+        "sha256": "fce183ad4331e4c8072923a35f03d561a5244146c69d4f54fd169fe657d80b4f"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -21580,7 +21580,7 @@
       "variantKey": "CANSuperduty2026/f-250lariat/4748511266205573998",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=4748511266205573998&trimConfig=4748511266205573998&complex=true&vehicleTrim=f-250lariat",
-        "sha256": "f2d15339fbd440448b856e26cfdf0ca518e39690e78484066243c722ce8707d7"
+        "sha256": "b59cfbf50eeb3497936256b025de93c18058f45000afd3c41adcb20293e60e1f"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -21771,7 +21771,7 @@
       "variantKey": "CANSuperduty2026/f-250platinum/-3472074449152868893",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-3472074449152868893&trimConfig=-3472074449152868893&complex=true&vehicleTrim=f-250platinum",
-        "sha256": "46e82861ad980428bc6eb796273ea7663ff07ad908a7929e1a7d6db1f8a3a34a"
+        "sha256": "a1e6dd183269c2782439ef95c2534ab59855856cc7fb3b47ac70137e54388b65"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -21948,7 +21948,7 @@
       "variantKey": "CANSuperduty2026/f-250platinum/306498201763313018",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=306498201763313018&trimConfig=306498201763313018&complex=true&vehicleTrim=f-250platinum",
-        "sha256": "d1ebf415858ddfac5b1cc1849f3bedb0ad393e22c0e05c4d4e4458a2f8e95341"
+        "sha256": "fa66f22b4fc526edb97e6a61717b8a5bc917bd85f5fa86396f9b20d0561d0e0e"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -22125,7 +22125,7 @@
       "variantKey": "CANSuperduty2026/f-250xl/-4132822888611305004",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-4132822888611305004&trimConfig=-4132822888611305004&complex=true&vehicleTrim=f-250xl",
-        "sha256": "b7c80a404075f860802bc781649b35fbb6bcc625e7f64631b7ca4898ee2e0644"
+        "sha256": "a0fa5ce8c3d186662ab14a8e313774f63e6da3b1fa39abbb9239598f07f25182"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -22316,7 +22316,7 @@
       "variantKey": "CANSuperduty2026/f-250xl/-6652090189493198298",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-6652090189493198298&trimConfig=-6652090189493198298&complex=true&vehicleTrim=f-250xl",
-        "sha256": "815d6053cf95a334089b0833daf388042e67ecb1a6b031833ee6e8854ae0ff9a"
+        "sha256": "834f01bc0fa17a95552d9bc3b329d3bb8af63a5cb0e4dc829f886d29fff65f6c"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -22507,7 +22507,7 @@
       "variantKey": "CANSuperduty2026/f-250xl/-7660952236106224087",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-7660952236106224087&trimConfig=-7660952236106224087&complex=true&vehicleTrim=f-250xl",
-        "sha256": "167d9e782f6b3831b88dce344073f4f2ed24fbd7620613e67a1e6a8f4dc519a1"
+        "sha256": "e54e63b09d483696daed2f74db2e6de4cf9337e342ac9a4224488701510c7af5"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -22698,7 +22698,7 @@
       "variantKey": "CANSuperduty2026/f-250xl/5474869619636136983",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=5474869619636136983&trimConfig=5474869619636136983&complex=true&vehicleTrim=f-250xl",
-        "sha256": "8515895c5ff7668f3d0989452d566cea2af17e599594e201dd88017a20259790"
+        "sha256": "5adda32242fde7ed887700955ff5e453337046cf50616f1e395843f34a7cf8e7"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -22889,7 +22889,7 @@
       "variantKey": "CANSuperduty2026/f-250xl/8550211933555921780",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=8550211933555921780&trimConfig=8550211933555921780&complex=true&vehicleTrim=f-250xl",
-        "sha256": "a4b5e47221f4520b94a15975a8fc3e2336f9ed85e93876b75ea2849fdbe1cbd0"
+        "sha256": "9c2d7e9f7300ddfd049bdaa2c7b4127f082cc37a277158acc38bcf1be0ea5076"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -23080,7 +23080,7 @@
       "variantKey": "CANSuperduty2026/f-250xlt/-1023263295198195771",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-1023263295198195771&trimConfig=-1023263295198195771&complex=true&vehicleTrim=f-250xlt",
-        "sha256": "8e8840c77210b54a297c63f1c660a901f195cde46c6788474064bfb7d05f4ae6"
+        "sha256": "c507c42a68cbb5e105d97e17b80f3120732799f37a2abf09c8cceb931374bca0"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -23271,7 +23271,7 @@
       "variantKey": "CANSuperduty2026/f-250xlt/-1287685150993095560",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-1287685150993095560&trimConfig=-1287685150993095560&complex=true&vehicleTrim=f-250xlt",
-        "sha256": "66043c75ddb0c40c97a6619fc5415f11646abef3866c500f8b41bd16e4caf222"
+        "sha256": "9e84c3e507b3977205e2b2bbf25909d7855bd09f8394f86092605f7b1777f45e"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -23462,7 +23462,7 @@
       "variantKey": "CANSuperduty2026/f-250xlt/-4976846345434085888",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-4976846345434085888&trimConfig=-4976846345434085888&complex=true&vehicleTrim=f-250xlt",
-        "sha256": "f09a001067f14a30efbbaf9d546da91055b42f95154fd27b66658812b986f28b"
+        "sha256": "3c34316648d0b7e4ba9a1148b710620a6cc7a68337c5b0a94087840891d8e64a"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -23653,7 +23653,7 @@
       "variantKey": "CANSuperduty2026/f-250xlt/121924959389350714",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=121924959389350714&trimConfig=121924959389350714&complex=true&vehicleTrim=f-250xlt",
-        "sha256": "6e89519e5a19eebbd06c89a73a7988a560ebc2773acd10bbfccd2d031f68f066"
+        "sha256": "98c6dfcbd946ada6cdb8acc8154cdb7d2bf9f5f05b2aae7bbd48917622dacf53"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -23844,7 +23844,7 @@
       "variantKey": "CANSuperduty2026/f-250xlt/2697509224225064028",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=2697509224225064028&trimConfig=2697509224225064028&complex=true&vehicleTrim=f-250xlt",
-        "sha256": "6f993f380d5a9e918c718bb24c69bc4bce19ca9c864f2089953629d6a8b08f07"
+        "sha256": "025abf83a88af5c699f462174adbe92a268fdba4291951e99257bf2a858d6801"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -24029,7 +24029,7 @@
       "variantKey": "CANSuperduty2026/f-350kingranch/2595514409787298819",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=2595514409787298819&trimConfig=2595514409787298819&complex=true&vehicleTrim=f-350kingranch",
-        "sha256": "0284c26babe845c14ede8297d922df29a2878c5e3971a4a3360d3d7d70cc1def"
+        "sha256": "4cdd48d9da7e30ba727dbd036b2e616a22fde72e623655109f0f2594def93662"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -24227,7 +24227,7 @@
       "variantKey": "CANSuperduty2026/f-350kingranch/7895878973446351387",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=7895878973446351387&trimConfig=7895878973446351387&complex=true&vehicleTrim=f-350kingranch",
-        "sha256": "84ff808fac18b802e4a37430ae6586d2144555b968dfa8e98b76fba901fd374f"
+        "sha256": "2b8e747a014f3edf9cc5d55933a30d4c813921da7c78651cb761bf7096ac6230"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -24425,7 +24425,7 @@
       "variantKey": "CANSuperduty2026/f-350kingranch/8928674722756679969",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=8928674722756679969&trimConfig=8928674722756679969&complex=true&vehicleTrim=f-350kingranch",
-        "sha256": "5ad580b4226ff5f9433893d90c494c76efca6e6b34923f625afe24a4bfae6129"
+        "sha256": "7566539fc5fb9576fc488c7fd4bbcd2cfa20209b8f5e3fee5de407ec7aedf49f"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -24623,7 +24623,7 @@
       "variantKey": "CANSuperduty2026/f-350lariat/-6431236672246597340",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-6431236672246597340&trimConfig=-6431236672246597340&complex=true&vehicleTrim=f-350lariat",
-        "sha256": "68ddcc80291156513dd97fcace439a920d8071e6ade83524028e278d9d6e36f5"
+        "sha256": "a273f5b11366207c2cf29598b6bf8c147c09db563f16795c6dba8eba078ca9f0"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -24842,7 +24842,7 @@
       "variantKey": "CANSuperduty2026/f-350lariat/1876716704088748551",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=1876716704088748551&trimConfig=1876716704088748551&complex=true&vehicleTrim=f-350lariat",
-        "sha256": "e0a347cd6bb28de6412698523add2c51f291dab35568c04631a62309940c472e"
+        "sha256": "19cc9c48a55cc815b50a3c5931b4f40374c7b7fcab3c93dccd33ee973f0456a6"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -25061,7 +25061,7 @@
       "variantKey": "CANSuperduty2026/f-350lariat/3644250683515600280",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=3644250683515600280&trimConfig=3644250683515600280&complex=true&vehicleTrim=f-350lariat",
-        "sha256": "83da21c9c8fec3c2f4a0537b2fb59dc88289eaf2393e07358524b1ae3480c835"
+        "sha256": "f6c0c0a2ea6aa865a48b8a00456e301423f2697798cb95837a57feb94ebdcd97"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -25280,7 +25280,7 @@
       "variantKey": "CANSuperduty2026/f-350platinum/-3252579199247713292",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-3252579199247713292&trimConfig=-3252579199247713292&complex=true&vehicleTrim=f-350platinum",
-        "sha256": "b7b4da466aba4c408096f082b5f8f976e4e4830191d4ccfcc621d98aec2ae761"
+        "sha256": "4d784979de31d3543621d89880e3eedeefc053bdf6c51730eaa8285a72b5c37a"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -25478,7 +25478,7 @@
       "variantKey": "CANSuperduty2026/f-350platinum/-6095454047838581180",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-6095454047838581180&trimConfig=-6095454047838581180&complex=true&vehicleTrim=f-350platinum",
-        "sha256": "780e10bdc32c15585b27c0598a56e1c5c0786a23c74eb1992283d1ae1c39448f"
+        "sha256": "258f567b780031a36f1d5907249c5b38d2fa328ad26599898e117aa936f6bd23"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -25676,7 +25676,7 @@
       "variantKey": "CANSuperduty2026/f-350platinum/8964732829473600062",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=8964732829473600062&trimConfig=8964732829473600062&complex=true&vehicleTrim=f-350platinum",
-        "sha256": "9ff6a76211c09c39537baf10d28997ccd48116e4247c44f8c5045e34ee827c6d"
+        "sha256": "6b3c8259bec394f02fd72be8a8df6203b264bbce8c63697b88ede7ed62c6f62f"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -25874,7 +25874,7 @@
       "variantKey": "CANSuperduty2026/f-350xl/-1849131833438766073",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-1849131833438766073&trimConfig=-1849131833438766073&complex=true&vehicleTrim=f-350xl",
-        "sha256": "d262c1440d4697410af3b5f6da3634b7d53bac6e0e42fd3c4aeb9c0045c87de4"
+        "sha256": "49dfd05015b562115ef349ab1f3a17102aadc49e55b9f38de235647dbaf282e4"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -26093,7 +26093,7 @@
       "variantKey": "CANSuperduty2026/f-350xl/-3380233730093742264",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-3380233730093742264&trimConfig=-3380233730093742264&complex=true&vehicleTrim=f-350xl",
-        "sha256": "13433741a9dcccaf88098b20597a916a9fab2f72009adc539579f5d41340bccc"
+        "sha256": "983f91b070d05fad1eb7e204f0b642ce34383290eea3a92b3250ecc612a103f0"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -26312,7 +26312,7 @@
       "variantKey": "CANSuperduty2026/f-350xl/-3544040460280065031",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-3544040460280065031&trimConfig=-3544040460280065031&complex=true&vehicleTrim=f-350xl",
-        "sha256": "3aec511becb4875031fd285280e7e05ec61fc69025869c6e7f27e8a42e63097c"
+        "sha256": "e2695eb3f73224649fb6769ebdaeb971335f9c0e5ab8c97f8a188b46ac82f705"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -26531,7 +26531,7 @@
       "variantKey": "CANSuperduty2026/f-350xl/-457343926375301149",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-457343926375301149&trimConfig=-457343926375301149&complex=true&vehicleTrim=f-350xl",
-        "sha256": "77f430532d6aa6c882ee2a39801218624d89f7b19c1586928ef8f201617bc98a"
+        "sha256": "9c5d348bfe4dbf289e0618929bbaf9f49694b1f2aac2056abc4351e29e541fef"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -26750,7 +26750,7 @@
       "variantKey": "CANSuperduty2026/f-350xl/-5573172121554259516",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-5573172121554259516&trimConfig=-5573172121554259516&complex=true&vehicleTrim=f-350xl",
-        "sha256": "f4621838c608a6f0e1dccb2fd45d6adc4a5a7fb757f8e76a874c6788bb72cb14"
+        "sha256": "b9d1cd606ae45963aaeed2c29b2577147944dfb0422b1884ff7637b902ee265e"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -26969,7 +26969,7 @@
       "variantKey": "CANSuperduty2026/f-350xl/1829809996048131273",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=1829809996048131273&trimConfig=1829809996048131273&complex=true&vehicleTrim=f-350xl",
-        "sha256": "fbb32c7b44decff49ef2dcab564e648cd4d1e8a5f34ce27424c2565721e0b827"
+        "sha256": "dfa0449cb26e035fd1d1ec51fc3f98add2d514d8c8488853b9d66d979d39ae5b"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -27188,7 +27188,7 @@
       "variantKey": "CANSuperduty2026/f-350xl/2883887895129985523",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=2883887895129985523&trimConfig=2883887895129985523&complex=true&vehicleTrim=f-350xl",
-        "sha256": "f219ec9c731574b4af208b2a5d35ae9987136f2336478a93507c156e2ebb55d6"
+        "sha256": "c5c7ee5fc1f3630c77c1c43eedd5afb6923fea76249bc4205757754a8b1edb4b"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -27407,7 +27407,7 @@
       "variantKey": "CANSuperduty2026/f-350xlt/-1497252592704414356",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-1497252592704414356&trimConfig=-1497252592704414356&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "d3454c32456a0e430157e0dd0962762bf7cd00fb2d4815b7d53f6f9b3357ddd3"
+        "sha256": "452da40ecfc8c498370716658d1c93e52aa506ee2162a0d839f1aab87a6f897d"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -27626,7 +27626,7 @@
       "variantKey": "CANSuperduty2026/f-350xlt/-6042095704487091709",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-6042095704487091709&trimConfig=-6042095704487091709&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "354aa116e6fac1d6b3b4523730e011d1c81db4d498f7c92c1368b6b808acb1ea"
+        "sha256": "1fa302dda4dff4a9ac411eba53ed7f8f7cc879e0556202dbac1b6feb7ebb3b43"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -27845,7 +27845,7 @@
       "variantKey": "CANSuperduty2026/f-350xlt/-8344282482425724529",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-8344282482425724529&trimConfig=-8344282482425724529&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "1a7184b1de515f7ee093976047d2a1d2d096217dfdd8c471bbfb6ff9981bae94"
+        "sha256": "29c59b288edcbc172dab49d839f12db35fb4bf06c6d3ad356959dfa22c9f5173"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -28064,7 +28064,7 @@
       "variantKey": "CANSuperduty2026/f-350xlt/2490267469132541864",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=2490267469132541864&trimConfig=2490267469132541864&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "a1f41921c65eda5763286dea3fd35e30c490cf5cb38471163a2fa6bde4b2d923"
+        "sha256": "1368b718587791229678a2d95e21bc9dfa893d3a04f4d698b81aadaeb13b776f"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -28283,7 +28283,7 @@
       "variantKey": "CANSuperduty2026/f-350xlt/3436058360531754248",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=3436058360531754248&trimConfig=3436058360531754248&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "6a0050734af383a13399c23dee87cb8e219b797df5ba1d7101b0b8b38ff96db5"
+        "sha256": "23ec838103f36ee8d15c271fde00e099a8ece7f463bc4272c2f95427bbd6ab04"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -28496,7 +28496,7 @@
       "variantKey": "CANSuperduty2026/f-350xlt/5431296314642017926",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=5431296314642017926&trimConfig=5431296314642017926&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "65a6cd368d3c7a468fe9c3e847b8ff3f7628a734b298a40a87cd13dd41a129c3"
+        "sha256": "1f5885e97950c3661d17bb03e42e27b3ae052a66ced9ec82ed119856e6661e4d"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -28715,7 +28715,7 @@
       "variantKey": "CANSuperduty2026/f-350xlt/8865710156457797821",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=8865710156457797821&trimConfig=8865710156457797821&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "8b41e62c86b9fc5b752aa7659d6476978122902b6a8811d2cba35740ccd479c5"
+        "sha256": "04b1911f2ba9e75b779e21cbaa6eaf024872443f99b6fe5d06903d665452b3ee"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -28934,7 +28934,7 @@
       "variantKey": "CANSuperduty2026/f-450kingranch/8502368615238364208",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=8502368615238364208&trimConfig=8502368615238364208&complex=true&vehicleTrim=f-450kingranch",
-        "sha256": "3b10010e8cbe393676ebfac458e4e4b478d206ed69dda2c8d16688788304c01a"
+        "sha256": "fd6c808b5139c225d805e0d39cc6f504528bc2a11767096953ee329acc2d79d1"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -29076,7 +29076,7 @@
       "variantKey": "CANSuperduty2026/f-450lariat/-2596254273784691685",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-2596254273784691685&trimConfig=-2596254273784691685&complex=true&vehicleTrim=f-450lariat",
-        "sha256": "c20f35cdd864285514898dd5d7b7f604d777e8f2a97ce0e99c107d17f62c769a"
+        "sha256": "fa286fc4c29cc0212450cd782f3b16f38126f546d70561b9a8ce7c608e938e85"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -29225,7 +29225,7 @@
       "variantKey": "CANSuperduty2026/f-450platinum/-3628132707946423591",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-3628132707946423591&trimConfig=-3628132707946423591&complex=true&vehicleTrim=f-450platinum",
-        "sha256": "511a42df3e9d6ba55a3069819cd62fd6965db4af64d2b7e0936cd3135535358e"
+        "sha256": "2a42137c66f9b172a0fef2c4fb8753652f5625b2b749530ddf31b37e46775d9b"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -29367,7 +29367,7 @@
       "variantKey": "CANSuperduty2026/f-450xl/-9144768627385318242",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-9144768627385318242&trimConfig=-9144768627385318242&complex=true&vehicleTrim=f-450xl",
-        "sha256": "b8aca9871d4a077521392ef4cf991c7e27905bd1796584498cf5ae4991b31e5e"
+        "sha256": "28330c31ddd93b1575d89ab806348f3e9290b21617b89c585632fffd2790f147"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -29516,7 +29516,7 @@
       "variantKey": "CANSuperduty2026/f-450xl/4013110446099167212",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=4013110446099167212&trimConfig=4013110446099167212&complex=true&vehicleTrim=f-450xl",
-        "sha256": "17bf1dcbc776bd2dbc8fc78f7748b26c7999491f0f5892bba02db2404682360c"
+        "sha256": "e22663773bcf6814092515426dc83b1abac3e43db6b0307c00213001b398417a"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -29665,7 +29665,7 @@
       "variantKey": "CANSuperduty2026/f-450xlt/-6082026355540527995",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=-6082026355540527995&trimConfig=-6082026355540527995&complex=true&vehicleTrim=f-450xlt",
-        "sha256": "8e95e0ffc77449ae20602ce26786ffb416845ee4f199e73446e7b2485b038873"
+        "sha256": "c615e2757eb214c868b77b3da7942294826e7a5126b3c8221d180169c1c0248b"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -29814,7 +29814,7 @@
       "variantKey": "CANSuperduty2026/f-450xlt/2401715034963427635",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2026/choose-model/build?configId=CANSuperduty2026&config=2401715034963427635&trimConfig=2401715034963427635&complex=true&vehicleTrim=f-450xlt",
-        "sha256": "0db0e6ad9255fb3975386f5a3ecf2c092823176fac275f2f8e46e1e633eb0648"
+        "sha256": "20fdb8e3e833005cf4ad321579635203f890defa846e63f666495d6969e2f771"
       },
       "build": {
         "configId": "CANSuperduty2026",
@@ -29963,7 +29963,7 @@
       "variantKey": "CANSuperduty2027/f-250kingranch/-2012356183631569152",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-2012356183631569152&trimConfig=-2012356183631569152&complex=true&vehicleTrim=f-250kingranch",
-        "sha256": "9f976a33f880a5c80b75e4cb19c5246df34d5532e50d2e5def3f050eec162ed9"
+        "sha256": "bf884c04eda0c59c09c582b48a9418466080b0d9c5290d0009c53db7eb9b0342"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -30133,7 +30133,7 @@
       "variantKey": "CANSuperduty2027/f-250kingranch/8843237200682470205",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=8843237200682470205&trimConfig=8843237200682470205&complex=true&vehicleTrim=f-250kingranch",
-        "sha256": "684de131daacb486ac4baed528cbfaf2172669683ea5137b1b9f5cddd2146946"
+        "sha256": "588bd13c3474e05443e9acb0b025bf30febd7089d6e56095739a4bacae0ac2fe"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -30303,7 +30303,7 @@
       "variantKey": "CANSuperduty2027/f-250lariat/-5339190049710934599",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-5339190049710934599&trimConfig=-5339190049710934599&complex=true&vehicleTrim=f-250lariat",
-        "sha256": "fac9599c5a8f44500f72c7a53dcece8cfc73ba92eb7e31b24f5aa236b53bbe73"
+        "sha256": "637cb672f67e7b1c0993aef0d21035877a9fc6b037a6d2d5bb436ce51cdaa027"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -30480,7 +30480,7 @@
       "variantKey": "CANSuperduty2027/f-250lariat/4577719613268493255",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=4577719613268493255&trimConfig=4577719613268493255&complex=true&vehicleTrim=f-250lariat",
-        "sha256": "2f151570b8954b90a2a4cb40bedc45a7a26d3f6146fae6f5af22b78b8e3fcd88"
+        "sha256": "21822aca24bc3c0fd360b82e9dc41ee570fea3e0de83aeec06d666c8bcf078cb"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -30657,7 +30657,7 @@
       "variantKey": "CANSuperduty2027/f-250platinum/4048696733754019135",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=4048696733754019135&trimConfig=4048696733754019135&complex=true&vehicleTrim=f-250platinum",
-        "sha256": "46aca14d687f7709791084881249ac0ca7ccabb7fe3b3d607528943c1d0da7a6"
+        "sha256": "53b46f73760eac0f9a1b25f41fa642250643b8fa2d99195ed9f00632dacd3270"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -30827,7 +30827,7 @@
       "variantKey": "CANSuperduty2027/f-250platinum/8855706940048372388",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=8855706940048372388&trimConfig=8855706940048372388&complex=true&vehicleTrim=f-250platinum",
-        "sha256": "6de3770bb5f6c63b5cf89d4c45fec529f006ba11497fb4c52f9e9d0202aaaf3d"
+        "sha256": "53122d1a457ac3cc4d36c51846759adcd2c3e009fb43827f1fb8ed75ceecd480"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -30997,7 +30997,7 @@
       "variantKey": "CANSuperduty2027/f-250xl/-4102702027616129911",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-4102702027616129911&trimConfig=-4102702027616129911&complex=true&vehicleTrim=f-250xl",
-        "sha256": "59afa56c8dc081ab2311afdcb117d67ffd79c4d76303a8c3db0202b518fd656c"
+        "sha256": "629593e9f899b7fe32e34cb04fd29f4b473af82cffce2ce4adf0076499428a9c"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -31174,7 +31174,7 @@
       "variantKey": "CANSuperduty2027/f-250xl/-8117263134779374601",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-8117263134779374601&trimConfig=-8117263134779374601&complex=true&vehicleTrim=f-250xl",
-        "sha256": "8b1e2d9ef67876326f680c5af60d647e5c84a9c5b24a5db76702fc3863c885ab"
+        "sha256": "c9574f68a4a6e4a7342fd9b5de2e91497826fe77b071f3fe2b9c975ab64db07e"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -31351,7 +31351,7 @@
       "variantKey": "CANSuperduty2027/f-250xl/2315128560276128965",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=2315128560276128965&trimConfig=2315128560276128965&complex=true&vehicleTrim=f-250xl",
-        "sha256": "6bf736e73519a2475925db4f5d30b9d660b06e49e55c96acc574a5e857a09bc2"
+        "sha256": "d6b24fcea48025231f9c4cf0a02dd3a5246b87d644207ddf62861bc2eae9788a"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -31528,7 +31528,7 @@
       "variantKey": "CANSuperduty2027/f-250xl/2904899369129243620",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=2904899369129243620&trimConfig=2904899369129243620&complex=true&vehicleTrim=f-250xl",
-        "sha256": "a209aba72e80602722a7998b5cf5fbdae3fd60aca9dedfbee334e6df33ff4c47"
+        "sha256": "9cb236733980280598749b10fa840f85a72dd297c149a4cf6850d63536f9f149"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -31705,7 +31705,7 @@
       "variantKey": "CANSuperduty2027/f-250xl/6679261547534144200",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=6679261547534144200&trimConfig=6679261547534144200&complex=true&vehicleTrim=f-250xl",
-        "sha256": "070c0a731ce36b86c2ecbd604985d15dc5d76ce695ad5619f47e131527f42ac8"
+        "sha256": "66fffb7d6d0851e0f90ccd25a8d160c849d143cf8ccf6b567fcfe149080f48e6"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -31882,7 +31882,7 @@
       "variantKey": "CANSuperduty2027/f-250xlt/-1882094050774881613",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-1882094050774881613&trimConfig=-1882094050774881613&complex=true&vehicleTrim=f-250xlt",
-        "sha256": "162102e804222fcb6fbd08971178752c6a55400b29ef2001801d5ba20099de03"
+        "sha256": "8067f9f565028696fcddd28a14e0c8f33bbfd3555f1b7f24993ac496769500a6"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -32059,7 +32059,7 @@
       "variantKey": "CANSuperduty2027/f-250xlt/-4089600256416570766",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-4089600256416570766&trimConfig=-4089600256416570766&complex=true&vehicleTrim=f-250xlt",
-        "sha256": "c18805d8655c66e10399cfae06941db647e2288607d8ff92185988add78bcc48"
+        "sha256": "23e7fa914cd5f8cf854417445c0587b600c6c3ccb107c16ef58f63f3be3bf29d"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -32236,7 +32236,7 @@
       "variantKey": "CANSuperduty2027/f-250xlt/5173477067443460866",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=5173477067443460866&trimConfig=5173477067443460866&complex=true&vehicleTrim=f-250xlt",
-        "sha256": "a4ccd304d89757b452d9116cbd4a0b0d15254c2a7430dac7ba68515e942e69f1"
+        "sha256": "cd849ac34f7102a0ccbe9f8af0f92aeeab376e85eda2f4a168ce14351d9586f5"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -32407,7 +32407,7 @@
       "variantKey": "CANSuperduty2027/f-250xlt/5500043468081946232",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=5500043468081946232&trimConfig=5500043468081946232&complex=true&vehicleTrim=f-250xlt",
-        "sha256": "6f38930964e9c470a92431b44b313a161960d1b89618b70fa6f9bba0fb2acd1f"
+        "sha256": "76c7b4291d0b6c3f8f2b9a73ba9d766807fb6f0efe04ea82e4bcb93124d02a35"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -32584,7 +32584,7 @@
       "variantKey": "CANSuperduty2027/f-250xlt/9208914727698051512",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=9208914727698051512&trimConfig=9208914727698051512&complex=true&vehicleTrim=f-250xlt",
-        "sha256": "d42e1ec6185d396ab5b4bdc75fba7fc5088aa5e22a921f0ecc930b10be616749"
+        "sha256": "6415d16b2bd5f4522eceb94f04f7484a86ce2aab02f2a36dac8aeebfd05eee99"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -32761,7 +32761,7 @@
       "variantKey": "CANSuperduty2027/f-350kingranch/-1405006544539785176",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-1405006544539785176&trimConfig=-1405006544539785176&complex=true&vehicleTrim=f-350kingranch",
-        "sha256": "b32db4bde3fe0d047f55e57af53cdf7274c9cc71ee17d2a625b4616682f8cb70"
+        "sha256": "1fbb20ca9d822dfe709233630203b1b081cf8a1e642d60462a941a27c1e93e4d"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -32952,7 +32952,7 @@
       "variantKey": "CANSuperduty2027/f-350kingranch/-7523892429274560905",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-7523892429274560905&trimConfig=-7523892429274560905&complex=true&vehicleTrim=f-350kingranch",
-        "sha256": "40d70b8da3c860dd1d26aebc559056f39bdc8f901f59adb8cdd9aabbec98155b"
+        "sha256": "6ae7b7f6b7c52b48de2accdb3bd6139860870e9fed46a77df9007714542ccb8e"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -33143,7 +33143,7 @@
       "variantKey": "CANSuperduty2027/f-350kingranch/-9085416129268630715",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-9085416129268630715&trimConfig=-9085416129268630715&complex=true&vehicleTrim=f-350kingranch",
-        "sha256": "779c664139c3230b5b6704bb7de992c84d6a2d2a8045e8543aeb73e5079f3d76"
+        "sha256": "dd4e41524ad228450ae5dee1eab421dd7604aa9b6b4e453d924e2b34ec13435a"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -33334,7 +33334,7 @@
       "variantKey": "CANSuperduty2027/f-350lariat/-1480356332515250679",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-1480356332515250679&trimConfig=-1480356332515250679&complex=true&vehicleTrim=f-350lariat",
-        "sha256": "3e82fddf6a67b1327b3cfff56bcb9d2d06a26f8ce90950f478eb26577afb8cd6"
+        "sha256": "d2d2f57a1d7b0299f7ebd9c026334f3df60c18397f097f3e1c28d1c938c2d22c"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -33532,7 +33532,7 @@
       "variantKey": "CANSuperduty2027/f-350lariat/-7367584067451591922",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-7367584067451591922&trimConfig=-7367584067451591922&complex=true&vehicleTrim=f-350lariat",
-        "sha256": "4c79f4a228e59fc441066dc0a370ac89f4c3e12758c4aa0270bacca02a65fd9b"
+        "sha256": "0ea43389ef667e25e6de021a0242b11e7e315846566c6720de6a48dbd1707318"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -33730,7 +33730,7 @@
       "variantKey": "CANSuperduty2027/f-350lariat/5647453994503426906",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=5647453994503426906&trimConfig=5647453994503426906&complex=true&vehicleTrim=f-350lariat",
-        "sha256": "64835a51204dba4a6b606804e08bcafd9f50d3acb5730397292c6791df04fe9f"
+        "sha256": "0b9359de3dba66599076f9fcde1c0d3c30a8a998dd8f0949de15129f5a9b0972"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -33928,7 +33928,7 @@
       "variantKey": "CANSuperduty2027/f-350platinum/-368705866453443130",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-368705866453443130&trimConfig=-368705866453443130&complex=true&vehicleTrim=f-350platinum",
-        "sha256": "755f994f94192f0dbccf2206e68c88dacaea2fe94fa6c689d49dd046d9bbc4b7"
+        "sha256": "d318e7ac55f03fe6924278a9657f0812769fda5bd9dadebb073bf59487c89b6f"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -34119,7 +34119,7 @@
       "variantKey": "CANSuperduty2027/f-350platinum/460005215595004154",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=460005215595004154&trimConfig=460005215595004154&complex=true&vehicleTrim=f-350platinum",
-        "sha256": "c4bd89e30a2040153f73ec22c1c141a0b9c7623f278ea75f188547b264ba4e7e"
+        "sha256": "0b69df5e021f88c8547173777900181dcf010282b5aab69a859095723005ec8d"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -34310,7 +34310,7 @@
       "variantKey": "CANSuperduty2027/f-350platinum/816904913813380265",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=816904913813380265&trimConfig=816904913813380265&complex=true&vehicleTrim=f-350platinum",
-        "sha256": "abdd1ab5be0a92ba62d968716aedc9ba8fe63a93b34443a28a609fdfb75101ab"
+        "sha256": "6c3133b696e47b7a9c2c692c27f8e71b2d595c3f46f49251bcb8d08c1e1b2659"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -34501,7 +34501,7 @@
       "variantKey": "CANSuperduty2027/f-350xl/-2438831703563867655",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-2438831703563867655&trimConfig=-2438831703563867655&complex=true&vehicleTrim=f-350xl",
-        "sha256": "5537232807fdde528af7d624d3798e3b95d55692782c0f75ebd918edac98414d"
+        "sha256": "fb7881314132658cd1c6787daf836c21a1d2e7e6df04ce52d098f9cdcd17a25b"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -34706,7 +34706,7 @@
       "variantKey": "CANSuperduty2027/f-350xl/-4572936027481238532",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-4572936027481238532&trimConfig=-4572936027481238532&complex=true&vehicleTrim=f-350xl",
-        "sha256": "f666c49b016ca7aec9a865eb781fb7120a2d9328865bdd135658f8c96ba85fba"
+        "sha256": "ef4292adcbb572c3af88dfa86b022c9e22fd4fc309669426d639bd7239ad2ca4"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -34911,7 +34911,7 @@
       "variantKey": "CANSuperduty2027/f-350xl/-5140390722463498176",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-5140390722463498176&trimConfig=-5140390722463498176&complex=true&vehicleTrim=f-350xl",
-        "sha256": "f1da37fa869413dbe768ec94a1474d0efbca0a103b68be14e2ab7db542dad49d"
+        "sha256": "ec99b9cb7a5c2e9806d359b0b7ce900c305beb7fe8807fc333364709815e4098"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -35116,7 +35116,7 @@
       "variantKey": "CANSuperduty2027/f-350xl/-623624292159168324",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-623624292159168324&trimConfig=-623624292159168324&complex=true&vehicleTrim=f-350xl",
-        "sha256": "f76cebc1fa4bf5eb5b2b49a2177e9a2afe1f9a78fe4976e8e2877d3ae668c50e"
+        "sha256": "efd2cc7363a1cd6aa0e0334ba28c5ead700abd03356899870ef469473102529c"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -35321,7 +35321,7 @@
       "variantKey": "CANSuperduty2027/f-350xl/-962479077927902448",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-962479077927902448&trimConfig=-962479077927902448&complex=true&vehicleTrim=f-350xl",
-        "sha256": "b7fa9c5ed46bf07102d83373a49fe34b68cd6d4149ee48cde0c33e76cf24e560"
+        "sha256": "34bedee45c19ab63070386696d89824447ff8be2f4b17acba4d6d3b7b7793dfa"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -35526,7 +35526,7 @@
       "variantKey": "CANSuperduty2027/f-350xl/6255880714599108164",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=6255880714599108164&trimConfig=6255880714599108164&complex=true&vehicleTrim=f-350xl",
-        "sha256": "d736738a5633198c6bce1efbb52486832c19fe5a4debbe418e1b29f8de333860"
+        "sha256": "1d5772864872af2b2d5fa5b5f675d9caf5516ebbd5c8aa4813eeb15ff7515182"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -35731,7 +35731,7 @@
       "variantKey": "CANSuperduty2027/f-350xl/7011652695172532890",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=7011652695172532890&trimConfig=7011652695172532890&complex=true&vehicleTrim=f-350xl",
-        "sha256": "a7ab049c5f0982f6e0d8f0fd23e5cb05cfadaf674a6b2a330e72e316ea3cbc0f"
+        "sha256": "a628ac86c35b068b0108b0b232ac155f7e7b198c5aef726e3e1755194af57426"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -35936,7 +35936,7 @@
       "variantKey": "CANSuperduty2027/f-350xlt/-2983433574102648399",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-2983433574102648399&trimConfig=-2983433574102648399&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "df3a0345b25b7f9cf4ce5d41987c94600d3f6c0bf58d9c01e04fb0c731c7b998"
+        "sha256": "ff0f7d0817c2f92ed6b337b41d9a1e4a1fa45359a8f195b49a6a68112d00c8b1"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -36134,7 +36134,7 @@
       "variantKey": "CANSuperduty2027/f-350xlt/-3903209477067276745",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-3903209477067276745&trimConfig=-3903209477067276745&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "ba78f3f5cbdd2086786a8faa6be07d1369002df174c32c9d90e695a1cb23deb2"
+        "sha256": "3abbf8354c5814e565e951e5b058096c29a34da505ef02ce7a2ffb472f2688ff"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -36332,7 +36332,7 @@
       "variantKey": "CANSuperduty2027/f-350xlt/-4651092474884347281",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-4651092474884347281&trimConfig=-4651092474884347281&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "b029d1babb1dfb68d9091573ea390495a6d1844ade42196e53c613b70db8a1d8"
+        "sha256": "654bde3283600062a581e0501dc7a117ed8916772665db84aa731b229dca2d15"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -36530,7 +36530,7 @@
       "variantKey": "CANSuperduty2027/f-350xlt/-5727971308314105394",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-5727971308314105394&trimConfig=-5727971308314105394&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "156a09b26d9f404d4089ec5f73250a1f8e05de77ddc7e279d60a2550274c585a"
+        "sha256": "63f56ae2a1a8997efd2706815c13d61fe6e167d672d7df19cd0b244cf0540439"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -36722,7 +36722,7 @@
       "variantKey": "CANSuperduty2027/f-350xlt/-674155477176403849",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-674155477176403849&trimConfig=-674155477176403849&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "3f0995f2293e596590357d1c8ac9e849e61ccfea528ce18bd5790deb38be0f57"
+        "sha256": "b13351e4ea9983605292505ba16d33aee94d006c22e527827678195c571b17c3"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -36920,7 +36920,7 @@
       "variantKey": "CANSuperduty2027/f-350xlt/5583695543440333370",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=5583695543440333370&trimConfig=5583695543440333370&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "f858e8d410aaa42c6f7cd377b0748b6958a6e279424ba8129f712ae223065010"
+        "sha256": "f84e9d1dfbdeb55035db0a8708ca18c65bfcc376347cd1800f5c99e7982de670"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -37118,7 +37118,7 @@
       "variantKey": "CANSuperduty2027/f-350xlt/6931021772140505330",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=6931021772140505330&trimConfig=6931021772140505330&complex=true&vehicleTrim=f-350xlt",
-        "sha256": "622aea2b2dbf98f7438943c27c742e5a17368a49a96e9936a11f868385e75d3a"
+        "sha256": "28b21144d45ddcdb282207f45bdb7557689cdbc6ccad6bb76fb26e8bdf261767"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -37316,7 +37316,7 @@
       "variantKey": "CANSuperduty2027/f-450kingranch/-914103447205018848",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-914103447205018848&trimConfig=-914103447205018848&complex=true&vehicleTrim=f-450kingranch",
-        "sha256": "8561eea439ea9462285124665da36ccdd1c57e440e36ed1dabfc535db70ce410"
+        "sha256": "93f9b2045d9f88aa7ec3fac9aec4fd7454963efb48987bbc2cc7477261ac9086"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -37451,7 +37451,7 @@
       "variantKey": "CANSuperduty2027/f-450lariat/6349492987070174186",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=6349492987070174186&trimConfig=6349492987070174186&complex=true&vehicleTrim=f-450lariat",
-        "sha256": "5714a1329f780f25c1e2c61c8a24de1bbab9949e40f6f4437eed742863498ffb"
+        "sha256": "d299852b4f688fbf9044ca32f35ec29ac44f0cd458e5edffbb71eab7285a0173"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -37593,7 +37593,7 @@
       "variantKey": "CANSuperduty2027/f-450platinum/-8578791079520357488",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-8578791079520357488&trimConfig=-8578791079520357488&complex=true&vehicleTrim=f-450platinum",
-        "sha256": "4f26530c147953b320477890d8578fa39521147a69d35dcdef01e2351f9e2ad4"
+        "sha256": "81bb23ff07b8c9431913fa118ac37b8564acff13719c7b31be94416def5dc45d"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -37728,7 +37728,7 @@
       "variantKey": "CANSuperduty2027/f-450xl/-8674135907918585705",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-8674135907918585705&trimConfig=-8674135907918585705&complex=true&vehicleTrim=f-450xl",
-        "sha256": "9e939b3048df85d2f1815cc7fb1c28776d251b2f5263ea44f7f8341b1115fb39"
+        "sha256": "d07f016c0ced8cee358ff66c984488820bf5b62580146c2a2acadf9e9709af7d"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -37870,7 +37870,7 @@
       "variantKey": "CANSuperduty2027/f-450xl/-9075509269504020970",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-9075509269504020970&trimConfig=-9075509269504020970&complex=true&vehicleTrim=f-450xl",
-        "sha256": "364d9d61abe496db6cae61f5c6ccbb2dea330d8ce7e4f9960a3a139bca6b4e50"
+        "sha256": "0fea90fc9dc9e2bde36d189f6931859a53edbe7266607ad4e3a02e5274c1391f"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -38012,7 +38012,7 @@
       "variantKey": "CANSuperduty2027/f-450xlt/-2952614622909952376",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=-2952614622909952376&trimConfig=-2952614622909952376&complex=true&vehicleTrim=f-450xlt",
-        "sha256": "06dd656662d74b71c3f42f537146af123004e0d747fc56bbdca5d0e79272dcfd"
+        "sha256": "1f69aa9914bb356bb5b4e645820b5da0a0b4d042566865f6038d33e88a69387b"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -38154,7 +38154,7 @@
       "variantKey": "CANSuperduty2027/f-450xlt/3598390997500689123",
       "source": {
         "url": "https://www.ford.ca/build-price/superduty/2027/choose-model/build?configId=CANSuperduty2027&config=3598390997500689123&trimConfig=3598390997500689123&complex=true&vehicleTrim=f-450xlt",
-        "sha256": "de1f79835b53bfce31b953f7c4e7b21a38e0c2be8228ab957323e53db7c28607"
+        "sha256": "54cbcf324d84f8b44adb030b3467b2204dcfd68dc248640ee14fca8e42e974ef"
       },
       "build": {
         "configId": "CANSuperduty2027",
@@ -38296,7 +38296,7 @@
       "variantKey": "CANTransit2026/passengervanxl/-2548559865512454624",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2026/choose-model/build?configId=CANTransit2026&config=-2548559865512454624&trimConfig=-2548559865512454624&complex=true&vehicleTrim=passengervanxl",
-        "sha256": "75491325d81711644cb85ec2c3eec4612e61488a473997fe307245b4740ea88c"
+        "sha256": "1fd09b44731e75773e201e620e40fdf13e594467aa44763893011a5845209f0f"
       },
       "build": {
         "configId": "CANTransit2026",
@@ -38496,7 +38496,7 @@
       "variantKey": "CANTransit2026/passengervanxl/-4361945087580968893",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2026/choose-model/build?configId=CANTransit2026&config=-4361945087580968893&trimConfig=-4361945087580968893&complex=true&vehicleTrim=passengervanxl",
-        "sha256": "86cb86810cf031a0c97f322180865044ace1885b81133a723657065bd5276132"
+        "sha256": "541eec84e17610825409f44eef57ba8bae31127a5e04d734bf8e151453dafbcc"
       },
       "build": {
         "configId": "CANTransit2026",
@@ -38696,7 +38696,7 @@
       "variantKey": "CANTransit2026/passengervanxl/-6444467156361412179",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2026/choose-model/build?configId=CANTransit2026&config=-6444467156361412179&trimConfig=-6444467156361412179&complex=true&vehicleTrim=passengervanxl",
-        "sha256": "ddb103133727c65227d85e6c2ec8bcb973a64d241cb8a7427ee68f7a6aa73cc2"
+        "sha256": "9bded1f72223907141fd0054da680a681e51962330375427941894fd97c2b86f"
       },
       "build": {
         "configId": "CANTransit2026",
@@ -38896,7 +38896,7 @@
       "variantKey": "CANTransit2026/passengervanxl/4947330642347846882",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2026/choose-model/build?configId=CANTransit2026&config=4947330642347846882&trimConfig=4947330642347846882&complex=true&vehicleTrim=passengervanxl",
-        "sha256": "0f26bbe0082600b5b5dd83bf8d0d57e27232b0f642bdd85528d8ebf1ce88cb18"
+        "sha256": "c7735b3f46ed6e707be435fe3c49c506ebdd7f1aefd5a5667a08c63935a805fa"
       },
       "build": {
         "configId": "CANTransit2026",
@@ -39068,7 +39068,7 @@
       "variantKey": "CANTransit2026/passengervanxlt/-5905103114906168409",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2026/choose-model/build?configId=CANTransit2026&config=-5905103114906168409&trimConfig=-5905103114906168409&complex=true&vehicleTrim=passengervanxlt",
-        "sha256": "adb48f404dd8e7e348730103398f574c87d17de8512fcace416fcb5630f02cc9"
+        "sha256": "3192abd8ace21f8b84aefccd73419c047461642cfa4055fae2699838973b9a49"
       },
       "build": {
         "configId": "CANTransit2026",
@@ -39268,7 +39268,7 @@
       "variantKey": "CANTransit2026/passengervanxlt/-9043445204756136183",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2026/choose-model/build?configId=CANTransit2026&config=-9043445204756136183&trimConfig=-9043445204756136183&complex=true&vehicleTrim=passengervanxlt",
-        "sha256": "6de25bcccc74ccc8cc40299bdadaffdd82f84cfe3f17a19b1b99d36dc737656f"
+        "sha256": "fa4e57789ca09c078690930f4ce3c956edd6a6c33a109593ceacb7f5bd56cf10"
       },
       "build": {
         "configId": "CANTransit2026",
@@ -39440,7 +39440,7 @@
       "variantKey": "CANTransit2026/passengervanxlt/2343832981303608397",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2026/choose-model/build?configId=CANTransit2026&config=2343832981303608397&trimConfig=2343832981303608397&complex=true&vehicleTrim=passengervanxlt",
-        "sha256": "0670563556326b0b69fff8c027d9ebac85161e90688f83445fad13425cec1d08"
+        "sha256": "c9a2d4e2420dc67d2679dc49395a8642723cc3b91d3d2ef8a9bb2acc15949aa1"
       },
       "build": {
         "configId": "CANTransit2026",
@@ -39640,7 +39640,7 @@
       "variantKey": "CANTransit2026/passengervanxlt/3319666887445362950",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2026/choose-model/build?configId=CANTransit2026&config=3319666887445362950&trimConfig=3319666887445362950&complex=true&vehicleTrim=passengervanxlt",
-        "sha256": "826a4e2b9a55e06a119b3f1bd3417de1a3731909c2095f417e6158d2886657cd"
+        "sha256": "af4dc0f662d71922fb347cb3c0ea7d0c39d42767c9b8f31aa645426af14537d8"
       },
       "build": {
         "configId": "CANTransit2026",
@@ -39840,7 +39840,7 @@
       "variantKey": "CANTransitVanWagon2027/passengervanxl/-1926720289887341420",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2027/choose-model/build?configId=CANTransitVanWagon2027&config=-1926720289887341420&trimConfig=-1926720289887341420&complex=true&vehicleTrim=passengervanxl",
-        "sha256": "37818f0c38b88f27eff429c49f17af673c02cbde0dfd0bd469915697853ea2ec"
+        "sha256": "3e6fbc99c064aa763dbac51578b8f52653ebaaead37a9387cc7e50aab1c593c6"
       },
       "build": {
         "configId": "CANTransitVanWagon2027",
@@ -40033,7 +40033,7 @@
       "variantKey": "CANTransitVanWagon2027/passengervanxl/-5351240609569991217",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2027/choose-model/build?configId=CANTransitVanWagon2027&config=-5351240609569991217&trimConfig=-5351240609569991217&complex=true&vehicleTrim=passengervanxl",
-        "sha256": "037195b7e29438eaa64f5cf9e46a5b6684da3f9af6751ba793f11ef98a4a3295"
+        "sha256": "829a31ea254e1363d94fdb8eb0a4b0c2e71d7075d2c40439f7b6d8a0abc56c67"
       },
       "build": {
         "configId": "CANTransitVanWagon2027",
@@ -40254,7 +40254,7 @@
       "variantKey": "CANTransitVanWagon2027/passengervanxl/-7625332059338640751",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2027/choose-model/build?configId=CANTransitVanWagon2027&config=-7625332059338640751&trimConfig=-7625332059338640751&complex=true&vehicleTrim=passengervanxl",
-        "sha256": "6a4428bae13cde03af74c85996cac68effe420724f2f6703c417cba222451bb1"
+        "sha256": "cae5a7b3c537f61b996c6b8312bf816c33920d61f2b63b2655369668438944b3"
       },
       "build": {
         "configId": "CANTransitVanWagon2027",
@@ -40475,7 +40475,7 @@
       "variantKey": "CANTransitVanWagon2027/passengervanxl/-8113158619202624207",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2027/choose-model/build?configId=CANTransitVanWagon2027&config=-8113158619202624207&trimConfig=-8113158619202624207&complex=true&vehicleTrim=passengervanxl",
-        "sha256": "4a886beca1cf4f1e8ef75a4f773816540e1ec5983283d988cce595cb7844a25c"
+        "sha256": "f861b6b80681e619d6552b4bdd8a6f503fb460e8cb7bbadafb4012e41a26ffb1"
       },
       "build": {
         "configId": "CANTransitVanWagon2027",
@@ -40696,7 +40696,7 @@
       "variantKey": "CANTransitVanWagon2027/passengervanxlt/-3363135682011592641",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2027/choose-model/build?configId=CANTransitVanWagon2027&config=-3363135682011592641&trimConfig=-3363135682011592641&complex=true&vehicleTrim=passengervanxlt",
-        "sha256": "bed6dd34b2b1d9341fb9c2c72ee5f35704537c3a9d436b529adc71bfc396d040"
+        "sha256": "99f4b6c8eb43809281beb48231a21d8b203e71e997e7313b99d8da54c69fe4fb"
       },
       "build": {
         "configId": "CANTransitVanWagon2027",
@@ -40917,7 +40917,7 @@
       "variantKey": "CANTransitVanWagon2027/passengervanxlt/-7838856236046764080",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2027/choose-model/build?configId=CANTransitVanWagon2027&config=-7838856236046764080&trimConfig=-7838856236046764080&complex=true&vehicleTrim=passengervanxlt",
-        "sha256": "10ec5ba45a5e2575efb5a37b6d860270c684c1e63379b47aa10b4731dad74484"
+        "sha256": "74a969b33207971f3ab6583005078f544b9f4a506b96035e233b3d2430021bd2"
       },
       "build": {
         "configId": "CANTransitVanWagon2027",
@@ -41138,7 +41138,7 @@
       "variantKey": "CANTransitVanWagon2027/passengervanxlt/6952243734282993185",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2027/choose-model/build?configId=CANTransitVanWagon2027&config=6952243734282993185&trimConfig=6952243734282993185&complex=true&vehicleTrim=passengervanxlt",
-        "sha256": "3a69c688e79f27b3fd41f6b0065cbbe6c6e1c0fc673741f429273bb554682356"
+        "sha256": "653ea08021d243150356e84cfea983df0f9a8a1a9b721c599f1c81273362d5ee"
       },
       "build": {
         "configId": "CANTransitVanWagon2027",
@@ -41331,7 +41331,7 @@
       "variantKey": "CANTransitVanWagon2027/passengervanxlt/8730649473370236107",
       "source": {
         "url": "https://www.ford.ca/build-price/transitvanwagon/2027/choose-model/build?configId=CANTransitVanWagon2027&config=8730649473370236107&trimConfig=8730649473370236107&complex=true&vehicleTrim=passengervanxlt",
-        "sha256": "4cd42bdfab8efa19f3ea4777bca4ec482d2eea7bd78909326c8531dffdcbe29d"
+        "sha256": "78f27ce0431e5c37bc3c46bf3a2e10d5bdaf91a1c50945a79453d8981a15e1b3"
       },
       "build": {
         "configId": "CANTransitVanWagon2027",
@@ -41552,7 +41552,7 @@
       "variantKey": "CANAviator2026/premiere/8078058661804801754",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/aviator/2026/choose-model/build?configId=CANAviator2026&config=8078058661804801754&trimConfig=8078058661804801754&complex=true&vehicleTrim=premiere",
-        "sha256": "90a9487d419ad16a42294a9eec0bfc7584e48530aa9906a319417b938f64a06a"
+        "sha256": "1c2144d127f5de57463ab4a4fef1ae73ebf7c5502cbf4fa89cddc587c7ab527f"
       },
       "build": {
         "configId": "CANAviator2026",
@@ -41672,7 +41672,7 @@
       "variantKey": "CANAviator2026/reserve/431405175543676888",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/aviator/2026/choose-model/build?configId=CANAviator2026&config=431405175543676888&trimConfig=431405175543676888&complex=true&vehicleTrim=reserve",
-        "sha256": "0079a54572ad602b52f2105d65e3f3cf71b5fecd7c1bab0afa5d68b17355f89c"
+        "sha256": "3ec0a53fc993a2f53fe7317f490dc1562022506bd293cff63c973fd43047598b"
       },
       "build": {
         "configId": "CANAviator2026",
@@ -41792,7 +41792,7 @@
       "variantKey": "CANAviator2027/blacklabel/-7311508682945995700",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/aviator/2027/choose-model/build?configId=CANAviator2027&config=-7311508682945995700&trimConfig=-7311508682945995700&complex=true&vehicleTrim=blacklabel",
-        "sha256": "73974e18f2cebfd77bb548503b26b355948585a72e729300550688eed2b84961"
+        "sha256": "4ffc36aca65784140a26b9a3e2d9520dae7444e94dfc9b3a1b870d33008ab791"
       },
       "build": {
         "configId": "CANAviator2027",
@@ -41928,7 +41928,7 @@
       "variantKey": "CANAviator2027/premiere/3636919435775378418",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/aviator/2027/choose-model/build?configId=CANAviator2027&config=3636919435775378418&trimConfig=3636919435775378418&complex=true&vehicleTrim=premiere",
-        "sha256": "b4d736b16d05765f7ea08d78be0a99564f0548d85264b15d351ce8c4b303cdf9"
+        "sha256": "cdec5b16da8a8caab1cbf66f50d32028eaab3916fbf70f3776b9ab897bf64108"
       },
       "build": {
         "configId": "CANAviator2027",
@@ -42064,7 +42064,7 @@
       "variantKey": "CANAviator2027/reserve/-2128134088717203691",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/aviator/2027/choose-model/build?configId=CANAviator2027&config=-2128134088717203691&trimConfig=-2128134088717203691&complex=true&vehicleTrim=reserve",
-        "sha256": "37785dd9d760c918a5c1010a7fec7df06c0695c824f3e9732e6ca1837e2bad16"
+        "sha256": "bb0558a5f572e04a7372a16ed7cee06879597856f8e3841dc79d37349e80d517"
       },
       "build": {
         "configId": "CANAviator2027",
@@ -42200,7 +42200,7 @@
       "variantKey": "CANCorsair2027/premiere/-5528581038997813603",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/corsair/2027/choose-model/build?configId=CANCorsair2027&config=-5528581038997813603&trimConfig=-5528581038997813603&complex=true&vehicleTrim=premiere",
-        "sha256": "7876f620d2b4fd0cd6d834bfb98c0a7d2a13de0860acca2eec54aeb7d40ae617"
+        "sha256": "48b76648e7d068cf3d2d0ad37e1dd20098ceae588551f4956509445c1c41ccf5"
       },
       "build": {
         "configId": "CANCorsair2027",
@@ -42326,7 +42326,7 @@
       "variantKey": "CANCorsair2027/reserve/-6967715105411832894",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/corsair/2027/choose-model/build?configId=CANCorsair2027&config=-6967715105411832894&trimConfig=-6967715105411832894&complex=true&vehicleTrim=reserve",
-        "sha256": "82530a9d59a2c04733f7c5d9d8d77d61653abde2ef5cdfbfaf6f35db815652d8"
+        "sha256": "7f04b83b478af53dd1ee165a4e92a026e25f8616e23fe7328668297410e0ac2d"
       },
       "build": {
         "configId": "CANCorsair2027",
@@ -42452,7 +42452,7 @@
       "variantKey": "CANNautilus2026/premiere/363905396936028630",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/nautilus/2026/choose-model/build?configId=CANNautilus2026&config=363905396936028630&trimConfig=363905396936028630&complex=true&vehicleTrim=premiere",
-        "sha256": "68b577c5bc5bec06fb521a37111ff0e644493ba4d026282ea02e5388b8615004"
+        "sha256": "7051980307eb92935c5dade8f8ed8162ca8f8fc50101f5c1725b144bdeb663df"
       },
       "build": {
         "configId": "CANNautilus2026",
@@ -42581,7 +42581,7 @@
       "variantKey": "CANNautilus2026/premiere/4102102255050014178",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/nautilus/2026/choose-model/build?configId=CANNautilus2026&config=4102102255050014178&trimConfig=4102102255050014178&complex=true&vehicleTrim=premiere",
-        "sha256": "565b93bcce407982300567d8ffa10ac5ecc84661cbc797fcb3e1803bd0a27ba6"
+        "sha256": "7c329b8016d6545e87e53ae7c7502c65fcb26eed627d5b13f34810edeb4053f5"
       },
       "build": {
         "configId": "CANNautilus2026",
@@ -42710,7 +42710,7 @@
       "variantKey": "CANNautilus2026/reserve/-4655363595612522264",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/nautilus/2026/choose-model/build?configId=CANNautilus2026&config=-4655363595612522264&trimConfig=-4655363595612522264&complex=true&vehicleTrim=reserve",
-        "sha256": "02ccb58222ea0d211ed42b51b4168932e2e46694a6d57b05c2ed5fe93f291b80"
+        "sha256": "7690629aec67ad478e8060c330f5f0554f90d16d05e573b6dbb100d54b49349d"
       },
       "build": {
         "configId": "CANNautilus2026",
@@ -42839,7 +42839,7 @@
       "variantKey": "CANNautilus2026/reserve/-4816215360275515709",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/nautilus/2026/choose-model/build?configId=CANNautilus2026&config=-4816215360275515709&trimConfig=-4816215360275515709&complex=true&vehicleTrim=reserve",
-        "sha256": "b17ff606a56f1828d83826ca0c5f01ad881c0d977f069cf32321e7e05eacb467"
+        "sha256": "b18296fad5551c01d9b3db3d0b583ad7f118a8a07b51bc10334016f8ddeba0e8"
       },
       "build": {
         "configId": "CANNautilus2026",
@@ -42968,7 +42968,7 @@
       "variantKey": "CANNautilus2027/premiere/1169829257668905996",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/nautilus/2027/choose-model/build?configId=CANNautilus2027&config=1169829257668905996&trimConfig=1169829257668905996&complex=true&vehicleTrim=premiere",
-        "sha256": "e265c47555c04ca44db2b75673db0ed5efee3a4220efc82b7ef7b6182e386a3b"
+        "sha256": "8faeb918e57b46d5be9d57f70714efdd95a2c8c3ecdf0fb10562925b6edb8522"
       },
       "build": {
         "configId": "CANNautilus2027",
@@ -43102,7 +43102,7 @@
       "variantKey": "CANNautilus2027/premiere/820878087853028788",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/nautilus/2027/choose-model/build?configId=CANNautilus2027&config=820878087853028788&trimConfig=820878087853028788&complex=true&vehicleTrim=premiere",
-        "sha256": "7b9ef665d54a687b6f714d4a5ea1af218bc9967c172e4f94e372a93e64226407"
+        "sha256": "7a3b03e5c010ea90dc1adc20b330b18f09cec362c93ee8330c9efcc55c55d90c"
       },
       "build": {
         "configId": "CANNautilus2027",
@@ -43236,7 +43236,7 @@
       "variantKey": "CANNautilus2027/reserve/-8868423911323369447",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/nautilus/2027/choose-model/build?configId=CANNautilus2027&config=-8868423911323369447&trimConfig=-8868423911323369447&complex=true&vehicleTrim=reserve",
-        "sha256": "3d5a61cbbaccf919566bd210b7cf3cae5ff9edbb420f45619f2fa15b73e63d31"
+        "sha256": "ff6b20c4a2e93f674f2293dffd51c3d15abdab0147317dd98ea5ff0f116cdb90"
       },
       "build": {
         "configId": "CANNautilus2027",
@@ -43370,7 +43370,7 @@
       "variantKey": "CANNautilus2027/reserve/6846723256657465942",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/nautilus/2027/choose-model/build?configId=CANNautilus2027&config=6846723256657465942&trimConfig=6846723256657465942&complex=true&vehicleTrim=reserve",
-        "sha256": "cf029b369cd0325ce4778da3072e615f8dd17399cbaa6ab93f13e8e202dd75b8"
+        "sha256": "7b99d742c22fe6e1f24890bab59aa7d8c3d9b51c92a6e24b39f87bc873943429"
       },
       "build": {
         "configId": "CANNautilus2027",
@@ -43504,7 +43504,7 @@
       "variantKey": "CANNavigator2026/blacklabel/8579413768799689520",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2026/choose-model/build?configId=CANNavigator2026&config=8579413768799689520&trimConfig=8579413768799689520&complex=true&vehicleTrim=blacklabel",
-        "sha256": "b845848cd83805e7c897ecb90caf52ce6c259ebf50ac18d563ee9168a8334ec7"
+        "sha256": "4384078543065ddb36f6542347ca92b89b788a5136a2cd3d2d381982ccfe1796"
       },
       "build": {
         "configId": "CANNavigator2026",
@@ -43625,7 +43625,7 @@
       "variantKey": "CANNavigator2026/blacklabell/5900583227424825908",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2026/choose-model/build?configId=CANNavigator2026&config=5900583227424825908&trimConfig=5900583227424825908&complex=true&vehicleTrim=blacklabell",
-        "sha256": "eb032b7d87591a5b65ed055374ecf0ecb4b3082d83830a9ade7c4704d729bf7f"
+        "sha256": "7d150bd7f17f7d803ef4378376bfbec9039bafa5fb8f37bf3f3181fa7947c03a"
       },
       "build": {
         "configId": "CANNavigator2026",
@@ -43746,7 +43746,7 @@
       "variantKey": "CANNavigator2026/premiere/4838384978185886701",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2026/choose-model/build?configId=CANNavigator2026&config=4838384978185886701&trimConfig=4838384978185886701&complex=true&vehicleTrim=premiere",
-        "sha256": "614a8a79efb6277afdc55ff41c01e31b07fdd5d6be2ec1bd033587e34971c1a9"
+        "sha256": "f164edc0f068f7ed46ffc89b99c058e4e174f7b8e6bf08d3e70c69cd92ffd079"
       },
       "build": {
         "configId": "CANNavigator2026",
@@ -43867,7 +43867,7 @@
       "variantKey": "CANNavigator2026/premierel/-7817014942681081240",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2026/choose-model/build?configId=CANNavigator2026&config=-7817014942681081240&trimConfig=-7817014942681081240&complex=true&vehicleTrim=premierel",
-        "sha256": "8bb5a07ea687579be59170a8d74260a554c5bde7df7b3e538452d8d40b872e39"
+        "sha256": "8b4bcf5c0b1bced55f4250ba3c325d9d815768bb2210ac1ab93add721af31f1c"
       },
       "build": {
         "configId": "CANNavigator2026",
@@ -43988,7 +43988,7 @@
       "variantKey": "CANNavigator2026/reserve/7112009378297676188",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2026/choose-model/build?configId=CANNavigator2026&config=7112009378297676188&trimConfig=7112009378297676188&complex=true&vehicleTrim=reserve",
-        "sha256": "97246e050fce1da88539f47419cb25c3dff1a4014f4c11c568fc44d6ac9eedc0"
+        "sha256": "d808d1d0dfc66d49d38918e26f01e4077d5fb9f66b6fb72cea01c85b5b79454b"
       },
       "build": {
         "configId": "CANNavigator2026",
@@ -44109,7 +44109,7 @@
       "variantKey": "CANNavigator2026/reservel/7720788363535831273",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2026/choose-model/build?configId=CANNavigator2026&config=7720788363535831273&trimConfig=7720788363535831273&complex=true&vehicleTrim=reservel",
-        "sha256": "b47265886dc476795977417940eb4ac165b8bc7ead2dbb46ad2323610a9f7d4f"
+        "sha256": "8a467066329810f573cb321d29d9f06b8582e311778f678469fedc47b2522288"
       },
       "build": {
         "configId": "CANNavigator2026",
@@ -44230,7 +44230,7 @@
       "variantKey": "CANNavigator2027/blacklabel/7859378282592115802",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2027/choose-model/build?configId=CANNavigator2027&config=7859378282592115802&trimConfig=7859378282592115802&complex=true&vehicleTrim=blacklabel",
-        "sha256": "bda8a5929f798442a599145160687d38dce19f1b6391a843737b0745a091dd70"
+        "sha256": "10ed4e281920a5ac6c3d25524cf2ea337e40b1d6774f93e73b827be43ad21c82"
       },
       "build": {
         "configId": "CANNavigator2027",
@@ -44365,7 +44365,7 @@
       "variantKey": "CANNavigator2027/blacklabell/-1117051944988041156",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2027/choose-model/build?configId=CANNavigator2027&config=-1117051944988041156&trimConfig=-1117051944988041156&complex=true&vehicleTrim=blacklabell",
-        "sha256": "fd2dd4a640077d4ec386e862259c7ad57076b4adc74d0c5c26835e0f5c6d5e76"
+        "sha256": "aa16a022897b37a2276e68de34fe7e0b4ca5ff231f4776c72ac768f47bf451cd"
       },
       "build": {
         "configId": "CANNavigator2027",
@@ -44500,7 +44500,7 @@
       "variantKey": "CANNavigator2027/premiere/1009069018140141295",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2027/choose-model/build?configId=CANNavigator2027&config=1009069018140141295&trimConfig=1009069018140141295&complex=true&vehicleTrim=premiere",
-        "sha256": "64f07a8779f42187516f55e40b13ae84f352ade005fe2020f8ad463c9ec79f5b"
+        "sha256": "e84456dde42c8593cf0723e8874831d8ffb2b014ab3ef60d952cf7d6f2d4928b"
       },
       "build": {
         "configId": "CANNavigator2027",
@@ -44635,7 +44635,7 @@
       "variantKey": "CANNavigator2027/premierel/6014947914115861475",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2027/choose-model/build?configId=CANNavigator2027&config=6014947914115861475&trimConfig=6014947914115861475&complex=true&vehicleTrim=premierel",
-        "sha256": "6b77fb0f0cca0c37185c55a9102c3341043055abaac2be9ffa24a976c2e7d38d"
+        "sha256": "26067d90803e3d0c1c3515f7a031acaf93383914e5205c3f8fe966ac81090ee5"
       },
       "build": {
         "configId": "CANNavigator2027",
@@ -44770,7 +44770,7 @@
       "variantKey": "CANNavigator2027/reserve/5767335009293888551",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2027/choose-model/build?configId=CANNavigator2027&config=5767335009293888551&trimConfig=5767335009293888551&complex=true&vehicleTrim=reserve",
-        "sha256": "7cb449ae9897aec1ad3e95b0afcddadab19e2ac760bde0fbedf28ccc6eca63ab"
+        "sha256": "aec6a79899b0d3f9bf11847125daa7d115c75789a15530e154e4c493578e1d98"
       },
       "build": {
         "configId": "CANNavigator2027",
@@ -44905,7 +44905,7 @@
       "variantKey": "CANNavigator2027/reservel/-8607714747731650026",
       "source": {
         "url": "https://www.lincolncanada.com/build-price/navigator/2027/choose-model/build?configId=CANNavigator2027&config=-8607714747731650026&trimConfig=-8607714747731650026&complex=true&vehicleTrim=reservel",
-        "sha256": "7b5674f766aaf88d845bcbd0b5d19eade0798f2e7e0bbe749fbdc341190d115c"
+        "sha256": "00c7ebfc6cc9997332e92ba889a21376d52663f2a1b3d1356bada6b0b3ce644c"
       },
       "build": {
         "configId": "CANNavigator2027",
